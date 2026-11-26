@@ -1,0 +1,7 @@
+# Part 3, step 2 (OCR) -- conda env `abp-paddle`, Python 3.11
+#   conda create -n abp-paddle python=3.11 -y && conda activate abp-paddle
+#   python -m pip install paddlepaddle -i https://www.paddlepaddle.org.cn/packages/stable/cpu/
+#   python -m pip install -r envs/part3-ocr.txt
+# (NVIDIA GPU: install the CUDA build of paddlepaddle from https://www.paddlepaddle.org.cn/en/install instead)
+# Tested with paddlepaddle 3.3.1 + paddleocr 3.7.0 (macOS, M1, CPU).
+paddleocr==3.7.0

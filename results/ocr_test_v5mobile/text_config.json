@@ -1,0 +1,15 @@
+{
+  "layout_run": "results/1946-04_April_layout",
+  "metadata": "results/1946-04_April_qwen3-vl-4b-instruct-4bit/metadata.csv",
+  "lang": "en",
+  "ocr_version": null,
+  "det_model": "PP-OCRv5_mobile_det",
+  "rec_model": "en_PP-OCRv5_mobile_rec",
+  "run_name": "ocr_test_v5mobile",
+  "issues": "1946__04_April__01",
+  "limit_pages": 1,
+  "force": false,
+  "pad": 6,
+  "slice_h": 900,
+  "overlap": 120
+}

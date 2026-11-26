@@ -1,0 +1,16 @@
+# Scans: large, and from the National Digital Library -- not redistributed
+data/
+
+# Teammate's layout app + model weights (clone and download per README)
+external/
+*.pt
+
+# Large regenerable images
+results/*/header_crops/
+results/*/layout_previews/
+
+# System / Python clutter
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

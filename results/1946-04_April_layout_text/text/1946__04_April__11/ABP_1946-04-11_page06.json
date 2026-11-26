@@ -1,0 +1,11005 @@
+{
+ "issue": "1946__04_April__11",
+ "file": "ABP_1946-04-11_page06.jpg",
+ "image": "data/raw/1946/04_April/11/ABP_1946-04-11_page06.jpg",
+ "mode": "region",
+ "metadata": {
+  "date": "1946-04-11",
+  "day": "Thursday",
+  "page": 6,
+  "issue_no": 100,
+  "volume": "LXXVIII",
+  "edition": "TOWN EDITION",
+  "bengali_date": "CHAITRA 28, 1352 B.S.",
+  "is_sunday_edition": false
+ },
+ "seconds": 517.5,
+ "regions": [
+  {
+   "box": [
+    93.8,
+    53.5,
+    167.5,
+    77.3
+   ],
+   "conf": 0.6084,
+   "source_label": "page-number",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r001",
+   "ocr": false
+  },
+  {
+   "box": [
+    60.4,
+    89.2,
+    305.7,
+    692.4
+   ],
+   "conf": 0.9154,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r002",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      78,
+      88,
+      290,
+      135
+     ],
+     "text": "After bath comfort",
+     "score": 0.9977
+    },
+    {
+     "box": [
+      107,
+      146,
+      261,
+      165
+     ],
+     "text": "FOR TENDER SKIM3",
+     "score": 0.9127
+    },
+    {
+     "box": [
+      118,
+      481,
+      236,
+      516
+     ],
+     "text": "CAROLINE",
+     "score": 0.9664
+    },
+    {
+     "box": [
+      91,
+      509,
+      265,
+      576
+     ],
+     "text": "PEARL DUST",
+     "score": 0.9665
+    },
+    {
+     "box": [
+      156,
+      568,
+      212,
+      604
+     ],
+     "text": "Talc",
+     "score": 0.8792
+    },
+    {
+     "box": [
+      128,
+      603,
+      245,
+      630
+     ],
+     "text": "01 15MOM b 814CK 715",
+     "score": 0.8287
+    }
+   ],
+   "text": "After bath comfort FOR TENDER SKIM3 CAROLINE PEARL DUST Talc 01 15MOM b 814CK 715",
+   "ocr_score": 0.9252,
+   "slices": 1
+  },
+  {
+   "box": [
+    302.3,
+    93.5,
+    525.3,
+    701.0
+   ],
+   "conf": 0.9383,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r003",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      296,
+      195,
+      530,
+      364
+     ],
+     "text": "CASTOROL",
+     "score": 1.0
+    },
+    {
+     "box": [
+      472,
+      358,
+      492,
+      369
+     ],
+     "text": "re-",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      392,
+      368,
+      471,
+      385
+     ],
+     "text": "fined Castor",
+     "score": 0.9944
+    },
+    {
+     "box": [
+      466,
+      370,
+      494,
+      386
+     ],
+     "text": "on",
+     "score": 0.5441
+    },
+    {
+     "box": [
+      391,
+      383,
+      492,
+      402
+     ],
+     "text": "with Vltamin F.",
+     "score": 0.9193
+    },
+    {
+     "box": [
+      393,
+      401,
+      492,
+      415
+     ],
+     "text": "Promates luxn-",
+     "score": 0.9105
+    },
+    {
+     "box": [
+      392,
+      413,
+      493,
+      432
+     ],
+     "text": "riant growth of",
+     "score": 0.9911
+    },
+    {
+     "box": [
+      393,
+      432,
+      492,
+      446
+     ],
+     "text": "hair, prevents",
+     "score": 0.9924
+    },
+    {
+     "box": [
+      415,
+      447,
+      467,
+      461
+     ],
+     "text": "dandruff.",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      324,
+      465,
+      368,
+      477
+     ],
+     "text": "BRSTORO",
+     "score": 0.7983
+    },
+    {
+     "box": [
+      402,
+      479,
+      482,
+      493
+     ],
+     "text": "Fancy Phials.",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      327,
+      499,
+      367,
+      506
+     ],
+     "text": "CA\u5c42200m",
+     "score": 0.6529
+    },
+    {
+     "box": [
+      396,
+      494,
+      491,
+      508
+     ],
+     "text": "In 5, 10 & 20 oz.",
+     "score": 0.9736
+    },
+    {
+     "box": [
+      397,
+      544,
+      443,
+      558
+     ],
+     "text": "falcHmin?",
+     "score": 0.5904
+    },
+    {
+     "box": [
+      391,
+      588,
+      490,
+      614
+     ],
+     "text": "HIgH-ELass",
+     "score": 0.785
+    },
+    {
+     "box": [
+      379,
+      609,
+      443,
+      634
+     ],
+     "text": "HAIR OIL",
+     "score": 0.9611
+    },
+    {
+     "box": [
+      347,
+      627,
+      451,
+      655
+     ],
+     "text": "WITAVITAMIN'F",
+     "score": 0.9053
+    },
+    {
+     "box": [
+      482,
+      641,
+      502,
+      653
+     ],
+     "text": "BOS",
+     "score": 0.3842
+    },
+    {
+     "box": [
+      304,
+      655,
+      511,
+      686
+     ],
+     "text": "CALCUTTA CHEMICAL",
+     "score": 0.9913
+    },
+    {
+     "box": [
+      362,
+      677,
+      447,
+      697
+     ],
+     "text": "CALCUTTA",
+     "score": 0.9984
+    }
+   ],
+   "text": "CASTOROL refined Castor on with Vltamin F. Promates luxnriant growth of hair, prevents dandruff. BRSTORO Fancy Phials. CA\u5c42200m In 5, 10 & 20 oz. falcHmin? HIgH-ELass HAIR OIL WITAVITAMIN'F BOS CALCUTTA CHEMICAL CALCUTTA",
+   "ocr_score": 0.8693,
+   "slices": 1
+  },
+  {
+   "box": [
+    530.1,
+    94.8,
+    594.6,
+    119.0
+   ],
+   "conf": 0.414,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r004",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      529,
+      90,
+      596,
+      120
+     ],
+     "text": "HOCKEY",
+     "score": 1.0
+    }
+   ],
+   "text": "HOCKEY",
+   "ocr_score": 1.0,
+   "slices": 1
+  },
+  {
+   "box": [
+    699.3,
+    60.2,
+    1055.0,
+    89.0
+   ],
+   "conf": 0.4871,
+   "source_label": "folio",
+   "group": "furniture",
+   "alt_labels": [
+    "dateline:0.27"
+   ],
+   "id": "r005",
+   "ocr": false
+  },
+  {
+   "box": [
+    759.8,
+    98.1,
+    862.2,
+    122.7
+   ],
+   "conf": 0.4767,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r006",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      757,
+      96,
+      861,
+      121
+     ],
+     "text": "TOLLY RACES",
+     "score": 0.9998
+    }
+   ],
+   "text": "TOLLY RACES",
+   "ocr_score": 0.9998,
+   "slices": 1
+  },
+  {
+   "box": [
+    889.5,
+    63.2,
+    1050.7,
+    87.8
+   ],
+   "conf": 0.2864,
+   "source_label": "dateline",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r007",
+   "ocr": false
+  },
+  {
+   "box": [
+    1453.9,
+    64.3,
+    1651.9,
+    90.6
+   ],
+   "conf": 0.578,
+   "source_label": "dateline",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r008",
+   "ocr": false
+  },
+  {
+   "box": [
+    531.2,
+    124.7,
+    754.1,
+    178.8
+   ],
+   "conf": 0.2711,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r009",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      532,
+      123,
+      754,
+      153
+     ],
+     "text": "IMPORTANT VICTORY",
+     "score": 1.0
+    },
+    {
+     "box": [
+      565,
+      151,
+      720,
+      179
+     ],
+     "text": "FOR RANGERS",
+     "score": 1.0
+    }
+   ],
+   "text": "IMPORTANT VICTORY FOR RANGERS",
+   "ocr_score": 1.0,
+   "slices": 1
+  },
+  {
+   "box": [
+    779.1,
+    125.6,
+    955.9,
+    181.2
+   ],
+   "conf": 0.3068,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "headline:0.27"
+   ],
+   "id": "r010",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      789,
+      125,
+      858,
+      152
+     ],
+     "text": "TOLLY",
+     "score": 1.0
+    },
+    {
+     "box": [
+      875,
+      126,
+      952,
+      153
+     ],
+     "text": "SPRING",
+     "score": 1.0
+    },
+    {
+     "box": [
+      825,
+      152,
+      917,
+      179
+     ],
+     "text": "MEETING",
+     "score": 1.0
+    }
+   ],
+   "text": "TOLLY SPRING MEETING",
+   "ocr_score": 1.0,
+   "slices": 1
+  },
+  {
+   "box": [
+    988.5,
+    101.3,
+    1207.0,
+    155.8
+   ],
+   "conf": 0.5063,
+   "source_label": "headline",
+   "group": "headline",
+   "alt_labels": [
+    "section-title:0.42"
+   ],
+   "id": "r011",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      992,
+      98,
+      1203,
+      129
+     ],
+     "text": "HOWRAH WATER",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1053,
+      125,
+      1144,
+      154
+     ],
+     "text": "WORKS",
+     "score": 1.0
+    }
+   ],
+   "text": "HOWRAH WATER WORKS",
+   "ocr_score": 0.9999,
+   "slices": 1
+  },
+  {
+   "box": [
+    1223.6,
+    105.6,
+    1666.1,
+    512.7
+   ],
+   "conf": 0.9406,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r012",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1253,
+      127,
+      1632,
+      149
+     ],
+     "text": "TWO BEST MEDIUMS OF POWER TRANSMISSION",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      1254,
+      158,
+      1371,
+      179
+     ],
+     "text": "ENGLISH MAKE",
+     "score": 0.9962
+    },
+    {
+     "box": [
+      1471,
+      158,
+      1603,
+      179
+     ],
+     "text": "AMERICAN MAKE",
+     "score": 0.9876
+    },
+    {
+     "box": [
+      1252,
+      178,
+      1358,
+      206
+     ],
+     "text": "COTTON",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1470,
+      181,
+      1570,
+      205
+     ],
+     "text": "LEATHER",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1253,
+      209,
+      1360,
+      234
+     ],
+     "text": "ROPES",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1471,
+      209,
+      1566,
+      234
+     ],
+     "text": "BELTING",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1395,
+      253,
+      1498,
+      270
+     ],
+     "text": "Manufacturers:",
+     "score": 0.994
+    },
+    {
+     "box": [
+      1253,
+      274,
+      1635,
+      296
+     ],
+     "text": "SAMUEL LEDRAY & SONS LTD., PAGE BELTING CO.,",
+     "score": 0.9948
+    },
+    {
+     "box": [
+      1284,
+      295,
+      1622,
+      318
+     ],
+     "text": "Kirkstall, Leeds (England), Concord N. H. (U.S.A.)",
+     "score": 0.9965
+    },
+    {
+     "box": [
+      1282,
+      323,
+      1612,
+      346
+     ],
+     "text": "Maximum Strength : Long Life : Moderate Prices",
+     "score": 0.972
+    },
+    {
+     "box": [
+      1306,
+      349,
+      1582,
+      379
+     ],
+     "text": "Shipments Arriving Shortly.",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1364,
+      387,
+      1525,
+      407
+     ],
+     "text": "Sole Importers in India:",
+     "score": 0.9908
+    },
+    {
+     "box": [
+      1252,
+      414,
+      1634,
+      445
+     ],
+     "text": "THE JUPITER MILL STORES COMPANY,",
+     "score": 0.9962
+    },
+    {
+     "box": [
+      1295,
+      453,
+      1610,
+      473
+     ],
+     "text": "105, APPOLLO ST. FORT, BOMBAY 1.",
+     "score": 0.9697
+    },
+    {
+     "box": [
+      1279,
+      476,
+      1448,
+      494
+     ],
+     "text": "Telegrams : MATRUBHUML",
+     "score": 0.9755
+    },
+    {
+     "box": [
+      1469,
+      478,
+      1572,
+      492
+     ],
+     "text": "Telephone : 20465.",
+     "score": 0.9217
+    }
+   ],
+   "text": "TWO BEST MEDIUMS OF POWER TRANSMISSION ENGLISH MAKE AMERICAN MAKE COTTON LEATHER ROPES BELTING Manufacturers: SAMUEL LEDRAY & SONS LTD., PAGE BELTING CO., Kirkstall, Leeds (England), Concord N. H. (U.S.A.) Maximum Strength : Long Life : Moderate Prices Shipments Arriving Shortly. Sole Importers in India: THE JUPITER MILL STORES COMPANY, 105, APPOLLO ST. FORT, BOMBAY 1. Telegrams : MATRUBHUML Telephone : 20465.",
+   "ocr_score": 0.9879,
+   "slices": 1
+  },
+  {
+   "box": [
+    1009.5,
+    162.6,
+    1189.0,
+    186.5
+   ],
+   "conf": 0.5116,
+   "source_label": "sub-headline",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-section-title:0.30"
+   ],
+   "id": "r013",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1013,
+      164,
+      1184,
+      185
+     ],
+     "text": "EMPLOYEES ON STRIKE",
+     "score": 1.0
+    }
+   ],
+   "text": "EMPLOYEES ON STRIKE",
+   "ocr_score": 1.0,
+   "slices": 1
+  },
+  {
+   "box": [
+    536.8,
+    218.6,
+    749.1,
+    256.8
+   ],
+   "conf": 0.4232,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-headline:0.36"
+   ],
+   "id": "r014",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      541,
+      220,
+      745,
+      235
+     ],
+     "text": "A Solitary Goal Decides A",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      556,
+      238,
+      729,
+      254
+     ],
+     "text": "Keenly Contested Game",
+     "score": 0.9996
+    }
+   ],
+   "text": "A Solitary Goal Decides A Keenly Contested Game",
+   "ocr_score": 0.9998,
+   "slices": 1
+  },
+  {
+   "box": [
+    563.8,
+    188.3,
+    720.2,
+    211.1
+   ],
+   "conf": 0.5201,
+   "source_label": "sub-headline",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r015",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      568,
+      190,
+      654,
+      207
+     ],
+     "text": "MEASURERS",
+     "score": 1.0
+    },
+    {
+     "box": [
+      660,
+      190,
+      718,
+      207
+     ],
+     "text": "BEATEN",
+     "score": 1.0
+    }
+   ],
+   "text": "MEASURERS BEATEN",
+   "ocr_score": 1.0,
+   "slices": 1
+  },
+  {
+   "box": [
+    775.5,
+    218.5,
+    966.1,
+    256.3
+   ],
+   "conf": 0.3209,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r016",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      780,
+      220,
+      962,
+      236
+     ],
+     "text": "Handicaps For Saturday's",
+     "score": 0.9919
+    },
+    {
+     "box": [
+      821,
+      236,
+      920,
+      255
+     ],
+     "text": "Eight Events",
+     "score": 0.992
+    }
+   ],
+   "text": "Handicaps For Saturday's Eight Events",
+   "ocr_score": 0.9919,
+   "slices": 1
+  },
+  {
+   "box": [
+    805.3,
+    188.8,
+    934.5,
+    211.7
+   ],
+   "conf": 0.3943,
+   "source_label": "sub-headline",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r017",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      808,
+      189,
+      883,
+      208
+     ],
+     "text": "SEOOND",
+     "score": 0.9157
+    },
+    {
+     "box": [
+      889,
+      189,
+      934,
+      209
+     ],
+     "text": "DAY",
+     "score": 1.0
+    }
+   ],
+   "text": "SEOOND DAY",
+   "ocr_score": 0.9578,
+   "slices": 1
+  },
+  {
+   "box": [
+    986.3,
+    193.0,
+    1211.0,
+    230.2
+   ],
+   "conf": 0.4864,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-headline:0.35"
+   ],
+   "id": "r018",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      990,
+      193,
+      1209,
+      211
+     ],
+     "text": "Supply Resumed After 15 Hours",
+     "score": 0.9949
+    },
+    {
+     "box": [
+      1031,
+      211,
+      1164,
+      227
+     ],
+     "text": "By Emergency Staff",
+     "score": 0.9991
+    }
+   ],
+   "text": "Supply Resumed After 15 Hours By Emergency Staff",
+   "ocr_score": 0.997,
+   "slices": 1
+  },
+  {
+   "box": [
+    993.6,
+    234.5,
+    1210.1,
+    369.4
+   ],
+   "conf": 0.9365,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r019",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1008,
+      234,
+      1072,
+      247
+     ],
+     "text": "There was",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1074,
+      236,
+      1094,
+      246
+     ],
+     "text": "no",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1098,
+      235,
+      1208,
+      248
+     ],
+     "text": "supply of drinking",
+     "score": 0.9764
+    },
+    {
+     "box": [
+      996,
+      244,
+      1209,
+      260
+     ],
+     "text": "water for the whole of Howrah town",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      996,
+      255,
+      1210,
+      271
+     ],
+     "text": "for over 15 hours from midnight on",
+     "score": 0.9736
+    },
+    {
+     "box": [
+      996,
+      266,
+      1208,
+      282
+     ],
+     "text": "Tuesday till about 3 p.m. on Wednes-",
+     "score": 0.9936
+    },
+    {
+     "box": [
+      997,
+      279,
+      1100,
+      291
+     ],
+     "text": "day as the result",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1099,
+      279,
+      1209,
+      292
+     ],
+     "text": "of a strike by the",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      997,
+      290,
+      1100,
+      302
+     ],
+     "text": "employees of the",
+     "score": 0.991
+    },
+    {
+     "box": [
+      1094,
+      290,
+      1210,
+      303
+     ],
+     "text": "Water Works of",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      998,
+      301,
+      1118,
+      313
+     ],
+     "text": "Howrah Municipality",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      1124,
+      302,
+      1210,
+      313
+     ],
+     "text": "at their head",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      997,
+      312,
+      1116,
+      324
+     ],
+     "text": "works in Serampore.",
+     "score": 0.9954
+    },
+    {
+     "box": [
+      1116,
+      313,
+      1209,
+      325
+     ],
+     "text": "Excepting about",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      996,
+      322,
+      1209,
+      336
+     ],
+     "text": "half a dozen engine drivers the rest",
+     "score": 0.9855
+    },
+    {
+     "box": [
+      996,
+      333,
+      1099,
+      348
+     ],
+     "text": "of the employees",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1104,
+      335,
+      1208,
+      347
+     ],
+     "text": "numbering about",
+     "score": 0.9919
+    },
+    {
+     "box": [
+      997,
+      344,
+      1100,
+      358
+     ],
+     "text": "125 stopped work",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1099,
+      347,
+      1207,
+      358
+     ],
+     "text": "shortly after mid-",
+     "score": 0.9709
+    },
+    {
+     "box": [
+      995,
+      355,
+      1097,
+      369
+     ],
+     "text": "night on Tuesday",
+     "score": 0.9959
+    }
+   ],
+   "text": "There was no supply of drinking water for the whole of Howrah town for over 15 hours from midnight on Tuesday till about 3 p.m. on Wednesday as the result of a strike by the employees of the Water Works of Howrah Municipality at their head works in Serampore. Excepting about half a dozen engine drivers the rest of the employees numbering about 125 stopped work shortly after midnight on Tuesday",
+   "ocr_score": 0.9933,
+   "slices": 1
+  },
+  {
+   "box": [
+    529.5,
+    268.1,
+    753.5,
+    333.5
+   ],
+   "conf": 0.8674,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r020",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      566,
+      262,
+      718,
+      273
+     ],
+     "text": "Rangers (1): Measurers (0)",
+     "score": 0.9839
+    },
+    {
+     "box": [
+      540,
+      269,
+      753,
+      285
+     ],
+     "text": "The Calcuta-Rangers who have been",
+     "score": 0.9741
+    },
+    {
+     "box": [
+      531,
+      281,
+      751,
+      293
+     ],
+     "text": "dguring prominently in the race for se",
+     "score": 0.9758
+    },
+    {
+     "box": [
+      531,
+      291,
+      748,
+      303
+     ],
+     "text": "nior hockey league championships, gain",
+     "score": 0.9483
+    },
+    {
+     "box": [
+      530,
+      302,
+      751,
+      314
+     ],
+     "text": "ed an Important victory on Wednesday",
+     "score": 0.9726
+    },
+    {
+     "box": [
+      531,
+      311,
+      751,
+      323
+     ],
+     "text": "when playing at home they beat the",
+     "score": 0.971
+    },
+    {
+     "box": [
+      530,
+      321,
+      682,
+      333
+     ],
+     "text": "Measurers by a goal to nil.",
+     "score": 0.972
+    }
+   ],
+   "text": "Rangers (1): Measurers (0) The Calcuta-Rangers who have been dguring prominently in the race for se nior hockey league championships, gain ed an Important victory on Wednesday when playing at home they beat the Measurers by a goal to nil.",
+   "ocr_score": 0.9711,
+   "slices": 1
+  },
+  {
+   "box": [
+    559.4,
+    261.1,
+    719.3,
+    274.0
+   ],
+   "conf": 0.2865,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r021",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      566,
+      261,
+      717,
+      273
+     ],
+     "text": "Rangers (1): Measurers (0)",
+     "score": 0.9929
+    },
+    {
+     "box": [
+      553,
+      272,
+      724,
+      280
+     ],
+     "text": "ne Calcutia-Rangers  who have",
+     "score": 0.9036
+    }
+   ],
+   "text": "Rangers (1): Measurers (0) ne Calcutia-Rangers who have",
+   "ocr_score": 0.9483,
+   "slices": 1
+  },
+  {
+   "box": [
+    758.7,
+    283.0,
+    981.8,
+    354.0
+   ],
+   "conf": 0.8894,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r022",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      761,
+      277,
+      816,
+      283
+     ],
+     "text": "hanaieaos:",
+     "score": 0.7877
+    },
+    {
+     "box": [
+      769,
+      281,
+      977,
+      293
+     ],
+     "text": "NEW COURSE PLATE: (1-3/4 mHeS)-",
+     "score": 0.9486
+    },
+    {
+     "box": [
+      760,
+      293,
+      978,
+      304
+     ],
+     "text": "Agreeable (scrateh), Dual Wave (plus 70)",
+     "score": 0.9758
+    },
+    {
+     "box": [
+      758,
+      301,
+      978,
+      314
+     ],
+     "text": "Fine Son (plus 90), Grock (plus 120)",
+     "score": 0.9823
+    },
+    {
+     "box": [
+      758,
+      312,
+      981,
+      325
+     ],
+     "text": "Leander (plus 150), Seaspray (plus 150),",
+     "score": 0.9819
+    },
+    {
+     "box": [
+      758,
+      322,
+      982,
+      335
+     ],
+     "text": "Ebenezer (11.0) (plus 170). Adolph (plus",
+     "score": 0.9783
+    },
+    {
+     "box": [
+      758,
+      333,
+      982,
+      344
+     ],
+     "text": "170), Happy-Go-Lucky (plus 240), Phoenix",
+     "score": 0.9667
+    },
+    {
+     "box": [
+      757,
+      343,
+      948,
+      354
+     ],
+     "text": "Park (plus 250). Mekha (plus 250).",
+     "score": 0.9823
+    },
+    {
+     "box": [
+      769,
+      350,
+      981,
+      360
+     ],
+     "text": "ALL COMERS' PLATE: DIVD L/ABOSL \u20ac",
+     "score": 0.7886
+    }
+   ],
+   "text": "hanaieaos: NEW COURSE PLATE: (1-3/4 mHeS)- Agreeable (scrateh), Dual Wave (plus 70) Fine Son (plus 90), Grock (plus 120) Leander (plus 150), Seaspray (plus 150), Ebenezer (11.0) (plus 170). Adolph (plus 170), Happy-Go-Lucky (plus 240), Phoenix Park (plus 250). Mekha (plus 250). ALL COMERS' PLATE: DIVD L/ABOSL \u20ac",
+   "ocr_score": 0.9325,
+   "slices": 1
+  },
+  {
+   "box": [
+    759.8,
+    262.2,
+    982.1,
+    283.9
+   ],
+   "conf": 0.7841,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r023",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      770,
+      263,
+      980,
+      275
+     ],
+     "text": "Given helow are Saturday's Tolly Races",
+     "score": 0.9883
+    },
+    {
+     "box": [
+      760,
+      273,
+      816,
+      284
+     ],
+     "text": "handicaps:",
+     "score": 0.9928
+    },
+    {
+     "box": [
+      772,
+      283,
+      970,
+      288
+     ],
+     "text": "e",
+     "score": 0.2881
+    }
+   ],
+   "text": "Given helow are Saturday's Tolly Races handicaps: e",
+   "ocr_score": 0.7564,
+   "slices": 1
+  },
+  {
+   "box": [
+    528.2,
+    331.8,
+    753.6,
+    422.9
+   ],
+   "conf": 0.9065,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r024",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      533,
+      325,
+      684,
+      333
+     ],
+     "text": "Measurers by a goal to nll.",
+     "score": 0.8706
+    },
+    {
+     "box": [
+      541,
+      331,
+      703,
+      342
+     ],
+     "text": "After the play in the Inttial",
+     "score": 0.9549
+    },
+    {
+     "box": [
+      714,
+      331,
+      752,
+      342
+     ],
+     "text": "molety",
+     "score": 0.9352
+    },
+    {
+     "box": [
+      530,
+      342,
+      710,
+      353
+     ],
+     "text": "had falled to produce any goal.",
+     "score": 0.9882
+    },
+    {
+     "box": [
+      710,
+      341,
+      752,
+      353
+     ],
+     "text": "Rozario",
+     "score": 0.9962
+    },
+    {
+     "box": [
+      528,
+      350,
+      753,
+      364
+     ],
+     "text": "scored the match winning goal in the",
+     "score": 0.9955
+    },
+    {
+     "box": [
+      529,
+      361,
+      752,
+      372
+     ],
+     "text": "14th minute of the second half foliowing",
+     "score": 0.9805
+    },
+    {
+     "box": [
+      530,
+      371,
+      752,
+      382
+     ],
+     "text": "a free hit taken by Gallibardy (1-0). The",
+     "score": 0.9731
+    },
+    {
+     "box": [
+      530,
+      382,
+      751,
+      393
+     ],
+     "text": "Measurers completed their league engage-",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      530,
+      392,
+      751,
+      402
+     ],
+     "text": "ments in this match with 17 points while",
+     "score": 0.9946
+    },
+    {
+     "box": [
+      529,
+      399,
+      752,
+      414
+     ],
+     "text": "Dalhousie played off their xtures with a",
+     "score": 0.9777
+    },
+    {
+     "box": [
+      530,
+      413,
+      650,
+      420
+     ],
+     "text": "point ahead of them.",
+     "score": 0.9499
+    },
+    {
+     "box": [
+      650,
+      411,
+      693,
+      422
+     ],
+     "text": "Teams:",
+     "score": 0.9999
+    }
+   ],
+   "text": "Measurers by a goal to nll. After the play in the Inttial molety had falled to produce any goal. Rozario scored the match winning goal in the 14th minute of the second half foliowing a free hit taken by Gallibardy (1-0). The Measurers completed their league engagements in this match with 17 points while Dalhousie played off their xtures with a point ahead of them. Teams:",
+   "ocr_score": 0.9704,
+   "slices": 1
+  },
+  {
+   "box": [
+    757.8,
+    352.3,
+    982.1,
+    443.1
+   ],
+   "conf": 0.9259,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r025",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      891,
+      346,
+      947,
+      354
+     ],
+     "text": "(pius 250).",
+     "score": 0.8515
+    },
+    {
+     "box": [
+      770,
+      352,
+      981,
+      363
+     ],
+     "text": "ALL COMERS' PLATE: DIyn. I (About 6",
+     "score": 0.9361
+    },
+    {
+     "box": [
+      758,
+      360,
+      910,
+      375
+     ],
+     "text": "furlongs)-Starbine 13.7.",
+     "score": 0.8689
+    },
+    {
+     "box": [
+      905,
+      362,
+      981,
+      374
+     ],
+     "text": "Snifter 12.1,",
+     "score": 0.9453
+    },
+    {
+     "box": [
+      759,
+      373,
+      982,
+      384
+     ],
+     "text": "Chunnoo 11.1, Stagfern 10.12, Miss Hukun",
+     "score": 0.9736
+    },
+    {
+     "box": [
+      758,
+      381,
+      982,
+      395
+     ],
+     "text": "10.12, Veecee 10.8, Agreeable 10.6, Kit Bag",
+     "score": 0.9864
+    },
+    {
+     "box": [
+      759,
+      391,
+      981,
+      404
+     ],
+     "text": "10.5, Tyrant 10.1, Strathnune 10.0. Buttar",
+     "score": 0.9636
+    },
+    {
+     "box": [
+      759,
+      403,
+      980,
+      414
+     ],
+     "text": "Ball 9.12, Monty II 9.12, Gallo 9.9, King",
+     "score": 0.9742
+    },
+    {
+     "box": [
+      759,
+      413,
+      981,
+      423
+     ],
+     "text": "of Kings 9.B. Mick 9.7, Flying Foe 9.6,",
+     "score": 0.9622
+    },
+    {
+     "box": [
+      758,
+      421,
+      981,
+      434
+     ],
+     "text": "The Skier 9.4, High Step 9.0, Lucky Jewal",
+     "score": 0.9683
+    },
+    {
+     "box": [
+      757,
+      432,
+      776,
+      444
+     ],
+     "text": "9.0",
+     "score": 0.9989
+    }
+   ],
+   "text": "(pius 250). ALL COMERS' PLATE: DIyn. I (About 6 furlongs)-Starbine 13.7. Snifter 12.1, Chunnoo 11.1, Stagfern 10.12, Miss Hukun 10.12, Veecee 10.8, Agreeable 10.6, Kit Bag 10.5, Tyrant 10.1, Strathnune 10.0. Buttar Ball 9.12, Monty II 9.12, Gallo 9.9, King of Kings 9.B. Mick 9.7, Flying Foe 9.6, The Skier 9.4, High Step 9.0, Lucky Jewal 9.0",
+   "ocr_score": 0.9481,
+   "slices": 1
+  },
+  {
+   "box": [
+    985.2,
+    367.8,
+    1210.1,
+    677.5
+   ],
+   "conf": 0.9517,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r026",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      995,
+      365,
+      1208,
+      380
+     ],
+     "text": "It will be remembered that the em-",
+     "score": 0.9817
+    },
+    {
+     "box": [
+      985,
+      376,
+      1209,
+      391
+     ],
+     "text": "ployees of the Water Works department",
+     "score": 0.9968
+    },
+    {
+     "box": [
+      986,
+      389,
+      1046,
+      400
+     ],
+     "text": "submitted",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1040,
+      388,
+      1209,
+      402
+     ],
+     "text": "a notice to go on strike if",
+     "score": 0.9908
+    },
+    {
+     "box": [
+      985,
+      399,
+      1090,
+      412
+     ],
+     "text": "their demands for",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1084,
+      398,
+      1208,
+      413
+     ],
+     "text": "Increased and revised",
+     "score": 0.9959
+    },
+    {
+     "box": [
+      986,
+      410,
+      1067,
+      424
+     ],
+     "text": "scale of pay",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      1063,
+      411,
+      1089,
+      423
+     ],
+     "text": "and",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1094,
+      410,
+      1209,
+      424
+     ],
+     "text": "other beneflts were",
+     "score": 0.9697
+    },
+    {
+     "box": [
+      985,
+      421,
+      1080,
+      435
+     ],
+     "text": "not accepted by",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      1075,
+      421,
+      1137,
+      435
+     ],
+     "text": "March 31.",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      1132,
+      423,
+      1208,
+      434
+     ],
+     "text": "At a gene-",
+     "score": 0.948
+    },
+    {
+     "box": [
+      985,
+      432,
+      1076,
+      447
+     ],
+     "text": "ral meeting of",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1074,
+      431,
+      1208,
+      446
+     ],
+     "text": "the Commissioners of",
+     "score": 0.9777
+    },
+    {
+     "box": [
+      985,
+      444,
+      1080,
+      457
+     ],
+     "text": "the Municipality",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      1075,
+      443,
+      1206,
+      457
+     ],
+     "text": "held on March 30 the",
+     "score": 0.9917
+    },
+    {
+     "box": [
+      985,
+      454,
+      1209,
+      470
+     ],
+     "text": "revised scale of pay with other benefits",
+     "score": 0.9927
+    },
+    {
+     "box": [
+      985,
+      465,
+      1209,
+      481
+     ],
+     "text": "was adopted and the Jal Kal Karma-",
+     "score": 0.988
+    },
+    {
+     "box": [
+      984,
+      476,
+      1208,
+      492
+     ],
+     "text": "chari Sangha (Water Works Employees",
+     "score": 0.9965
+    },
+    {
+     "box": [
+      986,
+      489,
+      1055,
+      500
+     ],
+     "text": "Union) was",
+     "score": 0.9778
+    },
+    {
+     "box": [
+      1051,
+      489,
+      1107,
+      500
+     ],
+     "text": "informed",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      1114,
+      490,
+      1151,
+      501
+     ],
+     "text": "about",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1147,
+      489,
+      1205,
+      500
+     ],
+     "text": "the Com-",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      986,
+      499,
+      1048,
+      510
+     ],
+     "text": "missioners'",
+     "score": 0.9915
+    },
+    {
+     "box": [
+      1057,
+      500,
+      1105,
+      511
+     ],
+     "text": "decision.",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      1118,
+      500,
+      1144,
+      512
+     ],
+     "text": "The",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1151,
+      501,
+      1209,
+      512
+     ],
+     "text": "employees",
+     "score": 1.0
+    },
+    {
+     "box": [
+      984,
+      509,
+      1154,
+      524
+     ],
+     "text": "were not apparently satisfied",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      1148,
+      512,
+      1208,
+      523
+     ],
+     "text": "with this",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      984,
+      520,
+      1207,
+      535
+     ],
+     "text": "decision and in a conference held sub-",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      984,
+      531,
+      1208,
+      546
+     ],
+     "text": "sequently between the secretary of the",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      986,
+      543,
+      1075,
+      556
+     ],
+     "text": "Union and the",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      1084,
+      544,
+      1150,
+      555
+     ],
+     "text": "Municipal",
+     "score": 0.9957
+    },
+    {
+     "box": [
+      1149,
+      545,
+      1205,
+      556
+     ],
+     "text": "Chairman",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      985,
+      553,
+      1155,
+      569
+     ],
+     "text": "Mr. Saila Kumar Mukherjee.",
+     "score": 0.9751
+    },
+    {
+     "box": [
+      1161,
+      554,
+      1208,
+      568
+     ],
+     "text": "it was",
+     "score": 0.9284
+    },
+    {
+     "box": [
+      985,
+      565,
+      1164,
+      579
+     ],
+     "text": "agreed that a modifed scheme",
+     "score": 0.9977
+    },
+    {
+     "box": [
+      1159,
+      566,
+      1208,
+      580
+     ],
+     "text": "for the",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      986,
+      577,
+      1064,
+      588
+     ],
+     "text": "consideration",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1059,
+      579,
+      1070,
+      587
+     ],
+     "text": "2",
+     "score": 0.2545
+    },
+    {
+     "box": [
+      1066,
+      575,
+      1209,
+      592
+     ],
+     "text": "of the Commisstoners",
+     "score": 0.9762
+    },
+    {
+     "box": [
+      985,
+      586,
+      1208,
+      602
+     ],
+     "text": "would be submitted by them. It is al-",
+     "score": 0.9895
+    },
+    {
+     "box": [
+      984,
+      597,
+      1205,
+      613
+     ],
+     "text": "leged that the modifled scheme was re-",
+     "score": 0.9843
+    },
+    {
+     "box": [
+      985,
+      611,
+      1041,
+      622
+     ],
+     "text": "ceived by",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1036,
+      610,
+      1206,
+      624
+     ],
+     "text": "the Chairman of the Munici-",
+     "score": 0.9876
+    },
+    {
+     "box": [
+      986,
+      622,
+      1021,
+      633
+     ],
+     "text": "pality",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1016,
+      620,
+      1135,
+      635
+     ],
+     "text": "on April 8 and the",
+     "score": 0.9623
+    },
+    {
+     "box": [
+      1127,
+      620,
+      1209,
+      636
+     ],
+     "text": "Waier Works",
+     "score": 0.9559
+    },
+    {
+     "box": [
+      986,
+      632,
+      1013,
+      644
+     ],
+     "text": "staff",
+     "score": 0.9919
+    },
+    {
+     "box": [
+      1013,
+      631,
+      1209,
+      646
+     ],
+     "text": "stopped work after midnight on",
+     "score": 0.9743
+    },
+    {
+     "box": [
+      1005,
+      643,
+      1044,
+      657
+     ],
+     "text": "sday.",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      1041,
+      643,
+      1209,
+      657
+     ],
+     "text": "It is further alleged that the",
+     "score": 0.9823
+    },
+    {
+     "box": [
+      998,
+      652,
+      1208,
+      670
+     ],
+     "text": "kers had removed some parts of the",
+     "score": 0.9951
+    },
+    {
+     "box": [
+      997,
+      666,
+      1072,
+      677
+     ],
+     "text": "ater pumping",
+     "score": 0.9543
+    },
+    {
+     "box": [
+      1071,
+      667,
+      1124,
+      677
+     ],
+     "text": "machine.",
+     "score": 0.9398
+    }
+   ],
+   "text": "It will be remembered that the employees of the Water Works department submitted a notice to go on strike if their demands for Increased and revised scale of pay and other beneflts were not accepted by March 31. At a general meeting of the Commissioners of the Municipality held on March 30 the revised scale of pay with other benefits was adopted and the Jal Kal Karmachari Sangha (Water Works Employees Union) was informed about the Commissioners' decision. The employees were not apparently satisfied with this decision and in a conference held subsequently between the secretary of the Union and the Municipal Chairman Mr. Saila Kumar Mukherjee. it was agreed that a modifed scheme for the consideration 2 of the Commisstoners would be submitted by them. It is alleged that the modifled scheme was received by the Chairman of the Municipality on April 8 and the Waier Works staff stopped work after midnight on sday. It is further alleged that the kers had removed some parts of the ater pumping machine.",
+   "ocr_score": 0.9751,
+   "slices": 1
+  },
+  {
+   "box": [
+    527.7,
+    421.4,
+    753.0,
+    461.7
+   ],
+   "conf": 0.869,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r027",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      533,
+      416,
+      692,
+      421
+     ],
+     "text": "omm1eaorte.1ean8:",
+     "score": 0.3686
+    },
+    {
+     "box": [
+      541,
+      421,
+      750,
+      432
+     ],
+     "text": "Rangers: Marshall.O'Connor and C",
+     "score": 0.9359
+    },
+    {
+     "box": [
+      530,
+      431,
+      749,
+      442
+     ],
+     "text": "Bridge, Gallibardy, Turmbuli and Greene",
+     "score": 0.964
+    },
+    {
+     "box": [
+      529,
+      440,
+      750,
+      452
+     ],
+     "text": "Hogermeer, Rozario. Grieve. Osbourne and",
+     "score": 0.9783
+    },
+    {
+     "box": [
+      528,
+      450,
+      569,
+      462
+     ],
+     "text": "Pereira.",
+     "score": 0.9972
+    }
+   ],
+   "text": "omm1eaorte.1ean8: Rangers: Marshall.O'Connor and C Bridge, Gallibardy, Turmbuli and Greene Hogermeer, Rozario. Grieve. Osbourne and Pereira.",
+   "ocr_score": 0.8488,
+   "slices": 1
+  },
+  {
+   "box": [
+    757.0,
+    442.0,
+    982.0,
+    534.1
+   ],
+   "conf": 0.9347,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r028",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      768,
+      442,
+      920,
+      453
+     ],
+     "text": "ALL COMERS' PLATE: DIVI.",
+     "score": 0.9359
+    },
+    {
+     "box": [
+      915,
+      441,
+      977,
+      454
+     ],
+     "text": "11 (6 furs.)",
+     "score": 0.9293
+    },
+    {
+     "box": [
+      767,
+      452,
+      855,
+      463
+     ],
+     "text": "-Robinson 11.7.",
+     "score": 0.9776
+    },
+    {
+     "box": [
+      853,
+      451,
+      918,
+      462
+     ],
+     "text": "Raj Ratna",
+     "score": 0.9622
+    },
+    {
+     "box": [
+      917,
+      452,
+      980,
+      464
+     ],
+     "text": "11.2, Gipsy",
+     "score": 0.9909
+    },
+    {
+     "box": [
+      757,
+      461,
+      915,
+      475
+     ],
+     "text": "Moon 10.13, Fine Son 10.11,",
+     "score": 0.9972
+    },
+    {
+     "box": [
+      918,
+      463,
+      980,
+      474
+     ],
+     "text": "Nar Sultan",
+     "score": 0.9982
+    },
+    {
+     "box": [
+      757,
+      469,
+      794,
+      484
+     ],
+     "text": "10.9.",
+     "score": 0.9694
+    },
+    {
+     "box": [
+      791,
+      472,
+      938,
+      483
+     ],
+     "text": "Bhaur 10.8. Waver 10.4,",
+     "score": 0.9535
+    },
+    {
+     "box": [
+      940,
+      473,
+      980,
+      484
+     ],
+     "text": "Fourth",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      757,
+      480,
+      980,
+      496
+     ],
+     "text": "Estate 10.4, Good Thing 10.2, Sublaw 10.2,",
+     "score": 0.977
+    },
+    {
+     "box": [
+      758,
+      492,
+      901,
+      503
+     ],
+     "text": "Shining Lady 10.2, Vamp",
+     "score": 0.9894
+    },
+    {
+     "box": [
+      905,
+      491,
+      980,
+      504
+     ],
+     "text": "10.2, Vinmala",
+     "score": 0.9686
+    },
+    {
+     "box": [
+      758,
+      502,
+      901,
+      513
+     ],
+     "text": "II 10.1, Porthos 10.1. Sir",
+     "score": 0.9569
+    },
+    {
+     "box": [
+      903,
+      501,
+      980,
+      514
+     ],
+     "text": "Tresham 10.0,",
+     "score": 0.9905
+    },
+    {
+     "box": [
+      758,
+      513,
+      903,
+      524
+     ],
+     "text": "Bold Venture 10.0. King of",
+     "score": 0.9936
+    },
+    {
+     "box": [
+      901,
+      513,
+      977,
+      524
+     ],
+     "text": "Sargodha 9.18,",
+     "score": 0.9579
+    },
+    {
+     "box": [
+      757,
+      523,
+      975,
+      534
+     ],
+     "text": "Bengal Command 9.6, Royal Gambler 9.5.",
+     "score": 0.9924
+    }
+   ],
+   "text": "ALL COMERS' PLATE: DIVI. 11 (6 furs.) -Robinson 11.7. Raj Ratna 11.2, Gipsy Moon 10.13, Fine Son 10.11, Nar Sultan 10.9. Bhaur 10.8. Waver 10.4, Fourth Estate 10.4, Good Thing 10.2, Sublaw 10.2, Shining Lady 10.2, Vamp 10.2, Vinmala II 10.1, Porthos 10.1. Sir Tresham 10.0, Bold Venture 10.0. King of Sargodha 9.18, Bengal Command 9.6, Royal Gambler 9.5.",
+   "ocr_score": 0.9745,
+   "slices": 1
+  },
+  {
+   "box": [
+    527.8,
+    460.7,
+    752.5,
+    501.0
+   ],
+   "conf": 0.8519,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r029",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      531,
+      455,
+      568,
+      461
+     ],
+     "text": "Pereira.",
+     "score": 0.9599
+    },
+    {
+     "box": [
+      540,
+      459,
+      750,
+      471
+     ],
+     "text": "Measurers: Jewell. Hardinge and Wil-",
+     "score": 0.9864
+    },
+    {
+     "box": [
+      529,
+      471,
+      748,
+      482
+     ],
+     "text": "kinson, King. Withers and Marshall, D",
+     "score": 0.9654
+    },
+    {
+     "box": [
+      529,
+      480,
+      749,
+      492
+     ],
+     "text": "Ferron, Franklin, Ward, Godfrey and",
+     "score": 0.9482
+    },
+    {
+     "box": [
+      528,
+      490,
+      557,
+      502
+     ],
+     "text": "Long",
+     "score": 0.9998
+    }
+   ],
+   "text": "Pereira. Measurers: Jewell. Hardinge and Wilkinson, King. Withers and Marshall, D Ferron, Franklin, Ward, Godfrey and Long",
+   "ocr_score": 0.9719,
+   "slices": 1
+  },
+  {
+   "box": [
+    536.4,
+    500.2,
+    751.5,
+    515.2
+   ],
+   "conf": 0.5108,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r030",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      530,
+      494,
+      556,
+      501
+     ],
+     "text": "Long",
+     "score": 0.9911
+    },
+    {
+     "box": [
+      540,
+      502,
+      748,
+      511
+     ],
+     "text": "Umplres: B. C. Mitter and Suhas Dutt",
+     "score": 0.9765
+    }
+   ],
+   "text": "Long Umplres: B. C. Mitter and Suhas Dutt",
+   "ocr_score": 0.9838,
+   "slices": 1
+  },
+  {
+   "box": [
+    547.5,
+    517.9,
+    733.0,
+    538.5
+   ],
+   "conf": 0.5127,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r031",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      552,
+      520,
+      725,
+      534
+     ],
+     "text": "PORT TEAM JUST WIN",
+     "score": 0.9998
+    }
+   ],
+   "text": "PORT TEAM JUST WIN",
+   "ocr_score": 0.9998,
+   "slices": 1
+  },
+  {
+   "box": [
+    756.5,
+    532.2,
+    981.1,
+    634.0
+   ],
+   "conf": 0.924,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r032",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      756,
+      526,
+      975,
+      534
+     ],
+     "text": "Bengal Command 9.6, Roya: Gambler 9.5.",
+     "score": 0.8739
+    },
+    {
+     "box": [
+      768,
+      532,
+      977,
+      544
+     ],
+     "text": "ALIPORE PLATE: DIvn. 1 (5 furIongs)",
+     "score": 0.8893
+    },
+    {
+     "box": [
+      767,
+      541,
+      980,
+      555
+     ],
+     "text": "Radheshyam 11.7, Pink Champagme 11.0,",
+     "score": 0.9557
+    },
+    {
+     "box": [
+      756,
+      551,
+      981,
+      564
+     ],
+     "text": "Casua1 Precept 11.5, Tally Ho 11.4. Alice",
+     "score": 0.9696
+    },
+    {
+     "box": [
+      756,
+      563,
+      980,
+      574
+     ],
+     "text": "Paye 11.2, Langford 11.0, Lirex 10.18, Gol-",
+     "score": 0.9575
+    },
+    {
+     "box": [
+      755,
+      571,
+      979,
+      585
+     ],
+     "text": "den Flower 10.13, Nyton 10.12. Miss For-",
+     "score": 0.9822
+    },
+    {
+     "box": [
+      756,
+      580,
+      981,
+      595
+     ],
+     "text": "tune 10.11. Aprtl Firat 10.7, Shree Ganga",
+     "score": 0.9188
+    },
+    {
+     "box": [
+      756,
+      590,
+      980,
+      604
+     ],
+     "text": "10.7. Festival 10.6, Authority 10.5. Gillt-",
+     "score": 0.9155
+    },
+    {
+     "box": [
+      757,
+      603,
+      821,
+      612
+     ],
+     "text": "gan10.3.",
+     "score": 0.9371
+    },
+    {
+     "box": [
+      816,
+      601,
+      898,
+      614
+     ],
+     "text": "Virgin Queen",
+     "score": 0.9797
+    },
+    {
+     "box": [
+      899,
+      603,
+      925,
+      613
+     ],
+     "text": "10.2",
+     "score": 0.9594
+    },
+    {
+     "box": [
+      933,
+      603,
+      979,
+      613
+     ],
+     "text": "Princess",
+     "score": 0.9641
+    },
+    {
+     "box": [
+      755,
+      612,
+      895,
+      624
+     ],
+     "text": "Pear: 10.2, Gamble 10.1.",
+     "score": 0.8879
+    },
+    {
+     "box": [
+      901,
+      614,
+      979,
+      624
+     ],
+     "text": "Great Chance",
+     "score": 0.9657
+    },
+    {
+     "box": [
+      754,
+      620,
+      895,
+      634
+     ],
+     "text": "10.1. Pnantom Light 10.0.",
+     "score": 0.9328
+    },
+    {
+     "box": [
+      767,
+      633,
+      891,
+      639
+     ],
+     "text": "ALPORK PLATE:DIC",
+     "score": 0.8031
+    }
+   ],
+   "text": "Bengal Command 9.6, Roya: Gambler 9.5. ALIPORE PLATE: DIvn. 1 (5 furIongs) Radheshyam 11.7, Pink Champagme 11.0, Casua1 Precept 11.5, Tally Ho 11.4. Alice Paye 11.2, Langford 11.0, Lirex 10.18, Golden Flower 10.13, Nyton 10.12. Miss Fortune 10.11. Aprtl Firat 10.7, Shree Ganga 10.7. Festival 10.6, Authority 10.5. Gilltgan10.3. Virgin Queen 10.2 Princess Pear: 10.2, Gamble 10.1. Great Chance 10.1. Pnantom Light 10.0. ALPORK PLATE:DIC",
+   "ocr_score": 0.9308,
+   "slices": 1
+  },
+  {
+   "box": [
+    1220.6,
+    530.6,
+    1671.3,
+    1177.7
+   ],
+   "conf": 0.9087,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r033",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1287,
+      547,
+      1615,
+      560
+     ],
+     "text": "DIRECTORATE GENERAL OF DISPOSALS",
+     "score": 0.9836
+    },
+    {
+     "box": [
+      1343,
+      569,
+      1550,
+      582
+     ],
+     "text": "(MISCELLANEOUS DIRECTORATE)",
+     "score": 0.9914
+    },
+    {
+     "box": [
+      1239,
+      609,
+      1656,
+      623
+     ],
+     "text": "Tenders are invited for the purchass of the following stores avallable at",
+     "score": 0.9483
+    },
+    {
+     "box": [
+      1254,
+      620,
+      1419,
+      633
+     ],
+     "text": "locations shown sgainst each",
+     "score": 0.9732
+    },
+    {
+     "box": [
+      1239,
+      639,
+      1368,
+      652
+     ],
+     "text": "(1) TOOMY COOKERS",
+     "score": 0.9968
+    },
+    {
+     "box": [
+      1384,
+      638,
+      1513,
+      653
+     ],
+     "text": "46,913 Nos. Chittagong",
+     "score": 0.9663
+    },
+    {
+     "box": [
+      1265,
+      668,
+      1368,
+      681
+     ],
+     "text": "TOOMY COOKERS",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      1338,
+      679,
+      1515,
+      692
+     ],
+     "text": "(EMPTY) 25,22,364 Nos. Benares",
+     "score": 0.9531
+    },
+    {
+     "box": [
+      1266,
+      708,
+      1368,
+      721
+     ],
+     "text": "TOOMY COOKERS",
+     "score": 0.9587
+    },
+    {
+     "box": [
+      1353,
+      717,
+      1516,
+      732
+     ],
+     "text": "(FILLED) B.062 Nos. Celeutta",
+     "score": 0.8649
+    },
+    {
+     "box": [
+      1238,
+      745,
+      1364,
+      759
+     ],
+     "text": "(2) SOLIDIFIED FUEL",
+     "score": 0.9882
+    },
+    {
+     "box": [
+      1401,
+      746,
+      1510,
+      760
+     ],
+     "text": "57 tons Chittagong.",
+     "score": 0.9491
+    },
+    {
+     "box": [
+      1393,
+      756,
+      1500,
+      770
+     ],
+     "text": "1667 lbs. Calcutta.",
+     "score": 0.8926
+    },
+    {
+     "box": [
+      1451,
+      766,
+      1510,
+      780
+     ],
+     "text": "Benares &",
+     "score": 0.8551
+    },
+    {
+     "box": [
+      1450,
+      777,
+      1494,
+      791
+     ],
+     "text": "Lahore.",
+     "score": 0.9913
+    },
+    {
+     "box": [
+      1238,
+      836,
+      1374,
+      849
+     ],
+     "text": "(3) BRUSHES SHAVING",
+     "score": 0.9832
+    },
+    {
+     "box": [
+      1279,
+      845,
+      1502,
+      860
+     ],
+     "text": "(INDIGENOUS) 3.22,684 Nos. Cawnpdre",
+     "score": 0.9548
+    },
+    {
+     "box": [
+      1542,
+      629,
+      1657,
+      642
+     ],
+     "text": "These are small cir-",
+     "score": 0.9563
+    },
+    {
+     "box": [
+      1541,
+      640,
+      1657,
+      652
+     ],
+     "text": "eular tins with",
+     "score": 0.8992
+    },
+    {
+     "box": [
+      1542,
+      650,
+      1657,
+      662
+     ],
+     "text": "presa it lid and a",
+     "score": 0.8606
+    },
+    {
+     "box": [
+      1542,
+      659,
+      1657,
+      672
+     ],
+     "text": "perforated cowi which",
+     "score": 0.9759
+    },
+    {
+     "box": [
+      1542,
+      670,
+      1659,
+      683
+     ],
+     "text": "fits on the open tin",
+     "score": 0.9607
+    },
+    {
+     "box": [
+      1543,
+      680,
+      1660,
+      693
+     ],
+     "text": "lo form a stand on",
+     "score": 0.9566
+    },
+    {
+     "box": [
+      1542,
+      688,
+      1662,
+      703
+     ],
+     "text": "which the cookind",
+     "score": 0.7875
+    },
+    {
+     "box": [
+      1541,
+      700,
+      1657,
+      712
+     ],
+     "text": "vessel can rest. These",
+     "score": 0.9245
+    },
+    {
+     "box": [
+      1541,
+      709,
+      1656,
+      722
+     ],
+     "text": "time may be useftl",
+     "score": 0.8045
+    },
+    {
+     "box": [
+      1542,
+      718,
+      1657,
+      733
+     ],
+     "text": "for packing purposes",
+     "score": 0.9548
+    },
+    {
+     "box": [
+      1539,
+      728,
+      1652,
+      743
+     ],
+     "text": "Le. butter, tea ete",
+     "score": 0.9015
+    },
+    {
+     "box": [
+      1542,
+      748,
+      1658,
+      760
+     ],
+     "text": "The fuel conatats of",
+     "score": 0.9292
+    },
+    {
+     "box": [
+      1542,
+      756,
+      1658,
+      771
+     ],
+     "text": "85% spirit and the",
+     "score": 0.9721
+    },
+    {
+     "box": [
+      1543,
+      767,
+      1658,
+      780
+     ],
+     "text": "balance dry soap with",
+     "score": 0.9941
+    },
+    {
+     "box": [
+      1541,
+      778,
+      1656,
+      791
+     ],
+     "text": "a little shellad. use-",
+     "score": 0.8277
+    },
+    {
+     "box": [
+      1540,
+      788,
+      1655,
+      801
+     ],
+     "text": "ful in preparing Tes.",
+     "score": 0.9194
+    },
+    {
+     "box": [
+      1542,
+      798,
+      1656,
+      810
+     ],
+     "text": "Coffee etc. The fuel",
+     "score": 0.966
+    },
+    {
+     "box": [
+      1542,
+      807,
+      1657,
+      820
+     ],
+     "text": "is useful in prepar-",
+     "score": 0.8971
+    },
+    {
+     "box": [
+      1542,
+      818,
+      1657,
+      831
+     ],
+     "text": "ing hair shampoos or",
+     "score": 0.9704
+    },
+    {
+     "box": [
+      1542,
+      828,
+      1633,
+      841
+     ],
+     "text": "liquid soap eta,",
+     "score": 0.9029
+    },
+    {
+     "box": [
+      1256,
+      862,
+      1657,
+      880
+     ],
+     "text": "2. The stores will be sold subject to the conditions of the contract laid",
+     "score": 0.9733
+    },
+    {
+     "box": [
+      1236,
+      873,
+      1656,
+      889
+     ],
+     "text": "down in' form Con. (li7) which can be seen at the of\u00dfces of the Regional",
+     "score": 0.9398
+    },
+    {
+     "box": [
+      1236,
+      883,
+      1656,
+      900
+     ],
+     "text": "Commissioner (Disposals) at Calcutta, Bombay. Cawnpore, Lahare and Deputy",
+     "score": 0.9645
+    },
+    {
+     "box": [
+      1236,
+      894,
+      1656,
+      909
+     ],
+     "text": "Regional Commissioner, Madras and Karacht and Director General of Dis-",
+     "score": 0.9313
+    },
+    {
+     "box": [
+      1236,
+      903,
+      1487,
+      918
+     ],
+     "text": "posals, Miscellaneous Directorate, New Delhi.",
+     "score": 0.9633
+    },
+    {
+     "box": [
+      1255,
+      921,
+      1657,
+      938
+     ],
+     "text": "The stores can be Inspected ex site on permits to be issued by Direcior",
+     "score": 0.9655
+    },
+    {
+     "box": [
+      1235,
+      931,
+      1578,
+      948
+     ],
+     "text": "of Disposals, Miscellaneous Directorate, New Delhi on requesta.",
+     "score": 0.9532
+    },
+    {
+     "box": [
+      1256,
+      950,
+      1654,
+      965
+     ],
+     "text": "Offers in tenderer's own form in a sealed cover superseribed \"Tender No",
+     "score": 0.9713
+    },
+    {
+     "box": [
+      1236,
+      958,
+      1656,
+      976
+     ],
+     "text": "DGD/SR-2325/MSC should be accompanied by a deposit at call receipi for",
+     "score": 0.9331
+    },
+    {
+     "box": [
+      1235,
+      968,
+      1656,
+      986
+     ],
+     "text": "Rs. 500/- deposited as earnest money in the Imperial or Reserve Bank of",
+     "score": 0.9128
+    },
+    {
+     "box": [
+      1235,
+      979,
+      1655,
+      996
+     ],
+     "text": "India or a Government Treasury in favour of Director General of Diaposala",
+     "score": 0.9499
+    },
+    {
+     "box": [
+      1236,
+      991,
+      1294,
+      1002
+     ],
+     "text": "New Delhi.",
+     "score": 0.9905
+    },
+    {
+     "box": [
+      1255,
+      1006,
+      1655,
+      1024
+     ],
+     "text": "Tenders shouid reach Director General of Disposals, Shahjehan Road,",
+     "score": 0.9576
+    },
+    {
+     "box": [
+      1235,
+      1016,
+      1415,
+      1032
+     ],
+     "text": "New Delhi by 4 p.m. on 25-4-46.",
+     "score": 0.9765
+    },
+    {
+     "box": [
+      1256,
+      1035,
+      1561,
+      1052
+     ],
+     "text": "Offers should remaln open for acceptance upto 15-5-48",
+     "score": 0.9759
+    },
+    {
+     "box": [
+      1256,
+      1053,
+      1655,
+      1071
+     ],
+     "text": "Dellvery of the stores will be ex site and removal shoutd b\u00e9 completed",
+     "score": 0.9719
+    },
+    {
+     "box": [
+      1235,
+      1063,
+      1571,
+      1081
+     ],
+     "text": "within a fortnight of the date of acceptance of the tender.",
+     "score": 0.9498
+    },
+    {
+     "box": [
+      1253,
+      1082,
+      1655,
+      1101
+     ],
+     "text": "Tenderera are at fberiy to quote for the entire quantities or a part",
+     "score": 0.9462
+    },
+    {
+     "box": [
+      1236,
+      1092,
+      1593,
+      1110
+     ],
+     "text": "thereof and also can make speciflie offers for each calegory.",
+     "score": 0.8975
+    },
+    {
+     "box": [
+      1255,
+      1110,
+      1588,
+      1127
+     ],
+     "text": "Rate should be quoted as per unit stated against cach item.",
+     "score": 0.9694
+    },
+    {
+     "box": [
+      1256,
+      1128,
+      1653,
+      1148
+     ],
+     "text": "Offers for (tems (1) & (2) should be independent of offers for ltem No.",
+     "score": 0.9409
+    },
+    {
+     "box": [
+      1236,
+      1139,
+      1458,
+      1155
+     ],
+     "text": "(3) which may be mubmitted separately.",
+     "score": 0.9793
+    },
+    {
+     "box": [
+      1612,
+      1154,
+      1646,
+      1168
+     ],
+     "text": "4249K",
+     "score": 0.8738
+    }
+   ],
+   "text": "DIRECTORATE GENERAL OF DISPOSALS (MISCELLANEOUS DIRECTORATE) Tenders are invited for the purchass of the following stores avallable at locations shown sgainst each (1) TOOMY COOKERS 46,913 Nos. Chittagong TOOMY COOKERS (EMPTY) 25,22,364 Nos. Benares TOOMY COOKERS (FILLED) B.062 Nos. Celeutta (2) SOLIDIFIED FUEL 57 tons Chittagong. 1667 lbs. Calcutta. Benares & Lahore. (3) BRUSHES SHAVING (INDIGENOUS) 3.22,684 Nos. Cawnpdre These are small cireular tins with presa it lid and a perforated cowi which fits on the open tin lo form a stand on which the cookind vessel can rest. These time may be useftl for packing purposes Le. butter, tea ete The fuel conatats of 85% spirit and the balance dry soap with a little shellad. useful in preparing Tes. Coffee etc. The fuel is useful in preparing hair shampoos or liquid soap eta, 2. The stores will be sold subject to the conditions of the contract laid down in' form Con. (li7) which can be seen at the of\u00dfces of the Regional Commissioner (Disposals) at Calcutta, Bombay. Cawnpore, Lahare and Deputy Regional Commissioner, Madras and Karacht and Director General of Disposals, Miscellaneous Directorate, New Delhi. The stores can be Inspected ex site on permits to be issued by Direcior of Disposals, Miscellaneous Directorate, New Delhi on requesta. Offers in tenderer's own form in a sealed cover superseribed \"Tender No DGD/SR-2325/MSC should be accompanied by a deposit at call receipi for Rs. 500/- deposited as earnest money in the Imperial or Reserve Bank of India or a Government Treasury in favour of Director General of Diaposala New Delhi. Tenders shouid reach Director General of Disposals, Shahjehan Road, New Delhi by 4 p.m. on 25-4-46. Offers should remaln open for acceptance upto 15-5-48 Dellvery of the stores will be ex site and removal shoutd b\u00e9 completed within a fortnight of the date of acceptance of the tender. Tenderera are at fberiy to quote for the entire quantities or a part thereof and also can make speciflie offers for each calegory. Rate should be quoted as per unit stated against cach item. Offers for (tems (1) & (2) should be independent of offers for ltem No. (3) which may be mubmitted separately. 4249K",
+   "ocr_score": 0.9416,
+   "slices": 1,
+   "text_rowwise": "DIRECTORATE GENERAL OF DISPOSALS (MISCELLANEOUS DIRECTORATE) Tenders are invited for the purchass of the following stores avallable at locations shown sgainst each These are small cir- (1) TOOMY COOKERS 46,913 Nos. Chittagong eular tins with presa it lid and a perforated cowi which TOOMY COOKERS fits on the open tin (EMPTY) 25,22,364 Nos. Benares lo form a stand on which the cookind vessel can rest. These TOOMY COOKERS time may be useftl (FILLED) B.062 Nos. Celeutta for packing purposes Le. butter, tea ete (2) SOLIDIFIED FUEL 57 tons Chittagong. The fuel conatats of 1667 lbs. Calcutta. 85% spirit and the Benares & balance dry soap with Lahore. a little shellad. useful in preparing Tes. Coffee etc. The fuel is useful in preparing hair shampoos or liquid soap eta, (3) BRUSHES SHAVING (INDIGENOUS) 3.22,684 Nos. Cawnpdre 2. The stores will be sold subject to the conditions of the contract laid down in' form Con. (li7) which can be seen at the of\u00dfces of the Regional Commissioner (Disposals) at Calcutta, Bombay. Cawnpore, Lahare and Deputy Regional Commissioner, Madras and Karacht and Director General of Disposals, Miscellaneous Directorate, New Delhi. The stores can be Inspected ex site on permits to be issued by Direcior of Disposals, Miscellaneous Directorate, New Delhi on requesta. Offers in tenderer's own form in a sealed cover superseribed \"Tender No DGD/SR-2325/MSC should be accompanied by a deposit at call receipi for Rs. 500/- deposited as earnest money in the Imperial or Reserve Bank of India or a Government Treasury in favour of Director General of Diaposala New Delhi. New Delhi by 4 p.m. on 25-4-46. Tenders shouid reach Director General of Disposals, Shahjehan Road, Offers should remaln open for acceptance upto 15-5-48 Dellvery of the stores will be ex site and removal shoutd b\u00e9 completed within a fortnight of the date of acceptance of the tender. thereof and also can make speciflie offers for each calegory. Tenderera are at fberiy to quote for the entire quantities or a part Rate should be quoted as per unit stated against cach item. (3) which may be mubmitted separately. Offers for (tems (1) & (2) should be independent of offers for ltem No. 4249K",
+   "column_ordered": true
+  },
+  {
+   "box": [
+    525.3,
+    569.0,
+    751.2,
+    630.7
+   ],
+   "conf": 0.8859,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r034",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      529,
+      569,
+      747,
+      580
+     ],
+     "text": "Port Commtssioners (3): East Bengal (0)",
+     "score": 0.9466
+    },
+    {
+     "box": [
+      535,
+      577,
+      750,
+      590
+     ],
+     "text": "East Bengal after giving a good fght",
+     "score": 0.9357
+    },
+    {
+     "box": [
+      530,
+      589,
+      749,
+      601
+     ],
+     "text": "went down to the Port Commissloners by",
+     "score": 0.9934
+    },
+    {
+     "box": [
+      527,
+      599,
+      749,
+      611
+     ],
+     "text": "one goal to nil in the senlor hockey",
+     "score": 0.9699
+    },
+    {
+     "box": [
+      529,
+      610,
+      746,
+      621
+     ],
+     "text": "league on thelr own ground on Wednes",
+     "score": 0.9873
+    },
+    {
+     "box": [
+      525,
+      616,
+      552,
+      632
+     ],
+     "text": "day.",
+     "score": 0.8689
+    }
+   ],
+   "text": "Port Commtssioners (3): East Bengal (0) East Bengal after giving a good fght went down to the Port Commissloners by one goal to nil in the senlor hockey league on thelr own ground on Wednes day.",
+   "ocr_score": 0.9503,
+   "slices": 1
+  },
+  {
+   "box": [
+    529.5,
+    544.5,
+    749.3,
+    564.2
+   ],
+   "conf": 0.2754,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r035",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      532,
+      544,
+      746,
+      562
+     ],
+     "text": "East Bergal Go Down Fighting",
+     "score": 0.9908
+    }
+   ],
+   "text": "East Bergal Go Down Fighting",
+   "ocr_score": 0.9908,
+   "slices": 1
+  },
+  {
+   "box": [
+    525.5,
+    629.4,
+    750.8,
+    690.5
+   ],
+   "conf": 0.9137,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r036",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      538,
+      629,
+      749,
+      640
+     ],
+     "text": "In the 13th minute of \u00fcrst half Tovey",
+     "score": 0.9528
+    },
+    {
+     "box": [
+      527,
+      639,
+      748,
+      650
+     ],
+     "text": "acored the al) important goal (1-0). Ear",
+     "score": 0.927
+    },
+    {
+     "box": [
+      527,
+      649,
+      749,
+      661
+     ],
+     "text": "ly in the second half B. Bannerjee of the",
+     "score": 0.9667
+    },
+    {
+     "box": [
+      527,
+      659,
+      746,
+      671
+     ],
+     "text": "home team netted a goal off a short cor-",
+     "score": 0.9964
+    },
+    {
+     "box": [
+      526,
+      667,
+      748,
+      681
+     ],
+     "text": "ner bus the point was rightly disallowed",
+     "score": 0.9794
+    },
+    {
+     "box": [
+      527,
+      680,
+      625,
+      688
+     ],
+     "text": "for sticka. Teams",
+     "score": 0.9165
+    }
+   ],
+   "text": "In the 13th minute of \u00fcrst half Tovey acored the al) important goal (1-0). Ear ly in the second half B. Bannerjee of the home team netted a goal off a short corner bus the point was rightly disallowed for sticka. Teams",
+   "ocr_score": 0.9565,
+   "slices": 1
+  },
+  {
+   "box": [
+    755.8,
+    632.4,
+    981.4,
+    735.8
+   ],
+   "conf": 0.9258,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r037",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      760,
+      626,
+      893,
+      633
+     ],
+     "text": "10.1.Pnantom-Light 10.0.",
+     "score": 0.8723
+    },
+    {
+     "box": [
+      768,
+      631,
+      977,
+      643
+     ],
+     "text": "ALIPOKE PLATE: DIVH. H (3 furtongS)",
+     "score": 0.85
+    },
+    {
+     "box": [
+      755,
+      641,
+      980,
+      655
+     ],
+     "text": "Old Tom 11.7, Green Park 11.4. Tear Gas",
+     "score": 0.9744
+    },
+    {
+     "box": [
+      756,
+      653,
+      785,
+      663
+     ],
+     "text": "11.3.",
+     "score": 0.9035
+    },
+    {
+     "box": [
+      784,
+      652,
+      854,
+      662
+     ],
+     "text": "Outlaw11.3.",
+     "score": 0.9221
+    },
+    {
+     "box": [
+      858,
+      653,
+      979,
+      665
+     ],
+     "text": "Leander 11.0. Linden",
+     "score": 0.9699
+    },
+    {
+     "box": [
+      755,
+      662,
+      858,
+      674
+     ],
+     "text": "Lady 10.13, Biack",
+     "score": 0.9411
+    },
+    {
+     "box": [
+      856,
+      661,
+      980,
+      675
+     ],
+     "text": "Velvet I 10.12. Deer",
+     "score": 0.9519
+    },
+    {
+     "box": [
+      755,
+      671,
+      979,
+      684
+     ],
+     "text": "10.12, Second Love 10.11, Decam 10.10,",
+     "score": 0.977
+    },
+    {
+     "box": [
+      755,
+      681,
+      980,
+      694
+     ],
+     "text": "Shamin 10.10, Free Gift 10.10, Red Mullet",
+     "score": 0.9718
+    },
+    {
+     "box": [
+      755,
+      692,
+      885,
+      704
+     ],
+     "text": "10.10, Might-Have-Been",
+     "score": 0.9873
+    },
+    {
+     "box": [
+      880,
+      692,
+      973,
+      705
+     ],
+     "text": "10.10.Sandow",
+     "score": 0.9809
+    },
+    {
+     "box": [
+      755,
+      702,
+      885,
+      714
+     ],
+     "text": "10.9, Surity 10.8, John",
+     "score": 0.9688
+    },
+    {
+     "box": [
+      880,
+      701,
+      979,
+      714
+     ],
+     "text": "Peel 10.7, Gon",
+     "score": 0.9462
+    },
+    {
+     "box": [
+      754,
+      711,
+      874,
+      725
+     ],
+     "text": "Plash 10.7, Glengarry",
+     "score": 0.921
+    },
+    {
+     "box": [
+      880,
+      714,
+      908,
+      724
+     ],
+     "text": "10.4.",
+     "score": 0.9722
+    },
+    {
+     "box": [
+      907,
+      714,
+      952,
+      724
+     ],
+     "text": "Cutiass",
+     "score": 0.9837
+    },
+    {
+     "box": [
+      949,
+      714,
+      979,
+      724
+     ],
+     "text": "10.1.",
+     "score": 0.9678
+    },
+    {
+     "box": [
+      755,
+      722,
+      859,
+      734
+     ],
+     "text": "Straven Lass.9.13.",
+     "score": 0.9856
+    },
+    {
+     "box": [
+      854,
+      722,
+      949,
+      734
+     ],
+     "text": "Hunter's Girt 9.7",
+     "score": 0.9846
+    },
+    {
+     "box": [
+      766,
+      732,
+      951,
+      741
+     ],
+     "text": "ALIPORE PLATE: DiVu. IIL (5 t\u00fario",
+     "score": 0.8102
+    }
+   ],
+   "text": "10.1.Pnantom-Light 10.0. ALIPOKE PLATE: DIVH. H (3 furtongS) Old Tom 11.7, Green Park 11.4. Tear Gas 11.3. Outlaw11.3. Leander 11.0. Linden Lady 10.13, Biack Velvet I 10.12. Deer 10.12, Second Love 10.11, Decam 10.10, Shamin 10.10, Free Gift 10.10, Red Mullet 10.10, Might-Have-Been 10.10.Sandow 10.9, Surity 10.8, John Peel 10.7, Gon Plash 10.7, Glengarry 10.4. Cutiass 10.1. Straven Lass.9.13. Hunter's Girt 9.7 ALIPORE PLATE: DiVu. IIL (5 t\u00fario",
+   "ocr_score": 0.9449,
+   "slices": 1
+  },
+  {
+   "box": [
+    524.8,
+    689.4,
+    750.1,
+    731.1
+   ],
+   "conf": 0.8854,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r038",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      537,
+      688,
+      746,
+      701
+     ],
+     "text": "Port Commissioners: G. Peake. G. Sar",
+     "score": 0.9388
+    },
+    {
+     "box": [
+      525,
+      698,
+      745,
+      711
+     ],
+     "text": "geant and I. Mead, J. MacMohan. B. Ka",
+     "score": 0.9511
+    },
+    {
+     "box": [
+      526,
+      708,
+      745,
+      721
+     ],
+     "text": "pool and Sanjib Das, J. Fawis, Baines, D",
+     "score": 0.9554
+    },
+    {
+     "box": [
+      528,
+      719,
+      685,
+      730
+     ],
+     "text": "Tovey, Jansen and R. Roche.",
+     "score": 0.979
+    }
+   ],
+   "text": "Port Commissioners: G. Peake. G. Sar geant and I. Mead, J. MacMohan. B. Ka pool and Sanjib Das, J. Fawis, Baines, D Tovey, Jansen and R. Roche.",
+   "ocr_score": 0.9561,
+   "slices": 1
+  },
+  {
+   "box": [
+    990.6,
+    677.2,
+    1210.0,
+    736.7
+   ],
+   "conf": 0.8799,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r039",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1007,
+      675,
+      1132,
+      690
+     ],
+     "text": "The Chairman made",
+     "score": 0.9769
+    },
+    {
+     "box": [
+      1128,
+      678,
+      1207,
+      689
+     ],
+     "text": "arrangements",
+     "score": 0.9957
+    },
+    {
+     "box": [
+      995,
+      685,
+      1208,
+      702
+     ],
+     "text": "for supply of water by running the",
+     "score": 0.9873
+    },
+    {
+     "box": [
+      995,
+      696,
+      1206,
+      713
+     ],
+     "text": "machin\u00e9 with an emergeney staff and",
+     "score": 0.9704
+    },
+    {
+     "box": [
+      994,
+      708,
+      1208,
+      724
+     ],
+     "text": "water supply was resumed at about",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      995,
+      718,
+      1190,
+      735
+     ],
+     "text": "3 o'elock on Wednesday afternoon.",
+     "score": 0.9837
+    }
+   ],
+   "text": "The Chairman made arrangements for supply of water by running the machin\u00e9 with an emergeney staff and water supply was resumed at about 3 o'elock on Wednesday afternoon.",
+   "ocr_score": 0.9856,
+   "slices": 1
+  },
+  {
+   "box": [
+    71.2,
+    704.6,
+    519.0,
+    1125.6
+   ],
+   "conf": 0.9443,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r040",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      95,
+      727,
+      273,
+      757
+     ],
+     "text": "THE SYMBOL OF",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      97,
+      753,
+      274,
+      791
+     ],
+     "text": "EFFICIENCY",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      93,
+      819,
+      254,
+      861
+     ],
+     "text": "SERVICE",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      94,
+      785,
+      257,
+      827
+     ],
+     "text": "QUALITY &",
+     "score": 0.9909
+    },
+    {
+     "box": [
+      297,
+      789,
+      463,
+      862
+     ],
+     "text": "OCKFIELD",
+     "score": 1.0
+    },
+    {
+     "box": [
+      91,
+      857,
+      244,
+      886
+     ],
+     "text": "LUBRICATION",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      304,
+      839,
+      451,
+      897
+     ],
+     "text": "LUBRICANTS",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      92,
+      923,
+      391,
+      1029
+     ],
+     "text": "ROCKFIELD",
+     "score": 0.931
+    },
+    {
+     "box": [
+      362,
+      994,
+      481,
+      1025
+     ],
+     "text": "LUBRICANTS",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      119,
+      1027,
+      273,
+      1065
+     ],
+     "text": "A Brochure on Practical",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      298,
+      1019,
+      477,
+      1047
+     ],
+     "text": "FOR ALL PURPOSES",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      120,
+      1049,
+      276,
+      1089
+     ],
+     "text": "warded to Consumers, free",
+     "score": 0.9917
+    },
+    {
+     "box": [
+      302,
+      1067,
+      470,
+      1089
+     ],
+     "text": "6. OLD POST OFFICE STREET",
+     "score": 0.9888
+    },
+    {
+     "box": [
+      310,
+      1056,
+      465,
+      1075
+     ],
+     "text": "INDO-\u00c0MERICAN CIL CO.",
+     "score": 0.9564
+    },
+    {
+     "box": [
+      124,
+      1075,
+      191,
+      1099
+     ],
+     "text": "on request.",
+     "score": 0.9169
+    },
+    {
+     "box": [
+      349,
+      1083,
+      416,
+      1098
+     ],
+     "text": "CALCUTTA.",
+     "score": 0.9995
+    }
+   ],
+   "text": "THE SYMBOL OF EFFICIENCY SERVICE QUALITY & OCKFIELD LUBRICATION LUBRICANTS ROCKFIELD LUBRICANTS A Brochure on Practical FOR ALL PURPOSES warded to Consumers, free 6. OLD POST OFFICE STREET INDO-\u00c0MERICAN CIL CO. on request. CALCUTTA.",
+   "ocr_score": 0.9858,
+   "slices": 1
+  },
+  {
+   "box": [
+    524.4,
+    729.6,
+    749.7,
+    771.9
+   ],
+   "conf": 0.8379,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r041",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      530,
+      724,
+      687,
+      730
+     ],
+     "text": "Lovey.JamsenahdR.Hoche.",
+     "score": 0.7766
+    },
+    {
+     "box": [
+      535,
+      728,
+      748,
+      741
+     ],
+     "text": "East Bengal: S. Deb. B. Banerjee and",
+     "score": 0.98
+    },
+    {
+     "box": [
+      526,
+      738,
+      745,
+      752
+     ],
+     "text": "N. Sen, S. Bose, T. Bose and Sisir Ghose",
+     "score": 0.9854
+    },
+    {
+     "box": [
+      526,
+      748,
+      747,
+      761
+     ],
+     "text": "Sankar Ghose, Sunil  Ghose, Chunilal",
+     "score": 0.9438
+    },
+    {
+     "box": [
+      526,
+      758,
+      660,
+      770
+     ],
+     "text": "Siddique and S. Mustan.",
+     "score": 0.9453
+    },
+    {
+     "box": [
+      535,
+      768,
+      740,
+      777
+     ],
+     "text": "L'muires: Sgt McBride and M Smtth",
+     "score": 0.7816
+    }
+   ],
+   "text": "Lovey.JamsenahdR.Hoche. East Bengal: S. Deb. B. Banerjee and N. Sen, S. Bose, T. Bose and Sisir Ghose Sankar Ghose, Sunil Ghose, Chunilal Siddique and S. Mustan. L'muires: Sgt McBride and M Smtth",
+   "ocr_score": 0.9021,
+   "slices": 1
+  },
+  {
+   "box": [
+    754.4,
+    734.4,
+    980.2,
+    845.0
+   ],
+   "conf": 0.9281,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r042",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      766,
+      732,
+      978,
+      744
+     ],
+     "text": "ALIPORE PLATE: DivH. III (5 turiongs):",
+     "score": 0.9203
+    },
+    {
+     "box": [
+      767,
+      743,
+      865,
+      753
+     ],
+     "text": "Gold Raider 11.7.",
+     "score": 0.9949
+    },
+    {
+     "box": [
+      862,
+      742,
+      978,
+      754
+     ],
+     "text": "Ebenezer 11.6. Grock",
+     "score": 0.9707
+    },
+    {
+     "box": [
+      755,
+      752,
+      849,
+      764
+     ],
+     "text": "31.6. Sister Allan",
+     "score": 0.9396
+    },
+    {
+     "box": [
+      844,
+      753,
+      979,
+      765
+     ],
+     "text": "11.4. Rajmata 11.2, Dam-",
+     "score": 0.9593
+    },
+    {
+     "box": [
+      755,
+      762,
+      849,
+      774
+     ],
+     "text": "sel 11.2, Warfare",
+     "score": 0.9811
+    },
+    {
+     "box": [
+      846,
+      764,
+      874,
+      773
+     ],
+     "text": "11.1.",
+     "score": 0.9267
+    },
+    {
+     "box": [
+      871,
+      762,
+      979,
+      774
+     ],
+     "text": "Mr. Pickwick 10.13.",
+     "score": 0.9534
+    },
+    {
+     "box": [
+      754,
+      771,
+      794,
+      785
+     ],
+     "text": "Piying",
+     "score": 0.8483
+    },
+    {
+     "box": [
+      799,
+      773,
+      837,
+      783
+     ],
+     "text": "Rabbit",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      846,
+      773,
+      874,
+      784
+     ],
+     "text": "10.11",
+     "score": 0.9913
+    },
+    {
+     "box": [
+      885,
+      773,
+      938,
+      784
+     ],
+     "text": "Burgundy",
+     "score": 0.9843
+    },
+    {
+     "box": [
+      948,
+      774,
+      978,
+      785
+     ],
+     "text": "10.10.",
+     "score": 0.963
+    },
+    {
+     "box": [
+      752,
+      781,
+      927,
+      795
+     ],
+     "text": "Sweet Legacy 10.9, Panda 10.9.",
+     "score": 0.9943
+    },
+    {
+     "box": [
+      942,
+      783,
+      978,
+      796
+     ],
+     "text": "Safety",
+     "score": 0.9479
+    },
+    {
+     "box": [
+      753,
+      790,
+      841,
+      805
+     ],
+     "text": "First 10.6, Gay",
+     "score": 0.9503
+    },
+    {
+     "box": [
+      839,
+      793,
+      899,
+      804
+     ],
+     "text": "Paree 10.5",
+     "score": 0.9972
+    },
+    {
+     "box": [
+      903,
+      794,
+      978,
+      805
+     ],
+     "text": "Olympic 10.4,",
+     "score": 0.9792
+    },
+    {
+     "box": [
+      755,
+      803,
+      786,
+      814
+     ],
+     "text": "Dare",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      782,
+      803,
+      809,
+      814
+     ],
+     "text": "Not",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      811,
+      805,
+      837,
+      814
+     ],
+     "text": "10.2.",
+     "score": 0.9979
+    },
+    {
+     "box": [
+      838,
+      804,
+      874,
+      814
+     ],
+     "text": "Salim",
+     "score": 0.9629
+    },
+    {
+     "box": [
+      873,
+      804,
+      900,
+      814
+     ],
+     "text": "9.13",
+     "score": 0.9971
+    },
+    {
+     "box": [
+      903,
+      804,
+      952,
+      814
+     ],
+     "text": "Seventh",
+     "score": 0.999
+    },
+    {
+     "box": [
+      948,
+      804,
+      978,
+      814
+     ],
+     "text": "Hea-",
+     "score": 0.983
+    },
+    {
+     "box": [
+      755,
+      814,
+      806,
+      823
+     ],
+     "text": "ven 9.11,",
+     "score": 0.9397
+    },
+    {
+     "box": [
+      813,
+      814,
+      856,
+      824
+     ],
+     "text": "Careleas",
+     "score": 0.9955
+    },
+    {
+     "box": [
+      865,
+      814,
+      890,
+      824
+     ],
+     "text": "Talk",
+     "score": 0.9585
+    },
+    {
+     "box": [
+      899,
+      814,
+      923,
+      824
+     ],
+     "text": "9.10.",
+     "score": 0.9571
+    },
+    {
+     "box": [
+      922,
+      814,
+      979,
+      825
+     ],
+     "text": "Precious",
+     "score": 0.9975
+    },
+    {
+     "box": [
+      754,
+      823,
+      809,
+      834
+     ],
+     "text": "Little 9.8.",
+     "score": 0.9833
+    },
+    {
+     "box": [
+      813,
+      822,
+      856,
+      836
+     ],
+     "text": "Punjab",
+     "score": 0.9893
+    },
+    {
+     "box": [
+      864,
+      824,
+      889,
+      835
+     ],
+     "text": "Fire",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      890,
+      824,
+      954,
+      835
+     ],
+     "text": "9.6. Merry",
+     "score": 0.9701
+    },
+    {
+     "box": [
+      950,
+      824,
+      978,
+      835
+     ],
+     "text": "Hart",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      752,
+      830,
+      815,
+      845
+     ],
+     "text": "9.2. Queen",
+     "score": 0.9628
+    },
+    {
+     "box": [
+      817,
+      834,
+      862,
+      844
+     ],
+     "text": "Bee 9.0",
+     "score": 0.9434
+    },
+    {
+     "box": [
+      756,
+      842,
+      812,
+      851
+     ],
+     "text": "LADIES",
+     "score": 0.9945
+    },
+    {
+     "box": [
+      818,
+      843,
+      855,
+      850
+     ],
+     "text": "PLATE",
+     "score": 0.9924
+    }
+   ],
+   "text": "ALIPORE PLATE: DivH. III (5 turiongs): Gold Raider 11.7. Ebenezer 11.6. Grock 31.6. Sister Allan 11.4. Rajmata 11.2, Damsel 11.2, Warfare 11.1. Mr. Pickwick 10.13. Piying Rabbit 10.11 Burgundy 10.10. Sweet Legacy 10.9, Panda 10.9. Safety First 10.6, Gay Paree 10.5 Olympic 10.4, Dare Not 10.2. Salim 9.13 Seventh Heaven 9.11, Careleas Talk 9.10. Precious Little 9.8. Punjab Fire 9.6. Merry Hart 9.2. Queen Bee 9.0 LADIES PLATE",
+   "ocr_score": 0.9724,
+   "slices": 1
+  },
+  {
+   "box": [
+    537.6,
+    769.4,
+    745.1,
+    784.8
+   ],
+   "conf": 0.5084,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r043",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      531,
+      763,
+      658,
+      769
+     ],
+     "text": "Biddioue and S.Muslan",
+     "score": 0.8311
+    },
+    {
+     "box": [
+      537,
+      770,
+      741,
+      780
+     ],
+     "text": "U'mpires: Sgt. McBride and M. Smith.",
+     "score": 0.9553
+    }
+   ],
+   "text": "Biddioue and S.Muslan U'mpires: Sgt. McBride and M. Smith.",
+   "ocr_score": 0.8932,
+   "slices": 1
+  },
+  {
+   "box": [
+    983.9,
+    767.5,
+    1210.5,
+    798.7
+   ],
+   "conf": 0.4919,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r044",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      987,
+      766,
+      1208,
+      785
+     ],
+     "text": "A. I. Rly. Muslim Employees Move",
+     "score": 0.9826
+    },
+    {
+     "box": [
+      1022,
+      781,
+      1167,
+      798
+     ],
+     "text": "Against Strike Ballots",
+     "score": 0.9993
+    }
+   ],
+   "text": "A. I. Rly. Muslim Employees Move Against Strike Ballots",
+   "ocr_score": 0.9909,
+   "slices": 1
+  },
+  {
+   "box": [
+    996.3,
+    740.3,
+    1196.7,
+    761.1
+   ],
+   "conf": 0.4899,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r045",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      999,
+      742,
+      1192,
+      758
+     ],
+     "text": "ANTI-STRIKE-COMMITTEES",
+     "score": 0.9977
+    }
+   ],
+   "text": "ANTI-STRIKE-COMMITTEES",
+   "ocr_score": 0.9977,
+   "slices": 1
+  },
+  {
+   "box": [
+    523.3,
+    811.0,
+    750.1,
+    880.9
+   ],
+   "conf": 0.8841,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r046",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      544,
+      809,
+      729,
+      820
+     ],
+     "text": "B. G. Press (4): Police A. C. (0)",
+     "score": 0.9779
+    },
+    {
+     "box": [
+      535,
+      818,
+      749,
+      831
+     ],
+     "text": "The Bengal Government Press Sports",
+     "score": 0.9718
+    },
+    {
+     "box": [
+      524,
+      829,
+      746,
+      841
+     ],
+     "text": "Club experlenced no difficulty in defear",
+     "score": 0.9417
+    },
+    {
+     "box": [
+      526,
+      839,
+      747,
+      851
+     ],
+     "text": "ing the Police A. C. by four clear goals",
+     "score": 0.9899
+    },
+    {
+     "box": [
+      523,
+      849,
+      745,
+      862
+     ],
+     "text": "in the senior hockey league on the Mo",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      524,
+      860,
+      744,
+      870
+     ],
+     "text": "hammedan Sporting ground on Wednes",
+     "score": 0.9846
+    },
+    {
+     "box": [
+      524,
+      870,
+      547,
+      880
+     ],
+     "text": "day",
+     "score": 0.9991
+    }
+   ],
+   "text": "B. G. Press (4): Police A. C. (0) The Bengal Government Press Sports Club experlenced no difficulty in defear ing the Police A. C. by four clear goals in the senior hockey league on the Mo hammedan Sporting ground on Wednes day",
+   "ocr_score": 0.9804,
+   "slices": 1
+  },
+  {
+   "box": [
+    558.5,
+    786.6,
+    708.3,
+    802.4
+   ],
+   "conf": 0.3154,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r047",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      563,
+      788,
+      707,
+      799
+     ],
+     "text": "BIG WIN FOR PRESSMEN",
+     "score": 0.9991
+    }
+   ],
+   "text": "BIG WIN FOR PRESSMEN",
+   "ocr_score": 0.9991,
+   "slices": 1
+  },
+  {
+   "box": [
+    983.7,
+    797.6,
+    1209.5,
+    877.2
+   ],
+   "conf": 0.9225,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r048",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      994,
+      795,
+      1208,
+      811
+     ],
+     "text": "The decision to form Anti-Strike and",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      984,
+      805,
+      1207,
+      823
+     ],
+     "text": "Self Defence committees has been reach-",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      983,
+      817,
+      1207,
+      833
+     ],
+     "text": "ed at a' meeting of the Executive Com-",
+     "score": 0.9817
+    },
+    {
+     "box": [
+      983,
+      828,
+      1208,
+      844
+     ],
+     "text": "mittee of the Chitpur Distriet Branch of",
+     "score": 0.9913
+    },
+    {
+     "box": [
+      983,
+      839,
+      1204,
+      855
+     ],
+     "text": "the All-India Railways Muslim Em-",
+     "score": 0.985
+    },
+    {
+     "box": [
+      983,
+      850,
+      1204,
+      867
+     ],
+     "text": "ployees League, according to the Secre-",
+     "score": 0.9728
+    },
+    {
+     "box": [
+      982,
+      862,
+      1097,
+      876
+     ],
+     "text": "tary of the Branch.",
+     "score": 0.9933
+    }
+   ],
+   "text": "The decision to form Anti-Strike and Self Defence committees has been reached at a' meeting of the Executive Committee of the Chitpur Distriet Branch of the All-India Railways Muslim Employees League, according to the Secretary of the Branch.",
+   "ocr_score": 0.9886,
+   "slices": 1
+  },
+  {
+   "box": [
+    753.6,
+    843.3,
+    980.0,
+    993.8
+   ],
+   "conf": 0.9508,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r049",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      761,
+      841,
+      809,
+      854
+     ],
+     "text": "LADIES",
+     "score": 0.999
+    },
+    {
+     "box": [
+      818,
+      843,
+      860,
+      854
+     ],
+     "text": "PLATE",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      859,
+      845,
+      874,
+      853
+     ],
+     "text": "(5",
+     "score": 0.9889
+    },
+    {
+     "box": [
+      880,
+      844,
+      934,
+      854
+     ],
+     "text": "furiongs)",
+     "score": 0.9394
+    },
+    {
+     "box": [
+      950,
+      844,
+      977,
+      855
+     ],
+     "text": "-Pink",
+     "score": 0.9593
+    },
+    {
+     "box": [
+      754,
+      852,
+      819,
+      864
+     ],
+     "text": "Champagne",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      818,
+      853,
+      927,
+      863
+     ],
+     "text": "Scratch. Langford",
+     "score": 0.9531
+    },
+    {
+     "box": [
+      923,
+      853,
+      954,
+      867
+     ],
+     "text": "Plus",
+     "score": 0.871
+    },
+    {
+     "box": [
+      958,
+      854,
+      977,
+      865
+     ],
+     "text": "10,",
+     "score": 0.954
+    },
+    {
+     "box": [
+      754,
+      862,
+      831,
+      875
+     ],
+     "text": "Miss Fortune",
+     "score": 0.9887
+    },
+    {
+     "box": [
+      828,
+      864,
+      858,
+      874
+     ],
+     "text": "Plus",
+     "score": 0.9763
+    },
+    {
+     "box": [
+      856,
+      863,
+      977,
+      876
+     ],
+     "text": "10. Tear Gas Plus 20,",
+     "score": 0.961
+    },
+    {
+     "box": [
+      754,
+      873,
+      828,
+      885
+     ],
+     "text": "Princess Pear",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      831,
+      873,
+      858,
+      885
+     ],
+     "text": "Plus",
+     "score": 0.9947
+    },
+    {
+     "box": [
+      861,
+      874,
+      874,
+      884
+     ],
+     "text": "25",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      877,
+      874,
+      952,
+      886
+     ],
+     "text": "Golden Flash",
+     "score": 0.9963
+    },
+    {
+     "box": [
+      952,
+      874,
+      979,
+      886
+     ],
+     "text": "Plus",
+     "score": 0.9899
+    },
+    {
+     "box": [
+      754,
+      883,
+      805,
+      894
+     ],
+     "text": "30, John",
+     "score": 0.9702
+    },
+    {
+     "box": [
+      802,
+      885,
+      829,
+      894
+     ],
+     "text": "Peel",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      829,
+      884,
+      856,
+      895
+     ],
+     "text": "Plus",
+     "score": 0.9964
+    },
+    {
+     "box": [
+      857,
+      884,
+      875,
+      895
+     ],
+     "text": "30.",
+     "score": 0.9908
+    },
+    {
+     "box": [
+      876,
+      885,
+      952,
+      895
+     ],
+     "text": "Flying Rabbit",
+     "score": 0.9691
+    },
+    {
+     "box": [
+      948,
+      883,
+      979,
+      897
+     ],
+     "text": "PJUS",
+     "score": 0.7312
+    },
+    {
+     "box": [
+      752,
+      891,
+      828,
+      907
+     ],
+     "text": "30. Glengarry",
+     "score": 0.9833
+    },
+    {
+     "box": [
+      828,
+      891,
+      855,
+      906
+     ],
+     "text": "Plus",
+     "score": 0.9931
+    },
+    {
+     "box": [
+      855,
+      892,
+      979,
+      907
+     ],
+     "text": "30. Burgundy Pl\u00fcs 35,",
+     "score": 0.9549
+    },
+    {
+     "box": [
+      754,
+      903,
+      797,
+      914
+     ],
+     "text": "Cutlass",
+     "score": 0.9909
+    },
+    {
+     "box": [
+      800,
+      904,
+      829,
+      915
+     ],
+     "text": "Plus",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      834,
+      904,
+      854,
+      915
+     ],
+     "text": "35.",
+     "score": 0.8557
+    },
+    {
+     "box": [
+      859,
+      902,
+      979,
+      917
+     ],
+     "text": "Safety Firsi Plus 35,",
+     "score": 0.9462
+    },
+    {
+     "box": [
+      754,
+      913,
+      798,
+      924
+     ],
+     "text": "Straven",
+     "score": 0.9963
+    },
+    {
+     "box": [
+      801,
+      915,
+      826,
+      923
+     ],
+     "text": "Pass",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      829,
+      914,
+      854,
+      925
+     ],
+     "text": "Plus",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      860,
+      913,
+      953,
+      926
+     ],
+     "text": "35. Jimmy Plus",
+     "score": 0.9452
+    },
+    {
+     "box": [
+      960,
+      916,
+      976,
+      924
+     ],
+     "text": "40.",
+     "score": 0.8787
+    },
+    {
+     "box": [
+      754,
+      923,
+      801,
+      934
+     ],
+     "text": "Shrimatt",
+     "score": 0.8722
+    },
+    {
+     "box": [
+      803,
+      922,
+      831,
+      937
+     ],
+     "text": "Plus",
+     "score": 0.9851
+    },
+    {
+     "box": [
+      834,
+      925,
+      850,
+      933
+     ],
+     "text": "40",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      855,
+      924,
+      891,
+      935
+     ],
+     "text": "Count",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      889,
+      924,
+      931,
+      935
+     ],
+     "text": "Maker",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      928,
+      925,
+      975,
+      935
+     ],
+     "text": "Plus 40.",
+     "score": 0.9834
+    },
+    {
+     "box": [
+      754,
+      933,
+      800,
+      943
+     ],
+     "text": "The Lad",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      801,
+      933,
+      831,
+      944
+     ],
+     "text": "Plus",
+     "score": 0.9962
+    },
+    {
+     "box": [
+      826,
+      933,
+      887,
+      944
+     ],
+     "text": "40. Ahinsa",
+     "score": 0.9353
+    },
+    {
+     "box": [
+      884,
+      932,
+      930,
+      946
+     ],
+     "text": "Pius 40",
+     "score": 0.9766
+    },
+    {
+     "box": [
+      932,
+      934,
+      976,
+      945
+     ],
+     "text": "Seventh",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      754,
+      942,
+      794,
+      953
+     ],
+     "text": "Heaven",
+     "score": 1.0
+    },
+    {
+     "box": [
+      802,
+      941,
+      831,
+      956
+     ],
+     "text": "Plus",
+     "score": 0.982
+    },
+    {
+     "box": [
+      837,
+      943,
+      855,
+      954
+     ],
+     "text": "45,",
+     "score": 0.9008
+    },
+    {
+     "box": [
+      853,
+      941,
+      890,
+      956
+     ],
+     "text": "Littfe",
+     "score": 0.7683
+    },
+    {
+     "box": [
+      896,
+      942,
+      928,
+      957
+     ],
+     "text": "King",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      929,
+      944,
+      976,
+      955
+     ],
+     "text": "Plus 45,",
+     "score": 0.9717
+    },
+    {
+     "box": [
+      754,
+      952,
+      791,
+      964
+     ],
+     "text": "Sarkar",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      793,
+      953,
+      842,
+      965
+     ],
+     "text": "Plus 45,",
+     "score": 0.9594
+    },
+    {
+     "box": [
+      852,
+      953,
+      895,
+      965
+     ],
+     "text": "Careless",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      899,
+      953,
+      926,
+      966
+     ],
+     "text": "Talk",
+     "score": 0.9915
+    },
+    {
+     "box": [
+      929,
+      952,
+      960,
+      967
+     ],
+     "text": "Pius",
+     "score": 0.8969
+    },
+    {
+     "box": [
+      960,
+      955,
+      974,
+      965
+     ],
+     "text": "45",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      754,
+      963,
+      788,
+      974
+     ],
+     "text": "Merry",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      789,
+      964,
+      816,
+      975
+     ],
+     "text": "Hart",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      816,
+      964,
+      843,
+      975
+     ],
+     "text": "Plus",
+     "score": 0.9921
+    },
+    {
+     "box": [
+      843,
+      964,
+      861,
+      975
+     ],
+     "text": "50,",
+     "score": 0.8362
+    },
+    {
+     "box": [
+      861,
+      964,
+      903,
+      975
+     ],
+     "text": "African",
+     "score": 0.9268
+    },
+    {
+     "box": [
+      904,
+      965,
+      933,
+      975
+     ],
+     "text": "Gold",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      928,
+      963,
+      976,
+      977
+     ],
+     "text": "Pius 50,",
+     "score": 0.9775
+    },
+    {
+     "box": [
+      754,
+      973,
+      780,
+      984
+     ],
+     "text": "Cup",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      779,
+      975,
+      794,
+      983
+     ],
+     "text": "of",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      796,
+      975,
+      818,
+      983
+     ],
+     "text": "Tea",
+     "score": 0.9494
+    },
+    {
+     "box": [
+      820,
+      974,
+      847,
+      985
+     ],
+     "text": "Plus",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      847,
+      975,
+      863,
+      983
+     ],
+     "text": "50",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      864,
+      974,
+      907,
+      985
+     ],
+     "text": "Punjab",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      909,
+      975,
+      951,
+      986
+     ],
+     "text": "Beauty",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      948,
+      975,
+      977,
+      986
+     ],
+     "text": "Plus",
+     "score": 0.9892
+    },
+    {
+     "box": [
+      753,
+      982,
+      768,
+      994
+     ],
+     "text": "60",
+     "score": 0.8464
+    }
+   ],
+   "text": "LADIES PLATE (5 furiongs) -Pink Champagne Scratch. Langford Plus 10, Miss Fortune Plus 10. Tear Gas Plus 20, Princess Pear Plus 25 Golden Flash Plus 30, John Peel Plus 30. Flying Rabbit PJUS 30. Glengarry Plus 30. Burgundy Pl\u00fcs 35, Cutlass Plus 35. Safety Firsi Plus 35, Straven Pass Plus 35. Jimmy Plus 40. Shrimatt Plus 40 Count Maker Plus 40. The Lad Plus 40. Ahinsa Pius 40 Seventh Heaven Plus 45, Littfe King Plus 45, Sarkar Plus 45, Careless Talk Pius 45 Merry Hart Plus 50, African Gold Pius 50, Cup of Tea Plus 50 Punjab Beauty Plus 60",
+   "ocr_score": 0.9661,
+   "slices": 1
+  },
+  {
+   "box": [
+    523.2,
+    879.5,
+    749.0,
+    911.1
+   ],
+   "conf": 0.8612,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r050",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      525,
+      873,
+      549,
+      880
+     ],
+     "text": "aBy.",
+     "score": 0.7047
+    },
+    {
+     "box": [
+      535,
+      880,
+      746,
+      891
+     ],
+     "text": "Morley (Sr.) and Markew in the \u00fcrst",
+     "score": 0.9704
+    },
+    {
+     "box": [
+      524,
+      889,
+      745,
+      901
+     ],
+     "text": "haif and Harley (Sr.) and Marley (Jr.)",
+     "score": 0.9728
+    },
+    {
+     "box": [
+      525,
+      900,
+      618,
+      910
+     ],
+     "text": "were the scorers.",
+     "score": 0.9498
+    },
+    {
+     "box": [
+      536,
+      909,
+      746,
+      916
+     ],
+     "text": "B G Press: Killy  Darid ane DiCaale",
+     "score": 0.6776
+    }
+   ],
+   "text": "aBy. Morley (Sr.) and Markew in the \u00fcrst haif and Harley (Sr.) and Marley (Jr.) were the scorers. B G Press: Killy Darid ane DiCaale",
+   "ocr_score": 0.8551,
+   "slices": 1
+  },
+  {
+   "box": [
+    983.3,
+    875.5,
+    1208.6,
+    967.2
+   ],
+   "conf": 0.9337,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r051",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      994,
+      873,
+      1119,
+      887
+     ],
+     "text": "In a press statement,",
+     "score": 0.9762
+    },
+    {
+     "box": [
+      1129,
+      878,
+      1153,
+      886
+     ],
+     "text": "the",
+     "score": 0.776
+    },
+    {
+     "box": [
+      1151,
+      875,
+      1207,
+      889
+     ],
+     "text": "Secretary",
+     "score": 1.0
+    },
+    {
+     "box": [
+      982,
+      883,
+      1155,
+      899
+     ],
+     "text": "says \"This decision has been",
+     "score": 0.9907
+    },
+    {
+     "box": [
+      1152,
+      887,
+      1207,
+      899
+     ],
+     "text": "taken to",
+     "score": 0.9922
+    },
+    {
+     "box": [
+      982,
+      894,
+      1208,
+      911
+     ],
+     "text": "resist the undue pressure of pro-strike",
+     "score": 0.9787
+    },
+    {
+     "box": [
+      983,
+      906,
+      1208,
+      923
+     ],
+     "text": "unions exerted upon the simple minded",
+     "score": 0.9881
+    },
+    {
+     "box": [
+      984,
+      918,
+      1068,
+      931
+     ],
+     "text": "employees and",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1067,
+      920,
+      1131,
+      932
+     ],
+     "text": "to educate",
+     "score": 0.9957
+    },
+    {
+     "box": [
+      1129,
+      919,
+      1206,
+      932
+     ],
+     "text": "them cn the",
+     "score": 0.9774
+    },
+    {
+     "box": [
+      984,
+      930,
+      1047,
+      941
+     ],
+     "text": "harm that",
+     "score": 0.9523
+    },
+    {
+     "box": [
+      1040,
+      927,
+      1207,
+      945
+     ],
+     "text": "would be done to their cause",
+     "score": 0.9974
+    },
+    {
+     "box": [
+      984,
+      941,
+      1048,
+      952
+     ],
+     "text": "in signing",
+     "score": 0.9908
+    },
+    {
+     "box": [
+      1043,
+      940,
+      1142,
+      954
+     ],
+     "text": "the strike ballot",
+     "score": 0.9962
+    },
+    {
+     "box": [
+      1137,
+      942,
+      1206,
+      955
+     ],
+     "text": "papers and",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      983,
+      950,
+      1087,
+      964
+     ],
+     "text": "joining the strike.",
+     "score": 0.9996
+    }
+   ],
+   "text": "In a press statement, the Secretary says \"This decision has been taken to resist the undue pressure of pro-strike unions exerted upon the simple minded employees and to educate them cn the harm that would be done to their cause in signing the strike ballot papers and joining the strike.",
+   "ocr_score": 0.9756,
+   "slices": 1
+  },
+  {
+   "box": [
+    523.3,
+    909.8,
+    748.6,
+    950.7
+   ],
+   "conf": 0.8914,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r052",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      534,
+      908,
+      745,
+      921
+     ],
+     "text": "H. G. Press: Killy. David and D'Cosla.",
+     "score": 0.9491
+    },
+    {
+     "box": [
+      525,
+      918,
+      744,
+      932
+     ],
+     "text": "Mundle, G. Earle and D'Souza, Montgo",
+     "score": 0.9563
+    },
+    {
+     "box": [
+      524,
+      929,
+      744,
+      941
+     ],
+     "text": "mery, Harley (Sr.), Marley (Jr.). Mark",
+     "score": 0.9462
+    },
+    {
+     "box": [
+      524,
+      939,
+      616,
+      950
+     ],
+     "text": "lew and Phillips.",
+     "score": 0.9928
+    }
+   ],
+   "text": "H. G. Press: Killy. David and D'Cosla. Mundle, G. Earle and D'Souza, Montgo mery, Harley (Sr.), Marley (Jr.). Mark lew and Phillips.",
+   "ocr_score": 0.9611,
+   "slices": 1
+  },
+  {
+   "box": [
+    523.4,
+    949.6,
+    748.2,
+    991.6
+   ],
+   "conf": 0.8665,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r053",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      525,
+      943,
+      615,
+      949
+     ],
+     "text": "Jew and Philps.",
+     "score": 0.76
+    },
+    {
+     "box": [
+      534,
+      948,
+      746,
+      961
+     ],
+     "text": "Police A. C.: Wordsworth. Letham and",
+     "score": 0.9805
+    },
+    {
+     "box": [
+      524,
+      958,
+      745,
+      971
+     ],
+     "text": "La Touche. A. Catwell, B. Gomes and",
+     "score": 0.9758
+    },
+    {
+     "box": [
+      524,
+      968,
+      743,
+      981
+     ],
+     "text": "Jamieson, D'Souza, Hearn, Serrao. E. Tem",
+     "score": 0.9576
+    },
+    {
+     "box": [
+      524,
+      979,
+      644,
+      990
+     ],
+     "text": "pleton and Wakefleld.",
+     "score": 0.9812
+    }
+   ],
+   "text": "Jew and Philps. Police A. C.: Wordsworth. Letham and La Touche. A. Catwell, B. Gomes and Jamieson, D'Souza, Hearn, Serrao. E. Tem pleton and Wakefleld.",
+   "ocr_score": 0.931,
+   "slices": 1
+  },
+  {
+   "box": [
+    981.4,
+    975.6,
+    1209.4,
+    1101.8
+   ],
+   "conf": 0.8516,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r054",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      992,
+      981,
+      1198,
+      1000
+     ],
+     "text": "GOBAR GOHO'S GYMNASIUM",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1017,
+      997,
+      1178,
+      1013
+     ],
+     "text": "Running Lineally from 1857,",
+     "score": 0.9876
+    },
+    {
+     "box": [
+      1006,
+      1009,
+      1182,
+      1025
+     ],
+     "text": "Founded by Late AMBU GOHO",
+     "score": 0.965
+    },
+    {
+     "box": [
+      1009,
+      1021,
+      1178,
+      1036
+     ],
+     "text": "19, Goabagan Street, Calcutta.",
+     "score": 0.9165
+    },
+    {
+     "box": [
+      995,
+      1034,
+      1203,
+      1048
+     ],
+     "text": "Cures Dyspepsia, Debility, Neurasthe-",
+     "score": 0.9841
+    },
+    {
+     "box": [
+      984,
+      1043,
+      1204,
+      1060
+     ],
+     "text": "nia, Corpulence, Biood Pressure, Rheu-",
+     "score": 0.9856
+    },
+    {
+     "box": [
+      984,
+      1055,
+      1204,
+      1070
+     ],
+     "text": "matism, Rickets, Asthma by special cil",
+     "score": 0.9608
+    },
+    {
+     "box": [
+      983,
+      1067,
+      1206,
+      1082
+     ],
+     "text": "massage and sharbat Wrestling and",
+     "score": 0.9932
+    },
+    {
+     "box": [
+      983,
+      1079,
+      1178,
+      1092
+     ],
+     "text": "body building exercises a speciality",
+     "score": 0.988
+    }
+   ],
+   "text": "GOBAR GOHO'S GYMNASIUM Running Lineally from 1857, Founded by Late AMBU GOHO 19, Goabagan Street, Calcutta. Cures Dyspepsia, Debility, Neurasthenia, Corpulence, Biood Pressure, Rheumatism, Rickets, Asthma by special cil massage and sharbat Wrestling and body building exercises a speciality",
+   "ocr_score": 0.9756,
+   "slices": 1
+  },
+  {
+   "box": [
+    531.7,
+    990.2,
+    747.1,
+    1004.1
+   ],
+   "conf": 0.2805,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r055",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      525,
+      984,
+      647,
+      989
+     ],
+     "text": "Utot8uva8enea",
+     "score": 0.3645
+    },
+    {
+     "box": [
+      535,
+      990,
+      742,
+      1001
+     ],
+     "text": "Umpires: Santosh Ganguli and A. Roy",
+     "score": 0.9832
+    }
+   ],
+   "text": "Utot8uva8enea Umpires: Santosh Ganguli and A. Roy",
+   "ocr_score": 0.6738,
+   "slices": 1
+  },
+  {
+   "box": [
+    752.4,
+    992.8,
+    978.7,
+    1111.8
+   ],
+   "conf": 0.9172,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r056",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      765,
+      993,
+      826,
+      1003
+     ],
+     "text": "SHALIMAR",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      832,
+      993,
+      871,
+      1004
+     ],
+     "text": "PLATE",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      879,
+      995,
+      893,
+      1003
+     ],
+     "text": "1",
+     "score": 0.5575
+    },
+    {
+     "box": [
+      900,
+      993,
+      977,
+      1006
+     ],
+     "text": "Mile): Slop",
+     "score": 0.9012
+    },
+    {
+     "box": [
+      753,
+      1001,
+      892,
+      1016
+     ],
+     "text": "Scratch. Kath Plus 10.",
+     "score": 0.9861
+    },
+    {
+     "box": [
+      893,
+      1003,
+      977,
+      1016
+     ],
+     "text": "Roma Plus 15,",
+     "score": 0.9434
+    },
+    {
+     "box": [
+      752,
+      1012,
+      893,
+      1026
+     ],
+     "text": "My Love Pius 15, Vellard",
+     "score": 0.981
+    },
+    {
+     "box": [
+      893,
+      1014,
+      978,
+      1027
+     ],
+     "text": "Plus 15, Jitter-",
+     "score": 0.9664
+    },
+    {
+     "box": [
+      752,
+      1021,
+      978,
+      1036
+     ],
+     "text": "bugs Plus 15, Silver Tonic Plus 20, Najma",
+     "score": 0.963
+    },
+    {
+     "box": [
+      752,
+      1032,
+      896,
+      1044
+     ],
+     "text": "Plus 20. Star Apple Plus",
+     "score": 0.9799
+    },
+    {
+     "box": [
+      899,
+      1034,
+      977,
+      1045
+     ],
+     "text": "20. Bolo Plus",
+     "score": 0.993
+    },
+    {
+     "box": [
+      751,
+      1040,
+      898,
+      1056
+     ],
+     "text": "26. Count Maker Plus 25.",
+     "score": 0.9366
+    },
+    {
+     "box": [
+      898,
+      1044,
+      977,
+      1056
+     ],
+     "text": "Shrimatu Plus",
+     "score": 0.9108
+    },
+    {
+     "box": [
+      751,
+      1050,
+      978,
+      1067
+     ],
+     "text": "25, Dusky Lad Plus 25. Little King Plus",
+     "score": 0.948
+    },
+    {
+     "box": [
+      751,
+      1061,
+      977,
+      1077
+     ],
+     "text": "35. African Gold Plus 60. Mekha Flus 65,",
+     "score": 0.9581
+    },
+    {
+     "box": [
+      751,
+      1071,
+      977,
+      1087
+     ],
+     "text": "Cup of Tea Plus 70. Punjab Beauty Plus",
+     "score": 0.9565
+    },
+    {
+     "box": [
+      751,
+      1080,
+      977,
+      1098
+     ],
+     "text": "70. Mount Pitcker Plus 100, Man of Kent",
+     "score": 0.9413
+    },
+    {
+     "box": [
+      751,
+      1090,
+      925,
+      1107
+     ],
+     "text": "Plus 100. Mr. Singer Plus 140.",
+     "score": 0.9491
+    },
+    {
+     "box": [
+      764,
+      1104,
+      777,
+      1113
+     ],
+     "text": "N.",
+     "score": 0.9668
+    },
+    {
+     "box": [
+      778,
+      1103,
+      929,
+      1116
+     ],
+     "text": "B. The First Race will be",
+     "score": 0.9869
+    },
+    {
+     "box": [
+      928,
+      1106,
+      977,
+      1116
+     ],
+     "text": "runat",
+     "score": 0.9968
+    }
+   ],
+   "text": "SHALIMAR PLATE 1 Mile): Slop Scratch. Kath Plus 10. Roma Plus 15, My Love Pius 15, Vellard Plus 15, Jitterbugs Plus 15, Silver Tonic Plus 20, Najma Plus 20. Star Apple Plus 20. Bolo Plus 26. Count Maker Plus 25. Shrimatu Plus 25, Dusky Lad Plus 25. Little King Plus 35. African Gold Plus 60. Mekha Flus 65, Cup of Tea Plus 70. Punjab Beauty Plus 70. Mount Pitcker Plus 100, Man of Kent Plus 100. Mr. Singer Plus 140. N. B. The First Race will be runat",
+   "ocr_score": 0.9438,
+   "slices": 1
+  },
+  {
+   "box": [
+    521.4,
+    1042.5,
+    747.7,
+    1141.1
+   ],
+   "conf": 0.9212,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r057",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      522,
+      1037,
+      745,
+      1051
+     ],
+     "text": "Mohd. Sporting (4): Indo Portuguese (0)",
+     "score": 0.987
+    },
+    {
+     "box": [
+      525,
+      1048,
+      742,
+      1061
+     ],
+     "text": "In the second round of the R. B. Lag",
+     "score": 0.9939
+    },
+    {
+     "box": [
+      522,
+      1057,
+      743,
+      1072
+     ],
+     "text": "den Memorial Shield Mohammedan Sport",
+     "score": 0.9932
+    },
+    {
+     "box": [
+      522,
+      1067,
+      745,
+      1081
+     ],
+     "text": "ing beat the Iudo Portuguese Association",
+     "score": 0.9823
+    },
+    {
+     "box": [
+      522,
+      1078,
+      745,
+      1092
+     ],
+     "text": "oy 4 goals to nil on the Greer ground",
+     "score": 0.9639
+    },
+    {
+     "box": [
+      521,
+      1088,
+      745,
+      1102
+     ],
+     "text": "on Wednesday. They now meet the win-",
+     "score": 0.993
+    },
+    {
+     "box": [
+      522,
+      1100,
+      745,
+      1111
+     ],
+     "text": "ners of Greer and the Pollee in the third",
+     "score": 0.976
+    },
+    {
+     "box": [
+      522,
+      1108,
+      677,
+      1122
+     ],
+     "text": "round. Z. Din (2) and N.",
+     "score": 0.9668
+    },
+    {
+     "box": [
+      680,
+      1110,
+      717,
+      1122
+     ],
+     "text": "Ghani",
+     "score": 0.9975
+    },
+    {
+     "box": [
+      714,
+      1110,
+      745,
+      1122
+     ],
+     "text": "(2)",
+     "score": 0.9902
+    },
+    {
+     "box": [
+      521,
+      1117,
+      678,
+      1131
+     ],
+     "text": "scored. At the interval the",
+     "score": 0.97
+    },
+    {
+     "box": [
+      680,
+      1120,
+      746,
+      1132
+     ],
+     "text": "winners led",
+     "score": 0.9684
+    }
+   ],
+   "text": "Mohd. Sporting (4): Indo Portuguese (0) In the second round of the R. B. Lag den Memorial Shield Mohammedan Sport ing beat the Iudo Portuguese Association oy 4 goals to nil on the Greer ground on Wednesday. They now meet the winners of Greer and the Pollee in the third round. Z. Din (2) and N. Ghani (2) scored. At the interval the winners led",
+   "ocr_score": 0.9819,
+   "slices": 1
+  },
+  {
+   "box": [
+    522.6,
+    1139.4,
+    746.2,
+    1170.6
+   ],
+   "conf": 0.6049,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r058",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      525,
+      1133,
+      678,
+      1140
+     ],
+     "text": "Uy one goa! to nil. Teams:",
+     "score": 0.8551
+    },
+    {
+     "box": [
+      533,
+      1138,
+      743,
+      1151
+     ],
+     "text": "Mohd. Sportiug: Karim, Bari and Mohd",
+     "score": 0.9661
+    },
+    {
+     "box": [
+      523,
+      1148,
+      743,
+      1161
+     ],
+     "text": "Din, Izhar, M. Towfique and Yaseen, Mu",
+     "score": 0.9514
+    },
+    {
+     "box": [
+      522,
+      1157,
+      743,
+      1172
+     ],
+     "text": "nir, Attique, N. Ghani, Z. Din and Bashir",
+     "score": 0.9367
+    },
+    {
+     "box": [
+      533,
+      1169,
+      684,
+      1175
+     ],
+     "text": "Indo Rorturunset D Dieaurs",
+     "score": 0.5403
+    }
+   ],
+   "text": "Uy one goa! to nil. Teams: Mohd. Sportiug: Karim, Bari and Mohd Din, Izhar, M. Towfique and Yaseen, Mu nir, Attique, N. Ghani, Z. Din and Bashir Indo Rorturunset D Dieaurs",
+   "ocr_score": 0.8499,
+   "slices": 1
+  },
+  {
+   "box": [
+    751.2,
+    1104.0,
+    977.1,
+    1125.6
+   ],
+   "conf": 0.5851,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r059",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      755,
+      1098,
+      927,
+      1105
+     ],
+     "text": "Fius 100, Mr. Singer Pius 140.",
+     "score": 0.9028
+    },
+    {
+     "box": [
+      762,
+      1102,
+      976,
+      1117
+     ],
+     "text": "N. B. The First Race will be run at",
+     "score": 0.9791
+    },
+    {
+     "box": [
+      753,
+      1112,
+      811,
+      1124
+     ],
+     "text": "2-30 P.M.",
+     "score": 0.9491
+    }
+   ],
+   "text": "Fius 100, Mr. Singer Pius 140. N. B. The First Race will be run at 2-30 P.M.",
+   "ocr_score": 0.9437,
+   "slices": 1
+  },
+  {
+   "box": [
+    751.9,
+    1132.8,
+    977.1,
+    1167.0
+   ],
+   "conf": 0.4354,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r060",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      752,
+      1133,
+      974,
+      1150
+     ],
+     "text": "MR. P. GUPTA OFF TO DELHI",
+     "score": 0.9963
+    },
+    {
+     "box": [
+      773,
+      1148,
+      952,
+      1164
+     ],
+     "text": "EN ROUTE TO ENGLAND",
+     "score": 0.9989
+    }
+   ],
+   "text": "MR. P. GUPTA OFF TO DELHI EN ROUTE TO ENGLAND",
+   "ocr_score": 0.9976,
+   "slices": 1
+  },
+  {
+   "box": [
+    977.7,
+    1108.8,
+    1211.5,
+    1499.2
+   ],
+   "conf": 0.8669,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r061",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      997,
+      1118,
+      1191,
+      1131
+     ],
+     "text": "A-HEAD INDIAN INDUSTRIES",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      991,
+      1138,
+      1193,
+      1168
+     ],
+     "text": "Great India Engineering",
+     "score": 0.9765
+    },
+    {
+     "box": [
+      1021,
+      1171,
+      1156,
+      1183
+     ],
+     "text": "COMPANY. LIMITED.",
+     "score": 0.9584
+    },
+    {
+     "box": [
+      1057,
+      1194,
+      1129,
+      1208
+     ],
+     "text": "Regd. Office:",
+     "score": 0.9217
+    },
+    {
+     "box": [
+      1005,
+      1206,
+      1182,
+      1219
+     ],
+     "text": "1B. Old Post Ofce St. Calcutta.",
+     "score": 0.9438
+    },
+    {
+     "box": [
+      1073,
+      1222,
+      1112,
+      1236
+     ],
+     "text": "Works:",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      1038,
+      1234,
+      1146,
+      1247
+     ],
+     "text": "Ultadanga, Catentta.",
+     "score": 0.9182
+    },
+    {
+     "box": [
+      981,
+      1253,
+      1205,
+      1268
+     ],
+     "text": "Mahufacturers of Machine Tools &",
+     "score": 0.9749
+    },
+    {
+     "box": [
+      983,
+      1266,
+      1205,
+      1278
+     ],
+     "text": "Industrial Machineries, Marine & Struc.",
+     "score": 0.9849
+    },
+    {
+     "box": [
+      982,
+      1275,
+      1205,
+      1291
+     ],
+     "text": "tural Engineers and Boiler Repairers,",
+     "score": 0.9815
+    },
+    {
+     "box": [
+      1081,
+      1288,
+      1106,
+      1303
+     ],
+     "text": "etc.",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      993,
+      1306,
+      1205,
+      1321
+     ],
+     "text": "Please apply to the Registered office",
+     "score": 0.9865
+    },
+    {
+     "box": [
+      981,
+      1318,
+      1205,
+      1333
+     ],
+     "text": "for p\u00e1rticulars. Some shares are still",
+     "score": 0.9818
+    },
+    {
+     "box": [
+      981,
+      1328,
+      1204,
+      1345
+     ],
+     "text": "available at par and may be stopped",
+     "score": 0.9844
+    },
+    {
+     "box": [
+      981,
+      1340,
+      1149,
+      1356
+     ],
+     "text": "at any time without notice.",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      981,
+      1360,
+      1203,
+      1374
+     ],
+     "text": "Supdt., Engineer & Director. K. P. Das.",
+     "score": 0.9802
+    },
+    {
+     "box": [
+      981,
+      1371,
+      1202,
+      1386
+     ],
+     "text": "gupta, A.M..Mar.E. (Lond.), A.M.",
+     "score": 0.9128
+    },
+    {
+     "box": [
+      979,
+      1381,
+      1204,
+      1398
+     ],
+     "text": "I.E.S. (Scot.). Chartered Marine",
+     "score": 0.9586
+    },
+    {
+     "box": [
+      979,
+      1392,
+      1204,
+      1409
+     ],
+     "text": "Engineer, London. Formerly Engineer.",
+     "score": 0.9615
+    },
+    {
+     "box": [
+      980,
+      1404,
+      1203,
+      1420
+     ],
+     "text": "Sir W. Beardmore & Co., Ltd., Loco",
+     "score": 0.9315
+    },
+    {
+     "box": [
+      998,
+      1415,
+      1183,
+      1431
+     ],
+     "text": "& Ship-builders and Engineers,",
+     "score": 0.9781
+    },
+    {
+     "box": [
+      1065,
+      1428,
+      1118,
+      1442
+     ],
+     "text": "Glasgow.",
+     "score": 0.9918
+    },
+    {
+     "box": [
+      982,
+      1446,
+      1203,
+      1461
+     ],
+     "text": "Works Manager & Director: K. L.",
+     "score": 0.9794
+    },
+    {
+     "box": [
+      981,
+      1456,
+      1201,
+      1475
+     ],
+     "text": "Mukerjee, Formerly Works Manager",
+     "score": 0.8899
+    },
+    {
+     "box": [
+      1003,
+      1469,
+      1179,
+      1485
+     ],
+     "text": "Aryan Eng. Works, Caleutta.",
+     "score": 0.9634
+    }
+   ],
+   "text": "A-HEAD INDIAN INDUSTRIES Great India Engineering COMPANY. LIMITED. Regd. Office: 1B. Old Post Ofce St. Calcutta. Works: Ultadanga, Catentta. Mahufacturers of Machine Tools & Industrial Machineries, Marine & Struc. tural Engineers and Boiler Repairers, etc. Please apply to the Registered office for p\u00e1rticulars. Some shares are still available at par and may be stopped at any time without notice. Supdt., Engineer & Director. K. P. Das. gupta, A.M..Mar.E. (Lond.), A.M. I.E.S. (Scot.). Chartered Marine Engineer, London. Formerly Engineer. Sir W. Beardmore & Co., Ltd., Loco & Ship-builders and Engineers, Glasgow. Works Manager & Director: K. L. Mukerjee, Formerly Works Manager Aryan Eng. Works, Caleutta.",
+   "ocr_score": 0.9663,
+   "slices": 1
+  },
+  {
+   "box": [
+    75.0,
+    1146.1,
+    496.1,
+    1720.6
+   ],
+   "conf": 0.9239,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [
+    "figure:0.45"
+   ],
+   "id": "r062",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      76,
+      1153,
+      501,
+      1302
+     ],
+     "text": "bathrooms",
+     "score": 1.0
+    },
+    {
+     "box": [
+      112,
+      1281,
+      481,
+      1359
+     ],
+     "text": "NORTONS",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      298,
+      1671,
+      485,
+      1698
+     ],
+     "text": "J.B.NORTON & SONS LTD.",
+     "score": 0.9798
+    }
+   ],
+   "text": "bathrooms NORTONS J.B.NORTON & SONS LTD.",
+   "ocr_score": 0.993,
+   "slices": 1
+  },
+  {
+   "box": [
+    520.6,
+    1144.5,
+    746.4,
+    1219.3
+   ],
+   "conf": 0.8493,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r063",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      531,
+      1138,
+      744,
+      1152
+     ],
+     "text": "Mohd. Sporting: Karim, Bari and Mohd",
+     "score": 0.9833
+    },
+    {
+     "box": [
+      521,
+      1147,
+      744,
+      1162
+     ],
+     "text": "Din, Lzhar, M. Tow\u00fcque and Yaseen, Mu-",
+     "score": 0.9356
+    },
+    {
+     "box": [
+      521,
+      1157,
+      744,
+      1172
+     ],
+     "text": "nir, Attique, N. Ghani, Z. Din and Bashir",
+     "score": 0.923
+    },
+    {
+     "box": [
+      530,
+      1167,
+      744,
+      1182
+     ],
+     "text": "Indo Portuguese: P. D'Souza. J. Remedi-",
+     "score": 0.9038
+    },
+    {
+     "box": [
+      520,
+      1177,
+      743,
+      1192
+     ],
+     "text": "as and S. D'\u00dfouza (Sr.), E. Remedios, L",
+     "score": 0.9175
+    },
+    {
+     "box": [
+      521,
+      1187,
+      744,
+      1202
+     ],
+     "text": "Lobo and S. D'Souza (Jr.). J. Lobo. E",
+     "score": 0.9432
+    },
+    {
+     "box": [
+      520,
+      1197,
+      743,
+      1211
+     ],
+     "text": "Lobo. F. D'Souza. A. DSouza and R",
+     "score": 0.9728
+    },
+    {
+     "box": [
+      520,
+      1208,
+      563,
+      1220
+     ],
+     "text": "Rathos.",
+     "score": 0.9875
+    }
+   ],
+   "text": "Mohd. Sporting: Karim, Bari and Mohd Din, Lzhar, M. Tow\u00fcque and Yaseen, Munir, Attique, N. Ghani, Z. Din and Bashir Indo Portuguese: P. D'Souza. J. Remedias and S. D'\u00dfouza (Sr.), E. Remedios, L Lobo and S. D'Souza (Jr.). J. Lobo. E Lobo. F. D'Souza. A. DSouza and R Rathos.",
+   "ocr_score": 0.9458,
+   "slices": 1
+  },
+  {
+   "box": [
+    751.0,
+    1174.0,
+    975.2,
+    1190.3
+   ],
+   "conf": 0.263,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r064",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      754,
+      1174,
+      974,
+      1190
+     ],
+     "text": "Hearty Send Off At Howrah Stn.",
+     "score": 0.9944
+    },
+    {
+     "box": [
+      765,
+      1189,
+      910,
+      1196
+     ],
+     "text": "Mr. Pankat Guota M B F",
+     "score": 0.847
+    }
+   ],
+   "text": "Hearty Send Off At Howrah Stn. Mr. Pankat Guota M B F",
+   "ocr_score": 0.9207,
+   "slices": 1
+  },
+  {
+   "box": [
+    751.5,
+    1185.5,
+    976.3,
+    1412.2
+   ],
+   "conf": 0.8268,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r065",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      750,
+      1179,
+      975,
+      1192
+     ],
+     "text": "Hearty Send Off At Howrah Stn.",
+     "score": 0.9809
+    },
+    {
+     "box": [
+      763,
+      1186,
+      974,
+      1201
+     ],
+     "text": "Mr. Pankaj Gupta, M. B. E., the mana-",
+     "score": 0.9357
+    },
+    {
+     "box": [
+      751,
+      1196,
+      976,
+      1212
+     ],
+     "text": "ger-elect of the England-bound Indian",
+     "score": 0.9858
+    },
+    {
+     "box": [
+      752,
+      1206,
+      975,
+      1221
+     ],
+     "text": "cricket team left Caleutta for Delhi en",
+     "score": 0.962
+    },
+    {
+     "box": [
+      752,
+      1215,
+      975,
+      1230
+     ],
+     "text": "route to England by the Delhi mail on",
+     "score": 0.9687
+    },
+    {
+     "box": [
+      751,
+      1225,
+      976,
+      1241
+     ],
+     "text": "Wednesday. Mr. G\u00fcpia will have a brief",
+     "score": 0.9177
+    },
+    {
+     "box": [
+      752,
+      1234,
+      975,
+      1249
+     ],
+     "text": "stay at Delhl for a couple of days after",
+     "score": 0.964
+    },
+    {
+     "box": [
+      752,
+      1244,
+      975,
+      1259
+     ],
+     "text": "which he will Dy (rom Delht on April 14",
+     "score": 0.9216
+    },
+    {
+     "box": [
+      752,
+      1254,
+      976,
+      1270
+     ],
+     "text": "and will reach London on April 16. His",
+     "score": 0.9727
+    },
+    {
+     "box": [
+      752,
+      1264,
+      973,
+      1278
+     ],
+     "text": "many friends, relatives, well-wishers, col",
+     "score": 0.9787
+    },
+    {
+     "box": [
+      751,
+      1274,
+      973,
+      1288
+     ],
+     "text": "leagues and assistantas in his manifold ac-",
+     "score": 0.9459
+    },
+    {
+     "box": [
+      751,
+      1284,
+      973,
+      1297
+     ],
+     "text": "tivitles of life attended lhe station plat",
+     "score": 0.9576
+    },
+    {
+     "box": [
+      752,
+      1293,
+      971,
+      1307
+     ],
+     "text": "form to give Mr. Gupta a hearty send off",
+     "score": 0.9924
+    },
+    {
+     "box": [
+      751,
+      1303,
+      974,
+      1318
+     ],
+     "text": "Represeutatives of the prominent Catcutta",
+     "score": 0.9642
+    },
+    {
+     "box": [
+      751,
+      1312,
+      849,
+      1325
+     ],
+     "text": "clubs, Executives",
+     "score": 0.9805
+    },
+    {
+     "box": [
+      843,
+      1312,
+      974,
+      1328
+     ],
+     "text": "of the C. A. B., B. H. A...",
+     "score": 0.9071
+    },
+    {
+     "box": [
+      751,
+      1323,
+      789,
+      1334
+     ],
+     "text": "I.F.A.,",
+     "score": 0.9674
+    },
+    {
+     "box": [
+      791,
+      1322,
+      845,
+      1335
+     ],
+     "text": "Distriet",
+     "score": 0.8378
+    },
+    {
+     "box": [
+      849,
+      1323,
+      974,
+      1337
+     ],
+     "text": "Football Associations,",
+     "score": 0.9348
+    },
+    {
+     "box": [
+      751,
+      1330,
+      974,
+      1348
+     ],
+     "text": "Bengal Badminton Assoclation and Indian",
+     "score": 0.9766
+    },
+    {
+     "box": [
+      751,
+      1341,
+      975,
+      1356
+     ],
+     "text": "Bridge Assoziation and Sports Journalists",
+     "score": 0.9665
+    },
+    {
+     "box": [
+      751,
+      1351,
+      974,
+      1366
+     ],
+     "text": "were present at the station platform.",
+     "score": 0.9787
+    },
+    {
+     "box": [
+      751,
+      1360,
+      974,
+      1375
+     ],
+     "text": "Garlands were presented by Mrs. and Misa",
+     "score": 0.964
+    },
+    {
+     "box": [
+      751,
+      1370,
+      974,
+      1385
+     ],
+     "text": "P. C. Gupta. Produclion manager of the",
+     "score": 0.9527
+    },
+    {
+     "box": [
+      750,
+      1378,
+      975,
+      1397
+     ],
+     "text": "W. Leshie (Motors). Mr. S. Anwar of the",
+     "score": 0.9701
+    },
+    {
+     "box": [
+      751,
+      1389,
+      973,
+      1404
+     ],
+     "text": "Mohd. Sporting Club and the represen-",
+     "score": 0.9683
+    },
+    {
+     "box": [
+      749,
+      1397,
+      972,
+      1416
+     ],
+     "text": "lative of the Bengal Central Bank Club",
+     "score": 0.9817
+    }
+   ],
+   "text": "Hearty Send Off At Howrah Stn. Mr. Pankaj Gupta, M. B. E., the manager-elect of the England-bound Indian cricket team left Caleutta for Delhi en route to England by the Delhi mail on Wednesday. Mr. G\u00fcpia will have a brief stay at Delhl for a couple of days after which he will Dy (rom Delht on April 14 and will reach London on April 16. His many friends, relatives, well-wishers, col leagues and assistantas in his manifold activitles of life attended lhe station plat form to give Mr. Gupta a hearty send off Represeutatives of the prominent Catcutta clubs, Executives of the C. A. B., B. H. A... I.F.A., Distriet Football Associations, Bengal Badminton Assoclation and Indian Bridge Assoziation and Sports Journalists were present at the station platform. Garlands were presented by Mrs. and Misa P. C. Gupta. Produclion manager of the W. Leshie (Motors). Mr. S. Anwar of the Mohd. Sporting Club and the represenlative of the Bengal Central Bank Club",
+   "ocr_score": 0.9568,
+   "slices": 1
+  },
+  {
+   "box": [
+    1220.5,
+    1198.6,
+    1665.0,
+    1509.1
+   ],
+   "conf": 0.9369,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r066",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1246,
+      1217,
+      1641,
+      1254
+     ],
+     "text": "MODERN LABORATORIES",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      1386,
+      1252,
+      1496,
+      1279
+     ],
+     "text": "LIMITED.",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1308,
+      1284,
+      1497,
+      1300
+     ],
+     "text": "44C, AMHERST STREET,",
+     "score": 0.9439
+    },
+    {
+     "box": [
+      1506,
+      1285,
+      1581,
+      1302
+     ],
+     "text": "CALCUTTA",
+     "score": 0.9305
+    },
+    {
+     "box": [
+      1251,
+      1306,
+      1424,
+      1325
+     ],
+     "text": "AUTHORISED CAPITAL",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      1525,
+      1309,
+      1636,
+      1329
+     ],
+     "text": "Rs. 1,00,000-0-0",
+     "score": 0.9715
+    },
+    {
+     "box": [
+      1249,
+      1326,
+      1416,
+      1347
+     ],
+     "text": "SUBSCRIBED CAPITAL",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      1526,
+      1332,
+      1547,
+      1348
+     ],
+     "text": "Rs.",
+     "score": 0.9958
+    },
+    {
+     "box": [
+      1563,
+      1332,
+      1636,
+      1350
+     ],
+     "text": "20,350-0-0",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1249,
+      1347,
+      1384,
+      1367
+     ],
+     "text": "PAID-UP CAPITAL",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      1526,
+      1351,
+      1547,
+      1369
+     ],
+     "text": "Rs.",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      1563,
+      1352,
+      1636,
+      1371
+     ],
+     "text": "18,210-0-0",
+     "score": 0.9975
+    },
+    {
+     "box": [
+      1355,
+      1373,
+      1522,
+      1393
+     ],
+     "text": "OUR PREPARATIONS:",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      1269,
+      1395,
+      1340,
+      1406
+     ],
+     "text": "NEOBLOOD",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1363,
+      1394,
+      1558,
+      1410
+     ],
+     "text": "An Ideal Tonie & Blood-Purifer",
+     "score": 0.9852
+    },
+    {
+     "box": [
+      1268,
+      1404,
+      1345,
+      1420
+     ],
+     "text": "MODOTONE",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1349,
+      1408,
+      1451,
+      1421
+     ],
+     "text": "\u2014 A Restorative,",
+     "score": 0.9274
+    },
+    {
+     "box": [
+      1464,
+      1408,
+      1614,
+      1425
+     ],
+     "text": "CHYAVANAPRAS",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      1268,
+      1418,
+      1386,
+      1433
+     ],
+     "text": "MAKARADHWAJA",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1400,
+      1418,
+      1616,
+      1438
+     ],
+     "text": "QUININE-BI-HYDROCHLORIDE",
+     "score": 0.9978
+    },
+    {
+     "box": [
+      1270,
+      1431,
+      1380,
+      1444
+     ],
+     "text": "Ampoules, ete., etc",
+     "score": 0.9948
+    },
+    {
+     "box": [
+      1323,
+      1444,
+      1572,
+      1464
+     ],
+     "text": "Stockists Wanted in Un-represented Areas",
+     "score": 0.9898
+    },
+    {
+     "box": [
+      1425,
+      1464,
+      1625,
+      1483
+     ],
+     "text": "Dr. BEEPIN BHATTACHARYYA.",
+     "score": 0.9968
+    },
+    {
+     "box": [
+      1532,
+      1480,
+      1633,
+      1496
+     ],
+     "text": "General Manager",
+     "score": 0.9978
+    }
+   ],
+   "text": "MODERN LABORATORIES LIMITED. 44C, AMHERST STREET, CALCUTTA AUTHORISED CAPITAL Rs. 1,00,000-0-0 SUBSCRIBED CAPITAL Rs. 20,350-0-0 PAID-UP CAPITAL Rs. 18,210-0-0 OUR PREPARATIONS: NEOBLOOD An Ideal Tonie & Blood-Purifer MODOTONE \u2014 A Restorative, CHYAVANAPRAS MAKARADHWAJA QUININE-BI-HYDROCHLORIDE Ampoules, ete., etc Stockists Wanted in Un-represented Areas Dr. BEEPIN BHATTACHARYYA. General Manager",
+   "ocr_score": 0.9884,
+   "slices": 1
+  },
+  {
+   "box": [
+    523.5,
+    1252.1,
+    745.8,
+    1406.4
+   ],
+   "conf": 0.2553,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r067",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      581,
+      1255,
+      683,
+      1271
+     ],
+     "text": "SECOND DIVISION",
+     "score": 0.9961
+    },
+    {
+     "box": [
+      532,
+      1266,
+      720,
+      1281
+     ],
+     "text": "Bhowanipur (1): St. Aloysius (0)",
+     "score": 0.9523
+    },
+    {
+     "box": [
+      585,
+      1277,
+      679,
+      1290
+     ],
+     "text": "THIRD DIVISION",
+     "score": 0.9953
+    },
+    {
+     "box": [
+      531,
+      1285,
+      720,
+      1302
+     ],
+     "text": "Jupiter (2): Ballygunge A. C. (0)",
+     "score": 0.9623
+    },
+    {
+     "box": [
+      532,
+      1296,
+      685,
+      1311
+     ],
+     "text": "C. E. 8. (0): G. D. Inst. (0)",
+     "score": 0.9001
+    },
+    {
+     "box": [
+      531,
+      1305,
+      716,
+      1322
+     ],
+     "text": "I. B. A. C. (2): Jewish A. C. (2)",
+     "score": 0.9531
+    },
+    {
+     "box": [
+      547,
+      1316,
+      716,
+      1330
+     ],
+     "text": "BENGAL CHALLENGE SHIELD",
+     "score": 0.9978
+    },
+    {
+     "box": [
+      532,
+      1327,
+      685,
+      1339
+     ],
+     "text": "Collegians (1): Calcutia (0)",
+     "score": 0.9038
+    },
+    {
+     "box": [
+      531,
+      1335,
+      720,
+      1352
+     ],
+     "text": "Grail Club (3): B. N. Rallway (1)",
+     "score": 0.952
+    },
+    {
+     "box": [
+      584,
+      1347,
+      679,
+      1360
+     ],
+     "text": "KALYAN SHIELD",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      533,
+      1357,
+      580,
+      1368
+     ],
+     "text": "Oustoms",
+     "score": 0.954
+    },
+    {
+     "box": [
+      583,
+      1357,
+      683,
+      1371
+     ],
+     "text": "(1): St. Michael's",
+     "score": 0.935
+    },
+    {
+     "box": [
+      680,
+      1356,
+      741,
+      1373
+     ],
+     "text": "Hostel (0)",
+     "score": 0.9968
+    },
+    {
+     "box": [
+      585,
+      1367,
+      677,
+      1380
+     ],
+     "text": "KAIVAN SHIELD",
+     "score": 0.9848
+    },
+    {
+     "box": [
+      531,
+      1375,
+      707,
+      1391
+     ],
+     "text": "Y.M.C.A. (3): Mohun Bagan (3)",
+     "score": 0.9568
+    },
+    {
+     "box": [
+      530,
+      1385,
+      743,
+      1403
+     ],
+     "text": "Y. M. Union (1): National Carbon. (0)",
+     "score": 0.9528
+    }
+   ],
+   "text": "SECOND DIVISION Bhowanipur (1): St. Aloysius (0) THIRD DIVISION Jupiter (2): Ballygunge A. C. (0) C. E. 8. (0): G. D. Inst. (0) I. B. A. C. (2): Jewish A. C. (2) BENGAL CHALLENGE SHIELD Collegians (1): Calcutia (0) Grail Club (3): B. N. Rallway (1) KALYAN SHIELD Oustoms (1): St. Michael's Hostel (0) KAIVAN SHIELD Y.M.C.A. (3): Mohun Bagan (3) Y. M. Union (1): National Carbon. (0)",
+   "ocr_score": 0.962,
+   "slices": 1
+  },
+  {
+   "box": [
+    748.8,
+    1410.1,
+    973.6,
+    1676.5
+   ],
+   "conf": 0.8095,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r068",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      862,
+      1404,
+      972,
+      1414
+     ],
+     "text": "Central Bank Club",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      760,
+      1408,
+      974,
+      1424
+     ],
+     "text": "Among those who were present at the",
+     "score": 0.9923
+    },
+    {
+     "box": [
+      750,
+      1419,
+      937,
+      1432
+     ],
+     "text": "station were: Messrs Sunil Kanti",
+     "score": 0.9928
+    },
+    {
+     "box": [
+      936,
+      1422,
+      972,
+      1433
+     ],
+     "text": "Ghosb",
+     "score": 0.9489
+    },
+    {
+     "box": [
+      749,
+      1428,
+      970,
+      1444
+     ],
+     "text": "(President, Amrita Bazar Patrika Club)",
+     "score": 0.9194
+    },
+    {
+     "box": [
+      749,
+      1438,
+      974,
+      1453
+     ],
+     "text": "M. L. Jhamb (Managing Partner, W. Lesile",
+     "score": 0.9273
+    },
+    {
+     "box": [
+      749,
+      1447,
+      973,
+      1463
+     ],
+     "text": "(Motors), B. P. Himimatsinghka (Marwari",
+     "score": 0.9341
+    },
+    {
+     "box": [
+      749,
+      1456,
+      839,
+      1471
+     ],
+     "text": "Club). M. Dutt",
+     "score": 0.9639
+    },
+    {
+     "box": [
+      832,
+      1458,
+      972,
+      1473
+     ],
+     "text": "Roy (Hony. Secy., A.I",
+     "score": 0.9569
+    },
+    {
+     "box": [
+      748,
+      1466,
+      844,
+      1480
+     ],
+     "text": "F.F. & -I.F. A.).",
+     "score": 0.8655
+    },
+    {
+     "box": [
+      839,
+      1468,
+      969,
+      1482
+     ],
+     "text": "S. N. Dey (Actg. Becy.",
+     "score": 0.9844
+    },
+    {
+     "box": [
+      748,
+      1475,
+      970,
+      1492
+     ],
+     "text": "C. A. B.). S. K. Sinha (Actg. Secy. B. H. A.)",
+     "score": 0.9506
+    },
+    {
+     "box": [
+      748,
+      1485,
+      971,
+      1502
+     ],
+     "text": "M. L. Mitra (Asst. Secy. B. H. A.). B. P",
+     "score": 0.9654
+    },
+    {
+     "box": [
+      748,
+      1495,
+      970,
+      1511
+     ],
+     "text": "Chatterjee (C. A. B.), S. K. Basu (I. F. A.)",
+     "score": 0.9486
+    },
+    {
+     "box": [
+      748,
+      1505,
+      971,
+      1521
+     ],
+     "text": "J. C. Ghosh (I. F. A. Prov. Comm.). S",
+     "score": 0.9587
+    },
+    {
+     "box": [
+      748,
+      1515,
+      972,
+      1531
+     ],
+     "text": "Ghosh Dastidar (Barisal F. A.). J. Naha:",
+     "score": 0.9796
+    },
+    {
+     "box": [
+      749,
+      1524,
+      973,
+      1540
+     ],
+     "text": "(Comtlla Sp. Assn.). J. L. Ghoah (Khulna",
+     "score": 0.9281
+    },
+    {
+     "box": [
+      748,
+      1534,
+      971,
+      1550
+     ],
+     "text": "Sp. Assn.). A. Jalil and S. Anwar (Mond",
+     "score": 0.9637
+    },
+    {
+     "box": [
+      748,
+      1544,
+      881,
+      1559
+     ],
+     "text": "Sporting). Sidhu Dutt",
+     "score": 0.9507
+    },
+    {
+     "box": [
+      875,
+      1547,
+      971,
+      1559
+     ],
+     "text": "(East Bengal), B",
+     "score": 0.9707
+    },
+    {
+     "box": [
+      749,
+      1555,
+      844,
+      1567
+     ],
+     "text": "Biawas (Howrah",
+     "score": 0.9646
+    },
+    {
+     "box": [
+      836,
+      1555,
+      973,
+      1569
+     ],
+     "text": "Union), D. Dey (Mohun",
+     "score": 0.9755
+    },
+    {
+     "box": [
+      749,
+      1563,
+      843,
+      1578
+     ],
+     "text": "Bagan). Prafulla",
+     "score": 0.9528
+    },
+    {
+     "box": [
+      837,
+      1565,
+      881,
+      1578
+     ],
+     "text": "Kanti",
+     "score": 0.986
+    },
+    {
+     "box": [
+      876,
+      1565,
+      973,
+      1580
+     ],
+     "text": "Ghosh (Aryans),",
+     "score": 0.9394
+    },
+    {
+     "box": [
+      747,
+      1573,
+      931,
+      1588
+     ],
+     "text": "Amal Kanti Ghosh and Kamal",
+     "score": 0.981
+    },
+    {
+     "box": [
+      926,
+      1578,
+      971,
+      1588
+     ],
+     "text": "Bhatta-",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      747,
+      1583,
+      970,
+      1598
+     ],
+     "text": "charjee (Amrita Bazar Patrika Club), P",
+     "score": 0.9687
+    },
+    {
+     "box": [
+      747,
+      1592,
+      973,
+      1609
+     ],
+     "text": "Ghosh (Bangabasi College), Kartick Bose",
+     "score": 0.9866
+    },
+    {
+     "box": [
+      748,
+      1602,
+      972,
+      1618
+     ],
+     "text": "(Bengal C. C.). Hemanga Bose (East Ben-",
+     "score": 0.9835
+    },
+    {
+     "box": [
+      747,
+      1612,
+      970,
+      1628
+     ],
+     "text": "gal), Satya Dey (Indian Bridge Assen.). B.",
+     "score": 0.9554
+    },
+    {
+     "box": [
+      747,
+      1621,
+      971,
+      1638
+     ],
+     "text": "B. Roy (Calcutta University A. C.), Kal-",
+     "score": 0.9642
+    },
+    {
+     "box": [
+      747,
+      1632,
+      970,
+      1647
+     ],
+     "text": "yan Sen (Mohun Bagan), A. James (B. H",
+     "score": 0.9596
+    },
+    {
+     "box": [
+      747,
+      1640,
+      971,
+      1657
+     ],
+     "text": "U. A.), Iqbal Singh (Broadway Hotel), S",
+     "score": 0.9564
+    },
+    {
+     "box": [
+      746,
+      1650,
+      971,
+      1667
+     ],
+     "text": "Bose (City A. C.). Satya Roy (Illustrated",
+     "score": 0.97
+    },
+    {
+     "box": [
+      746,
+      1660,
+      971,
+      1676
+     ],
+     "text": "News). C. B. Chatterjee (Bengal Badmin-",
+     "score": 0.9879
+    },
+    {
+     "box": [
+      747,
+      1669,
+      916,
+      1682
+     ],
+     "text": "ton Assn.) and B. Chatteri\u00e9e",
+     "score": 0.899
+    }
+   ],
+   "text": "Central Bank Club Among those who were present at the station were: Messrs Sunil Kanti Ghosb (President, Amrita Bazar Patrika Club) M. L. Jhamb (Managing Partner, W. Lesile (Motors), B. P. Himimatsinghka (Marwari Club). M. Dutt Roy (Hony. Secy., A.I F.F. & -I.F. A.). S. N. Dey (Actg. Becy. C. A. B.). S. K. Sinha (Actg. Secy. B. H. A.) M. L. Mitra (Asst. Secy. B. H. A.). B. P Chatterjee (C. A. B.), S. K. Basu (I. F. A.) J. C. Ghosh (I. F. A. Prov. Comm.). S Ghosh Dastidar (Barisal F. A.). J. Naha: (Comtlla Sp. Assn.). J. L. Ghoah (Khulna Sp. Assn.). A. Jalil and S. Anwar (Mond Sporting). Sidhu Dutt (East Bengal), B Biawas (Howrah Union), D. Dey (Mohun Bagan). Prafulla Kanti Ghosh (Aryans), Amal Kanti Ghosh and Kamal Bhattacharjee (Amrita Bazar Patrika Club), P Ghosh (Bangabasi College), Kartick Bose (Bengal C. C.). Hemanga Bose (East Bengal), Satya Dey (Indian Bridge Assen.). B. B. Roy (Calcutta University A. C.), Kalyan Sen (Mohun Bagan), A. James (B. H U. A.), Iqbal Singh (Broadway Hotel), S Bose (City A. C.). Satya Roy (Illustrated News). C. B. Chatterjee (Bengal Badminton Assn.) and B. Chatteri\u00e9e",
+   "ocr_score": 0.9603,
+   "slices": 1
+  },
+  {
+   "box": [
+    526.9,
+    1436.1,
+    744.1,
+    1475.7
+   ],
+   "conf": 0.3032,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r069",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      585,
+      1430,
+      679,
+      1440
+     ],
+     "text": "FIRST DIVISION",
+     "score": 0.9756
+    },
+    {
+     "box": [
+      530,
+      1434,
+      741,
+      1452
+     ],
+     "text": "Collegians vs Mohd. Sporting (Md. Spig)",
+     "score": 0.9515
+    },
+    {
+     "box": [
+      530,
+      1444,
+      741,
+      1462
+     ],
+     "text": "Parsees vs B. A. Railway (Mohun Bagan)",
+     "score": 0.9447
+    },
+    {
+     "box": [
+      530,
+      1455,
+      702,
+      1471
+     ],
+     "text": "Armenians vs Police (C. F. C.)",
+     "score": 0.9693
+    },
+    {
+     "box": [
+      589,
+      1466,
+      672,
+      1480
+     ],
+     "text": "11-B DIVISION",
+     "score": 0.9696
+    }
+   ],
+   "text": "FIRST DIVISION Collegians vs Mohd. Sporting (Md. Spig) Parsees vs B. A. Railway (Mohun Bagan) Armenians vs Police (C. F. C.) 11-B DIVISION",
+   "ocr_score": 0.9621,
+   "slices": 1
+  },
+  {
+   "box": [
+    523.4,
+    1476.9,
+    744.7,
+    1508.8
+   ],
+   "conf": 0.4765,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r070",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      590,
+      1470,
+      672,
+      1478
+     ],
+     "text": "11-B DIVISION",
+     "score": 0.9025
+    },
+    {
+     "box": [
+      530,
+      1475,
+      698,
+      1490
+     ],
+     "text": "Measurers va Greer (Measurers)",
+     "score": 0.9804
+    },
+    {
+     "box": [
+      529,
+      1486,
+      638,
+      1498
+     ],
+     "text": "Port Commisstoners",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      645,
+      1487,
+      696,
+      1500
+     ],
+     "text": "vsEast",
+     "score": 0.912
+    },
+    {
+     "box": [
+      705,
+      1489,
+      741,
+      1501
+     ],
+     "text": "Bengal",
+     "score": 0.9929
+    },
+    {
+     "box": [
+      521,
+      1495,
+      562,
+      1508
+     ],
+     "text": "(Police)",
+     "score": 0.9441
+    }
+   ],
+   "text": "11-B DIVISION Measurers va Greer (Measurers) Port Commisstoners vsEast Bengal (Police)",
+   "ocr_score": 0.9551,
+   "slices": 1
+  },
+  {
+   "box": [
+    524.1,
+    1517.6,
+    743.0,
+    1558.2
+   ],
+   "conf": 0.3136,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r071",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      578,
+      1511,
+      682,
+      1518
+     ],
+     "text": "SECOND DIVISION",
+     "score": 0.9872
+    },
+    {
+     "box": [
+      530,
+      1515,
+      740,
+      1531
+     ],
+     "text": "National Carbon vs Lillooah (Customs)",
+     "score": 0.9903
+    },
+    {
+     "box": [
+      530,
+      1525,
+      739,
+      1541
+     ],
+     "text": "Aurora vs Bhowanipore (Bhowanipore)",
+     "score": 0.9966
+    },
+    {
+     "box": [
+      530,
+      1535,
+      735,
+      1550
+     ],
+     "text": "B. N. Rallway vs Kalighat (Kalighat)",
+     "score": 0.9815
+    },
+    {
+     "box": [
+      546,
+      1544,
+      712,
+      1561
+     ],
+     "text": "THIRD DIVISION GROUP A",
+     "score": 0.9649
+    }
+   ],
+   "text": "SECOND DIVISION National Carbon vs Lillooah (Customs) Aurora vs Bhowanipore (Bhowanipore) B. N. Rallway vs Kalighat (Kalighat) THIRD DIVISION GROUP A",
+   "ocr_score": 0.9841,
+   "slices": 1
+  },
+  {
+   "box": [
+    974.7,
+    1511.8,
+    1666.1,
+    1841.1
+   ],
+   "conf": 0.8985,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r072",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1319,
+      1537,
+      1363,
+      1567
+     ],
+     "text": "MARK",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1011,
+      1541,
+      1287,
+      1633
+     ],
+     "text": "BEWAREOF",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1224,
+      1591,
+      1413,
+      1650
+     ],
+     "text": "Lat mohon Saha's",
+     "score": 0.9822
+    },
+    {
+     "box": [
+      1381,
+      1524,
+      1636,
+      1614
+     ],
+     "text": "IMITATIONS",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1145,
+      1651,
+      1186,
+      1678
+     ],
+     "text": "MARK",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1054,
+      1686,
+      1100,
+      1712
+     ],
+     "text": "TRADE",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1389,
+      1701,
+      1576,
+      1719
+     ],
+     "text": "THE ONLY GENUINE SPECIFIC",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      1390,
+      1716,
+      1574,
+      1732
+     ],
+     "text": "FOR ITCHES, ECZEMA. CUTS.",
+     "score": 0.9737
+    },
+    {
+     "box": [
+      1390,
+      1729,
+      1571,
+      1746
+     ],
+     "text": "BURNS AND SORES ETC",
+     "score": 0.9929
+    },
+    {
+     "box": [
+      1075,
+      1724,
+      1218,
+      1791
+     ],
+     "text": "FORITCHES,CUTSBURHS",
+     "score": 0.9684
+    },
+    {
+     "box": [
+      1228,
+      1759,
+      1634,
+      1798
+     ],
+     "text": "L.M.SAHA SANKHANIDHI&CO LTD",
+     "score": 0.9799
+    },
+    {
+     "box": [
+      1238,
+      1799,
+      1625,
+      1825
+     ],
+     "text": "Head Office: DACCA :: Branch: 32E, Jackson Lane, Calcutta",
+     "score": 0.9928
+    }
+   ],
+   "text": "MARK BEWAREOF Lat mohon Saha's IMITATIONS MARK TRADE THE ONLY GENUINE SPECIFIC FOR ITCHES, ECZEMA. CUTS. BURNS AND SORES ETC FORITCHES,CUTSBURHS L.M.SAHA SANKHANIDHI&CO LTD Head Office: DACCA :: Branch: 32E, Jackson Lane, Calcutta",
+   "ocr_score": 0.9907,
+   "slices": 1
+  },
+  {
+   "box": [
+    520.0,
+    1577.5,
+    742.6,
+    1606.7
+   ],
+   "conf": 0.4469,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r073",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      530,
+      1575,
+      729,
+      1590
+     ],
+     "text": "City A. C. vs United Priends (Town)",
+     "score": 0.9838
+    },
+    {
+     "box": [
+      530,
+      1585,
+      739,
+      1600
+     ],
+     "text": "Ballygunge Inst. vs Indo Portuguese (B.",
+     "score": 0.9804
+    },
+    {
+     "box": [
+      521,
+      1597,
+      534,
+      1604
+     ],
+     "text": "G.",
+     "score": 0.5451
+    },
+    {
+     "box": [
+      536,
+      1596,
+      570,
+      1606
+     ],
+     "text": "Pressi",
+     "score": 0.9443
+    }
+   ],
+   "text": "City A. C. vs United Priends (Town) Ballygunge Inst. vs Indo Portuguese (B. G. Pressi",
+   "ocr_score": 0.8634,
+   "slices": 1
+  },
+  {
+   "box": [
+    520.4,
+    1556.7,
+    742.9,
+    1578.8
+   ],
+   "conf": 0.3421,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r074",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      548,
+      1550,
+      713,
+      1559
+     ],
+     "text": "THIRD DIVISIONGROUP'A'",
+     "score": 0.9322
+    },
+    {
+     "box": [
+      530,
+      1555,
+      740,
+      1571
+     ],
+     "text": "Police Club vs Sporting Unton (Arme-",
+     "score": 0.986
+    },
+    {
+     "box": [
+      519,
+      1566,
+      553,
+      1577
+     ],
+     "text": "nians)",
+     "score": 0.9526
+    }
+   ],
+   "text": "THIRD DIVISIONGROUP'A' Police Club vs Sporting Unton (Armenians)",
+   "ocr_score": 0.9569,
+   "slices": 1
+  },
+  {
+   "box": [
+    522.6,
+    1616.7,
+    744.3,
+    1640.3
+   ],
+   "conf": 0.2768,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r075",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      583,
+      1610,
+      676,
+      1618
+     ],
+     "text": "KALYAN SHIELD",
+     "score": 0.9641
+    },
+    {
+     "box": [
+      530,
+      1614,
+      690,
+      1629
+     ],
+     "text": "St. Joseph's College vs Union",
+     "score": 0.9895
+    },
+    {
+     "box": [
+      684,
+      1618,
+      742,
+      1631
+     ],
+     "text": "Sporting",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      520,
+      1625,
+      580,
+      1637
+     ],
+     "text": "(Dalhousle)",
+     "score": 0.9134
+    }
+   ],
+   "text": "KALYAN SHIELD St. Joseph's College vs Union Sporting (Dalhousle)",
+   "ocr_score": 0.9667,
+   "slices": 1
+  },
+  {
+   "box": [
+    748.6,
+    1603.9,
+    972.3,
+    1693.8
+   ],
+   "conf": 0.6572,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r076",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      748,
+      1597,
+      972,
+      1608
+     ],
+     "text": "Ghosh (Bangabasi College), Kartick Bose",
+     "score": 0.9876
+    },
+    {
+     "box": [
+      749,
+      1612,
+      970,
+      1627
+     ],
+     "text": "gal), Satya Dey (Indian Bridge Assen.). B",
+     "score": 0.963
+    },
+    {
+     "box": [
+      749,
+      1621,
+      971,
+      1636
+     ],
+     "text": "B. Roy (Calcutta University A. C.). Kal-",
+     "score": 0.9477
+    },
+    {
+     "box": [
+      749,
+      1632,
+      970,
+      1646
+     ],
+     "text": "yan Sen (Mohun Bagan), A. James (B. H",
+     "score": 0.9482
+    },
+    {
+     "box": [
+      749,
+      1642,
+      970,
+      1655
+     ],
+     "text": "U. A.), Iqbal Singh (Broadway Hotel). S",
+     "score": 0.9609
+    },
+    {
+     "box": [
+      749,
+      1651,
+      970,
+      1666
+     ],
+     "text": "Bose (City A. C.). Satya Roy (Illustrated",
+     "score": 0.9692
+    },
+    {
+     "box": [
+      747,
+      1660,
+      971,
+      1677
+     ],
+     "text": "News). C. B. Chatterjee (Bengal Badmin-",
+     "score": 0.9842
+    },
+    {
+     "box": [
+      748,
+      1670,
+      916,
+      1684
+     ],
+     "text": "ton Assn.) and B. Chatterj\u00e9e",
+     "score": 0.9531
+    },
+    {
+     "box": [
+      925,
+      1673,
+      970,
+      1685
+     ],
+     "text": "(Bengali",
+     "score": 0.9848
+    },
+    {
+     "box": [
+      749,
+      1681,
+      825,
+      1693
+     ],
+     "text": "Boxing Assn.)",
+     "score": 0.992
+    }
+   ],
+   "text": "Ghosh (Bangabasi College), Kartick Bose gal), Satya Dey (Indian Bridge Assen.). B B. Roy (Calcutta University A. C.). Kalyan Sen (Mohun Bagan), A. James (B. H U. A.), Iqbal Singh (Broadway Hotel). S Bose (City A. C.). Satya Roy (Illustrated News). C. B. Chatterjee (Bengal Badminton Assn.) and B. Chatterj\u00e9e (Bengali Boxing Assn.)",
+   "ocr_score": 0.9691,
+   "slices": 1
+  },
+  {
+   "box": [
+    526.8,
+    1642.2,
+    735.8,
+    1660.6
+   ],
+   "conf": 0.2804,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r077",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      529,
+      1643,
+      730,
+      1658
+     ],
+     "text": "INTER-COLLEGIATE HOCKEY FINAL",
+     "score": 0.9929
+    }
+   ],
+   "text": "INTER-COLLEGIATE HOCKEY FINAL",
+   "ocr_score": 0.9929,
+   "slices": 1
+  },
+  {
+   "box": [
+    517.4,
+    1663.9,
+    742.9,
+    1748.9
+   ],
+   "conf": 0.8961,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [
+    "advertisement:0.33"
+   ],
+   "id": "r078",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      518,
+      1673,
+      603,
+      1686
+     ],
+     "text": "Challenge Cup",
+     "score": 0.996
+    },
+    {
+     "box": [
+      528,
+      1662,
+      742,
+      1680
+     ],
+     "text": "The final of the Dr. S. R. Das Gupta",
+     "score": 0.9846
+    },
+    {
+     "box": [
+      599,
+      1675,
+      741,
+      1689
+     ],
+     "text": "and the distribution of",
+     "score": 0.9973
+    },
+    {
+     "box": [
+      518,
+      1682,
+      704,
+      1700
+     ],
+     "text": "prizes of all Inter-Collegiate",
+     "score": 0.9875
+    },
+    {
+     "box": [
+      698,
+      1686,
+      741,
+      1700
+     ],
+     "text": "Hockey",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      518,
+      1692,
+      739,
+      1710
+     ],
+     "text": "Lournament comes off to-day (Thursday)",
+     "score": 0.9624
+    },
+    {
+     "box": [
+      518,
+      1702,
+      739,
+      1720
+     ],
+     "text": "a the University ground between Banga-",
+     "score": 0.9858
+    },
+    {
+     "box": [
+      518,
+      1712,
+      739,
+      1730
+     ],
+     "text": "basi College and St. Xavier's College Prof.",
+     "score": 0.9816
+    },
+    {
+     "box": [
+      518,
+      1724,
+      627,
+      1737
+     ],
+     "text": "A. Mukherjee and",
+     "score": 0.9791
+    },
+    {
+     "box": [
+      625,
+      1726,
+      740,
+      1739
+     ],
+     "text": "Mr. P. Banerjee will",
+     "score": 0.9773
+    },
+    {
+     "box": [
+      517,
+      1732,
+      622,
+      1748
+     ],
+     "text": "Umpire the match.",
+     "score": 0.9561
+    }
+   ],
+   "text": "Challenge Cup The final of the Dr. S. R. Das Gupta and the distribution of prizes of all Inter-Collegiate Hockey Lournament comes off to-day (Thursday) a the University ground between Bangabasi College and St. Xavier's College Prof. A. Mukherjee and Mr. P. Banerjee will Umpire the match.",
+   "ocr_score": 0.9824,
+   "slices": 1
+  },
+  {
+   "box": [
+    757.6,
+    1720.9,
+    964.0,
+    1745.8
+   ],
+   "conf": 0.3478,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r079",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      760,
+      1723,
+      958,
+      1735
+     ],
+     "text": "Invited To Witness F. A. Cnp Final",
+     "score": 0.9757
+    },
+    {
+     "box": [
+      826,
+      1732,
+      892,
+      1744
+     ],
+     "text": "At Wembley",
+     "score": 0.9857
+    },
+    {
+     "box": [
+      861,
+      1743,
+      958,
+      1751
+     ],
+     "text": "LONDON AnIL a.",
+     "score": 0.8356
+    }
+   ],
+   "text": "Invited To Witness F. A. Cnp Final At Wembley LONDON AnIL a.",
+   "ocr_score": 0.9323,
+   "slices": 1
+  },
+  {
+   "box": [
+    789.3,
+    1700.1,
+    929.5,
+    1717.7
+   ],
+   "conf": 0.3601,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r080",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      792,
+      1702,
+      926,
+      1714
+     ],
+     "text": "INDIAN CRICKET TEAM",
+     "score": 0.9857
+    }
+   ],
+   "text": "INDIAN CRICKET TEAM",
+   "ocr_score": 0.9857,
+   "slices": 1
+  },
+  {
+   "box": [
+    62.9,
+    1744.9,
+    500.0,
+    2247.2
+   ],
+   "conf": 0.9387,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r081",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      88,
+      1764,
+      475,
+      1797
+     ],
+     "text": "Huge Reduction up to 14th April '46.",
+     "score": 0.9971
+    },
+    {
+     "box": [
+      151,
+      1794,
+      390,
+      1825
+     ],
+     "text": "For Happy New Year.",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      85,
+      1826,
+      204,
+      1845
+     ],
+     "text": "Phone: CAL. 3228.",
+     "score": 0.9664
+    },
+    {
+     "box": [
+      276,
+      1827,
+      475,
+      1847
+     ],
+     "text": "Grams : ARMOURERS Calcutta.",
+     "score": 0.9619
+    },
+    {
+     "box": [
+      114,
+      1842,
+      444,
+      1876
+     ],
+     "text": "D. N. BISWAS & CO.",
+     "score": 0.979
+    },
+    {
+     "box": [
+      119,
+      1875,
+      442,
+      1891
+     ],
+     "text": "10, DALHOUSIE SQUARE, EAST, 11 CALCUTTA.",
+     "score": 0.9733
+    },
+    {
+     "box": [
+      92,
+      2101,
+      359,
+      2121
+     ],
+     "text": "S.B.B.L. Rife 30/30 Bore Ra 100|- to 250",
+     "score": 0.9504
+    },
+    {
+     "box": [
+      93,
+      2116,
+      364,
+      2133
+     ],
+     "text": "S.B.B.L. Rifle 32/40 Bore Rs 100.- to 250-",
+     "score": 0.9407
+    },
+    {
+     "box": [
+      92,
+      2128,
+      431,
+      2149
+     ],
+     "text": "S.B.B.L. Rifla 310 Bore by W. W. Greener, Rs 125)-",
+     "score": 0.9168
+    },
+    {
+     "box": [
+      91,
+      2142,
+      384,
+      2163
+     ],
+     "text": "S.B.B.L. Rifle 404 Bore by Midland. Rs 350-",
+     "score": 0.9741
+    },
+    {
+     "box": [
+      91,
+      2155,
+      459,
+      2178
+     ],
+     "text": "S.B.B.L. Rife 401 Bore by Winchester. Rs. 125- to 200-",
+     "score": 0.9775
+    },
+    {
+     "box": [
+      91,
+      2169,
+      380,
+      2190
+     ],
+     "text": "D.B.B.L. Rifle 360 Bore by Holland. Rs 545",
+     "score": 0.9814
+    },
+    {
+     "box": [
+      91,
+      2183,
+      380,
+      2204
+     ],
+     "text": "D.B.B.L. Ri\u00dfe 500  Bore by Holland, Rs. 545-",
+     "score": 0.9333
+    },
+    {
+     "box": [
+      91,
+      2194,
+      154,
+      2212
+     ],
+     "text": "S.B.B.L.",
+     "score": 0.9809
+    },
+    {
+     "box": [
+      94,
+      2210,
+      156,
+      2221
+     ],
+     "text": "D.B.B.L.",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      151,
+      2204,
+      465,
+      2226
+     ],
+     "text": "12 Bore Short Gun by Brandon Rs 350]. and upwards.",
+     "score": 0.964
+    }
+   ],
+   "text": "Huge Reduction up to 14th April '46. For Happy New Year. Phone: CAL. 3228. Grams : ARMOURERS Calcutta. D. N. BISWAS & CO. 10, DALHOUSIE SQUARE, EAST, 11 CALCUTTA. S.B.B.L. Rife 30/30 Bore Ra 100|- to 250 S.B.B.L. Rifle 32/40 Bore Rs 100.- to 250- S.B.B.L. Rifla 310 Bore by W. W. Greener, Rs 125)- S.B.B.L. Rifle 404 Bore by Midland. Rs 350- S.B.B.L. Rife 401 Bore by Winchester. Rs. 125- to 200- D.B.B.L. Rifle 360 Bore by Holland. Rs 545 D.B.B.L. Ri\u00dfe 500 Bore by Holland, Rs. 545- S.B.B.L. D.B.B.L. 12 Bore Short Gun by Brandon Rs 350]. and upwards.",
+   "ocr_score": 0.9684,
+   "slices": 1
+  },
+  {
+   "box": [
+    520.3,
+    1775.6,
+    737.6,
+    1795.0
+   ],
+   "conf": 0.2522,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r082",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      522,
+      1776,
+      734,
+      1793
+     ],
+     "text": "Holders Draw With Bhopal Wandrers",
+     "score": 0.9918
+    }
+   ],
+   "text": "Holders Draw With Bhopal Wandrers",
+   "ocr_score": 0.9918,
+   "slices": 1
+  },
+  {
+   "box": [
+    560.6,
+    1753.3,
+    696.4,
+    1772.2
+   ],
+   "conf": 0.2825,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r083",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      564,
+      1755,
+      592,
+      1767
+     ],
+     "text": "AGA",
+     "score": 1.0
+    },
+    {
+     "box": [
+      597,
+      1756,
+      637,
+      1768
+     ],
+     "text": "KHAN",
+     "score": 1.0
+    },
+    {
+     "box": [
+      639,
+      1756,
+      694,
+      1770
+     ],
+     "text": "HOCKEY",
+     "score": 0.9997
+    }
+   ],
+   "text": "AGA KHAN HOCKEY",
+   "ocr_score": 0.9999,
+   "slices": 1
+  },
+  {
+   "box": [
+    746.1,
+    1750.0,
+    970.2,
+    1844.7
+   ],
+   "conf": 0.8883,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r084",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      858,
+      1744,
+      958,
+      1755
+     ],
+     "text": "LONDON. April 9.",
+     "score": 0.9385
+    },
+    {
+     "box": [
+      757,
+      1749,
+      832,
+      1764
+     ],
+     "text": "The manager",
+     "score": 0.9531
+    },
+    {
+     "box": [
+      835,
+      1753,
+      853,
+      1762
+     ],
+     "text": "of",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      849,
+      1751,
+      970,
+      1766
+     ],
+     "text": "the Indian touring",
+     "score": 0.9538
+    },
+    {
+     "box": [
+      747,
+      1759,
+      969,
+      1775
+     ],
+     "text": "cricket team Mr. P. Gupta Is due in Eng",
+     "score": 0.9751
+    },
+    {
+     "box": [
+      747,
+      1769,
+      969,
+      1785
+     ],
+     "text": "land by air next Tuesday, April 16. The",
+     "score": 0.9755
+    },
+    {
+     "box": [
+      746,
+      1779,
+      969,
+      1795
+     ],
+     "text": "remainder of the party will arrive a few",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      747,
+      1789,
+      807,
+      1800
+     ],
+     "text": "days later.",
+     "score": 0.9721
+    },
+    {
+     "box": [
+      820,
+      1789,
+      969,
+      1805
+     ],
+     "text": "They will make a prompt",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      746,
+      1799,
+      968,
+      1815
+     ],
+     "text": "start with net practice at Lords, and on",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      746,
+      1809,
+      968,
+      1824
+     ],
+     "text": "April 27 will attend the Foothall Associa-",
+     "score": 0.9676
+    },
+    {
+     "box": [
+      746,
+      1818,
+      966,
+      1832
+     ],
+     "text": "tion Cup final at Wembley at the invita-",
+     "score": 0.9619
+    },
+    {
+     "box": [
+      746,
+      1827,
+      966,
+      1843
+     ],
+     "text": "ton of the Football Assoctation.-Reuter",
+     "score": 0.9634
+    }
+   ],
+   "text": "LONDON. April 9. The manager of the Indian touring cricket team Mr. P. Gupta Is due in Eng land by air next Tuesday, April 16. The remainder of the party will arrive a few days later. They will make a prompt start with net practice at Lords, and on April 27 will attend the Foothall Association Cup final at Wembley at the invitaton of the Football Assoctation.-Reuter",
+   "ocr_score": 0.9735,
+   "slices": 1
+  },
+  {
+   "box": [
+    514.9,
+    1805.3,
+    742.1,
+    1858.0
+   ],
+   "conf": 0.7212,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r085",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      616,
+      1799,
+      729,
+      1813
+     ],
+     "text": "BOMBAY, April 10.",
+     "score": 0.9952
+    },
+    {
+     "box": [
+      527,
+      1805,
+      741,
+      1825
+     ],
+     "text": "In the Aga Khan hockey tournament",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      516,
+      1816,
+      705,
+      1835
+     ],
+     "text": "today Kamla Club, Cawnpore",
+     "score": 0.9487
+    },
+    {
+     "box": [
+      710,
+      1822,
+      739,
+      1834
+     ],
+     "text": "drew",
+     "score": 1.0
+    },
+    {
+     "box": [
+      516,
+      1827,
+      717,
+      1845
+     ],
+     "text": "with Bhopal Wandrers neither",
+     "score": 0.9893
+    },
+    {
+     "box": [
+      712,
+      1834,
+      739,
+      1845
+     ],
+     "text": "side",
+     "score": 1.0
+    },
+    {
+     "box": [
+      515,
+      1839,
+      608,
+      1854
+     ],
+     "text": "scoring.-(A. P.)",
+     "score": 0.9485
+    }
+   ],
+   "text": "BOMBAY, April 10. In the Aga Khan hockey tournament today Kamla Club, Cawnpore drew with Bhopal Wandrers neither side scoring.-(A. P.)",
+   "ocr_score": 0.9827,
+   "slices": 1
+  },
+  {
+   "box": [
+    749.6,
+    1847.1,
+    963.8,
+    1870.9
+   ],
+   "conf": 0.3412,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r086",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      753,
+      1849,
+      877,
+      1862
+     ],
+     "text": "JAIPURIA COLLEGE",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      881,
+      1851,
+      959,
+      1863
+     ],
+     "text": "BADMINTON",
+     "score": 1.0
+    },
+    {
+     "box": [
+      837,
+      1862,
+      876,
+      1874
+     ],
+     "text": "FINAL",
+     "score": 1.0
+    }
+   ],
+   "text": "JAIPURIA COLLEGE BADMINTON FINAL",
+   "ocr_score": 0.9997,
+   "slices": 1
+  },
+  {
+   "box": [
+    992.1,
+    1848.4,
+    1616.5,
+    2266.5
+   ],
+   "conf": 0.8464,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r087",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1141,
+      1947,
+      1314,
+      1969
+     ],
+     "text": "soys Mrs. HERBERT MARSHALL,",
+     "score": 0.9947
+    },
+    {
+     "box": [
+      1120,
+      1962,
+      1316,
+      1983
+     ],
+     "text": "charming wife of the distinguished",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      1121,
+      1978,
+      1213,
+      1996
+     ],
+     "text": "Hollywood star:",
+     "score": 0.9795
+    },
+    {
+     "box": [
+      1083,
+      1990,
+      1316,
+      2012
+     ],
+     "text": "\"Clamouris a 'must'in Hollywood.'That'swhy I'm",
+     "score": 0.8967
+    },
+    {
+     "box": [
+      1088,
+      2003,
+      1317,
+      2025
+     ],
+     "text": "so delighted with the alluring Tangee Liprtich.",
+     "score": 0.784
+    },
+    {
+     "box": [
+      1057,
+      2029,
+      1317,
+      2050
+     ],
+     "text": "Alluring beauty con be yours! The choice of the most",
+     "score": 0.9705
+    },
+    {
+     "box": [
+      1058,
+      2045,
+      1315,
+      2062
+     ],
+     "text": "beautiful women in the world, Tangee's lovely new",
+     "score": 0.9855
+    },
+    {
+     "box": [
+      1056,
+      2056,
+      1317,
+      2077
+     ],
+     "text": "shades will work wonders for your beauty. Tangees",
+     "score": 0.963
+    },
+    {
+     "box": [
+      1056,
+      2069,
+      1317,
+      2091
+     ],
+     "text": "exclusive \"Petal-Finish\" assures lips that are not",
+     "score": 0.996
+    },
+    {
+     "box": [
+      1054,
+      2084,
+      1317,
+      2105
+     ],
+     "text": "too dry-not too moist... vivid lips with a petal",
+     "score": 0.9801
+    },
+    {
+     "box": [
+      1056,
+      2099,
+      1316,
+      2117
+     ],
+     "text": "smoothness that lasts for miny extra hours. la",
+     "score": 0.9786
+    },
+    {
+     "box": [
+      1056,
+      2112,
+      1262,
+      2131
+     ],
+     "text": "Red-Red, Theatrical Red, Medium-Red",
+     "score": 0.9704
+    },
+    {
+     "box": [
+      1385,
+      2113,
+      1408,
+      2130
+     ],
+     "text": "Mrs",
+     "score": 0.8446
+    },
+    {
+     "box": [
+      1056,
+      2126,
+      1166,
+      2145
+     ],
+     "text": "and Tangee Natural.",
+     "score": 0.995
+    },
+    {
+     "box": [
+      1367,
+      2126,
+      1423,
+      2148
+     ],
+     "text": "HERBERT",
+     "score": 0.9813
+    },
+    {
+     "box": [
+      1365,
+      2141,
+      1420,
+      2165
+     ],
+     "text": "MARSHALL",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1058,
+      2160,
+      1116,
+      2178
+     ],
+     "text": "LIPSTICKS",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1059,
+      2180,
+      1103,
+      2196
+     ],
+     "text": "ROUGE",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1059,
+      2199,
+      1148,
+      2216
+     ],
+     "text": "FACE POWDER",
+     "score": 0.9978
+    },
+    {
+     "box": [
+      1151,
+      2121,
+      1335,
+      2250
+     ],
+     "text": "Tangee",
+     "score": 0.9728
+    }
+   ],
+   "text": "soys Mrs. HERBERT MARSHALL, charming wife of the distinguished Hollywood star: \"Clamouris a 'must'in Hollywood.'That'swhy I'm so delighted with the alluring Tangee Liprtich. Alluring beauty con be yours! The choice of the most beautiful women in the world, Tangee's lovely new shades will work wonders for your beauty. Tangees exclusive \"Petal-Finish\" assures lips that are not too dry-not too moist... vivid lips with a petal smoothness that lasts for miny extra hours. la Red-Red, Theatrical Red, Medium-Red Mrs and Tangee Natural. HERBERT MARSHALL LIPSTICKS ROUGE FACE POWDER Tangee",
+   "ocr_score": 0.9645,
+   "slices": 1
+  },
+  {
+   "box": [
+    517.5,
+    1871.3,
+    626.9,
+    1890.7
+   ],
+   "conf": 0.2682,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r088",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      517,
+      1869,
+      624,
+      1889
+     ],
+     "text": "Contract Bridge",
+     "score": 0.9999
+    }
+   ],
+   "text": "Contract Bridge",
+   "ocr_score": 0.9999,
+   "slices": 1
+  },
+  {
+   "box": [
+    526.3,
+    1896.5,
+    723.7,
+    1930.0
+   ],
+   "conf": 0.3583,
+   "source_label": "headline",
+   "group": "headline",
+   "alt_labels": [
+    "section-title:0.33",
+    "sub-section-title:0.27"
+   ],
+   "id": "r089",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      534,
+      1897,
+      720,
+      1914
+     ],
+     "text": "AMRITA BAZAR PATRIKA",
+     "score": 0.9944
+    },
+    {
+     "box": [
+      552,
+      1911,
+      700,
+      1927
+     ],
+     "text": "CLUB TOURNAMENT",
+     "score": 0.9973
+    }
+   ],
+   "text": "AMRITA BAZAR PATRIKA CLUB TOURNAMENT",
+   "ocr_score": 0.9958,
+   "slices": 1
+  },
+  {
+   "box": [
+    745.0,
+    1872.1,
+    968.4,
+    1927.0
+   ],
+   "conf": 0.8092,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r090",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      838,
+      1866,
+      876,
+      1873
+     ],
+     "text": "FINAL",
+     "score": 0.8717
+    },
+    {
+     "box": [
+      756,
+      1871,
+      967,
+      1885
+     ],
+     "text": "In the final game of the Jaipuria Col-",
+     "score": 0.983
+    },
+    {
+     "box": [
+      747,
+      1881,
+      967,
+      1895
+     ],
+     "text": "lege Badminton tournament played on",
+     "score": 0.9839
+    },
+    {
+     "box": [
+      747,
+      1890,
+      967,
+      1905
+     ],
+     "text": "Tuesday. the 9th April, Kamal Ranja\u00bb",
+     "score": 0.8737
+    },
+    {
+     "box": [
+      746,
+      1899,
+      964,
+      1914
+     ],
+     "text": "Ghosh beat Birendra Chakravarty by:",
+     "score": 0.9779
+    },
+    {
+     "box": [
+      745,
+      1909,
+      843,
+      1923
+     ],
+     "text": "8-15. 15-12 & 15-9.",
+     "score": 0.9582
+    }
+   ],
+   "text": "FINAL In the final game of the Jaipuria College Badminton tournament played on Tuesday. the 9th April, Kamal Ranja\u00bb Ghosh beat Birendra Chakravarty by: 8-15. 15-12 & 15-9.",
+   "ocr_score": 0.9414,
+   "slices": 1
+  },
+  {
+   "box": [
+    525.2,
+    1936.4,
+    729.4,
+    1969.1
+   ],
+   "conf": 0.3669,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-headline:0.37"
+   ],
+   "id": "r091",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      529,
+      1936,
+      724,
+      1954
+     ],
+     "text": "'Patrika' Club Maintains Lead",
+     "score": 0.9742
+    },
+    {
+     "box": [
+      583,
+      1951,
+      670,
+      1967
+     ],
+     "text": "In The Final",
+     "score": 0.9995
+    }
+   ],
+   "text": "'Patrika' Club Maintains Lead In The Final",
+   "ocr_score": 0.9869,
+   "slices": 1
+  },
+  {
+   "box": [
+    780.0,
+    1937.8,
+    929.9,
+    1958.9
+   ],
+   "conf": 0.4542,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "headline:0.32"
+   ],
+   "id": "r092",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      782,
+      1938,
+      928,
+      1956
+     ],
+     "text": "MUSLIM ARRESTED",
+     "score": 0.973
+    }
+   ],
+   "text": "MUSLIM ARRESTED",
+   "ocr_score": 0.973,
+   "slices": 1
+  },
+  {
+   "box": [
+    513.6,
+    1972.4,
+    739.5,
+    2027.7
+   ],
+   "conf": 0.8542,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r093",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      527,
+      1972,
+      737,
+      1986
+     ],
+     "text": "At the end of the third sesslon A. B",
+     "score": 0.9459
+    },
+    {
+     "box": [
+      518,
+      1981,
+      738,
+      1997
+     ],
+     "text": "Patrika Club obtained a lead of 3070",
+     "score": 0.9849
+    },
+    {
+     "box": [
+      516,
+      1991,
+      737,
+      2007
+     ],
+     "text": "points against Salkea Bandhab Samity",
+     "score": 0.9916
+    },
+    {
+     "box": [
+      516,
+      1999,
+      738,
+      2017
+     ],
+     "text": "The game will be resumed to-day (lith",
+     "score": 0.9895
+    },
+    {
+     "box": [
+      515,
+      2009,
+      630,
+      2026
+     ],
+     "text": "March) at 7-30 p.m.",
+     "score": 0.9305
+    }
+   ],
+   "text": "At the end of the third sesslon A. B Patrika Club obtained a lead of 3070 points against Salkea Bandhab Samity The game will be resumed to-day (lith March) at 7-30 p.m.",
+   "ocr_score": 0.9685,
+   "slices": 1
+  },
+  {
+   "box": [
+    748.9,
+    1967.1,
+    962.2,
+    1997.6
+   ],
+   "conf": 0.4056,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r094",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      753,
+      1965,
+      957,
+      1985
+     ],
+     "text": "Charge Of Criminal Assault On",
+     "score": 0.9973
+    },
+    {
+     "box": [
+      817,
+      1982,
+      893,
+      1997
+     ],
+     "text": "Hindu Girl",
+     "score": 0.9946
+    },
+    {
+     "box": [
+      762,
+      1993,
+      818,
+      2003
+     ],
+     "text": "JLAGANI",
+     "score": 0.8479
+    }
+   ],
+   "text": "Charge Of Criminal Assault On Hindu Girl JLAGANI",
+   "ocr_score": 0.9466,
+   "slices": 1
+  },
+  {
+   "box": [
+    741.8,
+    1997.4,
+    967.1,
+    2164.7
+   ],
+   "conf": 0.9075,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r095",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      760,
+      1993,
+      954,
+      2010
+     ],
+     "text": "JIAGANJ (Murshidabad), April 9.",
+     "score": 0.9917
+    },
+    {
+     "box": [
+      754,
+      2004,
+      966,
+      2021
+     ],
+     "text": "One Hanif of Calcutta was arrested",
+     "score": 0.985
+    },
+    {
+     "box": [
+      742,
+      2015,
+      964,
+      2032
+     ],
+     "text": "here last night on a charge of abduc-",
+     "score": 0.9963
+    },
+    {
+     "box": [
+      742,
+      2026,
+      965,
+      2043
+     ],
+     "text": "tion and criminal assault on an unmar-",
+     "score": 0.9789
+    },
+    {
+     "box": [
+      742,
+      2038,
+      966,
+      2054
+     ],
+     "text": "ried Hindu girl of 14,. It is alleged that",
+     "score": 0.9753
+    },
+    {
+     "box": [
+      742,
+      2048,
+      965,
+      2066
+     ],
+     "text": "the accused who was living in an ad-",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      742,
+      2059,
+      966,
+      2077
+     ],
+     "text": "joining house was known to the girl",
+     "score": 0.9672
+    },
+    {
+     "box": [
+      741,
+      2071,
+      966,
+      2088
+     ],
+     "text": "and a few weeks back he enticed her",
+     "score": 0.997
+    },
+    {
+     "box": [
+      740,
+      2082,
+      965,
+      2099
+     ],
+     "text": "away from the custody of Cer father in",
+     "score": 0.9891
+    },
+    {
+     "box": [
+      741,
+      2093,
+      964,
+      2110
+     ],
+     "text": "Calcutta and concealed her at Jiaganj-",
+     "score": 0.9881
+    },
+    {
+     "box": [
+      741,
+      2104,
+      964,
+      2122
+     ],
+     "text": "Kazibazar. On receipt of certain infor-",
+     "score": 0.9885
+    },
+    {
+     "box": [
+      741,
+      2115,
+      964,
+      2133
+     ],
+     "text": "mations the local police rescued her",
+     "score": 0.9853
+    },
+    {
+     "box": [
+      740,
+      2126,
+      963,
+      2144
+     ],
+     "text": "from the house of a Muslim inhabitant.",
+     "score": 0.9914
+    },
+    {
+     "box": [
+      741,
+      2137,
+      963,
+      2155
+     ],
+     "text": "The owner of the house was also arrest-",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      741,
+      2149,
+      807,
+      2163
+     ],
+     "text": "ed.-(U. P.)",
+     "score": 0.9568
+    }
+   ],
+   "text": "JIAGANJ (Murshidabad), April 9. One Hanif of Calcutta was arrested here last night on a charge of abduction and criminal assault on an unmarried Hindu girl of 14,. It is alleged that the accused who was living in an adjoining house was known to the girl and a few weeks back he enticed her away from the custody of Cer father in Calcutta and concealed her at Jiaganj- Kazibazar. On receipt of certain informations the local police rescued her from the house of a Muslim inhabitant. The owner of the house was also arrested.-(U. P.)",
+   "ocr_score": 0.986,
+   "slices": 1
+  },
+  {
+   "box": [
+    552.0,
+    2030.8,
+    700.1,
+    2059.1
+   ],
+   "conf": 0.3318,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r096",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      557,
+      2033,
+      695,
+      2046
+     ],
+     "text": "BOMBAY WATERPOLO",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      574,
+      2045,
+      677,
+      2056
+     ],
+     "text": "QUADRANGULAR",
+     "score": 1.0
+    }
+   ],
+   "text": "BOMBAY WATERPOLO QUADRANGULAR",
+   "ocr_score": 0.9996,
+   "slices": 1
+  },
+  {
+   "box": [
+    513.8,
+    2086.2,
+    738.1,
+    2150.9
+   ],
+   "conf": 0.8324,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r097",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      526,
+      2085,
+      703,
+      2099
+     ],
+     "text": "The Hindus won the water-polo",
+     "score": 0.9852
+    },
+    {
+     "box": [
+      708,
+      2088,
+      737,
+      2100
+     ],
+     "text": "qua-",
+     "score": 0.8291
+    },
+    {
+     "box": [
+      515,
+      2094,
+      662,
+      2109
+     ],
+     "text": "drangular tournament for",
+     "score": 0.9552
+    },
+    {
+     "box": [
+      664,
+      2095,
+      690,
+      2111
+     ],
+     "text": "the",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      700,
+      2098,
+      737,
+      2110
+     ],
+     "text": "second",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      514,
+      2104,
+      693,
+      2120
+     ],
+     "text": "yeer in succession by scoring a",
+     "score": 0.9721
+    },
+    {
+     "box": [
+      701,
+      2110,
+      736,
+      2118
+     ],
+     "text": "sensa-",
+     "score": 0.9935
+    },
+    {
+     "box": [
+      514,
+      2125,
+      657,
+      2137
+     ],
+     "text": "by three goals to two at",
+     "score": 0.9971
+    },
+    {
+     "box": [
+      660,
+      2128,
+      684,
+      2137
+     ],
+     "text": "the",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      691,
+      2126,
+      736,
+      2138
+     ],
+     "text": "Backbav",
+     "score": 0.9922
+    },
+    {
+     "box": [
+      513,
+      2133,
+      649,
+      2148
+     ],
+     "text": "Swimming Bath.-(A. P.)",
+     "score": 0.9794
+    }
+   ],
+   "text": "The Hindus won the water-polo quadrangular tournament for the second yeer in succession by scoring a sensaby three goals to two at the Backbav Swimming Bath.-(A. P.)",
+   "ocr_score": 0.9729,
+   "slices": 1
+  },
+  {
+   "box": [
+    517.0,
+    2154.1,
+    732.7,
+    2183.3
+   ],
+   "conf": 0.3736,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-section-title:0.28"
+   ],
+   "id": "r098",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      522,
+      2155,
+      727,
+      2170
+     ],
+     "text": "BOB HOFFMAN BARBELL CLUB'S",
+     "score": 0.9914
+    },
+    {
+     "box": [
+      580,
+      2168,
+      668,
+      2180
+     ],
+     "text": "ANNIVERSARY",
+     "score": 1.0
+    }
+   ],
+   "text": "BOB HOFFMAN BARBELL CLUB'S ANNIVERSARY",
+   "ocr_score": 0.9957,
+   "slices": 1
+  },
+  {
+   "box": [
+    792.2,
+    2170.9,
+    914.1,
+    2190.3
+   ],
+   "conf": 0.3371,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r099",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      793,
+      2172,
+      912,
+      2186
+     ],
+     "text": "STREET ACCIDENT",
+     "score": 0.999
+    }
+   ],
+   "text": "STREET ACCIDENT",
+   "ocr_score": 0.999,
+   "slices": 1
+  },
+  {
+   "box": [
+    513.0,
+    2189.2,
+    737.5,
+    2253.3
+   ],
+   "conf": 0.8679,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r100",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      531,
+      2188,
+      735,
+      2202
+     ],
+     "text": "The Bob Hoftman Barbell Club. 8. Royd",
+     "score": 0.9614
+    },
+    {
+     "box": [
+      513,
+      2197,
+      735,
+      2212
+     ],
+     "text": "Bt.. Calcutta, will be celebrating their 3rd",
+     "score": 0.8454
+    },
+    {
+     "box": [
+      514,
+      2207,
+      734,
+      2222
+     ],
+     "text": "Annual Birthday celebrationa on Sunday",
+     "score": 0.9627
+    },
+    {
+     "box": [
+      513,
+      2217,
+      731,
+      2232
+     ],
+     "text": "the 14th \u00c1pril. 1946 commancing at 4 p.m",
+     "score": 0.9657
+    },
+    {
+     "box": [
+      512,
+      2226,
+      602,
+      2240
+     ],
+     "text": "by a physical",
+     "score": 0.8861
+    },
+    {
+     "box": [
+      600,
+      2229,
+      734,
+      2241
+     ],
+     "text": "culturedisplay-lifting.",
+     "score": 0.9728
+    },
+    {
+     "box": [
+      511,
+      2236,
+      732,
+      2251
+     ],
+     "text": "\u00c9eats of strength, Boxing, Muscle Control\"",
+     "score": 0.9325
+    }
+   ],
+   "text": "The Bob Hoftman Barbell Club. 8. Royd Bt.. Calcutta, will be celebrating their 3rd Annual Birthday celebrationa on Sunday the 14th \u00c1pril. 1946 commancing at 4 p.m by a physical culturedisplay-lifting. \u00c9eats of strength, Boxing, Muscle Control\"",
+   "ocr_score": 0.9324,
+   "slices": 1
+  },
+  {
+   "box": [
+    739.8,
+    2194.3,
+    965.2,
+    2254.8
+   ],
+   "conf": 0.8763,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r101",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      751,
+      2191,
+      964,
+      2211
+     ],
+     "text": "Ganga Prasad Ghose, aged about 45.",
+     "score": 0.9947
+    },
+    {
+     "box": [
+      740,
+      2202,
+      964,
+      2223
+     ],
+     "text": "was run over and injured by a tram",
+     "score": 0.9882
+    },
+    {
+     "box": [
+      740,
+      2214,
+      962,
+      2233
+     ],
+     "text": "car on Dharamtalla Sireet on Wednes-",
+     "score": 0.9806
+    },
+    {
+     "box": [
+      739,
+      2225,
+      962,
+      2244
+     ],
+     "text": "day. He died on way to Medical Col-",
+     "score": 0.987
+    },
+    {
+     "box": [
+      737,
+      2239,
+      817,
+      2251
+     ],
+     "text": "lege Hospital.",
+     "score": 0.9894
+    }
+   ],
+   "text": "Ganga Prasad Ghose, aged about 45. was run over and injured by a tram car on Dharamtalla Sireet on Wednesday. He died on way to Medical College Hospital.",
+   "ocr_score": 0.988,
+   "slices": 1
+  }
+ ]
+}

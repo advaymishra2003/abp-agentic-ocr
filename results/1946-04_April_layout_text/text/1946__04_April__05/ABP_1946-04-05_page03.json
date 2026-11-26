@@ -1,0 +1,11229 @@
+{
+ "issue": "1946__04_April__05",
+ "file": "ABP_1946-04-05_page03.jpg",
+ "image": "data/raw/1946/04_April/05/ABP_1946-04-05_page03.jpg",
+ "mode": "region",
+ "metadata": {
+  "date": "1946-04-05",
+  "day": "Friday",
+  "page": 3,
+  "issue_no": 94,
+  "volume": "LXXVIII",
+  "edition": "TOWN EDITION",
+  "bengali_date": "CHAITRA 22, 1352 B.S.",
+  "is_sunday_edition": false
+ },
+ "seconds": 516.2,
+ "regions": [
+  {
+   "box": [
+    67.6,
+    95.7,
+    293.7,
+    210.3
+   ],
+   "conf": 0.8519,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r001",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      80,
+      94,
+      193,
+      129
+     ],
+     "text": "RUPAM",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      204,
+      102,
+      282,
+      119
+     ],
+     "text": "BOWBAZAR",
+     "score": 0.9701
+    },
+    {
+     "box": [
+      211,
+      115,
+      273,
+      132
+     ],
+     "text": "B.B. 4397",
+     "score": 0.9762
+    },
+    {
+     "box": [
+      109,
+      133,
+      253,
+      157
+     ],
+     "text": "Mazhar Art Productions",
+     "score": 0.9913
+    },
+    {
+     "box": [
+      91,
+      146,
+      276,
+      181
+     ],
+     "text": "BARIBAAT\"",
+     "score": 0.9973
+    },
+    {
+     "box": [
+      165,
+      178,
+      195,
+      191
+     ],
+     "text": "with",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      68,
+      184,
+      290,
+      206
+     ],
+     "text": "SWARNALATA\u2014ULLHAS\u2014YAKUB.",
+     "score": 0.9792
+    }
+   ],
+   "text": "RUPAM BOWBAZAR B.B. 4397 Mazhar Art Productions BARIBAAT\" with SWARNALATA\u2014ULLHAS\u2014YAKUB.",
+   "ocr_score": 0.9877,
+   "slices": 1
+  },
+  {
+   "box": [
+    111.2,
+    62.8,
+    278.6,
+    90.6
+   ],
+   "conf": 0.4927,
+   "source_label": "dateline",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r002",
+   "ocr": false
+  },
+  {
+   "box": [
+    679.1,
+    73.1,
+    1034.9,
+    100.6
+   ],
+   "conf": 0.3346,
+   "source_label": "folio",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r003",
+   "ocr": false
+  },
+  {
+   "box": [
+    681.0,
+    73.9,
+    899.3,
+    99.3
+   ],
+   "conf": 0.2906,
+   "source_label": "dateline",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r004",
+   "ocr": false
+  },
+  {
+   "box": [
+    1553.9,
+    80.9,
+    1647.3,
+    103.5
+   ],
+   "conf": 0.6172,
+   "source_label": "page-number",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r005",
+   "ocr": false
+  },
+  {
+   "box": [
+    294.6,
+    101.5,
+    524.2,
+    218.3
+   ],
+   "conf": 0.833,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r006",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      312,
+      106,
+      469,
+      133
+     ],
+     "text": "RUNGMAHAL",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      489,
+      110,
+      510,
+      122
+     ],
+     "text": "Bz.",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      487,
+      122,
+      510,
+      134
+     ],
+     "text": "833.",
+     "score": 0.8988
+    },
+    {
+     "box": [
+      306,
+      128,
+      515,
+      148
+     ],
+     "text": "Sat. \u2014 At 7 P.M. & Sun. At 3 P.M.",
+     "score": 0.9878
+    },
+    {
+     "box": [
+      324,
+      146,
+      498,
+      173
+     ],
+     "text": "MEBAR PATAN",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      299,
+      171,
+      356,
+      185
+     ],
+     "text": "SUNDAY",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      299,
+      183,
+      361,
+      199
+     ],
+     "text": "AT 7 P.M",
+     "score": 0.9406
+    },
+    {
+     "box": [
+      387,
+      174,
+      504,
+      198
+     ],
+     "text": "SAJAHAN",
+     "score": 1.0
+    },
+    {
+     "box": [
+      339,
+      197,
+      484,
+      210
+     ],
+     "text": "CAST AS LAST WEEK",
+     "score": 0.9958
+    }
+   ],
+   "text": "RUNGMAHAL Bz. 833. Sat. \u2014 At 7 P.M. & Sun. At 3 P.M. MEBAR PATAN SUNDAY AT 7 P.M SAJAHAN CAST AS LAST WEEK",
+   "ocr_score": 0.9801,
+   "slices": 1
+  },
+  {
+   "box": [
+    526.2,
+    105.6,
+    751.8,
+    216.1
+   ],
+   "conf": 0.8548,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r007",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      558,
+      110,
+      718,
+      122
+     ],
+     "text": "THE IMMORTAL ROMANCEI",
+     "score": 0.9669
+    },
+    {
+     "box": [
+      554,
+      119,
+      728,
+      131
+     ],
+     "text": "JAYANT DESAI PRODUCTION'S",
+     "score": 0.9973
+    },
+    {
+     "box": [
+      544,
+      128,
+      734,
+      145
+     ],
+     "text": "SOHNI-MAHIWAL",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      546,
+      142,
+      728,
+      157
+     ],
+     "text": "Featg. BEGUMPARA-ISHWERLAL",
+     "score": 0.9596
+    },
+    {
+     "box": [
+      553,
+      153,
+      724,
+      165
+     ],
+     "text": "3 HD. WK. DA1LY 3, 6. 9 P.M.",
+     "score": 0.9068
+    },
+    {
+     "box": [
+      544,
+      163,
+      734,
+      184
+     ],
+     "text": "-CENTRAL-",
+     "score": 0.9898
+    },
+    {
+     "box": [
+      554,
+      187,
+      721,
+      197
+     ],
+     "text": "SUNDAY MORNING AT 10-30",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      553,
+      197,
+      725,
+      210
+     ],
+     "text": "Prabhat's GOPAL KRISHNA",
+     "score": 0.9967
+    }
+   ],
+   "text": "THE IMMORTAL ROMANCEI JAYANT DESAI PRODUCTION'S SOHNI-MAHIWAL Featg. BEGUMPARA-ISHWERLAL 3 HD. WK. DA1LY 3, 6. 9 P.M. -CENTRAL- SUNDAY MORNING AT 10-30 Prabhat's GOPAL KRISHNA",
+   "ocr_score": 0.9768,
+   "slices": 1
+  },
+  {
+   "box": [
+    749.8,
+    109.3,
+    978.2,
+    471.0
+   ],
+   "conf": 0.8853,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r008",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      770,
+      103,
+      936,
+      219
+     ],
+     "text": "Insist on",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      791,
+      280,
+      836,
+      300
+     ],
+     "text": "LYNDON",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      786,
+      296,
+      842,
+      317
+     ],
+     "text": "METAL",
+     "score": 1.0
+    },
+    {
+     "box": [
+      785,
+      311,
+      845,
+      336
+     ],
+     "text": "POLISH",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      885,
+      323,
+      954,
+      356
+     ],
+     "text": "LYNDON",
+     "score": 0.9737
+    },
+    {
+     "box": [
+      813,
+      361,
+      828,
+      374
+     ],
+     "text": "0",
+     "score": 0.2794
+    },
+    {
+     "box": [
+      771,
+      408,
+      964,
+      434
+     ],
+     "text": "Available al leading stores",
+     "score": 0.974
+    },
+    {
+     "box": [
+      825,
+      439,
+      903,
+      449
+     ],
+     "text": "Manufacturers",
+     "score": 0.9608
+    },
+    {
+     "box": [
+      769,
+      447,
+      819,
+      458
+     ],
+     "text": "LYNDON",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      822,
+      448,
+      960,
+      458
+     ],
+     "text": "CHEMICAL INDUSTRIES.",
+     "score": 0.9929
+    },
+    {
+     "box": [
+      765,
+      454,
+      965,
+      468
+     ],
+     "text": "4. Rifle Rd. Calcutta. Phone P.K 1975",
+     "score": 0.8328
+    }
+   ],
+   "text": "Insist on LYNDON METAL POLISH LYNDON 0 Available al leading stores Manufacturers LYNDON CHEMICAL INDUSTRIES. 4. Rifle Rd. Calcutta. Phone P.K 1975",
+   "ocr_score": 0.9102,
+   "slices": 1
+  },
+  {
+   "box": [
+    989.7,
+    114.7,
+    1199.9,
+    183.3
+   ],
+   "conf": 0.4753,
+   "source_label": "headline",
+   "group": "headline",
+   "alt_labels": [
+    "section-title:0.46"
+   ],
+   "id": "r009",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      992,
+      111,
+      1195,
+      147
+     ],
+     "text": "Who Is To Possess",
+     "score": 0.9848
+    },
+    {
+     "box": [
+      994,
+      147,
+      1198,
+      181
+     ],
+     "text": "Restored Premises?",
+     "score": 1.0
+    }
+   ],
+   "text": "Who Is To Possess Restored Premises?",
+   "ocr_score": 0.9924,
+   "slices": 1
+  },
+  {
+   "box": [
+    1212.6,
+    114.1,
+    1676.3,
+    728.0
+   ],
+   "conf": 0.9425,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r010",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1429,
+      140,
+      1574,
+      214
+     ],
+     "text": "Ziq",
+     "score": 0.8777
+    },
+    {
+     "box": [
+      1378,
+      187,
+      1647,
+      259
+     ],
+     "text": "SPIRAL STAIR CASE",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      1458,
+      262,
+      1656,
+      298
+     ],
+     "text": "TO SUIT THE",
+     "score": 0.9925
+    },
+    {
+     "box": [
+      1458,
+      297,
+      1654,
+      330
+     ],
+     "text": "MODERNTASTE",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1467,
+      347,
+      1644,
+      362
+     ],
+     "text": "Zig Spiral Stair Cases are",
+     "score": 0.9706
+    },
+    {
+     "box": [
+      1466,
+      358,
+      1645,
+      376
+     ],
+     "text": "now a common sight in",
+     "score": 0.9532
+    },
+    {
+     "box": [
+      1467,
+      371,
+      1644,
+      390
+     ],
+     "text": "Hospitals, Cinemas, Public &",
+     "score": 0.9293
+    },
+    {
+     "box": [
+      1466,
+      386,
+      1644,
+      403
+     ],
+     "text": "Residential Buildings. Manu-",
+     "score": 0.9799
+    },
+    {
+     "box": [
+      1467,
+      400,
+      1643,
+      414
+     ],
+     "text": "factured from the best mate-",
+     "score": 0.9933
+    },
+    {
+     "box": [
+      1466,
+      412,
+      1643,
+      427
+     ],
+     "text": "rials they are famous for",
+     "score": 0.9681
+    },
+    {
+     "box": [
+      1465,
+      424,
+      1643,
+      442
+     ],
+     "text": "their exceptional sturdiness.",
+     "score": 0.9707
+    },
+    {
+     "box": [
+      1467,
+      440,
+      1643,
+      453
+     ],
+     "text": "Not only do they assure a",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      1466,
+      451,
+      1642,
+      467
+     ],
+     "text": "long and enduring service but",
+     "score": 0.9878
+    },
+    {
+     "box": [
+      1466,
+      464,
+      1642,
+      480
+     ],
+     "text": "the finished beauty of their",
+     "score": 0.9724
+    },
+    {
+     "box": [
+      1465,
+      477,
+      1641,
+      492
+     ],
+     "text": "numerous patterns is a joy",
+     "score": 0.9577
+    },
+    {
+     "box": [
+      1467,
+      492,
+      1518,
+      503
+     ],
+     "text": "for ever.",
+     "score": 0.9547
+    },
+    {
+     "box": [
+      1466,
+      514,
+      1531,
+      528
+     ],
+     "text": "Obtainable",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1550,
+      517,
+      1566,
+      525
+     ],
+     "text": "in",
+     "score": 0.94
+    },
+    {
+     "box": [
+      1586,
+      515,
+      1640,
+      526
+     ],
+     "text": "following",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1464,
+      524,
+      1642,
+      541
+     ],
+     "text": "sizes:\u20143, 34, 4, 42, 5, 54 and",
+     "score": 0.9016
+    },
+    {
+     "box": [
+      1464,
+      537,
+      1640,
+      552
+     ],
+     "text": "6 feet diameters from all res-",
+     "score": 0.9792
+    },
+    {
+     "box": [
+      1462,
+      550,
+      1565,
+      566
+     ],
+     "text": "pectable dealers",
+     "score": 0.9883
+    },
+    {
+     "box": [
+      1572,
+      551,
+      1639,
+      565
+     ],
+     "text": "throughout",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1463,
+      564,
+      1498,
+      578
+     ],
+     "text": "India.",
+     "score": 0.9714
+    },
+    {
+     "box": [
+      1330,
+      613,
+      1628,
+      650
+     ],
+     "text": "D.N.SINGHA&CO.",
+     "score": 0.9962
+    },
+    {
+     "box": [
+      1328,
+      652,
+      1625,
+      669
+     ],
+     "text": "Head Office & Worka :- 61, Sitanath Bose Lane, Salkia,",
+     "score": 0.9427
+    },
+    {
+     "box": [
+      1357,
+      667,
+      1600,
+      685
+     ],
+     "text": "Shotoroom :- 39/1, College Street, Calcutta",
+     "score": 0.9157
+    },
+    {
+     "box": [
+      1392,
+      682,
+      1552,
+      698
+     ],
+     "text": "Phone 1 HOWRAH 848 02 B.B. 4757,",
+     "score": 0.9284
+    }
+   ],
+   "text": "Ziq SPIRAL STAIR CASE TO SUIT THE MODERNTASTE Zig Spiral Stair Cases are now a common sight in Hospitals, Cinemas, Public & Residential Buildings. Manufactured from the best materials they are famous for their exceptional sturdiness. Not only do they assure a long and enduring service but the finished beauty of their numerous patterns is a joy for ever. Obtainable in following sizes:\u20143, 34, 4, 42, 5, 54 and 6 feet diameters from all respectable dealers throughout India. D.N.SINGHA&CO. Head Office & Worka :- 61, Sitanath Bose Lane, Salkia, Shotoroom :- 39/1, College Street, Calcutta Phone 1 HOWRAH 848 02 B.B. 4757,",
+   "ocr_score": 0.9666,
+   "slices": 1
+  },
+  {
+   "box": [
+    63.5,
+    209.0,
+    293.0,
+    314.4
+   ],
+   "conf": 0.8551,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r011",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      66,
+      208,
+      183,
+      237
+     ],
+     "text": "RUPAYAN",
+     "score": 1.0
+    },
+    {
+     "box": [
+      218,
+      211,
+      274,
+      227
+     ],
+     "text": "CHETLA",
+     "score": 1.0
+    },
+    {
+     "box": [
+      188,
+      226,
+      290,
+      239
+     ],
+     "text": "Phone South 1380",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      72,
+      240,
+      284,
+      271
+     ],
+     "text": "SREE GOURANGA",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      114,
+      272,
+      239,
+      288
+     ],
+     "text": "Fea : KANAN DEVL",
+     "score": 0.9863
+    },
+    {
+     "box": [
+      136,
+      292,
+      220,
+      307
+     ],
+     "text": "Daily : 3, 6, 9.",
+     "score": 0.8956
+    }
+   ],
+   "text": "RUPAYAN CHETLA Phone South 1380 SREE GOURANGA Fea : KANAN DEVL Daily : 3, 6, 9.",
+   "ocr_score": 0.98,
+   "slices": 1
+  },
+  {
+   "box": [
+    292.8,
+    217.0,
+    522.7,
+    304.3
+   ],
+   "conf": 0.6701,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r012",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      301,
+      219,
+      516,
+      245
+     ],
+     "text": "MINERVA THEATRE",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      297,
+      245,
+      381,
+      258
+     ],
+     "text": "6. Beadon St.",
+     "score": 0.9681
+    },
+    {
+     "box": [
+      412,
+      245,
+      520,
+      258
+     ],
+     "text": "Phone: B. B. 5289",
+     "score": 0.9376
+    },
+    {
+     "box": [
+      323,
+      258,
+      495,
+      272
+     ],
+     "text": "Saturday, 6th April At 7 P.M.",
+     "score": 0.9661
+    },
+    {
+     "box": [
+      310,
+      270,
+      506,
+      283
+     ],
+     "text": "Sunday, 7th April At 3 & 7 P.M.",
+     "score": 0.9876
+    },
+    {
+     "box": [
+      343,
+      283,
+      473,
+      293
+     ],
+     "text": "BANKIMCHANDRA'S",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      338,
+      298,
+      478,
+      308
+     ],
+     "text": "SITADAM",
+     "score": 0.9267
+    }
+   ],
+   "text": "MINERVA THEATRE 6. Beadon St. Phone: B. B. 5289 Saturday, 6th April At 7 P.M. Sunday, 7th April At 3 & 7 P.M. BANKIMCHANDRA'S SITADAM",
+   "ocr_score": 0.9692,
+   "slices": 1
+  },
+  {
+   "box": [
+    525.2,
+    215.6,
+    750.1,
+    312.8
+   ],
+   "conf": 0.7824,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r013",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      558,
+      220,
+      718,
+      244
+     ],
+     "text": "NEW CINEMA: CHITRA",
+     "score": 0.9752
+    },
+    {
+     "box": [
+      574,
+      244,
+      701,
+      259
+     ],
+     "text": "2-30, 5-30 & 8-30 P.ML",
+     "score": 0.988
+    },
+    {
+     "box": [
+      557,
+      257,
+      719,
+      281
+     ],
+     "text": "RUPALI:CHITRALEKHA",
+     "score": 0.984
+    },
+    {
+     "box": [
+      602,
+      282,
+      671,
+      293
+     ],
+     "text": "3. 6, 9 P.M",
+     "score": 0.8289
+    },
+    {
+     "box": [
+      538,
+      293,
+      736,
+      309
+     ],
+     "text": "SIMULTANEOUS 4th WEEK",
+     "score": 0.999
+    }
+   ],
+   "text": "NEW CINEMA: CHITRA 2-30, 5-30 & 8-30 P.ML RUPALI:CHITRALEKHA 3. 6, 9 P.M SIMULTANEOUS 4th WEEK",
+   "ocr_score": 0.955,
+   "slices": 1
+  },
+  {
+   "box": [
+    1004.1,
+    190.9,
+    1183.9,
+    214.6
+   ],
+   "conf": 0.3713,
+   "source_label": "sub-headline",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-section-title:0.30"
+   ],
+   "id": "r014",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1007,
+      192,
+      1181,
+      212
+     ],
+     "text": "LANDLORD OR TENANT",
+     "score": 0.9878
+    }
+   ],
+   "text": "LANDLORD OR TENANT",
+   "ocr_score": 0.9878,
+   "slices": 1
+  },
+  {
+   "box": [
+    291.7,
+    251.3,
+    523.3,
+    423.0
+   ],
+   "conf": 0.8595,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r015",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      299,
+      247,
+      311,
+      256
+     ],
+     "text": "6.",
+     "score": 0.8492
+    },
+    {
+     "box": [
+      317,
+      247,
+      380,
+      257
+     ],
+     "text": "Beadon St",
+     "score": 0.9488
+    },
+    {
+     "box": [
+      410,
+      245,
+      520,
+      258
+     ],
+     "text": "Plione: B. B. 5289",
+     "score": 0.9284
+    },
+    {
+     "box": [
+      321,
+      258,
+      495,
+      271
+     ],
+     "text": "Saturday, 6th April At 7 P.M.",
+     "score": 0.9735
+    },
+    {
+     "box": [
+      310,
+      270,
+      506,
+      282
+     ],
+     "text": "Sunday, 7th April At 3 & 7 P.M.",
+     "score": 0.9886
+    },
+    {
+     "box": [
+      341,
+      280,
+      473,
+      293
+     ],
+     "text": "BANKIMCHANDRA'S",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      336,
+      297,
+      479,
+      320
+     ],
+     "text": "SITARAM",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      302,
+      322,
+      511,
+      334
+     ],
+     "text": "Drama \u2014Birendra Krishna Bhadra.",
+     "score": 0.9605
+    },
+    {
+     "box": [
+      327,
+      333,
+      490,
+      346
+     ],
+     "text": "Drawing Crowded House !",
+     "score": 0.9668
+    },
+    {
+     "box": [
+      297,
+      344,
+      519,
+      356
+     ],
+     "text": "Acclaimed To Be The Best Show At",
+     "score": 0.9764
+    },
+    {
+     "box": [
+      296,
+      354,
+      518,
+      369
+     ],
+     "text": "The Stage By All The Leading Papers",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      369,
+      366,
+      444,
+      378
+     ],
+     "text": "Or Bengal!",
+     "score": 0.9264
+    },
+    {
+     "box": [
+      296,
+      377,
+      518,
+      390
+     ],
+     "text": "Performed In A Crowded House",
+     "score": 0.9965
+    },
+    {
+     "box": [
+      332,
+      389,
+      484,
+      401
+     ],
+     "text": "Amidst Pin-Drop Silence !",
+     "score": 0.9784
+    },
+    {
+     "box": [
+      315,
+      402,
+      499,
+      417
+     ],
+     "text": "It Is A Drama Of The Day !",
+     "score": 0.9722
+    }
+   ],
+   "text": "6. Beadon St Plione: B. B. 5289 Saturday, 6th April At 7 P.M. Sunday, 7th April At 3 & 7 P.M. BANKIMCHANDRA'S SITARAM Drama \u2014Birendra Krishna Bhadra. Drawing Crowded House ! Acclaimed To Be The Best Show At The Stage By All The Leading Papers Or Bengal! Performed In A Crowded House Amidst Pin-Drop Silence ! It Is A Drama Of The Day !",
+   "ocr_score": 0.9644,
+   "slices": 1
+  },
+  {
+   "box": [
+    988.4,
+    222.1,
+    1203.0,
+    260.0
+   ],
+   "conf": 0.4871,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-headline:0.25"
+   ],
+   "id": "r016",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      992,
+      222,
+      1199,
+      240
+     ],
+     "text": "Important Law Point Raised",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1023,
+      238,
+      1167,
+      258
+     ],
+     "text": "Before High Court",
+     "score": 0.979
+    }
+   ],
+   "text": "Important Law Point Raised Before High Court",
+   "ocr_score": 0.9895,
+   "slices": 1
+  },
+  {
+   "box": [
+    981.9,
+    264.2,
+    1206.8,
+    464.6
+   ],
+   "conf": 0.9581,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r017",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      994,
+      265,
+      1205,
+      277
+     ],
+     "text": "In the application before Mr. Jus-",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      985,
+      276,
+      1107,
+      289
+     ],
+     "text": "tice Clough of the",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      1111,
+      276,
+      1205,
+      289
+     ],
+     "text": "CaleuttaHigh",
+     "score": 0.9717
+    },
+    {
+     "box": [
+      983,
+      287,
+      1205,
+      301
+     ],
+     "text": "Court by the petitioner Srimati Saila-",
+     "score": 0.9979
+    },
+    {
+     "box": [
+      983,
+      300,
+      1204,
+      312
+     ],
+     "text": "bala Dassi against the respondent, R.",
+     "score": 0.98
+    },
+    {
+     "box": [
+      983,
+      311,
+      1204,
+      324
+     ],
+     "text": "Chatterji, Land Acquisition Collector,",
+     "score": 0.994
+    },
+    {
+     "box": [
+      982,
+      323,
+      1205,
+      336
+     ],
+     "text": "Calcutta, the important point of law",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      981,
+      334,
+      1205,
+      348
+     ],
+     "text": "raised was whether on a premises",
+     "score": 0.9839
+    },
+    {
+     "box": [
+      982,
+      346,
+      1206,
+      359
+     ],
+     "text": "being requisitioned under rule 75A of",
+     "score": 0.9928
+    },
+    {
+     "box": [
+      982,
+      357,
+      1206,
+      371
+     ],
+     "text": "the Defence of India Rules, the rela-",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      981,
+      367,
+      1205,
+      384
+     ],
+     "text": "tionship of landlord and tenant in",
+     "score": 0.9912
+    },
+    {
+     "box": [
+      982,
+      381,
+      1205,
+      394
+     ],
+     "text": "respect of the premises was terminat-",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      981,
+      389,
+      1094,
+      408
+     ],
+     "text": "ed and could no",
+     "score": 0.9944
+    },
+    {
+     "box": [
+      1098,
+      392,
+      1205,
+      406
+     ],
+     "text": "longer remain in",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      982,
+      405,
+      1101,
+      418
+     ],
+     "text": "force and therefore,",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      1110,
+      404,
+      1205,
+      417
+     ],
+     "text": "whether on the",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      980,
+      413,
+      1206,
+      431
+     ],
+     "text": "government relinquishing the premi-",
+     "score": 0.993
+    },
+    {
+     "box": [
+      981,
+      427,
+      1095,
+      442
+     ],
+     "text": "ses thereafter, the",
+     "score": 0.9972
+    },
+    {
+     "box": [
+      1098,
+      427,
+      1205,
+      441
+     ],
+     "text": "landlord or the",
+     "score": 0.9914
+    },
+    {
+     "box": [
+      981,
+      439,
+      1103,
+      453
+     ],
+     "text": "original tenant was",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      1108,
+      440,
+      1204,
+      452
+     ],
+     "text": "entitled to pos-",
+     "score": 0.9937
+    },
+    {
+     "box": [
+      981,
+      451,
+      1071,
+      464
+     ],
+     "text": "session thereof",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1109,
+      460,
+      1201,
+      469
+     ],
+     "text": "a.natitionar vas",
+     "score": 0.6854
+    }
+   ],
+   "text": "In the application before Mr. Justice Clough of the CaleuttaHigh Court by the petitioner Srimati Sailabala Dassi against the respondent, R. Chatterji, Land Acquisition Collector, Calcutta, the important point of law raised was whether on a premises being requisitioned under rule 75A of the Defence of India Rules, the relationship of landlord and tenant in respect of the premises was terminated and could no longer remain in force and therefore, whether on the government relinquishing the premises thereafter, the landlord or the original tenant was entitled to possession thereof a.natitionar vas",
+   "ocr_score": 0.9807,
+   "slices": 1
+  },
+  {
+   "box": [
+    60.9,
+    313.3,
+    291.6,
+    419.0
+   ],
+   "conf": 0.8406,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r018",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      80,
+      317,
+      176,
+      340
+     ],
+     "text": "INTALLY",
+     "score": 1.0
+    },
+    {
+     "box": [
+      183,
+      316,
+      279,
+      344
+     ],
+     "text": "TALKIES",
+     "score": 1.0
+    },
+    {
+     "box": [
+      64,
+      339,
+      171,
+      356
+     ],
+     "text": "4th & LAST WK.",
+     "score": 0.9839
+    },
+    {
+     "box": [
+      214,
+      341,
+      288,
+      357
+     ],
+     "text": "At 3, 6 & 9.",
+     "score": 0.8981
+    },
+    {
+     "box": [
+      63,
+      355,
+      244,
+      383
+     ],
+     "text": "KASHINATH",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      243,
+      357,
+      287,
+      373
+     ],
+     "text": "(N. T.)",
+     "score": 0.9722
+    },
+    {
+     "box": [
+      70,
+      383,
+      281,
+      398
+     ],
+     "text": "Bharati, Sunanda, Ashit, Amar, Sallen.",
+     "score": 0.9731
+    },
+    {
+     "box": [
+      113,
+      397,
+      239,
+      410
+     ],
+     "text": "Sat. \u2014NILANGURIA",
+     "score": 0.9613
+    }
+   ],
+   "text": "INTALLY TALKIES 4th & LAST WK. At 3, 6 & 9. KASHINATH (N. T.) Bharati, Sunanda, Ashit, Amar, Sallen. Sat. \u2014NILANGURIA",
+   "ocr_score": 0.9736,
+   "slices": 1
+  },
+  {
+   "box": [
+    530.1,
+    311.3,
+    743.7,
+    411.3
+   ],
+   "conf": 0.7757,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r019",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      549,
+      314,
+      722,
+      326
+     ],
+     "text": "NEW THEATRES PRESENTS",
+     "score": 0.991
+    },
+    {
+     "box": [
+      543,
+      328,
+      736,
+      367
+     ],
+     "text": "MYSISTER",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      551,
+      367,
+      719,
+      378
+     ],
+     "text": "DIRECTION-HEMCHUNDER",
+     "score": 0.9666
+    },
+    {
+     "box": [
+      552,
+      380,
+      720,
+      392
+     ],
+     "text": "MUSIC-PANKAJMALLICK",
+     "score": 0.9649
+    },
+    {
+     "box": [
+      551,
+      393,
+      717,
+      405
+     ],
+     "text": "STORY-BENOY-CHATTERJI",
+     "score": 0.9524
+    }
+   ],
+   "text": "NEW THEATRES PRESENTS MYSISTER DIRECTION-HEMCHUNDER MUSIC-PANKAJMALLICK STORY-BENOY-CHATTERJI",
+   "ocr_score": 0.975,
+   "slices": 1
+  },
+  {
+   "box": [
+    60.8,
+    417.5,
+    289.5,
+    527.4
+   ],
+   "conf": 0.8304,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r020",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      66,
+      421,
+      164,
+      445
+     ],
+     "text": "ALEYA",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      204,
+      422,
+      255,
+      433
+     ],
+     "text": "Pk.1475.",
+     "score": 0.9915
+    },
+    {
+     "box": [
+      174,
+      434,
+      284,
+      446
+     ],
+     "text": "Dally 3, 6 & 9 P.M.",
+     "score": 0.9367
+    },
+    {
+     "box": [
+      77,
+      443,
+      272,
+      459
+     ],
+     "text": "(Western Electrie Sound System)",
+     "score": 0.9968
+    },
+    {
+     "box": [
+      117,
+      457,
+      233,
+      469
+     ],
+     "text": "M. G. M. Presents",
+     "score": 0.9555
+    },
+    {
+     "box": [
+      114,
+      466,
+      233,
+      481
+     ],
+     "text": "LAUREL & HARDY",
+     "score": 0.9497
+    },
+    {
+     "box": [
+      167,
+      481,
+      182,
+      492
+     ],
+     "text": "in",
+     "score": 0.9588
+    },
+    {
+     "box": [
+      79,
+      491,
+      271,
+      507
+     ],
+     "text": "NOTHING BUT TROUBLE",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      99,
+      507,
+      251,
+      520
+     ],
+     "text": "Sat. 6th April \u2014 ALBELI",
+     "score": 0.9734
+    }
+   ],
+   "text": "ALEYA Pk.1475. Dally 3, 6 & 9 P.M. (Western Electrie Sound System) M. G. M. Presents LAUREL & HARDY in NOTHING BUT TROUBLE Sat. 6th April \u2014 ALBELI",
+   "ocr_score": 0.9735,
+   "slices": 1
+  },
+  {
+   "box": [
+    289.0,
+    419.7,
+    520.8,
+    626.6
+   ],
+   "conf": 0.8581,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r021",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      295,
+      420,
+      466,
+      446
+     ],
+     "text": "STAR THEATRE",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      490,
+      423,
+      517,
+      435
+     ],
+     "text": "1189",
+     "score": 0.9076
+    },
+    {
+     "box": [
+      487,
+      435,
+      516,
+      448
+     ],
+     "text": "B. B.",
+     "score": 0.9194
+    },
+    {
+     "box": [
+      307,
+      446,
+      504,
+      459
+     ],
+     "text": "Mighty Production Of The Year !",
+     "score": 0.9834
+    },
+    {
+     "box": [
+      310,
+      464,
+      500,
+      484
+     ],
+     "text": "HUNDRED YEARS",
+     "score": 0.9963
+    },
+    {
+     "box": [
+      370,
+      484,
+      439,
+      509
+     ],
+     "text": "BACK",
+     "score": 1.0
+    },
+    {
+     "box": [
+      318,
+      510,
+      490,
+      523
+     ],
+     "text": "SAT. & SUN. AT 3 & 7 P.M.",
+     "score": 0.9824
+    },
+    {
+     "box": [
+      344,
+      523,
+      460,
+      532
+     ],
+     "text": "Drama & Direction",
+     "score": 0.9946
+    },
+    {
+     "box": [
+      335,
+      532,
+      472,
+      545
+     ],
+     "text": "MAHENDRA GUPTA.",
+     "score": 0.9799
+    },
+    {
+     "box": [
+      331,
+      542,
+      475,
+      557
+     ],
+     "text": "(CASTS AS BEFORE)",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      306,
+      557,
+      500,
+      570
+     ],
+     "text": "MONDAY, 8th APRIL AT 7 P.M.",
+     "score": 0.9817
+    },
+    {
+     "box": [
+      333,
+      569,
+      473,
+      587
+     ],
+     "text": "GANGAVATARAN",
+     "score": 1.0
+    },
+    {
+     "box": [
+      306,
+      589,
+      500,
+      603
+     ],
+     "text": "TUESDAY, 9th APRIL AT 7 P.M.",
+     "score": 0.988
+    },
+    {
+     "box": [
+      332,
+      602,
+      473,
+      618
+     ],
+     "text": "KEDARROY",
+     "score": 1.0
+    }
+   ],
+   "text": "STAR THEATRE 1189 B. B. Mighty Production Of The Year ! HUNDRED YEARS BACK SAT. & SUN. AT 3 & 7 P.M. Drama & Direction MAHENDRA GUPTA. (CASTS AS BEFORE) MONDAY, 8th APRIL AT 7 P.M. GANGAVATARAN TUESDAY, 9th APRIL AT 7 P.M. KEDARROY",
+   "ocr_score": 0.9809,
+   "slices": 1
+  },
+  {
+   "box": [
+    523.3,
+    408.9,
+    749.3,
+    471.0
+   ],
+   "conf": 0.4565,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r022",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      523,
+      408,
+      745,
+      424
+     ],
+     "text": "wien sz\u012bgai, Sduitra, Chandra, Akhtor",
+     "score": 0.8241
+    },
+    {
+     "box": [
+      535,
+      418,
+      735,
+      436
+     ],
+     "text": "Jehan, Nawab, Debi, Hiralall and",
+     "score": 0.9735
+    },
+    {
+     "box": [
+      602,
+      431,
+      668,
+      445
+     ],
+     "text": "Saktidhara",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      529,
+      450,
+      741,
+      468
+     ],
+     "text": "Sunday: 7-4-46 : Morning Shows",
+     "score": 0.9794
+    }
+   ],
+   "text": "wien sz\u012bgai, Sduitra, Chandra, Akhtor Jehan, Nawab, Debi, Hiralall and Saktidhara Sunday: 7-4-46 : Morning Shows",
+   "ocr_score": 0.9439,
+   "slices": 1
+  },
+  {
+   "box": [
+    519.9,
+    469.6,
+    749.3,
+    516.0
+   ],
+   "conf": 0.5096,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r023",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      547,
+      472,
+      649,
+      486
+     ],
+     "text": "CHITRA 11 A.M.",
+     "score": 0.9395
+    },
+    {
+     "box": [
+      667,
+      473,
+      721,
+      483
+     ],
+     "text": "DEVDAS",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      523,
+      483,
+      745,
+      497
+     ],
+     "text": "RUPALI 10-30 A.M. - Dancing Master",
+     "score": 0.973
+    },
+    {
+     "box": [
+      523,
+      494,
+      745,
+      508
+     ],
+     "text": "Chitralekha 11-30 A.M. \u2014 Buffallo Bill",
+     "score": 0.9672
+    }
+   ],
+   "text": "CHITRA 11 A.M. DEVDAS RUPALI 10-30 A.M. - Dancing Master Chitralekha 11-30 A.M. \u2014 Buffallo Bill",
+   "ocr_score": 0.9699,
+   "slices": 1
+  },
+  {
+   "box": [
+    763.5,
+    484.8,
+    962.0,
+    520.7
+   ],
+   "conf": 0.4124,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r024",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      766,
+      485,
+      957,
+      517
+     ],
+     "text": "Calcutta & Mofussil",
+     "score": 0.9737
+    }
+   ],
+   "text": "Calcutta & Mofussil",
+   "ocr_score": 0.9737,
+   "slices": 1
+  },
+  {
+   "box": [
+    979.2,
+    463.5,
+    1205.5,
+    767.7
+   ],
+   "conf": 0.9596,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r025",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      991,
+      461,
+      1205,
+      476
+     ],
+     "text": "It appeared that the petitioner was",
+     "score": 0.9914
+    },
+    {
+     "box": [
+      981,
+      475,
+      1089,
+      488
+     ],
+     "text": "the landlady or",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      1083,
+      476,
+      1137,
+      487
+     ],
+     "text": "owner",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      1132,
+      475,
+      1204,
+      486
+     ],
+     "text": "of premises",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      978,
+      483,
+      1129,
+      502
+     ],
+     "text": "nos. 122/3A and 122/4A,",
+     "score": 0.9728
+    },
+    {
+     "box": [
+      1125,
+      484,
+      1204,
+      499
+     ],
+     "text": "Upper Cir-",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      980,
+      497,
+      1055,
+      511
+     ],
+     "text": "cular Road",
+     "score": 0.9974
+    },
+    {
+     "box": [
+      1052,
+      497,
+      1116,
+      511
+     ],
+     "text": "Calcutta",
+     "score": 0.9822
+    },
+    {
+     "box": [
+      1112,
+      495,
+      1204,
+      510
+     ],
+     "text": "and H. A. Ta-",
+     "score": 0.9626
+    },
+    {
+     "box": [
+      979,
+      507,
+      1204,
+      523
+     ],
+     "text": "pissier was the tenant against whom",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      979,
+      518,
+      1204,
+      535
+     ],
+     "text": "a suit for possession had been fled",
+     "score": 0.9836
+    },
+    {
+     "box": [
+      979,
+      531,
+      1203,
+      547
+     ],
+     "text": "when the premises were requisitioned.",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      979,
+      543,
+      1204,
+      559
+     ],
+     "text": "Formal possession was made over to",
+     "score": 0.9614
+    },
+    {
+     "box": [
+      981,
+      558,
+      1037,
+      569
+     ],
+     "text": "Tapissier",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1044,
+      557,
+      1071,
+      569
+     ],
+     "text": "by",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1070,
+      557,
+      1093,
+      569
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1089,
+      556,
+      1204,
+      569
+     ],
+     "text": "Lan Acquisition",
+     "score": 0.9833
+    },
+    {
+     "box": [
+      979,
+      565,
+      1203,
+      582
+     ],
+     "text": "Collector on the ground the he con-",
+     "score": 0.9753
+    },
+    {
+     "box": [
+      978,
+      578,
+      1088,
+      593
+     ],
+     "text": "tinued to require",
+     "score": 0.9961
+    },
+    {
+     "box": [
+      1096,
+      579,
+      1119,
+      591
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1124,
+      576,
+      1204,
+      592
+     ],
+     "text": "premises for",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      978,
+      590,
+      1097,
+      605
+     ],
+     "text": "essential war work.",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      1095,
+      589,
+      1204,
+      604
+     ],
+     "text": "The government",
+     "score": 1.0
+    },
+    {
+     "box": [
+      978,
+      602,
+      1097,
+      617
+     ],
+     "text": "no longer required",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      1096,
+      601,
+      1204,
+      616
+     ],
+     "text": "the premises and",
+     "score": 0.9855
+    },
+    {
+     "box": [
+      978,
+      613,
+      1186,
+      629
+     ],
+     "text": "had decided to restore possession",
+     "score": 0.994
+    },
+    {
+     "box": [
+      1180,
+      615,
+      1204,
+      626
+     ],
+     "text": "to",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      979,
+      625,
+      1119,
+      641
+     ],
+     "text": "Tapissier, he renewing",
+     "score": 0.9887
+    },
+    {
+     "box": [
+      1120,
+      624,
+      1205,
+      639
+     ],
+     "text": "payment of",
+     "score": 0.9902
+    },
+    {
+     "box": [
+      978,
+      635,
+      1204,
+      654
+     ],
+     "text": "rent direct to the above owner. She",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      977,
+      647,
+      1204,
+      665
+     ],
+     "text": "contended that such action would be",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      979,
+      660,
+      1049,
+      676
+     ],
+     "text": "illegal and",
+     "score": 0.999
+    },
+    {
+     "box": [
+      1045,
+      662,
+      1081,
+      673
+     ],
+     "text": "ultra",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      1079,
+      660,
+      1201,
+      674
+     ],
+     "text": "vires and that pos-",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      977,
+      669,
+      1203,
+      688
+     ],
+     "text": "session should be made over to her.",
+     "score": 0.9886
+    },
+    {
+     "box": [
+      979,
+      684,
+      1094,
+      698
+     ],
+     "text": "The tenant on the",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1102,
+      684,
+      1201,
+      697
+     ],
+     "text": "other hand con-",
+     "score": 0.9979
+    },
+    {
+     "box": [
+      978,
+      695,
+      1097,
+      710
+     ],
+     "text": "tended that in law",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      1103,
+      696,
+      1130,
+      708
+     ],
+     "text": "and",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1127,
+      693,
+      1202,
+      709
+     ],
+     "text": "in the cir-",
+     "score": 0.9967
+    },
+    {
+     "box": [
+      979,
+      708,
+      1201,
+      721
+     ],
+     "text": "cumstances of this case the relation-",
+     "score": 0.9874
+    },
+    {
+     "box": [
+      978,
+      717,
+      1204,
+      735
+     ],
+     "text": "ship of landlord and tenant had not",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      980,
+      733,
+      1009,
+      743
+     ],
+     "text": "been",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1019,
+      731,
+      1096,
+      744
+     ],
+     "text": "extinguished",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1105,
+      732,
+      1130,
+      743
+     ],
+     "text": "and",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1141,
+      733,
+      1201,
+      743
+     ],
+     "text": "possession",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      978,
+      743,
+      1108,
+      756
+     ],
+     "text": "should be made over",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1105,
+      742,
+      1203,
+      755
+     ],
+     "text": "to him by the",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      977,
+      753,
+      1049,
+      769
+     ],
+     "text": "government.",
+     "score": 0.9878
+    }
+   ],
+   "text": "It appeared that the petitioner was the landlady or owner of premises nos. 122/3A and 122/4A, Upper Circular Road Calcutta and H. A. Tapissier was the tenant against whom a suit for possession had been fled when the premises were requisitioned. Formal possession was made over to Tapissier by the Lan Acquisition Collector on the ground the he continued to require the premises for essential war work. The government no longer required the premises and had decided to restore possession to Tapissier, he renewing payment of rent direct to the above owner. She contended that such action would be illegal and ultra vires and that possession should be made over to her. The tenant on the other hand contended that in law and in the circumstances of this case the relationship of landlord and tenant had not been extinguished and possession should be made over to him by the government.",
+   "ocr_score": 0.9941,
+   "slices": 1
+  },
+  {
+   "box": [
+    59.5,
+    525.4,
+    287.9,
+    623.4
+   ],
+   "conf": 0.8142,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r026",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      95,
+      527,
+      253,
+      547
+     ],
+     "text": "GLORIOUS 9th WEEK",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      112,
+      548,
+      235,
+      571
+     ],
+     "text": "ZEENAT",
+     "score": 1.0
+    },
+    {
+     "box": [
+      62,
+      572,
+      114,
+      584
+     ],
+     "text": "Featuring",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      133,
+      570,
+      194,
+      584
+     ],
+     "text": "Noor,jahan-",
+     "score": 0.8607
+    },
+    {
+     "box": [
+      200,
+      572,
+      240,
+      584
+     ],
+     "text": "Yakub",
+     "score": 0.9862
+    },
+    {
+     "box": [
+      250,
+      572,
+      283,
+      584
+     ],
+     "text": "Shah",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      116,
+      580,
+      151,
+      591
+     ],
+     "text": "Ma3id-",
+     "score": 0.839
+    },
+    {
+     "box": [
+      165,
+      579,
+      241,
+      593
+     ],
+     "text": "Shantarin",
+     "score": 0.6337
+    },
+    {
+     "box": [
+      246,
+      581,
+      283,
+      592
+     ],
+     "text": "others.",
+     "score": 0.9652
+    },
+    {
+     "box": [
+      79,
+      589,
+      103,
+      606
+     ],
+     "text": "AT",
+     "score": 1.0
+    },
+    {
+     "box": [
+      113,
+      588,
+      269,
+      614
+     ],
+     "text": "PRABHAT",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      90,
+      613,
+      256,
+      628
+     ],
+     "text": "Phone B. B. 2683 : Dally 3. 6. 9.",
+     "score": 0.9451
+    }
+   ],
+   "text": "GLORIOUS 9th WEEK ZEENAT Featuring Noor,jahan- Yakub Shah Ma3id- Shantarin others. AT PRABHAT Phone B. B. 2683 : Dally 3. 6. 9.",
+   "ocr_score": 0.9357,
+   "slices": 1
+  },
+  {
+   "box": [
+    518.0,
+    515.6,
+    749.0,
+    665.9
+   ],
+   "conf": 0.7527,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r027",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      522,
+      513,
+      745,
+      530
+     ],
+     "text": "SWARNALATA & DILEEP KUMAR",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      521,
+      525,
+      744,
+      542
+     ],
+     "text": "in Bombay Talkies' Mighty Show Hit",
+     "score": 0.9972
+    },
+    {
+     "box": [
+      528,
+      537,
+      742,
+      625
+     ],
+     "text": "PRATIMA",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      523,
+      623,
+      744,
+      638
+     ],
+     "text": "with Shah Nawaz, Jyoti & Pithawala",
+     "score": 0.9742
+    },
+    {
+     "box": [
+      523,
+      636,
+      548,
+      648
+     ],
+     "text": "6TH",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      562,
+      636,
+      667,
+      660
+     ],
+     "text": "JYOTI",
+     "score": 0.9964
+    },
+    {
+     "box": [
+      678,
+      635,
+      713,
+      649
+     ],
+     "text": "Daily",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      710,
+      635,
+      744,
+      649
+     ],
+     "text": "1-30,",
+     "score": 0.9475
+    },
+    {
+     "box": [
+      523,
+      647,
+      564,
+      661
+     ],
+     "text": "WEEK",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      681,
+      647,
+      712,
+      661
+     ],
+     "text": "5-30,",
+     "score": 0.9516
+    },
+    {
+     "box": [
+      724,
+      648,
+      738,
+      660
+     ],
+     "text": "30",
+     "score": 0.8142
+    }
+   ],
+   "text": "SWARNALATA & DILEEP KUMAR in Bombay Talkies' Mighty Show Hit PRATIMA with Shah Nawaz, Jyoti & Pithawala 6TH JYOTI Daily 1-30, WEEK 5-30, 30",
+   "ocr_score": 0.9709,
+   "slices": 1
+  },
+  {
+   "box": [
+    750.2,
+    527.9,
+    976.4,
+    580.0
+   ],
+   "conf": 0.8562,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r028",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      763,
+      528,
+      975,
+      540
+     ],
+     "text": "SarbaJanin Kall Pula :\u2014Under the aus-",
+     "score": 0.9346
+    },
+    {
+     "box": [
+      752,
+      537,
+      975,
+      549
+     ],
+     "text": "pices of \"Sarbamongala Seva Samiti\" Sree",
+     "score": 0.9662
+    },
+    {
+     "box": [
+      752,
+      547,
+      974,
+      558
+     ],
+     "text": "Sree Rakshma Kali Puja was celebrated",
+     "score": 0.987
+    },
+    {
+     "box": [
+      751,
+      553,
+      971,
+      568
+     ],
+     "text": "at 20. Kallcharan Ghosh Road (Stnthee",
+     "score": 0.9674
+    },
+    {
+     "box": [
+      752,
+      565,
+      847,
+      575
+     ],
+     "text": "on the 2nd April.",
+     "score": 0.9692
+    }
+   ],
+   "text": "SarbaJanin Kall Pula :\u2014Under the auspices of \"Sarbamongala Seva Samiti\" Sree Sree Rakshma Kali Puja was celebrated at 20. Kallcharan Ghosh Road (Stnthee on the 2nd April.",
+   "ocr_score": 0.9649,
+   "slices": 1
+  },
+  {
+   "box": [
+    749.5,
+    581.9,
+    976.0,
+    642.9
+   ],
+   "conf": 0.8766,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [
+    "advertisement:0.38"
+   ],
+   "id": "r029",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      764,
+      584,
+      788,
+      593
+     ],
+     "text": "Talk",
+     "score": 1.0
+    },
+    {
+     "box": [
+      793,
+      583,
+      853,
+      594
+     ],
+     "text": "On \"Social",
+     "score": 0.9419
+    },
+    {
+     "box": [
+      858,
+      583,
+      899,
+      594
+     ],
+     "text": "Work\"",
+     "score": 0.9907
+    },
+    {
+     "box": [
+      907,
+      583,
+      941,
+      594
+     ],
+     "text": "-Prof.",
+     "score": 0.9232
+    },
+    {
+     "box": [
+      937,
+      583,
+      975,
+      594
+     ],
+     "text": "Benoy",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      752,
+      592,
+      790,
+      604
+     ],
+     "text": "Sarkar",
+     "score": 0.9489
+    },
+    {
+     "box": [
+      819,
+      590,
+      853,
+      605
+     ],
+     "text": "speak",
+     "score": 0.9946
+    },
+    {
+     "box": [
+      858,
+      592,
+      973,
+      604
+     ],
+     "text": "on \"What is Social",
+     "score": 0.9725
+    },
+    {
+     "box": [
+      752,
+      600,
+      788,
+      611
+     ],
+     "text": "Work\"",
+     "score": 0.999
+    },
+    {
+     "box": [
+      787,
+      599,
+      852,
+      613
+     ],
+     "text": "at Bangiya",
+     "score": 0.9812
+    },
+    {
+     "box": [
+      854,
+      600,
+      975,
+      611
+     ],
+     "text": "Samaj-Vijnan Parishat",
+     "score": 0.9471
+    },
+    {
+     "box": [
+      753,
+      609,
+      842,
+      621
+     ],
+     "text": "(96. Amherst St",
+     "score": 0.928
+    },
+    {
+     "box": [
+      922,
+      609,
+      973,
+      621
+     ],
+     "text": "(Apr1) 7)",
+     "score": 0.8789
+    },
+    {
+     "box": [
+      750,
+      616,
+      841,
+      630
+     ],
+     "text": "at 8-30 A.M. Dr.",
+     "score": 0.946
+    },
+    {
+     "box": [
+      848,
+      618,
+      920,
+      630
+     ],
+     "text": "Amulya Ukil",
+     "score": 0.9067
+    },
+    {
+     "box": [
+      923,
+      619,
+      972,
+      627
+     ],
+     "text": "will hold",
+     "score": 0.9503
+    },
+    {
+     "box": [
+      749,
+      625,
+      804,
+      639
+     ],
+     "text": "the chair",
+     "score": 0.999
+    }
+   ],
+   "text": "Talk On \"Social Work\" -Prof. Benoy Sarkar speak on \"What is Social Work\" at Bangiya Samaj-Vijnan Parishat (96. Amherst St (Apr1) 7) at 8-30 A.M. Dr. Amulya Ukil will hold the chair",
+   "ocr_score": 0.9592,
+   "slices": 1
+  },
+  {
+   "box": [
+    54.9,
+    628.5,
+    287.5,
+    741.3
+   ],
+   "conf": 0.8209,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r030",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      60,
+      632,
+      171,
+      657
+     ],
+     "text": "PURNA",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      185,
+      633,
+      283,
+      645
+     ],
+     "text": "Sound Projection",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      190,
+      647,
+      261,
+      658
+     ],
+     "text": "-A Quality",
+     "score": 0.974
+    },
+    {
+     "box": [
+      96,
+      663,
+      247,
+      678
+     ],
+     "text": "TO-DAY AT 3, 6 & 9 P.M.",
+     "score": 0.9274
+    },
+    {
+     "box": [
+      99,
+      681,
+      161,
+      690
+     ],
+     "text": "EDDI",
+     "score": 0.9959
+    },
+    {
+     "box": [
+      157,
+      680,
+      248,
+      692
+     ],
+     "text": "CANTOR",
+     "score": 0.998
+    },
+    {
+     "box": [
+      80,
+      693,
+      264,
+      708
+     ],
+     "text": "The Crashing Comic Charioteer",
+     "score": 0.9946
+    },
+    {
+     "box": [
+      108,
+      708,
+      235,
+      724
+     ],
+     "text": "In Samuel Goldwyn's",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      67,
+      724,
+      275,
+      736
+     ],
+     "text": "GLAMOROUS & BREATH-TAKING",
+     "score": 0.9981
+    }
+   ],
+   "text": "PURNA Sound Projection -A Quality TO-DAY AT 3, 6 & 9 P.M. EDDI CANTOR The Crashing Comic Charioteer In Samuel Goldwyn's GLAMOROUS & BREATH-TAKING",
+   "ocr_score": 0.9875,
+   "slices": 1
+  },
+  {
+   "box": [
+    287.2,
+    625.1,
+    516.2,
+    726.3
+   ],
+   "conf": 0.752,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r031",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      292,
+      629,
+      401,
+      651
+     ],
+     "text": "KALIKA",
+     "score": 0.999
+    },
+    {
+     "box": [
+      457,
+      629,
+      503,
+      641
+     ],
+     "text": "Phone:",
+     "score": 0.9928
+    },
+    {
+     "box": [
+      446,
+      641,
+      512,
+      653
+     ],
+     "text": "South 2141.",
+     "score": 0.9951
+    },
+    {
+     "box": [
+      292,
+      653,
+      512,
+      665
+     ],
+     "text": "Saturday 7 P.M. * Sunday 3 & 7 P.M.",
+     "score": 0.9696
+    },
+    {
+     "box": [
+      291,
+      662,
+      412,
+      678
+     ],
+     "text": "(56-53 Performanees)",
+     "score": 0.9678
+    },
+    {
+     "box": [
+      308,
+      676,
+      394,
+      688
+     ],
+     "text": "Saratchandra's",
+     "score": 0.9919
+    },
+    {
+     "box": [
+      421,
+      663,
+      514,
+      688
+     ],
+     "text": "MEJDIDI",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      303,
+      697,
+      352,
+      709
+     ],
+     "text": "Drama:",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      384,
+      696,
+      426,
+      708
+     ],
+     "text": "Mejdi:",
+     "score": 0.9926
+    },
+    {
+     "box": [
+      459,
+      697,
+      501,
+      709
+     ],
+     "text": "Make:",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      293,
+      708,
+      362,
+      718
+     ],
+     "text": "BIDHAYAK",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      378,
+      707,
+      432,
+      720
+     ],
+     "text": "MOLINA",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      447,
+      707,
+      502,
+      720
+     ],
+     "text": "PROVAT",
+     "score": 1.0
+    }
+   ],
+   "text": "KALIKA Phone: South 2141. Saturday 7 P.M. * Sunday 3 & 7 P.M. (56-53 Performanees) Saratchandra's MEJDIDI Drama: Mejdi: Make: BIDHAYAK MOLINA PROVAT",
+   "ocr_score": 0.9928,
+   "slices": 1
+  },
+  {
+   "box": [
+    749.8,
+    645.0,
+    975.8,
+    713.4
+   ],
+   "conf": 0.8689,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [
+    "advertisement:0.46"
+   ],
+   "id": "r032",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      760,
+      645,
+      974,
+      658
+     ],
+     "text": "Nari Siksha Samity Exhibitlon :\u2014The",
+     "score": 0.9381
+    },
+    {
+     "box": [
+      749,
+      661,
+      974,
+      675
+     ],
+     "text": "exhibition of Nari Siksha Samity will be",
+     "score": 0.9043
+    },
+    {
+     "box": [
+      750,
+      655,
+      973,
+      668
+     ],
+     "text": "opentng ceremony or the 11th annual",
+     "score": 0.9666
+    },
+    {
+     "box": [
+      756,
+      699,
+      944,
+      708
+     ],
+     "text": "niverstiy will open the exhibition.",
+     "score": 0.9561
+    }
+   ],
+   "text": "Nari Siksha Samity Exhibitlon :\u2014The exhibition of Nari Siksha Samity will be opentng ceremony or the 11th annual niverstiy will open the exhibition.",
+   "ocr_score": 0.9413,
+   "slices": 1
+  },
+  {
+   "box": [
+    516.5,
+    663.9,
+    748.6,
+    869.9
+   ],
+   "conf": 0.8369,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r033",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      533,
+      668,
+      629,
+      692
+     ],
+     "text": "DIPAK",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      662,
+      668,
+      706,
+      681
+     ],
+     "text": "DAILY",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      644,
+      680,
+      724,
+      694
+     ],
+     "text": "3, 6 & 9 P.M.",
+     "score": 0.95
+    },
+    {
+     "box": [
+      540,
+      696,
+      725,
+      710
+     ],
+     "text": "Maid In Hot Waters Succoured",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      622,
+      713,
+      641,
+      726
+     ],
+     "text": "By",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      538,
+      725,
+      601,
+      741
+     ],
+     "text": "CHARLIE",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      608,
+      729,
+      622,
+      739
+     ],
+     "text": "&",
+     "score": 0.9903
+    },
+    {
+     "box": [
+      628,
+      726,
+      705,
+      739
+     ],
+     "text": "ISWARLAL",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      710,
+      728,
+      723,
+      737
+     ],
+     "text": "&",
+     "score": 0.8546
+    },
+    {
+     "box": [
+      550,
+      742,
+      712,
+      756
+     ],
+     "text": "WHEEL OF FUN MOVE!",
+     "score": 0.9951
+    },
+    {
+     "box": [
+      532,
+      763,
+      580,
+      777
+     ],
+     "text": "SHEER",
+     "score": 1.0
+    },
+    {
+     "box": [
+      627,
+      760,
+      732,
+      787
+     ],
+     "text": "3RD WEEK",
+     "score": 0.9263
+    },
+    {
+     "box": [
+      532,
+      776,
+      563,
+      790
+     ],
+     "text": "FUN",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      532,
+      795,
+      588,
+      809
+     ],
+     "text": "THAT IS",
+     "score": 0.9616
+    },
+    {
+     "box": [
+      632,
+      794,
+      731,
+      819
+     ],
+     "text": "USPAR",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      532,
+      808,
+      592,
+      821
+     ],
+     "text": "FURIOUS",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      519,
+      818,
+      740,
+      836
+     ],
+     "text": "with SWARNALATA, SULOCHANA,",
+     "score": 0.9833
+    },
+    {
+     "box": [
+      539,
+      833,
+      723,
+      849
+     ],
+     "text": "Chandramohan & Kanahalyalal",
+     "score": 0.9857
+    },
+    {
+     "box": [
+      562,
+      850,
+      696,
+      864
+     ],
+     "text": "An Evergreen Release.",
+     "score": 0.992
+    }
+   ],
+   "text": "DIPAK DAILY 3, 6 & 9 P.M. Maid In Hot Waters Succoured By CHARLIE & ISWARLAL & WHEEL OF FUN MOVE! SHEER 3RD WEEK FUN THAT IS USPAR FURIOUS with SWARNALATA, SULOCHANA, Chandramohan & Kanahalyalal An Evergreen Release.",
+   "ocr_score": 0.9809,
+   "slices": 1
+  },
+  {
+   "box": [
+    54.4,
+    739.0,
+    285.6,
+    832.8
+   ],
+   "conf": 0.7169,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r034",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      74,
+      744,
+      269,
+      766
+     ],
+     "text": "ROMAN SCANDALS",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      61,
+      772,
+      173,
+      783
+     ],
+     "text": "Ravishing Giris !",
+     "score": 0.9594
+    },
+    {
+     "box": [
+      170,
+      770,
+      273,
+      784
+     ],
+     "text": "Hilarious Laughs",
+     "score": 0.9861
+    },
+    {
+     "box": [
+      66,
+      787,
+      275,
+      801
+     ],
+     "text": "SUNDAY MORNING AT 10-30 A.M.",
+     "score": 0.9918
+    },
+    {
+     "box": [
+      108,
+      808,
+      233,
+      824
+     ],
+     "text": "SUNDOWN",
+     "score": 1.0
+    }
+   ],
+   "text": "ROMAN SCANDALS Ravishing Giris ! Hilarious Laughs SUNDAY MORNING AT 10-30 A.M. SUNDOWN",
+   "ocr_score": 0.9871,
+   "slices": 1
+  },
+  {
+   "box": [
+    286.1,
+    723.9,
+    515.4,
+    825.5
+   ],
+   "conf": 0.8199,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r035",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      296,
+      726,
+      508,
+      744
+     ],
+     "text": "15th WEEK YET UNPARALLEL",
+     "score": 0.9939
+    },
+    {
+     "box": [
+      314,
+      746,
+      491,
+      771
+     ],
+     "text": "BISVI-SADI",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      295,
+      774,
+      506,
+      790
+     ],
+     "text": "with Nargis, Motilal, Gope & others.",
+     "score": 0.9803
+    },
+    {
+     "box": [
+      288,
+      791,
+      348,
+      817
+     ],
+     "text": "BINA",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      353,
+      792,
+      512,
+      804
+     ],
+     "text": "B.B. 1522. E. F. E. Release",
+     "score": 0.9521
+    },
+    {
+     "box": [
+      355,
+      805,
+      421,
+      818
+     ],
+     "text": "3,6,9P.M.",
+     "score": 0.9478
+    }
+   ],
+   "text": "15th WEEK YET UNPARALLEL BISVI-SADI with Nargis, Motilal, Gope & others. BINA B.B. 1522. E. F. E. Release 3,6,9P.M.",
+   "ocr_score": 0.9788,
+   "slices": 1
+  },
+  {
+   "box": [
+    749.1,
+    716.0,
+    974.9,
+    785.3
+   ],
+   "conf": 0.9009,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [
+    "advertisement:0.47"
+   ],
+   "id": "r036",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      761,
+      718,
+      974,
+      729
+     ],
+     "text": "Kutti H. E. School:-The re-unlon of",
+     "score": 0.9465
+    },
+    {
+     "box": [
+      750,
+      727,
+      973,
+      738
+     ],
+     "text": "Kulti H. E. School will be held as usual",
+     "score": 0.9768
+    },
+    {
+     "box": [
+      749,
+      734,
+      973,
+      746
+     ],
+     "text": "this year also on the 13th and 14th April",
+     "score": 0.9859
+    },
+    {
+     "box": [
+      749,
+      743,
+      974,
+      755
+     ],
+     "text": "and the old studenta and members are",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      750,
+      753,
+      974,
+      764
+     ],
+     "text": "therefore requested to furnish with their",
+     "score": 0.999
+    },
+    {
+     "box": [
+      749,
+      761,
+      971,
+      772
+     ],
+     "text": "present addresses to Dr. A. Roy, Secretary",
+     "score": 0.9788
+    },
+    {
+     "box": [
+      749,
+      769,
+      906,
+      780
+     ],
+     "text": "on or before the 6th Instant.",
+     "score": 0.9555
+    }
+   ],
+   "text": "Kutti H. E. School:-The re-unlon of Kulti H. E. School will be held as usual this year also on the 13th and 14th April and the old studenta and members are therefore requested to furnish with their present addresses to Dr. A. Roy, Secretary on or before the 6th Instant.",
+   "ocr_score": 0.9773,
+   "slices": 1
+  },
+  {
+   "box": [
+    978.1,
+    766.7,
+    1204.2,
+    837.8
+   ],
+   "conf": 0.9262,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r037",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      979,
+      761,
+      1048,
+      767
+     ],
+     "text": "goverlent",
+     "score": 0.8029
+    },
+    {
+     "box": [
+      989,
+      764,
+      1203,
+      780
+     ],
+     "text": "Mr. Meyer appeared for the peti-",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      979,
+      778,
+      1202,
+      790
+     ],
+     "text": "tioner; the Standing Counsel (Mr. J.",
+     "score": 0.9964
+    },
+    {
+     "box": [
+      977,
+      790,
+      1202,
+      802
+     ],
+     "text": "N. Majumdar) and acting Junior",
+     "score": 0.9959
+    },
+    {
+     "box": [
+      979,
+      802,
+      1200,
+      814
+     ],
+     "text": "Standing Counsel (Mr. Rahman) for",
+     "score": 0.9968
+    },
+    {
+     "box": [
+      979,
+      814,
+      1202,
+      826
+     ],
+     "text": "the government; Mr. S. B. Sinha for",
+     "score": 0.9944
+    },
+    {
+     "box": [
+      976,
+      823,
+      1036,
+      838
+     ],
+     "text": "Tapissier.",
+     "score": 1.0
+    }
+   ],
+   "text": "goverlent Mr. Meyer appeared for the petitioner; the Standing Counsel (Mr. J. N. Majumdar) and acting Junior Standing Counsel (Mr. Rahman) for the government; Mr. S. B. Sinha for Tapissier.",
+   "ocr_score": 0.9695,
+   "slices": 1
+  },
+  {
+   "box": [
+    1218.6,
+    745.9,
+    1662.0,
+    957.1
+   ],
+   "conf": 0.9345,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r038",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1240,
+      766,
+      1377,
+      781
+     ],
+     "text": "Gram-\"JANASAMPAD\"",
+     "score": 0.9881
+    },
+    {
+     "box": [
+      1543,
+      767,
+      1633,
+      781
+     ],
+     "text": "Phone Cal. 2767",
+     "score": 0.9944
+    },
+    {
+     "box": [
+      1237,
+      796,
+      1634,
+      824
+     ],
+     "text": "BANK OF CALCUTTA LTD.",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      1262,
+      837,
+      1357,
+      854
+     ],
+     "text": "Issued Capital",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      1496,
+      836,
+      1613,
+      853
+     ],
+     "text": "Rs. 14,08,625/.",
+     "score": 0.964
+    },
+    {
+     "box": [
+      1263,
+      858,
+      1384,
+      872
+     ],
+     "text": "Subscribed Capital",
+     "score": 0.9959
+    },
+    {
+     "box": [
+      1452,
+      864,
+      1466,
+      872
+     ],
+     "text": "0",
+     "score": 0.2339
+    },
+    {
+     "box": [
+      1496,
+      856,
+      1614,
+      873
+     ],
+     "text": "Rs.14,00,000/-",
+     "score": 0.9621
+    },
+    {
+     "box": [
+      1262,
+      877,
+      1368,
+      894
+     ],
+     "text": "Paid up Capital",
+     "score": 0.9968
+    },
+    {
+     "box": [
+      1496,
+      876,
+      1613,
+      893
+     ],
+     "text": "Rs. 12,00,000/-",
+     "score": 0.9662
+    },
+    {
+     "box": [
+      1359,
+      907,
+      1576,
+      920
+     ],
+     "text": "DR. MURARI MOHAN CHATTERJEE.",
+     "score": 0.9791
+    },
+    {
+     "box": [
+      1517,
+      920,
+      1624,
+      934
+     ],
+     "text": "Managing Director",
+     "score": 0.9961
+    }
+   ],
+   "text": "Gram-\"JANASAMPAD\" Phone Cal. 2767 BANK OF CALCUTTA LTD. Issued Capital Rs. 14,08,625/. Subscribed Capital 0 Rs.14,00,000/- Paid up Capital Rs. 12,00,000/- DR. MURARI MOHAN CHATTERJEE. Managing Director",
+   "ocr_score": 0.9229,
+   "slices": 1
+  },
+  {
+   "box": [
+    747.9,
+    787.4,
+    974.1,
+    866.2
+   ],
+   "conf": 0.9123,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [
+    "advertisement:0.45"
+   ],
+   "id": "r039",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      759,
+      788,
+      973,
+      801
+     ],
+     "text": "Tagore Study Cirele:-Under the aus-",
+     "score": 0.9905
+    },
+    {
+     "box": [
+      748,
+      798,
+      974,
+      810
+     ],
+     "text": "pices of the Tagore Study Circle, the 6th",
+     "score": 0.9874
+    },
+    {
+     "box": [
+      750,
+      808,
+      784,
+      818
+     ],
+     "text": "death",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      795,
+      807,
+      974,
+      819
+     ],
+     "text": "anniversaryofDinabandhu",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      748,
+      814,
+      973,
+      827
+     ],
+     "text": "Andrews will be celebrated at a meeting",
+     "score": 0.99
+    },
+    {
+     "box": [
+      748,
+      824,
+      973,
+      835
+     ],
+     "text": "to be held to-day (Fridayi at 6 P.M. at",
+     "score": 0.9773
+    },
+    {
+     "box": [
+      750,
+      834,
+      927,
+      844
+     ],
+     "text": "Students' Hall (College Sq.)",
+     "score": 0.9738
+    },
+    {
+     "box": [
+      922,
+      833,
+      971,
+      844
+     ],
+     "text": "Speaker's",
+     "score": 0.9453
+    },
+    {
+     "box": [
+      748,
+      841,
+      973,
+      853
+     ],
+     "text": "will include Sj. Hemendra Pd. Ghosh,",
+     "score": 0.9324
+    },
+    {
+     "box": [
+      748,
+      850,
+      881,
+      863
+     ],
+     "text": "Fr. Macheth and others.",
+     "score": 0.998
+    }
+   ],
+   "text": "Tagore Study Cirele:-Under the auspices of the Tagore Study Circle, the 6th death anniversaryofDinabandhu Andrews will be celebrated at a meeting to be held to-day (Fridayi at 6 P.M. at Students' Hall (College Sq.) Speaker's will include Sj. Hemendra Pd. Ghosh, Fr. Macheth and others.",
+   "ocr_score": 0.9793,
+   "slices": 1
+  },
+  {
+   "box": [
+    58.0,
+    846.7,
+    285.7,
+    1037.6
+   ],
+   "conf": 0.6302,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r040",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      83,
+      840,
+      165,
+      851
+     ],
+     "text": "GLORIOUS",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      215,
+      840,
+      259,
+      852
+     ],
+     "text": "WEEK",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      82,
+      851,
+      217,
+      864
+     ],
+     "text": "A Picture of Modern",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      212,
+      851,
+      259,
+      865
+     ],
+     "text": "Bengal",
+     "score": 0.9366
+    },
+    {
+     "box": [
+      100,
+      878,
+      222,
+      900
+     ],
+     "text": "Aurora film's",
+     "score": 0.98
+    },
+    {
+     "box": [
+      93,
+      894,
+      243,
+      930
+     ],
+     "text": "PATHER",
+     "score": 0.9417
+    },
+    {
+     "box": [
+      119,
+      922,
+      228,
+      959
+     ],
+     "text": "SATHI",
+     "score": 0.9742
+    },
+    {
+     "box": [
+      94,
+      968,
+      147,
+      983
+     ],
+     "text": "Story-",
+     "score": 0.9083
+    },
+    {
+     "box": [
+      149,
+      967,
+      258,
+      983
+     ],
+     "text": "ANURUTA DEVI",
+     "score": 0.9495
+    },
+    {
+     "box": [
+      94,
+      981,
+      147,
+      992
+     ],
+     "text": "Direction",
+     "score": 0.9802
+    },
+    {
+     "box": [
+      150,
+      980,
+      270,
+      993
+     ],
+     "text": "\u2014 NARES MITTER",
+     "score": 0.9694
+    },
+    {
+     "box": [
+      56,
+      994,
+      134,
+      1018
+     ],
+     "text": "SREE",
+     "score": 0.9944
+    },
+    {
+     "box": [
+      153,
+      994,
+      167,
+      1009
+     ],
+     "text": "4",
+     "score": 0.6512
+    },
+    {
+     "box": [
+      189,
+      993,
+      280,
+      1019
+     ],
+     "text": "UJJALA",
+     "score": 1.0
+    },
+    {
+     "box": [
+      68,
+      1017,
+      129,
+      1031
+     ],
+     "text": "B.B. 1515.",
+     "score": 0.9951
+    },
+    {
+     "box": [
+      207,
+      1017,
+      250,
+      1031
+     ],
+     "text": "S. 738.",
+     "score": 0.9772
+    }
+   ],
+   "text": "GLORIOUS WEEK A Picture of Modern Bengal Aurora film's PATHER SATHI Story- ANURUTA DEVI Direction \u2014 NARES MITTER SREE 4 UJJALA B.B. 1515. S. 738.",
+   "ocr_score": 0.9534,
+   "slices": 1
+  },
+  {
+   "box": [
+    62.4,
+    832.2,
+    281.1,
+    871.7
+   ],
+   "conf": 0.6652,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r041",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      82,
+      835,
+      165,
+      851
+     ],
+     "text": "GLORIOUS",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      173,
+      835,
+      207,
+      852
+     ],
+     "text": "11th",
+     "score": 0.986
+    },
+    {
+     "box": [
+      215,
+      835,
+      259,
+      852
+     ],
+     "text": "WEEK",
+     "score": 1.0
+    },
+    {
+     "box": [
+      84,
+      852,
+      163,
+      863
+     ],
+     "text": "A Picture of",
+     "score": 0.9656
+    },
+    {
+     "box": [
+      166,
+      852,
+      211,
+      863
+     ],
+     "text": "Modern",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      216,
+      852,
+      257,
+      865
+     ],
+     "text": "Bengal",
+     "score": 0.977
+    }
+   ],
+   "text": "GLORIOUS 11th WEEK A Picture of Modern Bengal",
+   "ocr_score": 0.9881,
+   "slices": 1
+  },
+  {
+   "box": [
+    286.4,
+    825.0,
+    514.5,
+    932.2
+   ],
+   "conf": 0.8234,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r042",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      315,
+      832,
+      485,
+      845
+     ],
+     "text": "From FRIDAY, 12th APRIL",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      313,
+      844,
+      486,
+      856
+     ],
+     "text": "Ranjit's Finest Musical Social",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      294,
+      860,
+      508,
+      882
+     ],
+     "text": "CHAND CHAKORI",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      295,
+      884,
+      505,
+      896
+     ],
+     "text": "MUMTAZ SHANTI & SURENDRA",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      290,
+      897,
+      507,
+      924
+     ],
+     "text": "DIPAK & PARK SHOW",
+     "score": 0.9922
+    }
+   ],
+   "text": "From FRIDAY, 12th APRIL Ranjit's Finest Musical Social CHAND CHAKORI MUMTAZ SHANTI & SURENDRA DIPAK & PARK SHOW",
+   "ocr_score": 0.9969,
+   "slices": 1
+  },
+  {
+   "box": [
+    986.9,
+    836.7,
+    1188.3,
+    852.5
+   ],
+   "conf": 0.5361,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r043",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      981,
+      830,
+      1035,
+      836
+     ],
+     "text": "Iapissier.",
+     "score": 0.8655
+    },
+    {
+     "box": [
+      990,
+      837,
+      1181,
+      849
+     ],
+     "text": "His lordship reserved judgment.",
+     "score": 0.9993
+    }
+   ],
+   "text": "Iapissier. His lordship reserved judgment.",
+   "ocr_score": 0.9324,
+   "slices": 1
+  },
+  {
+   "box": [
+    987.9,
+    857.6,
+    1190.3,
+    892.0
+   ],
+   "conf": 0.3594,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "headline:0.32"
+   ],
+   "id": "r044",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      993,
+      860,
+      1184,
+      874
+     ],
+     "text": "MR. UTTAMCHAND VISITS",
+     "score": 0.9737
+    },
+    {
+     "box": [
+      1024,
+      874,
+      1152,
+      889
+     ],
+     "text": "NETAJI'S FAMILY",
+     "score": 0.9708
+    }
+   ],
+   "text": "MR. UTTAMCHAND VISITS NETAJI'S FAMILY",
+   "ocr_score": 0.9723,
+   "slices": 1
+  },
+  {
+   "box": [
+    514.5,
+    868.6,
+    742.0,
+    962.1
+   ],
+   "conf": 0.7804,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r045",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      519,
+      870,
+      617,
+      885
+     ],
+     "text": "People's Verdict",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      529,
+      883,
+      653,
+      900
+     ],
+     "text": "THE FINEST AND",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      658,
+      884,
+      728,
+      896
+     ],
+     "text": "THE MOST",
+     "score": 0.9692
+    },
+    {
+     "box": [
+      530,
+      897,
+      729,
+      914
+     ],
+     "text": "GORGEOUS SHOW THAT THE",
+     "score": 1.0
+    },
+    {
+     "box": [
+      555,
+      913,
+      705,
+      929
+     ],
+     "text": "\u00cdNDIAN SCREEN EVER",
+     "score": 0.9726
+    },
+    {
+     "box": [
+      589,
+      928,
+      670,
+      943
+     ],
+     "text": "PRESENTED",
+     "score": 1.0
+    },
+    {
+     "box": [
+      600,
+      944,
+      660,
+      956
+     ],
+     "text": "Mehboob's",
+     "score": 0.9999
+    }
+   ],
+   "text": "People's Verdict THE FINEST AND THE MOST GORGEOUS SHOW THAT THE \u00cdNDIAN SCREEN EVER PRESENTED Mehboob's",
+   "ocr_score": 0.9914,
+   "slices": 1
+  },
+  {
+   "box": [
+    747.7,
+    867.9,
+    973.7,
+    945.4
+   ],
+   "conf": 0.9137,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r046",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      758,
+      869,
+      957,
+      881
+     ],
+     "text": "Talk On \"River System Of Bengal\"",
+     "score": 0.9807
+    },
+    {
+     "box": [
+      748,
+      880,
+      790,
+      889
+     ],
+     "text": "Dr.N.",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      787,
+      878,
+      971,
+      889
+     ],
+     "text": "K. Bose, Director, The River Re-",
+     "score": 0.9879
+    },
+    {
+     "box": [
+      748,
+      888,
+      785,
+      899
+     ],
+     "text": "search",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      788,
+      885,
+      949,
+      899
+     ],
+     "text": "Institute, will deliver his",
+     "score": 0.9451
+    },
+    {
+     "box": [
+      947,
+      887,
+      972,
+      898
+     ],
+     "text": "last",
+     "score": 0.9974
+    },
+    {
+     "box": [
+      747,
+      896,
+      950,
+      908
+     ],
+     "text": "lecture on 'River System of Bengal",
+     "score": 0.9777
+    },
+    {
+     "box": [
+      947,
+      896,
+      972,
+      906
+     ],
+     "text": "and",
+     "score": 1.0
+    },
+    {
+     "box": [
+      746,
+      902,
+      973,
+      917
+     ],
+     "text": "her rehabilltatlon' on Monday, the Sth",
+     "score": 0.905
+    },
+    {
+     "box": [
+      746,
+      912,
+      973,
+      926
+     ],
+     "text": "April, 1946 at 5-30 P.M. at the lecture",
+     "score": 0.962
+    },
+    {
+     "box": [
+      747,
+      920,
+      972,
+      933
+     ],
+     "text": "theatre of the Indian Association for the",
+     "score": 0.975
+    },
+    {
+     "box": [
+      747,
+      930,
+      871,
+      942
+     ],
+     "text": "Cultivatton of Science.",
+     "score": 0.9829
+    }
+   ],
+   "text": "Talk On \"River System Of Bengal\" Dr.N. K. Bose, Director, The River Research Institute, will deliver his last lecture on 'River System of Bengal and her rehabilltatlon' on Monday, the Sth April, 1946 at 5-30 P.M. at the lecture theatre of the Indian Association for the Cultivatton of Science.",
+   "ocr_score": 0.9759,
+   "slices": 1
+  },
+  {
+   "box": [
+    976.6,
+    898.3,
+    1202.5,
+    1004.8
+   ],
+   "conf": 0.9363,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r047",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      989,
+      899,
+      1201,
+      911
+     ],
+     "text": "Mr. Uttamchand. who claims to have",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      977,
+      910,
+      1201,
+      922
+     ],
+     "text": "given asylum to Mr. Subhas Chandra",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      977,
+      922,
+      1200,
+      933
+     ],
+     "text": "Bose, in Kabul, when the latter escap-",
+     "score": 0.9706
+    },
+    {
+     "box": [
+      976,
+      933,
+      1201,
+      945
+     ],
+     "text": "ed out of India in January 1941, yester-",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      976,
+      944,
+      1201,
+      956
+     ],
+     "text": "day (Thursday) visited the Elgin Road",
+     "score": 0.9933
+    },
+    {
+     "box": [
+      976,
+      955,
+      1200,
+      967
+     ],
+     "text": "residence of Mr, Bose and later lunched",
+     "score": 0.9852
+    },
+    {
+     "box": [
+      976,
+      964,
+      1200,
+      978
+     ],
+     "text": "with the members of the Bose family.",
+     "score": 0.9978
+    },
+    {
+     "box": [
+      977,
+      977,
+      1200,
+      989
+     ],
+     "text": "He was particularly interested in seeing",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      977,
+      987,
+      1188,
+      1000
+     ],
+     "text": "the study and bedroom of Mr. Bose.",
+     "score": 0.9994
+    }
+   ],
+   "text": "Mr. Uttamchand. who claims to have given asylum to Mr. Subhas Chandra Bose, in Kabul, when the latter escaped out of India in January 1941, yesterday (Thursday) visited the Elgin Road residence of Mr, Bose and later lunched with the members of the Bose family. He was particularly interested in seeing the study and bedroom of Mr. Bose.",
+   "ocr_score": 0.9937,
+   "slices": 1
+  },
+  {
+   "box": [
+    285.1,
+    931.1,
+    513.7,
+    1047.2
+   ],
+   "conf": 0.8218,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r048",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      304,
+      937,
+      398,
+      954
+     ],
+     "text": "43rdWEEK!",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      450,
+      945,
+      508,
+      955
+     ],
+     "text": "PICTURES",
+     "score": 0.994
+    },
+    {
+     "box": [
+      454,
+      936,
+      499,
+      946
+     ],
+     "text": "VINODE",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      291,
+      952,
+      504,
+      965
+     ],
+     "text": "MUSICAL SENSATION OF THE YEAR",
+     "score": 0.9971
+    },
+    {
+     "box": [
+      301,
+      963,
+      426,
+      983
+     ],
+     "text": "R-A-T-T-A-N",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      454,
+      963,
+      485,
+      973
+     ],
+     "text": "NEW",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      457,
+      973,
+      498,
+      984
+     ],
+     "text": "PRINT",
+     "score": 1.0
+    },
+    {
+     "box": [
+      289,
+      986,
+      508,
+      999
+     ],
+     "text": "SWARNALATA, KARAN DIWAN, WASTI,",
+     "score": 0.9887
+    },
+    {
+     "box": [
+      325,
+      997,
+      468,
+      1007
+     ],
+     "text": "MANJULA & many others",
+     "score": 0.9817
+    },
+    {
+     "box": [
+      484,
+      1004,
+      509,
+      1015
+     ],
+     "text": "B.B.",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      290,
+      1002,
+      439,
+      1029
+     ],
+     "text": "PARAMOUNT CINEMA",
+     "score": 0.9888
+    },
+    {
+     "box": [
+      483,
+      1015,
+      510,
+      1028
+     ],
+     "text": "3190",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      288,
+      1026,
+      510,
+      1042
+     ],
+     "text": "DAILY AT 3, G & 9 PML : BOOK AHEAD",
+     "score": 0.912
+    }
+   ],
+   "text": "43rdWEEK! PICTURES VINODE MUSICAL SENSATION OF THE YEAR R-A-T-T-A-N NEW PRINT SWARNALATA, KARAN DIWAN, WASTI, MANJULA & many others B.B. PARAMOUNT CINEMA 3190 DAILY AT 3, G & 9 PML : BOOK AHEAD",
+   "ocr_score": 0.9891,
+   "slices": 1
+  },
+  {
+   "box": [
+    516.7,
+    959.5,
+    738.2,
+    1024.9
+   ],
+   "conf": 0.308,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r049",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      550,
+      963,
+      708,
+      987
+     ],
+     "text": "HUMAYUN",
+     "score": 1.0
+    },
+    {
+     "box": [
+      541,
+      990,
+      715,
+      1005
+     ],
+     "text": "THE POPULARMOST SHOW",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      570,
+      1006,
+      688,
+      1018
+     ],
+     "text": "IN TOWN TO-DAY",
+     "score": 0.9971
+    }
+   ],
+   "text": "HUMAYUN THE POPULARMOST SHOW IN TOWN TO-DAY",
+   "ocr_score": 0.999,
+   "slices": 1
+  },
+  {
+   "box": [
+    747.5,
+    948.1,
+    973.7,
+    1025.4
+   ],
+   "conf": 0.9116,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r050",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      758,
+      949,
+      877,
+      959
+     ],
+     "text": "Sultcase Found :-Mr.",
+     "score": 0.9507
+    },
+    {
+     "box": [
+      875,
+      948,
+      972,
+      961
+     ],
+     "text": "K. B. Grewal.",
+     "score": 0.9345
+    },
+    {
+     "box": [
+      748,
+      957,
+      971,
+      970
+     ],
+     "text": "offg. Secy. Bengal Bus Syndicate writes",
+     "score": 0.9795
+    },
+    {
+     "box": [
+      748,
+      967,
+      893,
+      979
+     ],
+     "text": "to say that a suitcase",
+     "score": 0.9635
+    },
+    {
+     "box": [
+      891,
+      968,
+      971,
+      977
+     ],
+     "text": "with contents,",
+     "score": 0.9751
+    },
+    {
+     "box": [
+      747,
+      975,
+      894,
+      987
+     ],
+     "text": "found left in a bus of",
+     "score": 0.9817
+    },
+    {
+     "box": [
+      894,
+      975,
+      971,
+      986
+     ],
+     "text": "Route 11 on",
+     "score": 0.9474
+    },
+    {
+     "box": [
+      748,
+      986,
+      895,
+      995
+     ],
+     "text": "30.3.46, has been deposited",
+     "score": 0.9688
+    },
+    {
+     "box": [
+      896,
+      985,
+      971,
+      994
+     ],
+     "text": "in our offce.",
+     "score": 0.9852
+    },
+    {
+     "box": [
+      748,
+      993,
+      897,
+      1005
+     ],
+     "text": "The rightfui owner thereof",
+     "score": 0.981
+    },
+    {
+     "box": [
+      903,
+      993,
+      971,
+      1003
+     ],
+     "text": "ls requested",
+     "score": 0.9368
+    },
+    {
+     "box": [
+      747,
+      1001,
+      901,
+      1013
+     ],
+     "text": "to see the Offg. Secretary,",
+     "score": 0.9928
+    },
+    {
+     "box": [
+      906,
+      1002,
+      972,
+      1012
+     ],
+     "text": "Bengal Bus",
+     "score": 0.9558
+    },
+    {
+     "box": [
+      747,
+      1011,
+      884,
+      1022
+     ],
+     "text": "Syndicate on the matter",
+     "score": 0.9954
+    }
+   ],
+   "text": "Sultcase Found :-Mr. K. B. Grewal. offg. Secy. Bengal Bus Syndicate writes to say that a suitcase with contents, found left in a bus of Route 11 on 30.3.46, has been deposited in our offce. The rightfui owner thereof ls requested to see the Offg. Secretary, Bengal Bus Syndicate on the matter",
+   "ocr_score": 0.9677,
+   "slices": 1
+  },
+  {
+   "box": [
+    1230.1,
+    973.7,
+    1653.2,
+    1234.0
+   ],
+   "conf": 0.9182,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r051",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1351,
+      989,
+      1651,
+      1080
+     ],
+     "text": "Conly Liver-Cure",
+     "score": 0.7322
+    },
+    {
+     "box": [
+      1381,
+      1064,
+      1571,
+      1093
+     ],
+     "text": "CAN CURE THIS!",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      1406,
+      1100,
+      1628,
+      1119
+     ],
+     "text": "Surest and safest remedy known",
+     "score": 0.9968
+    },
+    {
+     "box": [
+      1406,
+      1118,
+      1628,
+      1136
+     ],
+     "text": "for Infantile Cirrhosis of the Liver",
+     "score": 0.9899
+    },
+    {
+     "box": [
+      1270,
+      1169,
+      1333,
+      1185
+     ],
+     "text": "CONSULT",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1300,
+      1182,
+      1575,
+      1198
+     ],
+     "text": "JAMMI VENKATARAMANAYYA & SONS",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1322,
+      1196,
+      1566,
+      1213
+     ],
+     "text": "132/1, HARRISON ROAD, CALCUTTA.",
+     "score": 0.9901
+    }
+   ],
+   "text": "Conly Liver-Cure CAN CURE THIS! Surest and safest remedy known for Infantile Cirrhosis of the Liver CONSULT JAMMI VENKATARAMANAYYA & SONS 132/1, HARRISON ROAD, CALCUTTA.",
+   "ocr_score": 0.9581,
+   "slices": 1
+  },
+  {
+   "box": [
+    54.0,
+    1037.7,
+    283.6,
+    1117.4
+   ],
+   "conf": 0.8017,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r052",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      89,
+      1039,
+      197,
+      1050
+     ],
+     "text": "ARE YOU REALLY",
+     "score": 0.9358
+    },
+    {
+     "box": [
+      201,
+      1041,
+      250,
+      1050
+     ],
+     "text": "HAPPY?",
+     "score": 0.935
+    },
+    {
+     "box": [
+      58,
+      1049,
+      201,
+      1059
+     ],
+     "text": "I not\"GRIHALAKSHMI\"",
+     "score": 0.9457
+    },
+    {
+     "box": [
+      201,
+      1049,
+      257,
+      1059
+     ],
+     "text": "willmake",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      254,
+      1049,
+      280,
+      1059
+     ],
+     "text": "you",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      57,
+      1057,
+      258,
+      1069
+     ],
+     "text": "so. \"GRIHALAKSHMI\" is not only",
+     "score": 0.8889
+    },
+    {
+     "box": [
+      253,
+      1058,
+      281,
+      1067
+     ],
+     "text": "the",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      59,
+      1065,
+      280,
+      1075
+     ],
+     "text": "topmost Show of the Town: it is the",
+     "score": 0.9823
+    },
+    {
+     "box": [
+      59,
+      1075,
+      280,
+      1085
+     ],
+     "text": "most entertaining pieture that offers you",
+     "score": 0.9654
+    },
+    {
+     "box": [
+      57,
+      1083,
+      280,
+      1094
+     ],
+     "text": "real happiness through its superb acling",
+     "score": 0.9819
+    },
+    {
+     "box": [
+      104,
+      1094,
+      233,
+      1101
+     ],
+     "text": "and Thundering Drama",
+     "score": 0.9825
+    },
+    {
+     "box": [
+      91,
+      1102,
+      255,
+      1111
+     ],
+     "text": "SHREE BHARAT LAKSHMI'S-",
+     "score": 0.9195
+    }
+   ],
+   "text": "ARE YOU REALLY HAPPY? I not\"GRIHALAKSHMI\" willmake you so. \"GRIHALAKSHMI\" is not only the topmost Show of the Town: it is the most entertaining pieture that offers you real happiness through its superb acling and Thundering Drama SHREE BHARAT LAKSHMI'S-",
+   "ocr_score": 0.9612,
+   "slices": 1
+  },
+  {
+   "box": [
+    283.4,
+    1048.0,
+    515.2,
+    1254.8
+   ],
+   "conf": 0.8669,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r053",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      434,
+      1054,
+      491,
+      1067
+     ],
+     "text": "B.B.2202.",
+     "score": 0.997
+    },
+    {
+     "box": [
+      289,
+      1056,
+      408,
+      1079
+     ],
+     "text": "UTTARA",
+     "score": 1.0
+    },
+    {
+     "box": [
+      420,
+      1066,
+      511,
+      1080
+     ],
+     "text": "Daily 3, 6 & 9.",
+     "score": 0.9397
+    },
+    {
+     "box": [
+      307,
+      1079,
+      491,
+      1093
+     ],
+     "text": "Cavalcade of a Mighty Nation.",
+     "score": 0.988
+    },
+    {
+     "box": [
+      319,
+      1091,
+      480,
+      1114
+     ],
+     "text": "THERUSSIAN",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      360,
+      1115,
+      439,
+      1139
+     ],
+     "text": "STORY",
+     "score": 1.0
+    },
+    {
+     "box": [
+      288,
+      1141,
+      510,
+      1154
+     ],
+     "text": "A Soviet Film with Eng. Commentary",
+     "score": 0.9922
+    },
+    {
+     "box": [
+      287,
+      1151,
+      510,
+      1166
+     ],
+     "text": "Released Thru. Soviet film distributors",
+     "score": 0.9719
+    },
+    {
+     "box": [
+      287,
+      1164,
+      509,
+      1181
+     ],
+     "text": "NEXT FRIDAY - Gala Release",
+     "score": 0.9675
+    },
+    {
+     "box": [
+      341,
+      1180,
+      456,
+      1194
+     ],
+     "text": "M. P. Productlons'",
+     "score": 0.9556
+    },
+    {
+     "box": [
+      295,
+      1191,
+      501,
+      1216
+     ],
+     "text": "SATNAMBAR",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      351,
+      1217,
+      449,
+      1241
+     ],
+     "text": "BAREE",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      289,
+      1242,
+      509,
+      1255
+     ],
+     "text": "Advance Booking from Wed. 10th Aprll",
+     "score": 0.9769
+    }
+   ],
+   "text": "B.B.2202. UTTARA Daily 3, 6 & 9. Cavalcade of a Mighty Nation. THERUSSIAN STORY A Soviet Film with Eng. Commentary Released Thru. Soviet film distributors NEXT FRIDAY - Gala Release M. P. Productlons' SATNAMBAR BAREE Advance Booking from Wed. 10th Aprll",
+   "ocr_score": 0.9837,
+   "slices": 1
+  },
+  {
+   "box": [
+    512.5,
+    1025.4,
+    743.8,
+    1107.5
+   ],
+   "conf": 0.2637,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r054",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      549,
+      1028,
+      708,
+      1051
+     ],
+     "text": "HUMAYUN",
+     "score": 1.0
+    },
+    {
+     "box": [
+      613,
+      1056,
+      644,
+      1070
+     ],
+     "text": "with",
+     "score": 1.0
+    },
+    {
+     "box": [
+      519,
+      1072,
+      606,
+      1086
+     ],
+     "text": "Ashok Kumar,",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      610,
+      1069,
+      741,
+      1087
+     ],
+     "text": "Veena, Nargiss, Shah",
+     "score": 0.9519
+    },
+    {
+     "box": [
+      564,
+      1089,
+      606,
+      1099
+     ],
+     "text": "Nawaz,",
+     "score": 0.992
+    },
+    {
+     "box": [
+      609,
+      1087,
+      696,
+      1100
+     ],
+     "text": "Chandramohon",
+     "score": 1.0
+    }
+   ],
+   "text": "HUMAYUN with Ashok Kumar, Veena, Nargiss, Shah Nawaz, Chandramohon",
+   "ocr_score": 0.9905,
+   "slices": 1
+  },
+  {
+   "box": [
+    747.4,
+    1028.1,
+    973.1,
+    1105.6
+   ],
+   "conf": 0.9077,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [
+    "advertisement:0.27"
+   ],
+   "id": "r055",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      755,
+      1028,
+      973,
+      1041
+     ],
+     "text": "Cornwallis Union Library:\u2014Dr. Kalidas",
+     "score": 0.9691
+    },
+    {
+     "box": [
+      747,
+      1038,
+      972,
+      1049
+     ],
+     "text": "Nag will preside over the meeting of the",
+     "score": 0.9886
+    },
+    {
+     "box": [
+      746,
+      1045,
+      973,
+      1059
+     ],
+     "text": "executive committee of the Cornwallls",
+     "score": 0.9473
+    },
+    {
+     "box": [
+      748,
+      1057,
+      884,
+      1066
+     ],
+     "text": "Union hibrary and club",
+     "score": 0.9829
+    },
+    {
+     "box": [
+      881,
+      1056,
+      972,
+      1066
+     ],
+     "text": "to consider the",
+     "score": 0.96
+    },
+    {
+     "box": [
+      747,
+      1065,
+      883,
+      1076
+     ],
+     "text": "recommendationof the",
+     "score": 0.9898
+    },
+    {
+     "box": [
+      886,
+      1064,
+      971,
+      1075
+     ],
+     "text": "standingsub-",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      746,
+      1072,
+      972,
+      1085
+     ],
+     "text": "committees, set up for the all-round im-",
+     "score": 0.9922
+    },
+    {
+     "box": [
+      747,
+      1080,
+      971,
+      1094
+     ],
+     "text": "provement of the institution, to-day",
+     "score": 0.9545
+    },
+    {
+     "box": [
+      748,
+      1091,
+      866,
+      1102
+     ],
+     "text": "(Friday) at 6-30 P.M.",
+     "score": 0.9686
+    }
+   ],
+   "text": "Cornwallis Union Library:\u2014Dr. Kalidas Nag will preside over the meeting of the executive committee of the Cornwallls Union hibrary and club to consider the recommendationof the standingsubcommittees, set up for the all-round improvement of the institution, to-day (Friday) at 6-30 P.M.",
+   "ocr_score": 0.9751,
+   "slices": 1
+  },
+  {
+   "box": [
+    976.1,
+    1021.4,
+    1201.0,
+    1646.6
+   ],
+   "conf": 0.9291,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r056",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      987,
+      1031,
+      1189,
+      1110
+     ],
+     "text": "LIVERGEN",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1025,
+      1107,
+      1155,
+      1186
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1028,
+      1184,
+      1185,
+      1226
+     ],
+     "text": "LIVER TONIC",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      1031,
+      1267,
+      1091,
+      1285
+     ],
+     "text": "Prescribed",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1036,
+      1282,
+      1087,
+      1304
+     ],
+     "text": "by most",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      1032,
+      1302,
+      1090,
+      1319
+     ],
+     "text": "Doctors",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      1104,
+      1411,
+      1159,
+      1442
+     ],
+     "text": "VERGE",
+     "score": 0.9811
+    },
+    {
+     "box": [
+      1106,
+      1439,
+      1144,
+      1454
+     ],
+     "text": "FORALL",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      1105,
+      1451,
+      1144,
+      1466
+     ],
+     "text": "LIVER",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      1105,
+      1461,
+      1145,
+      1475
+     ],
+     "text": "TROUBLES",
+     "score": 0.9932
+    },
+    {
+     "box": [
+      1124,
+      1478,
+      1136,
+      1485
+     ],
+     "text": "6z",
+     "score": 0.4789
+    },
+    {
+     "box": [
+      1108,
+      1510,
+      1142,
+      1525
+     ],
+     "text": "SAO",
+     "score": 0.4231
+    },
+    {
+     "box": [
+      995,
+      1579,
+      1181,
+      1603
+     ],
+     "text": "STANDARD PHARMACEUTICAL",
+     "score": 0.9971
+    },
+    {
+     "box": [
+      995,
+      1598,
+      1181,
+      1623
+     ],
+     "text": "WORKS LTD. \u00b7 CALCUTTA",
+     "score": 0.9653
+    }
+   ],
+   "text": "LIVERGEN the LIVER TONIC Prescribed by most Doctors VERGE FORALL LIVER TROUBLES 6z SAO STANDARD PHARMACEUTICAL WORKS LTD. \u00b7 CALCUTTA",
+   "ocr_score": 0.9168,
+   "slices": 1
+  },
+  {
+   "box": [
+    50.2,
+    1113.6,
+    283.7,
+    1245.0
+   ],
+   "conf": 0.8647,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r057",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      55,
+      1114,
+      280,
+      1168
+     ],
+     "text": "GRIHA LAKSMI",
+     "score": 0.9816
+    },
+    {
+     "box": [
+      56,
+      1167,
+      205,
+      1178
+     ],
+     "text": "Starring: Chandra Debi,",
+     "score": 0.9514
+    },
+    {
+     "box": [
+      203,
+      1167,
+      242,
+      1178
+     ],
+     "text": "Padina",
+     "score": 0.843
+    },
+    {
+     "box": [
+      57,
+      1179,
+      105,
+      1190
+     ],
+     "text": "Ahindra.",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      111,
+      1179,
+      193,
+      1190
+     ],
+     "text": "Jahar, Rothin.",
+     "score": 0.9316
+    },
+    {
+     "box": [
+      203,
+      1178,
+      238,
+      1190
+     ],
+     "text": "Mihir,",
+     "score": 0.7554
+    },
+    {
+     "box": [
+      243,
+      1176,
+      279,
+      1192
+     ],
+     "text": "Tulsht",
+     "score": 0.7559
+    },
+    {
+     "box": [
+      56,
+      1191,
+      103,
+      1204
+     ],
+     "text": "Lshirl.",
+     "score": 0.8542
+    },
+    {
+     "box": [
+      103,
+      1191,
+      136,
+      1203
+     ],
+     "text": "Sham",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      136,
+      1191,
+      180,
+      1203
+     ],
+     "text": "laha,",
+     "score": 0.8815
+    },
+    {
+     "box": [
+      184,
+      1191,
+      233,
+      1203
+     ],
+     "text": "Purnima.",
+     "score": 0.9644
+    },
+    {
+     "box": [
+      243,
+      1191,
+      278,
+      1203
+     ],
+     "text": "Bechu",
+     "score": 0.8935
+    },
+    {
+     "box": [
+      74,
+      1201,
+      179,
+      1216
+     ],
+     "text": "Kanu Ajit. Nripati",
+     "score": 0.8968
+    },
+    {
+     "box": [
+      180,
+      1203,
+      263,
+      1214
+     ],
+     "text": "& many others.",
+     "score": 0.9801
+    },
+    {
+     "box": [
+      204,
+      1215,
+      260,
+      1226
+     ],
+     "text": "B.B. 3413",
+     "score": 0.9192
+    },
+    {
+     "box": [
+      56,
+      1216,
+      175,
+      1239
+     ],
+     "text": "RUPABANI",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      179,
+      1226,
+      278,
+      1241
+     ],
+     "text": "Dally 3, 6, 9 P.M.",
+     "score": 0.959
+    }
+   ],
+   "text": "GRIHA LAKSMI Starring: Chandra Debi, Padina Ahindra. Jahar, Rothin. Mihir, Tulsht Lshirl. Sham laha, Purnima. Bechu Kanu Ajit. Nripati & many others. B.B. 3413 RUPABANI Dally 3, 6, 9 P.M.",
+   "ocr_score": 0.9157,
+   "slices": 1
+  },
+  {
+   "box": [
+    746.3,
+    1108.7,
+    972.5,
+    1195.8
+   ],
+   "conf": 0.9085,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r058",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      760,
+      1110,
+      831,
+      1121
+     ],
+     "text": "\"Mani-Melas\"",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      841,
+      1108,
+      868,
+      1122
+     ],
+     "text": "The",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      877,
+      1110,
+      918,
+      1121
+     ],
+     "text": "second",
+     "score": 0.9881
+    },
+    {
+     "box": [
+      931,
+      1110,
+      971,
+      1121
+     ],
+     "text": "annual",
+     "score": 0.9629
+    },
+    {
+     "box": [
+      747,
+      1117,
+      971,
+      1130
+     ],
+     "text": "conference and exhibitlon of the \"Mani-",
+     "score": 0.9772
+    },
+    {
+     "box": [
+      746,
+      1125,
+      973,
+      1140
+     ],
+     "text": "melas' will be held in Calcutta on April",
+     "score": 0.9793
+    },
+    {
+     "box": [
+      747,
+      1135,
+      972,
+      1147
+     ],
+     "text": "13, 14 and 15. The programme Includes",
+     "score": 0.9535
+    },
+    {
+     "box": [
+      747,
+      1144,
+      971,
+      1157
+     ],
+     "text": "exhibition of handicrafts, debates, phy-",
+     "score": 0.9654
+    },
+    {
+     "box": [
+      746,
+      1152,
+      971,
+      1165
+     ],
+     "text": "sical demonstrations. musical soiree, reci-",
+     "score": 0.9573
+    },
+    {
+     "box": [
+      748,
+      1165,
+      792,
+      1172
+     ],
+     "text": "tatlons.",
+     "score": 0.8541
+    },
+    {
+     "box": [
+      790,
+      1163,
+      970,
+      1173
+     ],
+     "text": "dance and dramatic performance,",
+     "score": 0.9965
+    },
+    {
+     "box": [
+      746,
+      1170,
+      971,
+      1182
+     ],
+     "text": "literary conference. soclal gathering and",
+     "score": 0.9895
+    },
+    {
+     "box": [
+      747,
+      1181,
+      797,
+      1192
+     ],
+     "text": "aposter",
+     "score": 0.998
+    },
+    {
+     "box": [
+      794,
+      1180,
+      853,
+      1191
+     ],
+     "text": "exhibition.",
+     "score": 0.9845
+    }
+   ],
+   "text": "\"Mani-Melas\" The second annual conference and exhibitlon of the \"Manimelas' will be held in Calcutta on April 13, 14 and 15. The programme Includes exhibition of handicrafts, debates, physical demonstrations. musical soiree, recitatlons. dance and dramatic performance, literary conference. soclal gathering and aposter exhibition.",
+   "ocr_score": 0.9718,
+   "slices": 1
+  },
+  {
+   "box": [
+    745.8,
+    1197.2,
+    973.1,
+    1284.6
+   ],
+   "conf": 0.907,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r059",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      758,
+      1197,
+      970,
+      1210
+     ],
+     "text": "Personal:-Mr. Jogendra Mohan Baha.",
+     "score": 0.9715
+    },
+    {
+     "box": [
+      747,
+      1205,
+      972,
+      1220
+     ],
+     "text": "M.Sc., until lately Senior Dy. Director in",
+     "score": 0.9548
+    },
+    {
+     "box": [
+      748,
+      1217,
+      902,
+      1227
+     ],
+     "text": "the Chemicals Directorate.",
+     "score": 0.9893
+    },
+    {
+     "box": [
+      910,
+      1216,
+      970,
+      1226
+     ],
+     "text": "Directorate",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      746,
+      1222,
+      971,
+      1237
+     ],
+     "text": "General of Supply, New Delht, has recent-",
+     "score": 0.9726
+    },
+    {
+     "box": [
+      748,
+      1232,
+      971,
+      1246
+     ],
+     "text": "ly been appointed as Dy. Director in the",
+     "score": 0.9869
+    },
+    {
+     "box": [
+      749,
+      1243,
+      851,
+      1253
+     ],
+     "text": "Chemicals Section",
+     "score": 0.976
+    },
+    {
+     "box": [
+      848,
+      1242,
+      971,
+      1252
+     ],
+     "text": "of the Inter Allied",
+     "score": 0.9726
+    },
+    {
+     "box": [
+      748,
+      1250,
+      970,
+      1262
+     ],
+     "text": "Reparations Agency, Brussels (Belgium).",
+     "score": 0.9784
+    },
+    {
+     "box": [
+      748,
+      1258,
+      970,
+      1270
+     ],
+     "text": "It is understood that this is the only",
+     "score": 0.971
+    },
+    {
+     "box": [
+      748,
+      1266,
+      968,
+      1280
+     ],
+     "text": "post in this organition allotted to India",
+     "score": 0.9643
+    }
+   ],
+   "text": "Personal:-Mr. Jogendra Mohan Baha. M.Sc., until lately Senior Dy. Director in the Chemicals Directorate. Directorate General of Supply, New Delht, has recently been appointed as Dy. Director in the Chemicals Section of the Inter Allied Reparations Agency, Brussels (Belgium). It is understood that this is the only post in this organition allotted to India",
+   "ocr_score": 0.9761,
+   "slices": 1
+  },
+  {
+   "box": [
+    50.4,
+    1243.4,
+    284.5,
+    1440.6
+   ],
+   "conf": 0.7483,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r060",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      102,
+      1246,
+      234,
+      1260
+     ],
+     "text": "R. C. TALWAR Presents",
+     "score": 0.9852
+    },
+    {
+     "box": [
+      118,
+      1261,
+      218,
+      1274
+     ],
+     "text": "RAMOLA",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      90,
+      1279,
+      249,
+      1291
+     ],
+     "text": "The Atomic Bombshell of Joy:",
+     "score": 0.9783
+    },
+    {
+     "box": [
+      161,
+      1292,
+      178,
+      1304
+     ],
+     "text": "IN",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      90,
+      1307,
+      109,
+      1317
+     ],
+     "text": "11",
+     "score": 0.9048
+    },
+    {
+     "box": [
+      114,
+      1303,
+      226,
+      1329
+     ],
+     "text": "ALBELI",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      225,
+      1303,
+      248,
+      1321
+     ],
+     "text": "11",
+     "score": 0.811
+    },
+    {
+     "box": [
+      58,
+      1332,
+      278,
+      1345
+     ],
+     "text": "With: Satish, Sunder & Rooplekha.",
+     "score": 0.939
+    },
+    {
+     "box": [
+      75,
+      1346,
+      279,
+      1360
+     ],
+     "text": "REFRESHING & DELIGHTFUL",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      81,
+      1357,
+      256,
+      1372
+     ],
+     "text": "STORY OF GYPSY LOVE!",
+     "score": 0.998
+    },
+    {
+     "box": [
+      56,
+      1374,
+      278,
+      1391
+     ],
+     "text": "MINERVA * PARK SHOW",
+     "score": 0.9694
+    },
+    {
+     "box": [
+      73,
+      1390,
+      264,
+      1408
+     ],
+     "text": "CHITRAPURI & ALEYA",
+     "score": 0.9552
+    },
+    {
+     "box": [
+      70,
+      1413,
+      137,
+      1423
+     ],
+     "text": "(Kidderpore)",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      172,
+      1410,
+      270,
+      1424
+     ],
+     "text": "(from 6th Aprll)",
+     "score": 0.9047
+    },
+    {
+     "box": [
+      97,
+      1424,
+      241,
+      1436
+     ],
+     "text": "DAILY AT 3, 6 & 9 P. M.",
+     "score": 0.9742
+    }
+   ],
+   "text": "R. C. TALWAR Presents RAMOLA The Atomic Bombshell of Joy: IN 11 ALBELI 11 With: Satish, Sunder & Rooplekha. REFRESHING & DELIGHTFUL STORY OF GYPSY LOVE! MINERVA * PARK SHOW CHITRAPURI & ALEYA (Kidderpore) (from 6th Aprll) DAILY AT 3, 6 & 9 P. M.",
+   "ocr_score": 0.961,
+   "slices": 1
+  },
+  {
+   "box": [
+    283.7,
+    1293.2,
+    514.6,
+    1470.2
+   ],
+   "conf": 0.6234,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r061",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      321,
+      1316,
+      384,
+      1332
+     ],
+     "text": "of To-day.",
+     "score": 0.97
+    },
+    {
+     "box": [
+      297,
+      1338,
+      499,
+      1404
+     ],
+     "text": "ZEENAT",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      287,
+      1423,
+      511,
+      1441
+     ],
+     "text": "NoorJahan \u2014 Shah Nawaz \u2014 Yakub",
+     "score": 0.958
+    },
+    {
+     "box": [
+      347,
+      1445,
+      451,
+      1463
+     ],
+     "text": "Daily 3, 6, 9 P.M.",
+     "score": 0.9708
+    }
+   ],
+   "text": "of To-day. ZEENAT NoorJahan \u2014 Shah Nawaz \u2014 Yakub Daily 3, 6, 9 P.M.",
+   "ocr_score": 0.9745,
+   "slices": 1
+  },
+  {
+   "box": [
+    284.4,
+    1261.7,
+    514.1,
+    1341.5
+   ],
+   "conf": 0.6248,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r062",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      287,
+      1268,
+      402,
+      1295
+     ],
+     "text": "MAJESTIC",
+     "score": 1.0
+    },
+    {
+     "box": [
+      405,
+      1268,
+      509,
+      1282
+     ],
+     "text": "WELLESLEY ST.",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      404,
+      1283,
+      507,
+      1296
+     ],
+     "text": "Phone: 2091 Cal",
+     "score": 0.9956
+    },
+    {
+     "box": [
+      322,
+      1317,
+      383,
+      1331
+     ],
+     "text": "of To-day",
+     "score": 0.9998
+    }
+   ],
+   "text": "MAJESTIC WELLESLEY ST. Phone: 2091 Cal of To-day",
+   "ocr_score": 0.9988,
+   "slices": 1
+  },
+  {
+   "box": [
+    513.7,
+    1263.6,
+    745.3,
+    1852.2
+   ],
+   "conf": 0.923,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r063",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      718,
+      1318,
+      734,
+      1332
+     ],
+     "text": "\u5c71",
+     "score": 0.6566
+    },
+    {
+     "box": [
+      529,
+      1327,
+      711,
+      1392
+     ],
+     "text": "3hAA",
+     "score": 0.4033
+    },
+    {
+     "box": [
+      606,
+      1381,
+      740,
+      1438
+     ],
+     "text": "aier\"",
+     "score": 0.8073
+    },
+    {
+     "box": [
+      557,
+      1444,
+      701,
+      1463
+     ],
+     "text": "The Film Story Set",
+     "score": 1.0
+    },
+    {
+     "box": [
+      620,
+      1469,
+      638,
+      1481
+     ],
+     "text": "Of",
+     "score": 0.9747
+    },
+    {
+     "box": [
+      561,
+      1491,
+      696,
+      1505
+     ],
+     "text": "NEW THEATRE'S",
+     "score": 0.9912
+    },
+    {
+     "box": [
+      552,
+      1521,
+      704,
+      1536
+     ],
+     "text": "EVER BRIGHT PICTURE",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      542,
+      1550,
+      712,
+      1580
+     ],
+     "text": "UDAYER PATHEY",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      537,
+      1589,
+      719,
+      1604
+     ],
+     "text": "Is an outstanding success due",
+     "score": 0.9815
+    },
+    {
+     "box": [
+      538,
+      1607,
+      600,
+      1621
+     ],
+     "text": "to expert",
+     "score": 0.9805
+    },
+    {
+     "box": [
+      611,
+      1606,
+      662,
+      1617
+     ],
+     "text": "direction.",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      674,
+      1607,
+      718,
+      1618
+     ],
+     "text": "life-like",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      538,
+      1619,
+      621,
+      1636
+     ],
+     "text": "personification",
+     "score": 0.9927
+    },
+    {
+     "box": [
+      632,
+      1622,
+      657,
+      1633
+     ],
+     "text": "and",
+     "score": 1.0
+    },
+    {
+     "box": [
+      670,
+      1622,
+      719,
+      1633
+     ],
+     "text": "sonorous",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      539,
+      1636,
+      615,
+      1649
+     ],
+     "text": "melodies of",
+     "score": 0.9953
+    },
+    {
+     "box": [
+      621,
+      1635,
+      669,
+      1648
+     ],
+     "text": "talented",
+     "score": 1.0
+    },
+    {
+     "box": [
+      678,
+      1634,
+      719,
+      1647
+     ],
+     "text": "artists.",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      553,
+      1656,
+      617,
+      1673
+     ],
+     "text": "VE 2536",
+     "score": 0.9952
+    },
+    {
+     "box": [
+      569,
+      1678,
+      585,
+      1690
+     ],
+     "text": "to",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      553,
+      1693,
+      614,
+      1707
+     ],
+     "text": "VE 2544",
+     "score": 0.9909
+    },
+    {
+     "box": [
+      548,
+      1728,
+      715,
+      1766
+     ],
+     "text": "COLUMBIA",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      523,
+      1781,
+      735,
+      1798
+     ],
+     "text": "Columbia Graphophone Co.,",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      611,
+      1798,
+      645,
+      1815
+     ],
+     "text": "Ltd.",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      547,
+      1820,
+      711,
+      1835
+     ],
+     "text": "Dum-Dum-Bombay-Madras",
+     "score": 0.9742
+    },
+    {
+     "box": [
+      583,
+      1835,
+      675,
+      1848
+     ],
+     "text": "-Delhi-Lahore.",
+     "score": 0.986
+    },
+    {
+     "box": [
+      696,
+      1846,
+      731,
+      1857
+     ],
+     "text": "CV-58",
+     "score": 0.9978
+    }
+   ],
+   "text": "\u5c71 3hAA aier\" The Film Story Set Of NEW THEATRE'S EVER BRIGHT PICTURE UDAYER PATHEY Is an outstanding success due to expert direction. life-like personification and sonorous melodies of talented artists. VE 2536 to VE 2544 COLUMBIA Columbia Graphophone Co., Ltd. Dum-Dum-Bombay-Madras -Delhi-Lahore. CV-58",
+   "ocr_score": 0.9527,
+   "slices": 1
+  },
+  {
+   "box": [
+    746.0,
+    1286.0,
+    973.3,
+    1388.8
+   ],
+   "conf": 0.9228,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r064",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      758,
+      1287,
+      883,
+      1299
+     ],
+     "text": "Obituary:-The death",
+     "score": 0.9569
+    },
+    {
+     "box": [
+      887,
+      1288,
+      970,
+      1297
+     ],
+     "text": "took place on",
+     "score": 0.9286
+    },
+    {
+     "box": [
+      747,
+      1296,
+      884,
+      1307
+     ],
+     "text": "Saturday or Dr. Basanta",
+     "score": 0.9801
+    },
+    {
+     "box": [
+      885,
+      1295,
+      971,
+      1306
+     ],
+     "text": "Kumar Bhatta-",
+     "score": 0.9741
+    },
+    {
+     "box": [
+      749,
+      1306,
+      794,
+      1316
+     ],
+     "text": "charyya",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      794,
+      1304,
+      972,
+      1316
+     ],
+     "text": "(77). the oldest medical practi-",
+     "score": 0.9897
+    },
+    {
+     "box": [
+      746,
+      1312,
+      970,
+      1325
+     ],
+     "text": "Lloner of Serampore, after a brief fllness.",
+     "score": 0.872
+    },
+    {
+     "box": [
+      746,
+      1320,
+      972,
+      1333
+     ],
+     "text": "He was a Munlcipai Commissioner for a",
+     "score": 0.9597
+    },
+    {
+     "box": [
+      746,
+      1329,
+      973,
+      1342
+     ],
+     "text": "long time and Vice-chalrman for two",
+     "score": 0.9664
+    },
+    {
+     "box": [
+      746,
+      1337,
+      972,
+      1351
+     ],
+     "text": "terms. He is survived by his widow, a",
+     "score": 0.9656
+    },
+    {
+     "box": [
+      745,
+      1346,
+      890,
+      1359
+     ],
+     "text": "son and three daughters.",
+     "score": 0.9792
+    },
+    {
+     "box": [
+      902,
+      1348,
+      970,
+      1357
+     ],
+     "text": "The Seram-",
+     "score": 0.9461
+    },
+    {
+     "box": [
+      746,
+      1355,
+      869,
+      1368
+     ],
+     "text": "pore Municipal office",
+     "score": 0.9909
+    },
+    {
+     "box": [
+      863,
+      1356,
+      972,
+      1367
+     ],
+     "text": "and the schools of",
+     "score": 0.9872
+    },
+    {
+     "box": [
+      747,
+      1364,
+      866,
+      1376
+     ],
+     "text": "the town were closed",
+     "score": 0.999
+    },
+    {
+     "box": [
+      868,
+      1366,
+      969,
+      1374
+     ],
+     "text": "as a mark o\u00ed res-",
+     "score": 0.9252
+    },
+    {
+     "box": [
+      745,
+      1373,
+      856,
+      1386
+     ],
+     "text": "pect to his memory",
+     "score": 0.9959
+    }
+   ],
+   "text": "Obituary:-The death took place on Saturday or Dr. Basanta Kumar Bhattacharyya (77). the oldest medical practi- Lloner of Serampore, after a brief fllness. He was a Munlcipai Commissioner for a long time and Vice-chalrman for two terms. He is survived by his widow, a son and three daughters. The Serampore Municipal office and the schools of the town were closed as a mark o\u00ed respect to his memory",
+   "ocr_score": 0.9657,
+   "slices": 1
+  },
+  {
+   "box": [
+    1217.3,
+    1267.7,
+    1659.9,
+    1627.5
+   ],
+   "conf": 0.9402,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r065",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1256,
+      1288,
+      1616,
+      1311
+     ],
+     "text": "COMING SHORTLY! FERRANTI (746) RADIO",
+     "score": 0.9941
+    },
+    {
+     "box": [
+      1481,
+      1320,
+      1617,
+      1334
+     ],
+     "text": "A.C.D.C. ALL WAVES",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      1493,
+      1337,
+      1607,
+      1350
+     ],
+     "text": "INDIA RECEIVER",
+     "score": 0.9771
+    },
+    {
+     "box": [
+      1460,
+      1357,
+      1639,
+      1369
+     ],
+     "text": "Imported by the Govt. of India",
+     "score": 0.9807
+    },
+    {
+     "box": [
+      1462,
+      1378,
+      1636,
+      1391
+     ],
+     "text": "For full particulars write us-",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      1462,
+      1397,
+      1637,
+      1410
+     ],
+     "text": "We Import from U. S. A. and",
+     "score": 0.9888
+    },
+    {
+     "box": [
+      1530,
+      1411,
+      1567,
+      1426
+     ],
+     "text": "U. K.",
+     "score": 0.8885
+    },
+    {
+     "box": [
+      1462,
+      1431,
+      1636,
+      1444
+     ],
+     "text": "Radio Testing Meter, Valves.",
+     "score": 0.9682
+    },
+    {
+     "box": [
+      1462,
+      1447,
+      1636,
+      1461
+     ],
+     "text": "Condensers, Loud Speakers,",
+     "score": 0.9878
+    },
+    {
+     "box": [
+      1461,
+      1463,
+      1636,
+      1476
+     ],
+     "text": "Reslstanee, Transfer-",
+     "score": 0.914
+    },
+    {
+     "box": [
+      1461,
+      1477,
+      1637,
+      1491
+     ],
+     "text": "ness Chakers, Radio Hard",
+     "score": 0.9821
+    },
+    {
+     "box": [
+      1460,
+      1492,
+      1636,
+      1507
+     ],
+     "text": "Wares, Bulgin Produets, etc.",
+     "score": 0.9678
+    },
+    {
+     "box": [
+      1461,
+      1508,
+      1636,
+      1522
+     ],
+     "text": "ete. (Everything in Radio &",
+     "score": 0.9548
+    },
+    {
+     "box": [
+      1461,
+      1523,
+      1560,
+      1536
+     ],
+     "text": "P. A. Amplifier).",
+     "score": 0.9813
+    },
+    {
+     "box": [
+      1460,
+      1539,
+      1636,
+      1557
+     ],
+     "text": "WE DO RADIO SERVICE",
+     "score": 0.9733
+    },
+    {
+     "box": [
+      1521,
+      1555,
+      1573,
+      1569
+     ],
+     "text": "WORKS.",
+     "score": 0.9221
+    },
+    {
+     "box": [
+      1293,
+      1579,
+      1583,
+      1598
+     ],
+     "text": "RADIO&PHOTOSTORES",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1233,
+      1594,
+      1640,
+      1611
+     ],
+     "text": "44B, Rohert St., ChittaranJan Avenue, South. P.O. Howhazar, Ca). (B.B. 4482)",
+     "score": 0.911
+    }
+   ],
+   "text": "COMING SHORTLY! FERRANTI (746) RADIO A.C.D.C. ALL WAVES INDIA RECEIVER Imported by the Govt. of India For full particulars write us- We Import from U. S. A. and U. K. Radio Testing Meter, Valves. Condensers, Loud Speakers, Reslstanee, Transferness Chakers, Radio Hard Wares, Bulgin Produets, etc. ete. (Everything in Radio & P. A. Amplifier). WE DO RADIO SERVICE WORKS. RADIO&PHOTOSTORES 44B, Rohert St., ChittaranJan Avenue, South. P.O. Howhazar, Ca). (B.B. 4482)",
+   "ocr_score": 0.966,
+   "slices": 1
+  },
+  {
+   "box": [
+    745.9,
+    1390.8,
+    972.5,
+    1501.5
+   ],
+   "conf": 0.9226,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r066",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      756,
+      1390,
+      972,
+      1404
+     ],
+     "text": "Hengal Tanning Institute:-The An-",
+     "score": 0.944
+    },
+    {
+     "box": [
+      746,
+      1400,
+      970,
+      1412
+     ],
+     "text": "nual Soclal Gathering & Students' Re-",
+     "score": 0.9476
+    },
+    {
+     "box": [
+      746,
+      1408,
+      971,
+      1422
+     ],
+     "text": "union will be held at the Inatitute",
+     "score": 0.9514
+    },
+    {
+     "box": [
+      746,
+      1418,
+      971,
+      1430
+     ],
+     "text": "Premises, Canal South Road. Pagladanga",
+     "score": 0.9964
+    },
+    {
+     "box": [
+      745,
+      1424,
+      971,
+      1440
+     ],
+     "text": "and at the University Institute Hall.",
+     "score": 0.9158
+    },
+    {
+     "box": [
+      746,
+      1435,
+      969,
+      1446
+     ],
+     "text": "College Square, Calcutta, on the Gth &",
+     "score": 0.9638
+    },
+    {
+     "box": [
+      747,
+      1442,
+      968,
+      1456
+     ],
+     "text": "7th \u00c1pril. 1946 respectively at 5-30 P.M",
+     "score": 0.9602
+    },
+    {
+     "box": [
+      745,
+      1450,
+      972,
+      1465
+     ],
+     "text": "Mr. N. R. Sarker, Ex-Member, Viceroy's",
+     "score": 0.9751
+    },
+    {
+     "box": [
+      748,
+      1463,
+      861,
+      1472
+     ],
+     "text": "ExecutiveCouncil.",
+     "score": 0.979
+    },
+    {
+     "box": [
+      857,
+      1460,
+      971,
+      1472
+     ],
+     "text": "will be the Chiet",
+     "score": 0.9608
+    },
+    {
+     "box": [
+      745,
+      1468,
+      971,
+      1482
+     ],
+     "text": "Guest. Dr. A Karim. Ph.D. (London) etc.",
+     "score": 0.9703
+    },
+    {
+     "box": [
+      748,
+      1480,
+      895,
+      1490
+     ],
+     "text": "DirectorofIndustries,",
+     "score": 0.996
+    },
+    {
+     "box": [
+      894,
+      1477,
+      970,
+      1489
+     ],
+     "text": "Bengal,wi",
+     "score": 0.9085
+    },
+    {
+     "box": [
+      744,
+      1486,
+      788,
+      1501
+     ],
+     "text": "preside.",
+     "score": 0.9841
+    }
+   ],
+   "text": "Hengal Tanning Institute:-The Annual Soclal Gathering & Students' Reunion will be held at the Inatitute Premises, Canal South Road. Pagladanga and at the University Institute Hall. College Square, Calcutta, on the Gth & 7th \u00c1pril. 1946 respectively at 5-30 P.M Mr. N. R. Sarker, Ex-Member, Viceroy's ExecutiveCouncil. will be the Chiet Guest. Dr. A Karim. Ph.D. (London) etc. DirectorofIndustries, Bengal,wi preside.",
+   "ocr_score": 0.9609,
+   "slices": 1
+  },
+  {
+   "box": [
+    59.8,
+    1438.8,
+    283.7,
+    1510.7
+   ],
+   "conf": 0.7091,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r067",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      87,
+      1440,
+      251,
+      1456
+     ],
+     "text": "CHARITYSHOW",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      139,
+      1454,
+      198,
+      1466
+     ],
+     "text": "In Ald Of",
+     "score": 0.9748
+    },
+    {
+     "box": [
+      87,
+      1464,
+      247,
+      1482
+     ],
+     "text": "P. G. M. HOSPITAL,",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      136,
+      1481,
+      204,
+      1496
+     ],
+     "text": "Tollygunge.",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      157,
+      1496,
+      182,
+      1510
+     ],
+     "text": "AT",
+     "score": 0.9999
+    }
+   ],
+   "text": "CHARITYSHOW In Ald Of P. G. M. HOSPITAL, Tollygunge. AT",
+   "ocr_score": 0.9938,
+   "slices": 1
+  },
+  {
+   "box": [
+    54.6,
+    1469.9,
+    284.7,
+    1646.5
+   ],
+   "conf": 0.7838,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r068",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      88,
+      1463,
+      247,
+      1482
+     ],
+     "text": "P. G. M. HOSPITAL,",
+     "score": 0.9939
+    },
+    {
+     "box": [
+      137,
+      1482,
+      202,
+      1493
+     ],
+     "text": "Tollygunge.",
+     "score": 0.9964
+    },
+    {
+     "box": [
+      159,
+      1495,
+      181,
+      1509
+     ],
+     "text": "AT",
+     "score": 1.0
+    },
+    {
+     "box": [
+      69,
+      1512,
+      270,
+      1536
+     ],
+     "text": "CROWN CINEMA",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      143,
+      1536,
+      195,
+      1550
+     ],
+     "text": "10 A.M.",
+     "score": 0.9326
+    },
+    {
+     "box": [
+      92,
+      1552,
+      245,
+      1570
+     ],
+     "text": "7th APRIL, SUNDAY",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      77,
+      1568,
+      261,
+      1587
+     ],
+     "text": "SADHONABOSE",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      160,
+      1586,
+      178,
+      1598
+     ],
+     "text": "IN",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      66,
+      1600,
+      274,
+      1625
+     ],
+     "text": "SANKAR PARVATI",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      98,
+      1623,
+      241,
+      1637
+     ],
+     "text": "BOOK IN ADVANCE.",
+     "score": 0.9979
+    },
+    {
+     "box": [
+      236,
+      1634,
+      269,
+      1648
+     ],
+     "text": "4278K",
+     "score": 0.9995
+    }
+   ],
+   "text": "P. G. M. HOSPITAL, Tollygunge. AT CROWN CINEMA 10 A.M. 7th APRIL, SUNDAY SADHONABOSE IN SANKAR PARVATI BOOK IN ADVANCE. 4278K",
+   "ocr_score": 0.9923,
+   "slices": 1
+  },
+  {
+   "box": [
+    286.0,
+    1470.4,
+    513.4,
+    1572.2
+   ],
+   "conf": 0.8653,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r069",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      328,
+      1478,
+      472,
+      1496
+     ],
+     "text": "78th & LAST WEEK",
+     "score": 0.9979
+    },
+    {
+     "box": [
+      300,
+      1495,
+      497,
+      1507
+     ],
+     "text": "The Most Tremendous Attraction",
+     "score": 0.9947
+    },
+    {
+     "box": [
+      299,
+      1506,
+      498,
+      1519
+     ],
+     "text": "that ever flashed on our Screen.",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      311,
+      1517,
+      474,
+      1530
+     ],
+     "text": "S. R. HEMMAD Presents",
+     "score": 0.9865
+    },
+    {
+     "box": [
+      293,
+      1535,
+      507,
+      1566
+     ],
+     "text": "mane-na-mana",
+     "score": 0.9703
+    }
+   ],
+   "text": "78th & LAST WEEK The Most Tremendous Attraction that ever flashed on our Screen. S. R. HEMMAD Presents mane-na-mana",
+   "ocr_score": 0.9895,
+   "slices": 1
+  },
+  {
+   "box": [
+    745.6,
+    1504.6,
+    972.0,
+    1623.5
+   ],
+   "conf": 0.9237,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r070",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      754,
+      1503,
+      955,
+      1519
+     ],
+     "text": "Calcutta University Institute :\u2014At",
+     "score": 0.9648
+    },
+    {
+     "box": [
+      958,
+      1507,
+      969,
+      1516
+     ],
+     "text": "8",
+     "score": 0.8323
+    },
+    {
+     "box": [
+      746,
+      1514,
+      959,
+      1527
+     ],
+     "text": "meeting of the General Committee",
+     "score": 0.9648
+    },
+    {
+     "box": [
+      956,
+      1515,
+      969,
+      1525
+     ],
+     "text": "of",
+     "score": 0.9937
+    },
+    {
+     "box": [
+      745,
+      1520,
+      972,
+      1537
+     ],
+     "text": "the Institue held recently under the",
+     "score": 0.9461
+    },
+    {
+     "box": [
+      746,
+      1532,
+      937,
+      1544
+     ],
+     "text": "chairmanship of Mr. Sachindra",
+     "score": 0.9831
+    },
+    {
+     "box": [
+      941,
+      1532,
+      971,
+      1543
+     ],
+     "text": "Nath",
+     "score": 0.9954
+    },
+    {
+     "box": [
+      747,
+      1540,
+      938,
+      1552
+     ],
+     "text": "Banerjee. Registrar-in-Insolvency.",
+     "score": 0.9434
+    },
+    {
+     "box": [
+      942,
+      1540,
+      971,
+      1551
+     ],
+     "text": "High",
+     "score": 1.0
+    },
+    {
+     "box": [
+      745,
+      1546,
+      972,
+      1563
+     ],
+     "text": "Court. Caleutla. and President of the",
+     "score": 0.9055
+    },
+    {
+     "box": [
+      746,
+      1556,
+      971,
+      1570
+     ],
+     "text": "Athletic Section, C. U. I. the following",
+     "score": 0.9495
+    },
+    {
+     "box": [
+      745,
+      1563,
+      971,
+      1580
+     ],
+     "text": "senior members were elected to the Exe-",
+     "score": 0.9755
+    },
+    {
+     "box": [
+      925,
+      1575,
+      969,
+      1585
+     ],
+     "text": "Messrs.",
+     "score": 0.9704
+    },
+    {
+     "box": [
+      746,
+      1582,
+      968,
+      1596
+     ],
+     "text": "Samarendra Nath Bose, N. C. Bural, Prof.",
+     "score": 0.9575
+    },
+    {
+     "box": [
+      746,
+      1592,
+      843,
+      1604
+     ],
+     "text": "Hiren Majumdar,",
+     "score": 0.9534
+    },
+    {
+     "box": [
+      846,
+      1591,
+      968,
+      1603
+     ],
+     "text": "Anath Bandhu Duti",
+     "score": 0.9622
+    },
+    {
+     "box": [
+      745,
+      1600,
+      844,
+      1613
+     ],
+     "text": "D. N. Bisi. P. C.",
+     "score": 0.8576
+    },
+    {
+     "box": [
+      845,
+      1598,
+      971,
+      1614
+     ],
+     "text": "Das, Ram Chowdhuri",
+     "score": 0.9675
+    },
+    {
+     "box": [
+      745,
+      1610,
+      843,
+      1622
+     ],
+     "text": "and Susil Ghosh,",
+     "score": 0.9883
+    }
+   ],
+   "text": "Calcutta University Institute :\u2014At 8 meeting of the General Committee of the Institue held recently under the chairmanship of Mr. Sachindra Nath Banerjee. Registrar-in-Insolvency. High Court. Caleutla. and President of the Athletic Section, C. U. I. the following senior members were elected to the Exe- Messrs. Samarendra Nath Bose, N. C. Bural, Prof. Hiren Majumdar, Anath Bandhu Duti D. N. Bisi. P. C. Das, Ram Chowdhuri and Susil Ghosh,",
+   "ocr_score": 0.9532,
+   "slices": 1
+  },
+  {
+   "box": [
+    285.4,
+    1576.3,
+    513.8,
+    1681.1
+   ],
+   "conf": 0.7562,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r071",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      319,
+      1582,
+      479,
+      1594
+     ],
+     "text": "A New Century Production",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      289,
+      1594,
+      395,
+      1606
+     ],
+     "text": "Story & Direction",
+     "score": 0.9977
+    },
+    {
+     "box": [
+      403,
+      1592,
+      510,
+      1606
+     ],
+     "text": "SAILAJANANDA",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      290,
+      1606,
+      353,
+      1616
+     ],
+     "text": "Starring:",
+     "score": 0.9898
+    },
+    {
+     "box": [
+      355,
+      1606,
+      397,
+      1616
+     ],
+     "text": "Molina,",
+     "score": 0.9971
+    },
+    {
+     "box": [
+      404,
+      1605,
+      510,
+      1617
+     ],
+     "text": "Renuka, Sandhya,",
+     "score": 0.9882
+    },
+    {
+     "box": [
+      289,
+      1616,
+      511,
+      1628
+     ],
+     "text": "Sabitri, Ahindra, Jahar, Dhiraj, Phani",
+     "score": 0.9797
+    },
+    {
+     "box": [
+      289,
+      1628,
+      373,
+      1640
+     ],
+     "text": "Roy, Santosh,",
+     "score": 0.9708
+    },
+    {
+     "box": [
+      377,
+      1628,
+      511,
+      1639
+     ],
+     "text": "Nabadwip and many",
+     "score": 0.9766
+    },
+    {
+     "box": [
+      379,
+      1639,
+      418,
+      1650
+     ],
+     "text": "others",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      289,
+      1650,
+      371,
+      1672
+     ],
+     "text": "PURABI",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      384,
+      1650,
+      490,
+      1661
+     ],
+     "text": "Phone: B.B. \u20ac692",
+     "score": 0.9492
+    },
+    {
+     "box": [
+      396,
+      1662,
+      497,
+      1674
+     ],
+     "text": "Daily 3, 6, 9 P.M.",
+     "score": 0.9457
+    }
+   ],
+   "text": "A New Century Production Story & Direction SAILAJANANDA Starring: Molina, Renuka, Sandhya, Sabitri, Ahindra, Jahar, Dhiraj, Phani Roy, Santosh, Nabadwip and many others PURABI Phone: B.B. \u20ac692 Daily 3, 6, 9 P.M.",
+   "ocr_score": 0.9841,
+   "slices": 1
+  },
+  {
+   "box": [
+    55.4,
+    1652.0,
+    285.9,
+    1818.0
+   ],
+   "conf": 0.6673,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r072",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      109,
+      1656,
+      170,
+      1669
+     ],
+     "text": "OPENING",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      180,
+      1655,
+      231,
+      1668
+     ],
+     "text": "TO-DAY",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      90,
+      1671,
+      249,
+      1689
+     ],
+     "text": "EAGLE-LIONS",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      89,
+      1692,
+      251,
+      1705
+     ],
+     "text": "Special Anniversary Offering",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      99,
+      1713,
+      239,
+      1732
+     ],
+     "text": "NOEL COWARD'S",
+     "score": 0.9659
+    },
+    {
+     "box": [
+      65,
+      1737,
+      275,
+      1764
+     ],
+     "text": "BRIEF ENCOUNTER",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      58,
+      1761,
+      283,
+      1780
+     ],
+     "text": "Starring Celia Johnson. Trevor Howard",
+     "score": 0.9694
+    },
+    {
+     "box": [
+      65,
+      1783,
+      87,
+      1798
+     ],
+     "text": "AT",
+     "score": 1.0
+    },
+    {
+     "box": [
+      96,
+      1781,
+      247,
+      1808
+     ],
+     "text": "NEW EMPIRE",
+     "score": 0.9978
+    },
+    {
+     "box": [
+      250,
+      1782,
+      282,
+      1796
+     ],
+     "text": "CAL.",
+     "score": 0.977
+    },
+    {
+     "box": [
+      59,
+      1797,
+      90,
+      1811
+     ],
+     "text": "THE",
+     "score": 1.0
+    },
+    {
+     "box": [
+      255,
+      1794,
+      281,
+      1808
+     ],
+     "text": "200.",
+     "score": 0.9979
+    },
+    {
+     "box": [
+      126,
+      1812,
+      216,
+      1824
+     ],
+     "text": "3 : 6 & 9 P.M.",
+     "score": 0.8939
+    }
+   ],
+   "text": "OPENING TO-DAY EAGLE-LIONS Special Anniversary Offering NOEL COWARD'S BRIEF ENCOUNTER Starring Celia Johnson. Trevor Howard AT NEW EMPIRE CAL. THE 200. 3 : 6 & 9 P.M.",
+   "ocr_score": 0.9847,
+   "slices": 1
+  },
+  {
+   "box": [
+    768.2,
+    1626.5,
+    944.5,
+    1646.3
+   ],
+   "conf": 0.3413,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "headline:0.26"
+   ],
+   "id": "r073",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      770,
+      1627,
+      944,
+      1644
+     ],
+     "text": "OFFICIAL & PERSONAL",
+     "score": 0.9991
+    }
+   ],
+   "text": "OFFICIAL & PERSONAL",
+   "ocr_score": 0.9991,
+   "slices": 1
+  },
+  {
+   "box": [
+    973.7,
+    1654.7,
+    1201.3,
+    2273.9
+   ],
+   "conf": 0.8906,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r074",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1026,
+      1704,
+      1152,
+      1724
+     ],
+     "text": "CADBURY'S",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1024,
+      1724,
+      1153,
+      1747
+     ],
+     "text": "CHOCOLATE",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1025,
+      1759,
+      1152,
+      1780
+     ],
+     "text": "BOURNVITA",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1025,
+      1794,
+      1152,
+      1815
+     ],
+     "text": "BOURNVILLE",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1049,
+      1816,
+      1125,
+      1836
+     ],
+     "text": "COCOA",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      1029,
+      1873,
+      1150,
+      1892
+     ],
+     "text": "World-famous pro-",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1029,
+      1891,
+      1151,
+      1907
+     ],
+     "text": "ducts whose flavour",
+     "score": 0.9909
+    },
+    {
+     "box": [
+      1028,
+      1906,
+      1152,
+      1925
+     ],
+     "text": "and unvarying",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1029,
+      1923,
+      1151,
+      1940
+     ],
+     "text": "excellence will,",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1029,
+      1940,
+      1152,
+      1957
+     ],
+     "text": "when shipments are",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1029,
+      1956,
+      1152,
+      1972
+     ],
+     "text": "released, once more",
+     "score": 0.9777
+    },
+    {
+     "box": [
+      1028,
+      1972,
+      1152,
+      1989
+     ],
+     "text": "emphasize that",
+     "score": 0.9978
+    },
+    {
+     "box": [
+      988,
+      2003,
+      1188,
+      2059
+     ],
+     "text": "CADBURY",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1035,
+      2065,
+      1144,
+      2093
+     ],
+     "text": "means",
+     "score": 1.0
+    },
+    {
+     "box": [
+      985,
+      2095,
+      1191,
+      2161
+     ],
+     "text": "QUALITY",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1134,
+      2244,
+      1155,
+      2256
+     ],
+     "text": "arM",
+     "score": 0.6189
+    }
+   ],
+   "text": "CADBURY'S CHOCOLATE BOURNVITA BOURNVILLE COCOA World-famous products whose flavour and unvarying excellence will, when shipments are released, once more emphasize that CADBURY means QUALITY arM",
+   "ocr_score": 0.974,
+   "slices": 1
+  },
+  {
+   "box": [
+    1214.3,
+    1651.1,
+    1657.1,
+    1957.3
+   ],
+   "conf": 0.9272,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r075",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1242,
+      1667,
+      1439,
+      1683
+     ],
+     "text": "Gram: \"Presswork,\" Barnagore.",
+     "score": 0.9846
+    },
+    {
+     "box": [
+      1524,
+      1669,
+      1627,
+      1683
+     ],
+     "text": "Phone: B.B. 6853.",
+     "score": 0.9351
+    },
+    {
+     "box": [
+      1240,
+      1688,
+      1632,
+      1732
+     ],
+     "text": "METAL PRESS WORKS",
+     "score": 0.9733
+    },
+    {
+     "box": [
+      1381,
+      1738,
+      1489,
+      1763
+     ],
+     "text": "LIMITED",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1244,
+      1773,
+      1630,
+      1795
+     ],
+     "text": "156, VICTORIA ROAD, BARNAGORE (24-Parganas)",
+     "score": 0.9944
+    },
+    {
+     "box": [
+      1378,
+      1811,
+      1494,
+      1828
+     ],
+     "text": "Manufacturers of",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1324,
+      1842,
+      1546,
+      1862
+     ],
+     "text": "SHEET METAL CONTAINERS",
+     "score": 0.9965
+    },
+    {
+     "box": [
+      1324,
+      1871,
+      1544,
+      1890
+     ],
+     "text": "OF VARIOUS DESCRIPTIONS.",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      1290,
+      1908,
+      1578,
+      1932
+     ],
+     "text": "TRIALSOLICITED",
+     "score": 1.0
+    }
+   ],
+   "text": "Gram: \"Presswork,\" Barnagore. Phone: B.B. 6853. METAL PRESS WORKS LIMITED 156, VICTORIA ROAD, BARNAGORE (24-Parganas) Manufacturers of SHEET METAL CONTAINERS OF VARIOUS DESCRIPTIONS. TRIALSOLICITED",
+   "ocr_score": 0.9869,
+   "slices": 1
+  },
+  {
+   "box": [
+    284.2,
+    1680.8,
+    517.7,
+    2171.7
+   ],
+   "conf": 0.8803,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r076",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      356,
+      1691,
+      446,
+      1718
+     ],
+     "text": "Opening",
+     "score": 1.0
+    },
+    {
+     "box": [
+      338,
+      1723,
+      463,
+      1747
+     ],
+     "text": "TO-DAY",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      345,
+      1758,
+      455,
+      1772
+     ],
+     "text": "PIONEER FILMS'",
+     "score": 0.9751
+    },
+    {
+     "box": [
+      334,
+      1779,
+      467,
+      1792
+     ],
+     "text": "Devotional Masterpiece",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      306,
+      1835,
+      486,
+      1887
+     ],
+     "text": "HARISH CHANDRA",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      290,
+      1910,
+      512,
+      1926
+     ],
+     "text": "The Greatest Achievement of Screen",
+     "score": 0.9863
+    },
+    {
+     "box": [
+      360,
+      1927,
+      444,
+      1940
+     ],
+     "text": "Entertainment",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      322,
+      1946,
+      382,
+      1957
+     ],
+     "text": "SO REAL",
+     "score": 0.9635
+    },
+    {
+     "box": [
+      404,
+      1945,
+      482,
+      1959
+     ],
+     "text": "SO HUMAN",
+     "score": 0.9854
+    },
+    {
+     "box": [
+      313,
+      1964,
+      489,
+      1979
+     ],
+     "text": "SO FILLED WITH PATHOS",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      344,
+      1983,
+      457,
+      1997
+     ],
+     "text": "SMILE & TEARS",
+     "score": 0.9962
+    },
+    {
+     "box": [
+      369,
+      2005,
+      435,
+      2030
+     ],
+     "text": "RAJA",
+     "score": 1.0
+    },
+    {
+     "box": [
+      292,
+      2039,
+      511,
+      2060
+     ],
+     "text": "HARISH CHANDRA",
+     "score": 0.9869
+    },
+    {
+     "box": [
+      305,
+      2069,
+      500,
+      2084
+     ],
+     "text": "Direction: PROFULLA GHOSH",
+     "score": 0.9817
+    },
+    {
+     "box": [
+      293,
+      2085,
+      512,
+      2098
+     ],
+     "text": "With Shanti Gupta, Biney Goswami,",
+     "score": 0.9627
+    },
+    {
+     "box": [
+      293,
+      2100,
+      512,
+      2113
+     ],
+     "text": "Vaskar Deb, Chameli, Indu Mukherji.",
+     "score": 0.9045
+    },
+    {
+     "box": [
+      293,
+      2114,
+      513,
+      2127
+     ],
+     "text": "It's a Picture that one would like to",
+     "score": 0.9962
+    },
+    {
+     "box": [
+      308,
+      2130,
+      484,
+      2143
+     ],
+     "text": "see and Enjoy over & again..",
+     "score": 0.9724
+    },
+    {
+     "box": [
+      344,
+      2146,
+      461,
+      2155
+     ],
+     "text": "Simultaneously At-",
+     "score": 0.9456
+    }
+   ],
+   "text": "Opening TO-DAY PIONEER FILMS' Devotional Masterpiece HARISH CHANDRA The Greatest Achievement of Screen Entertainment SO REAL SO HUMAN SO FILLED WITH PATHOS SMILE & TEARS RAJA HARISH CHANDRA Direction: PROFULLA GHOSH With Shanti Gupta, Biney Goswami, Vaskar Deb, Chameli, Indu Mukherji. It's a Picture that one would like to see and Enjoy over & again.. Simultaneously At-",
+   "ocr_score": 0.9818,
+   "slices": 1
+  },
+  {
+   "box": [
+    745.4,
+    1669.8,
+    971.3,
+    1691.2
+   ],
+   "conf": 0.3781,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r077",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      851,
+      1663,
+      964,
+      1673
+     ],
+     "text": "CALCUTTA,Aprll 4.",
+     "score": 0.9312
+    },
+    {
+     "box": [
+      758,
+      1670,
+      970,
+      1682
+     ],
+     "text": "His Excellency presided at a meeting",
+     "score": 0.9961
+    },
+    {
+     "box": [
+      749,
+      1680,
+      933,
+      1691
+     ],
+     "text": "of his Advisers at the Secretariat",
+     "score": 0.9952
+    },
+    {
+     "box": [
+      759,
+      1688,
+      970,
+      1697
+     ],
+     "text": "His Excellency granted interviews to",
+     "score": 0.9691
+    }
+   ],
+   "text": "CALCUTTA,Aprll 4. His Excellency presided at a meeting of his Advisers at the Secretariat His Excellency granted interviews to",
+   "ocr_score": 0.9729,
+   "slices": 1
+  },
+  {
+   "box": [
+    745.7,
+    1679.5,
+    971.9,
+    1716.3
+   ],
+   "conf": 0.6831,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r078",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      758,
+      1673,
+      970,
+      1682
+     ],
+     "text": "His Excellency presided at a meeting",
+     "score": 0.9914
+    },
+    {
+     "box": [
+      748,
+      1681,
+      935,
+      1691
+     ],
+     "text": "of his Advisers at the Secretariat.",
+     "score": 0.9954
+    },
+    {
+     "box": [
+      757,
+      1685,
+      970,
+      1701
+     ],
+     "text": "His. Excellency granted interviews to",
+     "score": 0.9243
+    },
+    {
+     "box": [
+      747,
+      1696,
+      970,
+      1707
+     ],
+     "text": "Mr. H. S. Suhrawardy, Mr. D. J. Cohen",
+     "score": 0.9732
+    },
+    {
+     "box": [
+      746,
+      1704,
+      869,
+      1716
+     ],
+     "text": "and Mr. G. W. Tyson.",
+     "score": 0.9711
+    },
+    {
+     "box": [
+      755,
+      1710,
+      970,
+      1722
+     ],
+     "text": "The foliowing  had the honour of",
+     "score": 0.922
+    }
+   ],
+   "text": "His Excellency presided at a meeting of his Advisers at the Secretariat. His. Excellency granted interviews to Mr. H. S. Suhrawardy, Mr. D. J. Cohen and Mr. G. W. Tyson. The foliowing had the honour of",
+   "ocr_score": 0.9629,
+   "slices": 1
+  },
+  {
+   "box": [
+    744.9,
+    1713.9,
+    971.0,
+    1741.9
+   ],
+   "conf": 0.7586,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r079",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      748,
+      1707,
+      864,
+      1715
+     ],
+     "text": "and Mr. G. W. Tyson.",
+     "score": 0.9314
+    },
+    {
+     "box": [
+      759,
+      1714,
+      871,
+      1725
+     ],
+     "text": "Thefollowing had",
+     "score": 0.9714
+    },
+    {
+     "box": [
+      869,
+      1711,
+      971,
+      1724
+     ],
+     "text": "the honour of",
+     "score": 0.9828
+    },
+    {
+     "box": [
+      747,
+      1721,
+      970,
+      1733
+     ],
+     "text": "lunching with His Excellency and Lady",
+     "score": 0.953
+    },
+    {
+     "box": [
+      749,
+      1732,
+      882,
+      1741
+     ],
+     "text": "Burrows at Government",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      883,
+      1731,
+      923,
+      1740
+     ],
+     "text": "House:",
+     "score": 0.9979
+    },
+    {
+     "box": [
+      757,
+      1736,
+      970,
+      1747
+     ],
+     "text": "The Hon'bie Sir Sved Nasim All. Mr.",
+     "score": 0.8917
+    }
+   ],
+   "text": "and Mr. G. W. Tyson. Thefollowing had the honour of lunching with His Excellency and Lady Burrows at Government House: The Hon'bie Sir Sved Nasim All. Mr.",
+   "ocr_score": 0.961,
+   "slices": 1
+  },
+  {
+   "box": [
+    745.0,
+    1739.6,
+    971.2,
+    1767.1
+   ],
+   "conf": 0.7143,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r080",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      748,
+      1733,
+      923,
+      1741
+     ],
+     "text": "Burrows at Government House:",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      759,
+      1738,
+      968,
+      1750
+     ],
+     "text": "The Hon'ble Sir Syed Nasim All. Mr.",
+     "score": 0.9639
+    },
+    {
+     "box": [
+      748,
+      1747,
+      968,
+      1758
+     ],
+     "text": "L. R. Fawcus. Mr. and Mrs. O. M. Martin",
+     "score": 0.9896
+    },
+    {
+     "box": [
+      748,
+      1756,
+      953,
+      1767
+     ],
+     "text": "Mr. R. E. A. Ray and Mr. M. Clapham.",
+     "score": 0.9847
+    }
+   ],
+   "text": "Burrows at Government House: The Hon'ble Sir Syed Nasim All. Mr. L. R. Fawcus. Mr. and Mrs. O. M. Martin Mr. R. E. A. Ray and Mr. M. Clapham.",
+   "ocr_score": 0.9838,
+   "slices": 1
+  },
+  {
+   "box": [
+    54.5,
+    1777.1,
+    285.6,
+    1865.5
+   ],
+   "conf": 0.5755,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r081",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      65,
+      1785,
+      87,
+      1797
+     ],
+     "text": "AT",
+     "score": 1.0
+    },
+    {
+     "box": [
+      96,
+      1781,
+      246,
+      1809
+     ],
+     "text": "NEW EMPIRE",
+     "score": 0.999
+    },
+    {
+     "box": [
+      250,
+      1781,
+      281,
+      1796
+     ],
+     "text": "CAL",
+     "score": 1.0
+    },
+    {
+     "box": [
+      58,
+      1794,
+      90,
+      1812
+     ],
+     "text": "THE",
+     "score": 1.0
+    },
+    {
+     "box": [
+      255,
+      1794,
+      280,
+      1810
+     ],
+     "text": "200.",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      126,
+      1812,
+      216,
+      1825
+     ],
+     "text": "3 : 6 & 9 P.M.",
+     "score": 0.8458
+    },
+    {
+     "box": [
+      95,
+      1824,
+      247,
+      1838
+     ],
+     "text": "Released In India Through",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      61,
+      1841,
+      85,
+      1853
+     ],
+     "text": "Ms.",
+     "score": 0.9936
+    },
+    {
+     "box": [
+      89,
+      1837,
+      252,
+      1853
+     ],
+     "text": "British Distributors (India)",
+     "score": 0.9838
+    },
+    {
+     "box": [
+      257,
+      1839,
+      281,
+      1850
+     ],
+     "text": "Ltd.",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      212,
+      1850,
+      245,
+      1862
+     ],
+     "text": "4246K",
+     "score": 0.9981
+    }
+   ],
+   "text": "AT NEW EMPIRE CAL THE 200. 3 : 6 & 9 P.M. Released In India Through Ms. British Distributors (India) Ltd. 4246K",
+   "ocr_score": 0.9836,
+   "slices": 1
+  },
+  {
+   "box": [
+    745.3,
+    1764.8,
+    972.4,
+    1796.4
+   ],
+   "conf": 0.696,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r082",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      749,
+      1759,
+      952,
+      1766
+     ],
+     "text": "Mr. R. E. A. Ray and Mr. M. Clapham.",
+     "score": 0.9356
+    },
+    {
+     "box": [
+      757,
+      1763,
+      971,
+      1776
+     ],
+     "text": "Mr F. H. Moorhouse had the honour of",
+     "score": 0.9734
+    },
+    {
+     "box": [
+      748,
+      1773,
+      795,
+      1784
+     ],
+     "text": "dining",
+     "score": 0.9975
+    },
+    {
+     "box": [
+      791,
+      1773,
+      970,
+      1783
+     ],
+     "text": "with His Excellency and Lady",
+     "score": 0.9878
+    },
+    {
+     "box": [
+      748,
+      1782,
+      917,
+      1792
+     ],
+     "text": "Burrows at Government House.",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      757,
+      1789,
+      971,
+      1802
+     ],
+     "text": "Lady Burrows visited the Lady Dufferin",
+     "score": 0.9965
+    }
+   ],
+   "text": "Mr. R. E. A. Ray and Mr. M. Clapham. Mr F. H. Moorhouse had the honour of dining with His Excellency and Lady Burrows at Government House. Lady Burrows visited the Lady Dufferin",
+   "ocr_score": 0.9815,
+   "slices": 1
+  },
+  {
+   "box": [
+    745.9,
+    1800.7,
+    972.4,
+    1834.0
+   ],
+   "conf": 0.6416,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r083",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      760,
+      1795,
+      970,
+      1800
+     ],
+     "text": "Laay Blrrows vislted the Lauy Duaerln",
+     "score": 0.7841
+    },
+    {
+     "box": [
+      748,
+      1800,
+      965,
+      1809
+     ],
+     "text": "Victoria Hospital at 1, Amherst Street.",
+     "score": 0.9624
+    },
+    {
+     "box": [
+      758,
+      1806,
+      971,
+      1820
+     ],
+     "text": "Lady Burrows attended a Tea Party at",
+     "score": 0.9954
+    },
+    {
+     "box": [
+      748,
+      1817,
+      971,
+      1827
+     ],
+     "text": "the Scotish Church College, Cornwallls",
+     "score": 0.9799
+    },
+    {
+     "box": [
+      749,
+      1826,
+      787,
+      1834
+     ],
+     "text": "Sauare.",
+     "score": 0.9523
+    },
+    {
+     "box": [
+      758,
+      1832,
+      970,
+      1839
+     ],
+     "text": "Ataior GonoralPbllio B Eleming and",
+     "score": 0.6863
+    }
+   ],
+   "text": "Laay Blrrows vislted the Lauy Duaerln Victoria Hospital at 1, Amherst Street. Lady Burrows attended a Tea Party at the Scotish Church College, Cornwallls Sauare. Ataior GonoralPbllio B Eleming and",
+   "ocr_score": 0.8934,
+   "slices": 1
+  },
+  {
+   "box": [
+    747.9,
+    1791.3,
+    973.4,
+    1812.3
+   ],
+   "conf": 0.365,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r084",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      749,
+      1785,
+      919,
+      1792
+     ],
+     "text": "Burrows at Government House.",
+     "score": 0.9845
+    },
+    {
+     "box": [
+      758,
+      1790,
+      924,
+      1801
+     ],
+     "text": "Lady Burrows visited the Lady",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      919,
+      1791,
+      969,
+      1800
+     ],
+     "text": "Dufferin",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      748,
+      1798,
+      960,
+      1810
+     ],
+     "text": "Victoria Hospital at 1. Amherst Street.",
+     "score": 0.967
+    },
+    {
+     "box": [
+      759,
+      1808,
+      970,
+      1817
+     ],
+     "text": "Lady Burrows attended a Tea Party at",
+     "score": 0.9867
+    }
+   ],
+   "text": "Burrows at Government House. Lady Burrows visited the Lady Dufferin Victoria Hospital at 1. Amherst Street. Lady Burrows attended a Tea Party at",
+   "ocr_score": 0.9873,
+   "slices": 1
+  },
+  {
+   "box": [
+    745.8,
+    1832.5,
+    972.4,
+    1862.1
+   ],
+   "conf": 0.7594,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r085",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      749,
+      1827,
+      787,
+      1834
+     ],
+     "text": "Sauare.",
+     "score": 0.9679
+    },
+    {
+     "box": [
+      757,
+      1833,
+      835,
+      1842
+     ],
+     "text": "Major-General",
+     "score": 0.9641
+    },
+    {
+     "box": [
+      837,
+      1833,
+      970,
+      1842
+     ],
+     "text": "Phllip B. Fleming and",
+     "score": 0.9327
+    },
+    {
+     "box": [
+      749,
+      1842,
+      968,
+      1852
+     ],
+     "text": "Mr. Thomas H. Macdonald have arrived",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      749,
+      1851,
+      796,
+      1860
+     ],
+     "text": "-(A.P.1",
+     "score": 0.9632
+    }
+   ],
+   "text": "Sauare. Major-General Phllip B. Fleming and Mr. Thomas H. Macdonald have arrived -(A.P.1",
+   "ocr_score": 0.9652,
+   "slices": 1
+  },
+  {
+   "box": [
+    48.5,
+    1867.8,
+    288.0,
+    2073.6
+   ],
+   "conf": 0.6466,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r086",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      60,
+      1873,
+      205,
+      1900
+     ],
+     "text": "SRIRANGAM",
+     "score": 1.0
+    },
+    {
+     "box": [
+      227,
+      1886,
+      277,
+      1900
+     ],
+     "text": "B.B. 556",
+     "score": 0.9566
+    },
+    {
+     "box": [
+      230,
+      1874,
+      267,
+      1887
+     ],
+     "text": "Phone",
+     "score": 1.0
+    },
+    {
+     "box": [
+      71,
+      1900,
+      271,
+      1915
+     ],
+     "text": "SATURDAY Sth APRIL AT 6-30 P.M.",
+     "score": 0.9565
+    },
+    {
+     "box": [
+      112,
+      1911,
+      233,
+      1923
+     ],
+     "text": "SARATCHANDRA'S",
+     "score": 1.0
+    },
+    {
+     "box": [
+      93,
+      1928,
+      252,
+      1954
+     ],
+     "text": "BIPRADAS",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      83,
+      1952,
+      259,
+      1967
+     ],
+     "text": "SUNDAY 71h APRIL AT 3 P.M.",
+     "score": 0.9797
+    },
+    {
+     "box": [
+      111,
+      1963,
+      232,
+      1976
+     ],
+     "text": "ANURUPA DEVIS",
+     "score": 0.976
+    },
+    {
+     "box": [
+      62,
+      1982,
+      279,
+      2005
+     ],
+     "text": "MANTRASAKT",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      136,
+      2004,
+      209,
+      2020
+     ],
+     "text": "AT 6-30 P.M.",
+     "score": 0.925
+    },
+    {
+     "box": [
+      112,
+      2013,
+      233,
+      2028
+     ],
+     "text": "SARATCHANDRA'S",
+     "score": 0.9974
+    },
+    {
+     "box": [
+      65,
+      2031,
+      279,
+      2061
+     ],
+     "text": "BINDUR-CHHELAY",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      249,
+      2059,
+      275,
+      2069
+     ],
+     "text": "P746",
+     "score": 0.9995
+    }
+   ],
+   "text": "SRIRANGAM B.B. 556 Phone SATURDAY Sth APRIL AT 6-30 P.M. SARATCHANDRA'S BIPRADAS SUNDAY 71h APRIL AT 3 P.M. ANURUPA DEVIS MANTRASAKT AT 6-30 P.M. SARATCHANDRA'S BINDUR-CHHELAY P746",
+   "ocr_score": 0.9839,
+   "slices": 1
+  },
+  {
+   "box": [
+    529.3,
+    1883.5,
+    728.5,
+    1907.1
+   ],
+   "conf": 0.3784,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r087",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      534,
+      1888,
+      723,
+      1903
+     ],
+     "text": "VILLAGE RESUSCITATION",
+     "score": 0.9999
+    }
+   ],
+   "text": "VILLAGE RESUSCITATION",
+   "ocr_score": 0.9999,
+   "slices": 1
+  },
+  {
+   "box": [
+    746.4,
+    1899.5,
+    972.4,
+    2057.5
+   ],
+   "conf": 0.9398,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r088",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      758,
+      1899,
+      970,
+      1913
+     ],
+     "text": "The management of Messrs. Bengal",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      747,
+      1911,
+      970,
+      1925
+     ],
+     "text": "Chemical & Pharmaceutical Works. Ltd.,",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      746,
+      1921,
+      970,
+      1936
+     ],
+     "text": "were at Home to the Congress Medical",
+     "score": 0.9935
+    },
+    {
+     "box": [
+      748,
+      1934,
+      970,
+      1945
+     ],
+     "text": "Mission on the eve of their departure to",
+     "score": 0.9968
+    },
+    {
+     "box": [
+      747,
+      1944,
+      971,
+      1958
+     ],
+     "text": "Malaya for medical relief work. Maulana",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      747,
+      1955,
+      971,
+      1968
+     ],
+     "text": "Abul Kalam Azad, the Congress Presi-",
+     "score": 0.9863
+    },
+    {
+     "box": [
+      746,
+      1965,
+      971,
+      1979
+     ],
+     "text": "dent accompanied by Dr. B. C. Roy at-",
+     "score": 0.9804
+    },
+    {
+     "box": [
+      747,
+      1978,
+      970,
+      1989
+     ],
+     "text": "tended the function which took place",
+     "score": 0.9802
+    },
+    {
+     "box": [
+      746,
+      1986,
+      971,
+      2001
+     ],
+     "text": "on the Ist instant at the Maniktala fac-",
+     "score": 0.9853
+    },
+    {
+     "box": [
+      747,
+      1998,
+      971,
+      2012
+     ],
+     "text": "tory of Messrs. Bengal Chemical & Phar-",
+     "score": 0.9972
+    },
+    {
+     "box": [
+      746,
+      2009,
+      971,
+      2024
+     ],
+     "text": "maceutical Works. Ltd. Maulana Azad",
+     "score": 0.9583
+    },
+    {
+     "box": [
+      746,
+      2019,
+      971,
+      2034
+     ],
+     "text": "was impressed with the large quantity",
+     "score": 0.9963
+    },
+    {
+     "box": [
+      747,
+      2031,
+      971,
+      2045
+     ],
+     "text": "of stores and equipment lying ready for",
+     "score": 0.986
+    },
+    {
+     "box": [
+      747,
+      2044,
+      797,
+      2054
+     ],
+     "text": "despatch",
+     "score": 0.9998
+    }
+   ],
+   "text": "The management of Messrs. Bengal Chemical & Pharmaceutical Works. Ltd., were at Home to the Congress Medical Mission on the eve of their departure to Malaya for medical relief work. Maulana Abul Kalam Azad, the Congress President accompanied by Dr. B. C. Roy attended the function which took place on the Ist instant at the Maniktala factory of Messrs. Bengal Chemical & Pharmaceutical Works. Ltd. Maulana Azad was impressed with the large quantity of stores and equipment lying ready for despatch",
+   "ocr_score": 0.9897,
+   "slices": 1
+  },
+  {
+   "box": [
+    746.6,
+    1866.9,
+    971.5,
+    1899.2
+   ],
+   "conf": 0.4311,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r089",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      748,
+      1868,
+      969,
+      1883
+     ],
+     "text": "CONGRESS MEDICAL MISSION",
+     "score": 0.9974
+    },
+    {
+     "box": [
+      805,
+      1882,
+      910,
+      1897
+     ],
+     "text": "ENTERTAINED",
+     "score": 1.0
+    }
+   ],
+   "text": "CONGRESS MEDICAL MISSION ENTERTAINED",
+   "ocr_score": 0.9987,
+   "slices": 1
+  },
+  {
+   "box": [
+    518.8,
+    1913.1,
+    743.7,
+    1943.6
+   ],
+   "conf": 0.4981,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r090",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      519,
+      1915,
+      740,
+      1928
+     ],
+     "text": "S. M. Nazir's Inaugural Address",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      561,
+      1929,
+      699,
+      1942
+     ],
+     "text": "At Sanskriti Sangha",
+     "score": 0.9995
+    }
+   ],
+   "text": "S. M. Nazir's Inaugural Address At Sanskriti Sangha",
+   "ocr_score": 0.9991,
+   "slices": 1
+  },
+  {
+   "box": [
+    517.7,
+    1941.4,
+    744.3,
+    2088.3
+   ],
+   "conf": 0.9098,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r091",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      531,
+      1942,
+      739,
+      1952
+     ],
+     "text": "At a meeting held under the auspices",
+     "score": 0.9908
+    },
+    {
+     "box": [
+      518,
+      1953,
+      739,
+      1966
+     ],
+     "text": "of Congress Sanskriti Sangha on Tues-",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      518,
+      1964,
+      740,
+      1977
+     ],
+     "text": "day Shah Musta\u00eda Nazir, General Sec-",
+     "score": 0.9833
+    },
+    {
+     "box": [
+      517,
+      1973,
+      742,
+      1989
+     ],
+     "text": "retary, in course of his inaugural address",
+     "score": 0.9846
+    },
+    {
+     "box": [
+      517,
+      1985,
+      741,
+      2000
+     ],
+     "text": "emphasised that the most effective way",
+     "score": 0.9868
+    },
+    {
+     "box": [
+      517,
+      1996,
+      741,
+      2010
+     ],
+     "text": "of gaining freedom of India was not",
+     "score": 0.9973
+    },
+    {
+     "box": [
+      518,
+      2008,
+      741,
+      2020
+     ],
+     "text": "through violence. He affirmed his faith",
+     "score": 0.9904
+    },
+    {
+     "box": [
+      517,
+      2017,
+      740,
+      2032
+     ],
+     "text": "in constructive programme of the Con-",
+     "score": 0.984
+    },
+    {
+     "box": [
+      517,
+      2028,
+      740,
+      2043
+     ],
+     "text": "gress and exhorted the people to carry",
+     "score": 0.9905
+    },
+    {
+     "box": [
+      518,
+      2040,
+      741,
+      2053
+     ],
+     "text": "out the same which alone could resus-",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      517,
+      2050,
+      741,
+      2064
+     ],
+     "text": "citate the seven lakhs of villages in India",
+     "score": 0.9962
+    },
+    {
+     "box": [
+      517,
+      2060,
+      742,
+      2075
+     ],
+     "text": "and remove the grinding poverty of the",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      518,
+      2075,
+      560,
+      2086
+     ],
+     "text": "masses.",
+     "score": 0.9953
+    }
+   ],
+   "text": "At a meeting held under the auspices of Congress Sanskriti Sangha on Tuesday Shah Musta\u00eda Nazir, General Secretary, in course of his inaugural address emphasised that the most effective way of gaining freedom of India was not through violence. He affirmed his faith in constructive programme of the Congress and exhorted the people to carry out the same which alone could resuscitate the seven lakhs of villages in India and remove the grinding poverty of the masses.",
+   "ocr_score": 0.9922,
+   "slices": 1
+  },
+  {
+   "box": [
+    1202.3,
+    1964.2,
+    1425.9,
+    2264.8
+   ],
+   "conf": 0.8627,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r092",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1357,
+      2121,
+      1387,
+      2135
+     ],
+     "text": "REGD",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      1225,
+      2148,
+      1411,
+      2185
+     ],
+     "text": "JUPITER MILLS",
+     "score": 0.979
+    },
+    {
+     "box": [
+      1250,
+      2182,
+      1386,
+      2202
+     ],
+     "text": "AHMEDABAD",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1264,
+      2225,
+      1355,
+      2239
+     ],
+     "text": "Our Specialities",
+     "score": 0.9816
+    },
+    {
+     "box": [
+      1247,
+      2242,
+      1382,
+      2255
+     ],
+     "text": "Sarees-Volles-Poplins",
+     "score": 0.9712
+    },
+    {
+     "box": [
+      1239,
+      2252,
+      1391,
+      2270
+     ],
+     "text": "Handkerchiefs & Shirtings",
+     "score": 0.9751
+    }
+   ],
+   "text": "REGD JUPITER MILLS AHMEDABAD Our Specialities Sarees-Volles-Poplins Handkerchiefs & Shirtings",
+   "ocr_score": 0.9842,
+   "slices": 1
+  },
+  {
+   "box": [
+    1426.9,
+    1968.4,
+    1660.2,
+    2270.0
+   ],
+   "conf": 0.8938,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r093",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1452,
+      1986,
+      1634,
+      2019
+     ],
+     "text": "B.I.E. STORES.",
+     "score": 0.9694
+    },
+    {
+     "box": [
+      1495,
+      2023,
+      1590,
+      2036
+     ],
+     "text": "Phone : Cal. 4170.",
+     "score": 0.9229
+    },
+    {
+     "box": [
+      1458,
+      2047,
+      1627,
+      2062
+     ],
+     "text": "Government & Riy, Contractors.",
+     "score": 0.9744
+    },
+    {
+     "box": [
+      1433,
+      2059,
+      1654,
+      2074
+     ],
+     "text": "Importere, Manufacturers & Repalrers",
+     "score": 0.9101
+    },
+    {
+     "box": [
+      1432,
+      2070,
+      1655,
+      2086
+     ],
+     "text": "of Surveying. Mathematical & Drawing",
+     "score": 0.9283
+    },
+    {
+     "box": [
+      1517,
+      2084,
+      1568,
+      2094
+     ],
+     "text": "materials.",
+     "score": 0.9868
+    },
+    {
+     "box": [
+      1449,
+      2104,
+      1636,
+      2119
+     ],
+     "text": "11, Dalhouste Square East, Calcutta",
+     "score": 0.8828
+    },
+    {
+     "box": [
+      1596,
+      2132,
+      1654,
+      2143
+     ],
+     "text": "We under",
+     "score": 0.9012
+    },
+    {
+     "box": [
+      1588,
+      2141,
+      1655,
+      2152
+     ],
+     "text": "tRke alao re-",
+     "score": 0.6707
+    },
+    {
+     "box": [
+      1587,
+      2149,
+      1655,
+      2161
+     ],
+     "text": "palzs of aut-",
+     "score": 0.6869
+    },
+    {
+     "box": [
+      1588,
+      2159,
+      1654,
+      2169
+     ],
+     "text": "veying.Ma-",
+     "score": 0.8305
+    },
+    {
+     "box": [
+      1587,
+      2168,
+      1654,
+      2179
+     ],
+     "text": "thematfeal",
+     "score": 0.8027
+    },
+    {
+     "box": [
+      1588,
+      2178,
+      1654,
+      2188
+     ],
+     "text": "and Drawing",
+     "score": 0.9867
+    },
+    {
+     "box": [
+      1588,
+      2187,
+      1654,
+      2197
+     ],
+     "text": "Instrumenta",
+     "score": 0.9094
+    },
+    {
+     "box": [
+      1588,
+      2196,
+      1653,
+      2205
+     ],
+     "text": "at our own",
+     "score": 0.9492
+    },
+    {
+     "box": [
+      1588,
+      2204,
+      1654,
+      2214
+     ],
+     "text": "workshbo",
+     "score": 0.8146
+    },
+    {
+     "box": [
+      1588,
+      2211,
+      1654,
+      2223
+     ],
+     "text": "withinshort",
+     "score": 0.8485
+    },
+    {
+     "box": [
+      1588,
+      2221,
+      1653,
+      2232
+     ],
+     "text": "ttme Alnme-",
+     "score": 0.6742
+    },
+    {
+     "box": [
+      1433,
+      2230,
+      1653,
+      2243
+     ],
+     "text": "palra are executed by skilful and com-",
+     "score": 0.795
+    },
+    {
+     "box": [
+      1434,
+      2241,
+      1652,
+      2250
+     ],
+     "text": "petent work men at tmoderate eharges",
+     "score": 0.8092
+    }
+   ],
+   "text": "B.I.E. STORES. Phone : Cal. 4170. Government & Riy, Contractors. Importere, Manufacturers & Repalrers of Surveying. Mathematical & Drawing materials. 11, Dalhouste Square East, Calcutta We under tRke alao repalzs of autveying.Mathematfeal and Drawing Instrumenta at our own workshbo withinshort ttme Alnmepalra are executed by skilful and competent work men at tmoderate eharges",
+   "ocr_score": 0.8627,
+   "slices": 1
+  },
+  {
+   "box": [
+    27.0,
+    2073.6,
+    290.4,
+    2277.9
+   ],
+   "conf": 0.8157,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r094",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      94,
+      2076,
+      253,
+      2091
+     ],
+     "text": "TO-DAY AT 3, 6 & 9 P.M.",
+     "score": 0.9527
+    },
+    {
+     "box": [
+      79,
+      2086,
+      266,
+      2104
+     ],
+     "text": "A Racy Romance Packed With",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      127,
+      2101,
+      221,
+      2113
+     ],
+     "text": "Riotous Laughs",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      74,
+      2109,
+      224,
+      2126
+     ],
+     "text": "SURAIYA, PAHARI,",
+     "score": 0.9229
+    },
+    {
+     "box": [
+      221,
+      2109,
+      271,
+      2123
+     ],
+     "text": "HANSA",
+     "score": 1.0
+    },
+    {
+     "box": [
+      73,
+      2118,
+      274,
+      2138
+     ],
+     "text": "SHAH NAWAZ & AGHAJAN.",
+     "score": 0.9688
+    },
+    {
+     "box": [
+      128,
+      2133,
+      218,
+      2147
+     ],
+     "text": "In Flom Films",
+     "score": 0.9637
+    },
+    {
+     "box": [
+      73,
+      2149,
+      278,
+      2202
+     ],
+     "text": "Mainkya",
+     "score": 0.8775
+    },
+    {
+     "box": [
+      90,
+      2184,
+      275,
+      2231
+     ],
+     "text": "karoon",
+     "score": 0.9217
+    },
+    {
+     "box": [
+      131,
+      2230,
+      219,
+      2245
+     ],
+     "text": "In Flora Films",
+     "score": 0.9975
+    },
+    {
+     "box": [
+      91,
+      2240,
+      261,
+      2269
+     ],
+     "text": "CITY CINEMA",
+     "score": 0.9836
+    }
+   ],
+   "text": "TO-DAY AT 3, 6 & 9 P.M. A Racy Romance Packed With Riotous Laughs SURAIYA, PAHARI, HANSA SHAH NAWAZ & AGHAJAN. In Flom Films Mainkya karoon In Flora Films CITY CINEMA",
+   "ocr_score": 0.9625,
+   "slices": 1
+  },
+  {
+   "box": [
+    531.2,
+    2092.9,
+    730.2,
+    2112.3
+   ],
+   "conf": 0.3214,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r095",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      535,
+      2094,
+      725,
+      2110
+     ],
+     "text": "NEW HOSPITAL IN MATO",
+     "score": 0.9989
+    }
+   ],
+   "text": "NEW HOSPITAL IN MATO",
+   "ocr_score": 0.9989,
+   "slices": 1
+  },
+  {
+   "box": [
+    747.1,
+    2079.1,
+    973.3,
+    2269.1
+   ],
+   "conf": 0.9402,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r096",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      758,
+      2079,
+      969,
+      2093
+     ],
+     "text": "Dewan Bahadur D. D. Thacker, Chalr-",
+     "score": 0.9857
+    },
+    {
+     "box": [
+      747,
+      2090,
+      969,
+      2104
+     ],
+     "text": "man, Indian Colliery Owners' Associa-",
+     "score": 0.995
+    },
+    {
+     "box": [
+      747,
+      2101,
+      971,
+      2115
+     ],
+     "text": "tion, Jharia, and Mr. B. N. Mondal gave",
+     "score": 0.9856
+    },
+    {
+     "box": [
+      748,
+      2114,
+      969,
+      2125
+     ],
+     "text": "a luncheon party at Firpos on Tuesday",
+     "score": 0.9847
+    },
+    {
+     "box": [
+      748,
+      2125,
+      971,
+      2135
+     ],
+     "text": "last to meet Mr. J. N. Mookherjee and",
+     "score": 0.998
+    },
+    {
+     "box": [
+      746,
+      2134,
+      971,
+      2148
+     ],
+     "text": "Mr. Indra Kumar Karnani, newly elect-",
+     "score": 0.9874
+    },
+    {
+     "box": [
+      747,
+      2145,
+      971,
+      2158
+     ],
+     "text": "ed Chairman and Vice-Chairman res-",
+     "score": 0.9907
+    },
+    {
+     "box": [
+      748,
+      2157,
+      968,
+      2168
+     ],
+     "text": "pectively of the Indian Mining Federa-",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      748,
+      2169,
+      969,
+      2179
+     ],
+     "text": "tion. Among those present were Khan",
+     "score": 0.9958
+    },
+    {
+     "box": [
+      747,
+      2178,
+      969,
+      2192
+     ],
+     "text": "Bahadur G. Farooque. Mr. Orr, Mr. Car-",
+     "score": 0.9637
+    },
+    {
+     "box": [
+      747,
+      2189,
+      968,
+      2202
+     ],
+     "text": "ver, Mr. Latimer, Mr. Carpenter, Mr.",
+     "score": 0.9753
+    },
+    {
+     "box": [
+      748,
+      2199,
+      968,
+      2213
+     ],
+     "text": "Mukunda Bihari Mullick, Khan Baha-",
+     "score": 0.9875
+    },
+    {
+     "box": [
+      748,
+      2211,
+      969,
+      2225
+     ],
+     "text": "dur Bazlul Karim. Mr. A. J. Chanchani,",
+     "score": 0.9659
+    },
+    {
+     "box": [
+      746,
+      2220,
+      968,
+      2236
+     ],
+     "text": "Mr. S. D. Sethia, Mr. Khatau Mawji",
+     "score": 0.9647
+    },
+    {
+     "box": [
+      746,
+      2231,
+      968,
+      2247
+     ],
+     "text": "Lala Ramsaran Das, Mr. Jayantilal Jha",
+     "score": 0.987
+    },
+    {
+     "box": [
+      746,
+      2242,
+      971,
+      2258
+     ],
+     "text": "Mr. D. K. Sanyal, Mr. C. K. Parekh and",
+     "score": 0.9795
+    },
+    {
+     "box": [
+      742,
+      2253,
+      834,
+      2269
+     ],
+     "text": "Mr. H. Sanyal.",
+     "score": 0.9597
+    }
+   ],
+   "text": "Dewan Bahadur D. D. Thacker, Chalrman, Indian Colliery Owners' Association, Jharia, and Mr. B. N. Mondal gave a luncheon party at Firpos on Tuesday last to meet Mr. J. N. Mookherjee and Mr. Indra Kumar Karnani, newly elected Chairman and Vice-Chairman respectively of the Indian Mining Federation. Among those present were Khan Bahadur G. Farooque. Mr. Orr, Mr. Carver, Mr. Latimer, Mr. Carpenter, Mr. Mukunda Bihari Mullick, Khan Bahadur Bazlul Karim. Mr. A. J. Chanchani, Mr. S. D. Sethia, Mr. Khatau Mawji Lala Ramsaran Das, Mr. Jayantilal Jha Mr. D. K. Sanyal, Mr. C. K. Parekh and Mr. H. Sanyal.",
+   "ocr_score": 0.9827,
+   "slices": 1
+  },
+  {
+   "box": [
+    788.3,
+    2063.7,
+    927.6,
+    2081.3
+   ],
+   "conf": 0.4306,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r097",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      789,
+      2065,
+      926,
+      2080
+     ],
+     "text": "LUNCHEON PARTY",
+     "score": 0.983
+    },
+    {
+     "box": [
+      788,
+      2080,
+      927,
+      2087
+     ],
+     "text": "n Bahadur D D Thacker",
+     "score": 0.8895
+    }
+   ],
+   "text": "LUNCHEON PARTY n Bahadur D D Thacker",
+   "ocr_score": 0.9363,
+   "slices": 1
+  },
+  {
+   "box": [
+    519.1,
+    2111.3,
+    745.0,
+    2269.5
+   ],
+   "conf": 0.9328,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r098",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      529,
+      2111,
+      743,
+      2125
+     ],
+     "text": "The following promises of donation to",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      520,
+      2121,
+      741,
+      2137
+     ],
+     "text": "the Hospital Fund were announced at",
+     "score": 0.9974
+    },
+    {
+     "box": [
+      518,
+      2131,
+      743,
+      2149
+     ],
+     "text": "a party given to Mr. Justice C. C. Bis-",
+     "score": 0.991
+    },
+    {
+     "box": [
+      519,
+      2143,
+      741,
+      2159
+     ],
+     "text": "was recently at the newly bullt Umesh",
+     "score": 0.9669
+    },
+    {
+     "box": [
+      518,
+      2154,
+      743,
+      2170
+     ],
+     "text": "Chandra Sen Gupta Memorial Hospital",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      518,
+      2164,
+      742,
+      2182
+     ],
+     "text": "at village Mato, 22 miles from Howrah:",
+     "score": 0.9861
+    },
+    {
+     "box": [
+      519,
+      2176,
+      740,
+      2190
+     ],
+     "text": "Rai Bahadur S. B. Dey Rs. 1.000. Sj.",
+     "score": 0.9822
+    },
+    {
+     "box": [
+      519,
+      2187,
+      743,
+      2203
+     ],
+     "text": "Bishnu Ch. Nayak Rs. 1.000, Sj. Anath",
+     "score": 0.9712
+    },
+    {
+     "box": [
+      518,
+      2197,
+      743,
+      2213
+     ],
+     "text": "Nath Sadhu Rs. 1.000. Prof. Bishnu Ch.",
+     "score": 0.9466
+    },
+    {
+     "box": [
+      520,
+      2210,
+      743,
+      2224
+     ],
+     "text": "Ghosh Rs. 101. Rs. 101 (Nikash), Santi",
+     "score": 0.9966
+    },
+    {
+     "box": [
+      520,
+      2221,
+      741,
+      2235
+     ],
+     "text": "Institute of Calcutta Rs. 51, Milan Sa-",
+     "score": 0.9872
+    },
+    {
+     "box": [
+      519,
+      2231,
+      740,
+      2245
+     ],
+     "text": "mity of Calcutta Rs. 25. Sj. Charu Ch.",
+     "score": 0.9688
+    },
+    {
+     "box": [
+      519,
+      2243,
+      741,
+      2257
+     ],
+     "text": "Sinha Rs. 20 and several small dona-",
+     "score": 0.9933
+    },
+    {
+     "box": [
+      513,
+      2252,
+      552,
+      2270
+     ],
+     "text": "tiona.",
+     "score": 0.8909
+    }
+   ],
+   "text": "The following promises of donation to the Hospital Fund were announced at a party given to Mr. Justice C. C. Biswas recently at the newly bullt Umesh Chandra Sen Gupta Memorial Hospital at village Mato, 22 miles from Howrah: Rai Bahadur S. B. Dey Rs. 1.000. Sj. Bishnu Ch. Nayak Rs. 1.000, Sj. Anath Nath Sadhu Rs. 1.000. Prof. Bishnu Ch. Ghosh Rs. 101. Rs. 101 (Nikash), Santi Institute of Calcutta Rs. 51, Milan Samity of Calcutta Rs. 25. Sj. Charu Ch. Sinha Rs. 20 and several small donationa.",
+   "ocr_score": 0.9768,
+   "slices": 1
+  },
+  {
+   "box": [
+    298.1,
+    2164.9,
+    510.0,
+    2222.2
+   ],
+   "conf": 0.492,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r099",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      326,
+      2164,
+      472,
+      2223
+     ],
+     "text": "CHHABIGHAR",
+     "score": 1.0
+    }
+   ],
+   "text": "CHHABIGHAR",
+   "ocr_score": 1.0,
+   "slices": 1
+  },
+  {
+   "box": [
+    297.9,
+    2223.5,
+    510.7,
+    2272.1
+   ],
+   "conf": 0.3806,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r100",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      335,
+      2230,
+      471,
+      2249
+     ],
+     "text": "Dally 3, 6 & 8-45 P.M.",
+     "score": 0.9444
+    },
+    {
+     "box": [
+      325,
+      2251,
+      474,
+      2269
+     ],
+     "text": "\u2014Book Early & Be Sure-",
+     "score": 0.9945
+    }
+   ],
+   "text": "Dally 3, 6 & 8-45 P.M. \u2014Book Early & Be Sure-",
+   "ocr_score": 0.9695,
+   "slices": 1
+  }
+ ]
+}

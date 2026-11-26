@@ -1,0 +1,10523 @@
+{
+ "issue": "1946__04_April__01",
+ "file": "ABP_1946-04-01_page05.jpg",
+ "image": "data/raw/1946/04_April/01/ABP_1946-04-01_page05.jpg",
+ "mode": "region",
+ "metadata": {
+  "date": "1946-04-01",
+  "day": "Monday",
+  "page": 5,
+  "issue_no": 90,
+  "volume": "LXXVIII",
+  "edition": "TOWN EDITION",
+  "bengali_date": "CHAITRA 18, 1352 B.S.",
+  "is_sunday_edition": false
+ },
+ "seconds": 474.9,
+ "regions": [
+  {
+   "box": [
+    81.0,
+    56.0,
+    271.3,
+    83.3
+   ],
+   "conf": 0.6338,
+   "source_label": "dateline",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r001",
+   "ocr": false
+  },
+  {
+   "box": [
+    71.3,
+    93.6,
+    520.0,
+    137.7
+   ],
+   "conf": 0.614,
+   "source_label": "headline",
+   "group": "headline",
+   "alt_labels": [
+    "section-title:0.48"
+   ],
+   "id": "r002",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      73,
+      88,
+      519,
+      135
+     ],
+     "text": "MALAYANS POLITICALLY WIDE AWAKE",
+     "score": 0.9999
+    }
+   ],
+   "text": "MALAYANS POLITICALLY WIDE AWAKE",
+   "ocr_score": 0.9999,
+   "slices": 1
+  },
+  {
+   "box": [
+    686.2,
+    65.8,
+    1042.4,
+    95.9
+   ],
+   "conf": 0.5485,
+   "source_label": "folio",
+   "group": "furniture",
+   "alt_labels": [
+    "contact-info:0.37"
+   ],
+   "id": "r003",
+   "ocr": false
+  },
+  {
+   "box": [
+    1563.0,
+    76.2,
+    1648.7,
+    100.3
+   ],
+   "conf": 0.6271,
+   "source_label": "page-number",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r004",
+   "ocr": false
+  },
+  {
+   "box": [
+    526.7,
+    102.1,
+    796.7,
+    147.6
+   ],
+   "conf": 0.5265,
+   "source_label": "headline",
+   "group": "headline",
+   "alt_labels": [
+    "section-title:0.35"
+   ],
+   "id": "r005",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      520,
+      97,
+      802,
+      147
+     ],
+     "text": "The Sinking Sofe",
+     "score": 0.9949
+    }
+   ],
+   "text": "The Sinking Sofe",
+   "ocr_score": 0.9949,
+   "slices": 1
+  },
+  {
+   "box": [
+    1229.0,
+    108.3,
+    1653.4,
+    150.6
+   ],
+   "conf": 0.554,
+   "source_label": "headline",
+   "group": "headline",
+   "alt_labels": [
+    "section-title:0.41"
+   ],
+   "id": "r006",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1226,
+      105,
+      1657,
+      146
+     ],
+     "text": "ECHO OF 1942 REBELLION",
+     "score": 0.9971
+    }
+   ],
+   "text": "ECHO OF 1942 REBELLION",
+   "ocr_score": 0.9971,
+   "slices": 1
+  },
+  {
+   "box": [
+    104.9,
+    147.2,
+    491.3,
+    220.4
+   ],
+   "conf": 0.4517,
+   "source_label": "sub-headline",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-section-title:0.40",
+    "section-title:0.26"
+   ],
+   "id": "r007",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      108,
+      142,
+      490,
+      191
+     ],
+     "text": "Bubbling Vitality Among People:",
+     "score": 0.9855
+    },
+    {
+     "box": [
+      126,
+      178,
+      458,
+      224
+     ],
+     "text": "Pt. Nehru's Tour Impressions",
+     "score": 0.9998
+    }
+   ],
+   "text": "Bubbling Vitality Among People: Pt. Nehru's Tour Impressions",
+   "ocr_score": 0.9927,
+   "slices": 1
+  },
+  {
+   "box": [
+    527.6,
+    152.7,
+    1204.1,
+    709.7
+   ],
+   "conf": 0.9647,
+   "source_label": "figure",
+   "group": "image",
+   "alt_labels": [],
+   "id": "r008",
+   "ocr": false
+  },
+  {
+   "box": [
+    1216.2,
+    161.6,
+    1667.4,
+    233.5
+   ],
+   "conf": 0.5201,
+   "source_label": "sub-headline",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-section-title:0.46",
+    "section-title:0.27"
+   ],
+   "id": "r009",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1218,
+      157,
+      1670,
+      198
+     ],
+     "text": "Publication Of Atrocities Report:",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      1218,
+      192,
+      1669,
+      233
+     ],
+     "text": "Rs. 1,20,000 Damages Claimed By Officers",
+     "score": 0.9995
+    }
+   ],
+   "text": "Publication Of Atrocities Report: Rs. 1,20,000 Damages Claimed By Officers",
+   "ocr_score": 0.9995,
+   "slices": 1
+  },
+  {
+   "box": [
+    78.7,
+    238.0,
+    505.1,
+    383.0
+   ],
+   "conf": 0.9209,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r010",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      105,
+      234,
+      502,
+      261
+     ],
+     "text": "\"The overall effect of my visit to Malaya and my brief",
+     "score": 0.993
+    },
+    {
+     "box": [
+      82,
+      250,
+      500,
+      273
+     ],
+     "text": "passage through Burma has been to enable me to see the Indian",
+     "score": 0.9973
+    },
+    {
+     "box": [
+      82,
+      263,
+      499,
+      288
+     ],
+     "text": "problem in wider perspective of Asia and to some extent of the",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      81,
+      278,
+      500,
+      302
+     ],
+     "text": "world; for India is obviously going to make a difference to the",
+     "score": 0.9959
+    },
+    {
+     "box": [
+      81,
+      292,
+      499,
+      316
+     ],
+     "text": "world situation whichever way she goes. There was a realisa-",
+     "score": 0.9865
+    },
+    {
+     "box": [
+      81,
+      305,
+      499,
+      330
+     ],
+     "text": "tion of this everywhere. People felt that independence of India",
+     "score": 0.9968
+    },
+    {
+     "box": [
+      81,
+      319,
+      499,
+      344
+     ],
+     "text": "was the key to the freedom of other Asiatic countries\", said",
+     "score": 0.9922
+    },
+    {
+     "box": [
+      80,
+      348,
+      499,
+      372
+     ],
+     "text": "thering of pressmen assembled at Anand Bhawan to have the im-",
+     "score": 0.9917
+    },
+    {
+     "box": [
+      81,
+      333,
+      499,
+      360
+     ],
+     "text": "Pandit Jawaharlal Nehru addressing for about two hours a ga-",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      81,
+      362,
+      297,
+      383
+     ],
+     "text": "pressions of his tour to Malaya.",
+     "score": 0.9898
+    }
+   ],
+   "text": "\"The overall effect of my visit to Malaya and my brief passage through Burma has been to enable me to see the Indian problem in wider perspective of Asia and to some extent of the world; for India is obviously going to make a difference to the world situation whichever way she goes. There was a realisation of this everywhere. People felt that independence of India was the key to the freedom of other Asiatic countries\", said thering of pressmen assembled at Anand Bhawan to have the im- Pandit Jawaharlal Nehru addressing for about two hours a gapressions of his tour to Malaya.",
+   "ocr_score": 0.9942,
+   "slices": 1
+  },
+  {
+   "box": [
+    326.9,
+    227.8,
+    489.8,
+    245.6
+   ],
+   "conf": 0.4581,
+   "source_label": "dateline",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r011",
+   "ocr": false
+  },
+  {
+   "box": [
+    1346.4,
+    237.6,
+    1533.0,
+    257.4
+   ],
+   "conf": 0.3944,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r012",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1348,
+      237,
+      1538,
+      257
+     ],
+     "text": "(From Our Nagpur Office)",
+     "score": 0.9995
+    }
+   ],
+   "text": "(From Our Nagpur Office)",
+   "ocr_score": 0.9995,
+   "slices": 1
+  },
+  {
+   "box": [
+    1477.7,
+    257.4,
+    1629.6,
+    274.7
+   ],
+   "conf": 0.3999,
+   "source_label": "dateline",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r013",
+   "ocr": false
+  },
+  {
+   "box": [
+    1223.2,
+    269.3,
+    1649.5,
+    424.5
+   ],
+   "conf": 0.9336,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r014",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1476,
+      263,
+      1632,
+      273
+     ],
+     "text": "SATURDAY,Mar.3U.",
+     "score": 0.9495
+    },
+    {
+     "box": [
+      1251,
+      267,
+      1645,
+      289
+     ],
+     "text": "Two civil suits, claiming damages to the extent of Rs.",
+     "score": 0.9905
+    },
+    {
+     "box": [
+      1228,
+      281,
+      1645,
+      303
+     ],
+     "text": "1,20,000 were filed today before the Additional District Judge,",
+     "score": 0.9781
+    },
+    {
+     "box": [
+      1227,
+      295,
+      1646,
+      316
+     ],
+     "text": "Nagpur, by Mr. B. R. Kaushalendra Rao, Barrister on behalf of",
+     "score": 0.9805
+    },
+    {
+     "box": [
+      1226,
+      309,
+      1465,
+      329
+     ],
+     "text": "Mr. C. E. Hewetson, District",
+     "score": 0.9298
+    },
+    {
+     "box": [
+      1484,
+      314,
+      1532,
+      329
+     ],
+     "text": "Forest",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1549,
+      314,
+      1643,
+      329
+     ],
+     "text": "Offlicerand",
+     "score": 0.9321
+    },
+    {
+     "box": [
+      1226,
+      323,
+      1645,
+      344
+     ],
+     "text": "Mr. Kartar Singh, Forest Ranger, against Seth Govindadas,",
+     "score": 0.9792
+    },
+    {
+     "box": [
+      1227,
+      337,
+      1645,
+      359
+     ],
+     "text": "M.L.A., (Central), of Jubbulpore adn \"The Nagpur Times\"",
+     "score": 0.977
+    },
+    {
+     "box": [
+      1227,
+      352,
+      1645,
+      373
+     ],
+     "text": "for upbileation of a statement, issued by the former as chair-",
+     "score": 0.9803
+    },
+    {
+     "box": [
+      1226,
+      365,
+      1645,
+      387
+     ],
+     "text": "man of the Atrocities Enquiry Committee of Mahakoshal Con-",
+     "score": 0.9963
+    },
+    {
+     "box": [
+      1226,
+      380,
+      1645,
+      401
+     ],
+     "text": "gress, alleging certain acts of atrocities, said to have been",
+     "score": 0.9741
+    },
+    {
+     "box": [
+      1226,
+      393,
+      1645,
+      415
+     ],
+     "text": "perpetrated by the aforesaid officers in Betul during the August",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      1226,
+      408,
+      1299,
+      425
+     ],
+     "text": "Movement.",
+     "score": 0.9998
+    }
+   ],
+   "text": "SATURDAY,Mar.3U. Two civil suits, claiming damages to the extent of Rs. 1,20,000 were filed today before the Additional District Judge, Nagpur, by Mr. B. R. Kaushalendra Rao, Barrister on behalf of Mr. C. E. Hewetson, District Forest Offlicerand Mr. Kartar Singh, Forest Ranger, against Seth Govindadas, M.L.A., (Central), of Jubbulpore adn \"The Nagpur Times\" for upbileation of a statement, issued by the former as chairman of the Atrocities Enquiry Committee of Mahakoshal Congress, alleging certain acts of atrocities, said to have been perpetrated by the aforesaid officers in Betul during the August Movement.",
+   "ocr_score": 0.9761,
+   "slices": 1
+  },
+  {
+   "box": [
+    72.1,
+    385.6,
+    286.3,
+    435.5
+   ],
+   "conf": 0.8965,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r015",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      86,
+      382,
+      285,
+      402
+     ],
+     "text": "Pandit Nehru felt that a bub-",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      73,
+      393,
+      285,
+      414
+     ],
+     "text": "bling vitality pervaded through",
+     "score": 0.9557
+    },
+    {
+     "box": [
+      73,
+      405,
+      285,
+      427
+     ],
+     "text": "Malayans now and they were poli-",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      73,
+      418,
+      191,
+      434
+     ],
+     "text": "tically wide awake.",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      75,
+      431,
+      153,
+      441
+     ],
+     "text": "He sald: \"I",
+     "score": 0.8507
+    }
+   ],
+   "text": "Pandit Nehru felt that a bubbling vitality pervaded through Malayans now and they were politically wide awake. He sald: \"I",
+   "ocr_score": 0.9603,
+   "slices": 1
+  },
+  {
+   "box": [
+    292.6,
+    406.2,
+    512.5,
+    481.7
+   ],
+   "conf": 0.6035,
+   "source_label": "headline",
+   "group": "headline",
+   "alt_labels": [
+    "section-title:0.58"
+   ],
+   "id": "r016",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      292,
+      402,
+      513,
+      446
+     ],
+     "text": "Advisers Relinquish",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      359,
+      438,
+      445,
+      484
+     ],
+     "text": "Charge",
+     "score": 1.0
+    }
+   ],
+   "text": "Advisers Relinquish Charge",
+   "ocr_score": 1.0,
+   "slices": 1
+  },
+  {
+   "box": [
+    58.5,
+    433.8,
+    284.8,
+    785.8
+   ],
+   "conf": 0.9612,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r017",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      71,
+      430,
+      128,
+      447
+     ],
+     "text": "He said:",
+     "score": 0.9901
+    },
+    {
+     "box": [
+      136,
+      433,
+      152,
+      446
+     ],
+     "text": "\"I",
+     "score": 0.9957
+    },
+    {
+     "box": [
+      151,
+      434,
+      221,
+      446
+     ],
+     "text": "spent eight",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      228,
+      432,
+      285,
+      449
+     ],
+     "text": "days in",
+     "score": 0.9466
+    },
+    {
+     "box": [
+      60,
+      441,
+      284,
+      460
+     ],
+     "text": "Malaya and visited nearly all the im-",
+     "score": 0.9822
+    },
+    {
+     "box": [
+      59,
+      451,
+      150,
+      472
+     ],
+     "text": "portant towns",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      144,
+      455,
+      215,
+      472
+     ],
+     "text": "except a",
+     "score": 0.9643
+    },
+    {
+     "box": [
+      210,
+      459,
+      284,
+      470
+     ],
+     "text": "few on east",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      62,
+      467,
+      97,
+      479
+     ],
+     "text": "coast.",
+     "score": 1.0
+    },
+    {
+     "box": [
+      103,
+      465,
+      141,
+      482
+     ],
+     "text": "From",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      146,
+      466,
+      211,
+      483
+     ],
+     "text": "Singapore",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      206,
+      468,
+      285,
+      485
+     ],
+     "text": "I went to",
+     "score": 0.9924
+    },
+    {
+     "box": [
+      59,
+      478,
+      105,
+      492
+     ],
+     "text": "Johore,",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      105,
+      476,
+      165,
+      494
+     ],
+     "text": "Malacca.",
+     "score": 0.9571
+    },
+    {
+     "box": [
+      171,
+      479,
+      247,
+      495
+     ],
+     "text": "Serampor,",
+     "score": 0.9933
+    },
+    {
+     "box": [
+      241,
+      481,
+      284,
+      495
+     ],
+     "text": "Kuala-",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      60,
+      490,
+      112,
+      505
+     ],
+     "text": "lampur,",
+     "score": 0.9849
+    },
+    {
+     "box": [
+      106,
+      490,
+      213,
+      506
+     ],
+     "text": "Ipoh, Baltamore",
+     "score": 0.9887
+    },
+    {
+     "box": [
+      205,
+      491,
+      283,
+      508
+     ],
+     "text": "and Penang.",
+     "score": 0.9759
+    },
+    {
+     "box": [
+      58,
+      499,
+      205,
+      519
+     ],
+     "text": "This continuous touring",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      211,
+      504,
+      284,
+      518
+     ],
+     "text": "involved a",
+     "score": 0.9866
+    },
+    {
+     "box": [
+      58,
+      512,
+      141,
+      528
+     ],
+     "text": "heavy strain,",
+     "score": 0.996
+    },
+    {
+     "box": [
+      136,
+      514,
+      283,
+      530
+     ],
+     "text": "but I felt exhilarated by",
+     "score": 0.98
+    },
+    {
+     "box": [
+      58,
+      523,
+      140,
+      542
+     ],
+     "text": "the response",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      165,
+      526,
+      204,
+      542
+     ],
+     "text": "found",
+     "score": 1.0
+    },
+    {
+     "box": [
+      209,
+      527,
+      282,
+      542
+     ],
+     "text": "everywhere.",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      58,
+      535,
+      130,
+      552
+     ],
+     "text": "Nine years",
+     "score": 0.9944
+    },
+    {
+     "box": [
+      123,
+      539,
+      151,
+      551
+     ],
+     "text": "ago",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      144,
+      537,
+      285,
+      555
+     ],
+     "text": "when I visited Malaya",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      57,
+      545,
+      172,
+      566
+     ],
+     "text": "last I had found a",
+     "score": 0.998
+    },
+    {
+     "box": [
+      167,
+      549,
+      284,
+      566
+     ],
+     "text": "warm welcome but",
+     "score": 1.0
+    },
+    {
+     "box": [
+      59,
+      560,
+      132,
+      575
+     ],
+     "text": "the country",
+     "score": 1.0
+    },
+    {
+     "box": [
+      138,
+      562,
+      174,
+      574
+     ],
+     "text": "was",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      172,
+      561,
+      225,
+      576
+     ],
+     "text": "hardly",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      223,
+      565,
+      282,
+      576
+     ],
+     "text": "awakened",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      57,
+      568,
+      123,
+      589
+     ],
+     "text": "politically.",
+     "score": 0.9972
+    },
+    {
+     "box": [
+      128,
+      570,
+      285,
+      591
+     ],
+     "text": "This time there was a",
+     "score": 0.9854
+    },
+    {
+     "box": [
+      56,
+      580,
+      176,
+      601
+     ],
+     "text": "complete difference",
+     "score": 0.9941
+    },
+    {
+     "box": [
+      57,
+      591,
+      133,
+      611
+     ],
+     "text": "had shaken",
+     "score": 0.995
+    },
+    {
+     "box": [
+      128,
+      597,
+      173,
+      611
+     ],
+     "text": "up the",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      169,
+      595,
+      282,
+      612
+     ],
+     "text": "people completely,",
+     "score": 0.9846
+    },
+    {
+     "box": [
+      170,
+      584,
+      283,
+      601
+     ],
+     "text": "and the war years",
+     "score": 1.0
+    },
+    {
+     "box": [
+      57,
+      604,
+      136,
+      622
+     ],
+     "text": "All of them",
+     "score": 0.9728
+    },
+    {
+     "box": [
+      132,
+      605,
+      163,
+      624
+     ],
+     "text": "had",
+     "score": 1.0
+    },
+    {
+     "box": [
+      169,
+      609,
+      282,
+      623
+     ],
+     "text": "gone through har-",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      57,
+      617,
+      102,
+      633
+     ],
+     "text": "rowing",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      107,
+      616,
+      183,
+      636
+     ],
+     "text": "experiences",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      190,
+      621,
+      216,
+      634
+     ],
+     "text": "and",
+     "score": 1.0
+    },
+    {
+     "box": [
+      224,
+      622,
+      256,
+      634
+     ],
+     "text": "some",
+     "score": 1.0
+    },
+    {
+     "box": [
+      56,
+      627,
+      93,
+      646
+     ],
+     "text": "them",
+     "score": 1.0
+    },
+    {
+     "box": [
+      94,
+      632,
+      118,
+      644
+     ],
+     "text": "had",
+     "score": 1.0
+    },
+    {
+     "box": [
+      125,
+      628,
+      192,
+      646
+     ],
+     "text": "functioned",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      188,
+      633,
+      210,
+      645
+     ],
+     "text": "in",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      215,
+      632,
+      282,
+      648
+     ],
+     "text": "new capa-",
+     "score": 0.9957
+    },
+    {
+     "box": [
+      56,
+      639,
+      95,
+      657
+     ],
+     "text": "cities",
+     "score": 0.9947
+    },
+    {
+     "box": [
+      93,
+      643,
+      109,
+      656
+     ],
+     "text": "in",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      118,
+      641,
+      282,
+      660
+     ],
+     "text": "entirely new environments.",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      56,
+      650,
+      96,
+      668
+     ],
+     "text": "Malay",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      117,
+      652,
+      176,
+      670
+     ],
+     "text": "who had",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      181,
+      656,
+      216,
+      670
+     ],
+     "text": "been",
+     "score": 0.9873
+    },
+    {
+     "box": [
+      221,
+      658,
+      278,
+      669
+     ],
+     "text": "politically",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      55,
+      660,
+      119,
+      682
+     ],
+     "text": "backward",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      117,
+      665,
+      182,
+      683
+     ],
+     "text": "were now",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      178,
+      667,
+      219,
+      681
+     ],
+     "text": "wide",
+     "score": 1.0
+    },
+    {
+     "box": [
+      214,
+      669,
+      280,
+      680
+     ],
+     "text": "awake and",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      55,
+      674,
+      180,
+      694
+     ],
+     "text": "rather apprehensive",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      184,
+      679,
+      211,
+      692
+     ],
+     "text": "of",
+     "score": 1.0
+    },
+    {
+     "box": [
+      208,
+      679,
+      280,
+      694
+     ],
+     "text": "the future,",
+     "score": 0.9808
+    },
+    {
+     "box": [
+      57,
+      688,
+      91,
+      703
+     ],
+     "text": "They",
+     "score": 1.0
+    },
+    {
+     "box": [
+      86,
+      689,
+      124,
+      703
+     ],
+     "text": "were",
+     "score": 1.0
+    },
+    {
+     "box": [
+      120,
+      690,
+      192,
+      704
+     ],
+     "text": "even more",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      186,
+      691,
+      282,
+      705
+     ],
+     "text": "interested than",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      56,
+      699,
+      119,
+      717
+     ],
+     "text": "others in",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      122,
+      701,
+      147,
+      717
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      153,
+      701,
+      280,
+      716
+     ],
+     "text": "struggle for indepen-",
+     "score": 0.9953
+    },
+    {
+     "box": [
+      57,
+      711,
+      97,
+      726
+     ],
+     "text": "dence",
+     "score": 1.0
+    },
+    {
+     "box": [
+      89,
+      710,
+      283,
+      730
+     ],
+     "text": "in Indonesia, for Malayans and",
+     "score": 0.9825
+    },
+    {
+     "box": [
+      56,
+      721,
+      130,
+      741
+     ],
+     "text": "Indonesians",
+     "score": 0.9952
+    },
+    {
+     "box": [
+      128,
+      725,
+      154,
+      740
+     ],
+     "text": "are",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      150,
+      725,
+      189,
+      740
+     ],
+     "text": "very",
+     "score": 1.0
+    },
+    {
+     "box": [
+      184,
+      726,
+      259,
+      740
+     ],
+     "text": "nearly akin",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      256,
+      728,
+      280,
+      739
+     ],
+     "text": "to",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      56,
+      734,
+      134,
+      752
+     ],
+     "text": "one another.",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      141,
+      734,
+      170,
+      753
+     ],
+     "text": "The",
+     "score": 1.0
+    },
+    {
+     "box": [
+      166,
+      735,
+      255,
+      753
+     ],
+     "text": "Chinese were",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      251,
+      739,
+      280,
+      751
+     ],
+     "text": "well",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      56,
+      748,
+      143,
+      762
+     ],
+     "text": "organised and",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      143,
+      747,
+      254,
+      764
+     ],
+     "text": "largely controlled",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      250,
+      751,
+      280,
+      762
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      56,
+      760,
+      108,
+      774
+     ],
+     "text": "growing",
+     "score": 1.0
+    },
+    {
+     "box": [
+      106,
+      757,
+      135,
+      776
+     ],
+     "text": "and",
+     "score": 1.0
+    },
+    {
+     "box": [
+      142,
+      759,
+      279,
+      776
+     ],
+     "text": "powerful labour move-",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      55,
+      769,
+      92,
+      787
+     ],
+     "text": "ment.",
+     "score": 1.0
+    }
+   ],
+   "text": "He said: \"I spent eight days in Malaya and visited nearly all the important towns except a few on east coast. From Singapore I went to Johore, Malacca. Serampor, Kualalampur, Ipoh, Baltamore and Penang. This continuous touring involved a heavy strain, but I felt exhilarated by the response found everywhere. Nine years ago when I visited Malaya last I had found a warm welcome but the country was hardly awakened politically. This time there was a complete difference had shaken up the people completely, and the war years All of them had gone through harrowing experiences and some them had functioned in new capacities in entirely new environments. Malay who had been politically backward were now wide awake and rather apprehensive of the future, They were even more interested than others in the struggle for independence in Indonesia, for Malayans and Indonesians are very nearly akin to one another. The Chinese were well organised and largely controlled the growing and powerful labour movement.",
+   "ocr_score": 0.9953,
+   "slices": 1
+  },
+  {
+   "box": [
+    1222.6,
+    424.6,
+    1649.5,
+    458.1
+   ],
+   "conf": 0.8262,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r018",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1249,
+      424,
+      1643,
+      440
+     ],
+     "text": "It may be mentioned that this is the first suit, which, seeks",
+     "score": 0.9902
+    },
+    {
+     "box": [
+      1225,
+      439,
+      1642,
+      455
+     ],
+     "text": "a judicial decision on official atrocities during 1942 Rebellion.",
+     "score": 0.9991
+    }
+   ],
+   "text": "It may be mentioned that this is the first suit, which, seeks a judicial decision on official atrocities during 1942 Rebellion.",
+   "ocr_score": 0.9947,
+   "slices": 1
+  },
+  {
+   "box": [
+    1206.0,
+    476.6,
+    1433.9,
+    530.6
+   ],
+   "conf": 0.5507,
+   "source_label": "headline",
+   "group": "headline",
+   "alt_labels": [
+    "section-title:0.52"
+   ],
+   "id": "r019",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1206,
+      474,
+      1436,
+      501
+     ],
+     "text": "PUNJAB ASSEMBLY",
+     "score": 0.9967
+    },
+    {
+     "box": [
+      1209,
+      503,
+      1430,
+      525
+     ],
+     "text": "ADJOURNS SINE DIE",
+     "score": 0.9954
+    }
+   ],
+   "text": "PUNJAB ASSEMBLY ADJOURNS SINE DIE",
+   "ocr_score": 0.996,
+   "slices": 1
+  },
+  {
+   "box": [
+    1456.2,
+    476.0,
+    1642.3,
+    531.9
+   ],
+   "conf": 0.5373,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "headline:0.44"
+   ],
+   "id": "r020",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1460,
+      475,
+      1637,
+      504
+     ],
+     "text": "WIRELESS LINK",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      1501,
+      502,
+      1598,
+      528
+     ],
+     "text": "SEVERED",
+     "score": 1.0
+    }
+   ],
+   "text": "WIRELESS LINK SEVERED",
+   "ocr_score": 0.9997,
+   "slices": 1
+  },
+  {
+   "box": [
+    289.1,
+    506.4,
+    514.5,
+    546.4
+   ],
+   "conf": 0.5145,
+   "source_label": "sub-headline",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-section-title:0.50"
+   ],
+   "id": "r021",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      290,
+      504,
+      514,
+      527
+     ],
+     "text": "Changes In Bihar Govt. On Eve",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      299,
+      523,
+      502,
+      545
+     ],
+     "text": "Of Ministry-making In Bihar",
+     "score": 0.9997
+    }
+   ],
+   "text": "Changes In Bihar Govt. On Eve Of Ministry-making In Bihar",
+   "ocr_score": 0.9994,
+   "slices": 1
+  },
+  {
+   "box": [
+    287.8,
+    558.5,
+    513.7,
+    658.2
+   ],
+   "conf": 0.7328,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r022",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      407,
+      552,
+      501,
+      563
+     ],
+     "text": "PATNA.Mar.29.",
+     "score": 0.9971
+    },
+    {
+     "box": [
+      299,
+      559,
+      513,
+      573
+     ],
+     "text": "On rellnquishing charge of the office",
+     "score": 0.9804
+    },
+    {
+     "box": [
+      288,
+      569,
+      511,
+      583
+     ],
+     "text": "of Adviser to the Governor of Bihar, Mr",
+     "score": 0.978
+    },
+    {
+     "box": [
+      288,
+      578,
+      512,
+      593
+     ],
+     "text": "Y. A. Godbole, is appointed to act as",
+     "score": 0.9347
+    },
+    {
+     "box": [
+      288,
+      589,
+      509,
+      603
+     ],
+     "text": "member of the Board of Revenue. Bihar",
+     "score": 0.9859
+    },
+    {
+     "box": [
+      298,
+      597,
+      381,
+      612
+     ],
+     "text": "Mr. E. O. Lee",
+     "score": 0.9782
+    },
+    {
+     "box": [
+      397,
+      600,
+      452,
+      612
+     ],
+     "text": "officiating",
+     "score": 0.9923
+    },
+    {
+     "box": [
+      464,
+      601,
+      511,
+      613
+     ],
+     "text": "Member,",
+     "score": 0.998
+    },
+    {
+     "box": [
+      287,
+      608,
+      513,
+      625
+     ],
+     "text": "Board of Revenue, is appointed to be",
+     "score": 0.9852
+    },
+    {
+     "box": [
+      287,
+      618,
+      490,
+      633
+     ],
+     "text": "Commissioner of the Patna Division",
+     "score": 0.9937
+    },
+    {
+     "box": [
+      298,
+      629,
+      512,
+      644
+     ],
+     "text": "On relinquishing charge of the office",
+     "score": 0.9823
+    },
+    {
+     "box": [
+      286,
+      639,
+      511,
+      654
+     ],
+     "text": "of Adviser, to the Governor of Bihar, Mr",
+     "score": 0.9789
+    },
+    {
+     "box": [
+      289,
+      651,
+      299,
+      658
+     ],
+     "text": "T",
+     "score": 0.8076
+    },
+    {
+     "box": [
+      300,
+      648,
+      489,
+      664
+     ],
+     "text": "W. Houlton, is appointed to act",
+     "score": 0.9707
+    },
+    {
+     "box": [
+      493,
+      654,
+      511,
+      661
+     ],
+     "text": "35",
+     "score": 0.5605
+    }
+   ],
+   "text": "PATNA.Mar.29. On rellnquishing charge of the office of Adviser to the Governor of Bihar, Mr Y. A. Godbole, is appointed to act as member of the Board of Revenue. Bihar Mr. E. O. Lee officiating Member, Board of Revenue, is appointed to be Commissioner of the Patna Division On relinquishing charge of the office of Adviser, to the Governor of Bihar, Mr T W. Houlton, is appointed to act 35",
+   "ocr_score": 0.9416,
+   "slices": 1
+  },
+  {
+   "box": [
+    407.9,
+    550.4,
+    507.4,
+    563.3
+   ],
+   "conf": 0.4911,
+   "source_label": "dateline",
+   "group": "dateline",
+   "alt_labels": [],
+   "id": "r023",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      409,
+      551,
+      500,
+      562
+     ],
+     "text": "PATNA. Mar. 29.",
+     "score": 0.9618
+    },
+    {
+     "box": [
+      401,
+      562,
+      513,
+      569
+     ],
+     "text": "charge of the office",
+     "score": 0.9595
+    }
+   ],
+   "text": "PATNA. Mar. 29. charge of the office",
+   "ocr_score": 0.9607,
+   "slices": 1
+  },
+  {
+   "box": [
+    1220.5,
+    540.6,
+    1419.5,
+    578.2
+   ],
+   "conf": 0.6044,
+   "source_label": "sub-headline",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-section-title:0.48"
+   ],
+   "id": "r024",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1221,
+      539,
+      1414,
+      561
+     ],
+     "text": "In Two Divisions League",
+     "score": 0.9894
+    },
+    {
+     "box": [
+      1247,
+      559,
+      1393,
+      578
+     ],
+     "text": "Opposition Defeated",
+     "score": 1.0
+    }
+   ],
+   "text": "In Two Divisions League Opposition Defeated",
+   "ocr_score": 0.9947,
+   "slices": 1
+  },
+  {
+   "box": [
+    1450.3,
+    543.3,
+    1651.9,
+    596.4
+   ],
+   "conf": 0.4538,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-headline:0.43"
+   ],
+   "id": "r025",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1454,
+      545,
+      1646,
+      569
+     ],
+     "text": "Only 2 Cable Lines",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      1492,
+      569,
+      1607,
+      594
+     ],
+     "text": "Serve India",
+     "score": 0.9989
+    }
+   ],
+   "text": "Only 2 Cable Lines Serve India",
+   "ocr_score": 0.9991,
+   "slices": 1
+  },
+  {
+   "box": [
+    1206.4,
+    594.1,
+    1431.5,
+    709.0
+   ],
+   "conf": 0.9528,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r026",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1220,
+      594,
+      1431,
+      607
+     ],
+     "text": "Amidst slogans of the \"Jai Hind\"",
+     "score": 0.9812
+    },
+    {
+     "box": [
+      1205,
+      604,
+      1431,
+      619
+     ],
+     "text": "from Congress benches and \"Pakistan",
+     "score": 0.9956
+    },
+    {
+     "box": [
+      1205,
+      615,
+      1431,
+      631
+     ],
+     "text": "Zindabad\" from League benches the",
+     "score": 0.9775
+    },
+    {
+     "box": [
+      1205,
+      627,
+      1430,
+      642
+     ],
+     "text": "Punjab Assembly adjourned thia after-",
+     "score": 0.9925
+    },
+    {
+     "box": [
+      1206,
+      638,
+      1430,
+      653
+     ],
+     "text": "noon sine die. Two successive divi-",
+     "score": 0.9973
+    },
+    {
+     "box": [
+      1206,
+      651,
+      1430,
+      663
+     ],
+     "text": "sions were demanded in ten minutes'",
+     "score": 0.9797
+    },
+    {
+     "box": [
+      1207,
+      661,
+      1431,
+      674
+     ],
+     "text": "time and in both divisions the League",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      1205,
+      671,
+      1430,
+      686
+     ],
+     "text": "opposition was defeated, the first by 72",
+     "score": 0.9982
+    },
+    {
+     "box": [
+      1204,
+      682,
+      1430,
+      697
+     ],
+     "text": "against 90 and the other by 73 against",
+     "score": 0.997
+    },
+    {
+     "box": [
+      1205,
+      694,
+      1228,
+      708
+     ],
+     "text": "90.",
+     "score": 0.9955
+    }
+   ],
+   "text": "Amidst slogans of the \"Jai Hind\" from Congress benches and \"Pakistan Zindabad\" from League benches the Punjab Assembly adjourned thia afternoon sine die. Two successive divisions were demanded in ten minutes' time and in both divisions the League opposition was defeated, the first by 72 against 90 and the other by 73 against 90.",
+   "ocr_score": 0.9914,
+   "slices": 1
+  },
+  {
+   "box": [
+    1304.2,
+    582.6,
+    1422.4,
+    596.6
+   ],
+   "conf": 0.3413,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r027",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1305,
+      583,
+      1417,
+      595
+     ],
+     "text": "LAHORE. Mar. 30.",
+     "score": 0.9419
+    },
+    {
+     "box": [
+      1298,
+      596,
+      1427,
+      602
+     ],
+     "text": "ne of the \" Tat Hind\"",
+     "score": 0.7897
+    }
+   ],
+   "text": "LAHORE. Mar. 30. ne of the \" Tat Hind\"",
+   "ocr_score": 0.8658,
+   "slices": 1
+  },
+  {
+   "box": [
+    1435.4,
+    613.5,
+    1662.9,
+    663.5
+   ],
+   "conf": 0.8552,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r028",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1511,
+      608,
+      1656,
+      615
+     ],
+     "text": "NEWDELHL.Mar.29.",
+     "score": 0.8196
+    },
+    {
+     "box": [
+      1449,
+      612,
+      1661,
+      627
+     ],
+     "text": "Since 20.30 Indian Standard Time on",
+     "score": 0.9967
+    },
+    {
+     "box": [
+      1437,
+      623,
+      1660,
+      639
+     ],
+     "text": "Thursday there has been a totai stop-",
+     "score": 0.9866
+    },
+    {
+     "box": [
+      1437,
+      635,
+      1661,
+      649
+     ],
+     "text": "page of wireless communication be-",
+     "score": 0.9867
+    },
+    {
+     "box": [
+      1437,
+      648,
+      1579,
+      661
+     ],
+     "text": "tween India and abroad.",
+     "score": 0.9966
+    }
+   ],
+   "text": "NEWDELHL.Mar.29. Since 20.30 Indian Standard Time on Thursday there has been a totai stoppage of wireless communication between India and abroad.",
+   "ocr_score": 0.9572,
+   "slices": 1
+  },
+  {
+   "box": [
+    1510.4,
+    601.1,
+    1651.6,
+    616.4
+   ],
+   "conf": 0.5077,
+   "source_label": "dateline",
+   "group": "dateline",
+   "alt_labels": [
+    "paragraph:0.31"
+   ],
+   "id": "r029",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1511,
+      602,
+      1648,
+      615
+     ],
+     "text": "NEW DELHI, Mar. 29.",
+     "score": 0.9395
+    },
+    {
+     "box": [
+      1504,
+      614,
+      1657,
+      622
+     ],
+     "text": "0 Indian Standard Tima or",
+     "score": 0.9067
+    }
+   ],
+   "text": "NEW DELHI, Mar. 29. 0 Indian Standard Tima or",
+   "ocr_score": 0.9231,
+   "slices": 1
+  },
+  {
+   "box": [
+    287.6,
+    631.1,
+    512.3,
+    685.5
+   ],
+   "conf": 0.8699,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r030",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      297,
+      628,
+      511,
+      645
+     ],
+     "text": "On relinquishing charge of the office",
+     "score": 0.9745
+    },
+    {
+     "box": [
+      289,
+      639,
+      510,
+      653
+     ],
+     "text": "of Adviser, to the Governor of Bihar, Mr",
+     "score": 0.9819
+    },
+    {
+     "box": [
+      287,
+      648,
+      511,
+      664
+     ],
+     "text": "J. W. Houlton, is appointed to act as",
+     "score": 0.9693
+    },
+    {
+     "box": [
+      287,
+      658,
+      509,
+      674
+     ],
+     "text": "Commissioner of the Chota Nagpur Divi-",
+     "score": 0.9837
+    },
+    {
+     "box": [
+      287,
+      670,
+      316,
+      682
+     ],
+     "text": "sion.",
+     "score": 0.9994
+    }
+   ],
+   "text": "On relinquishing charge of the office of Adviser, to the Governor of Bihar, Mr J. W. Houlton, is appointed to act as Commissioner of the Chota Nagpur Division.",
+   "ocr_score": 0.9818,
+   "slices": 1
+  },
+  {
+   "box": [
+    287.0,
+    690.6,
+    512.0,
+    746.5
+   ],
+   "conf": 0.8981,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r031",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      299,
+      689,
+      403,
+      703
+     ],
+     "text": "Sir Eric Ansorage.",
+     "score": 0.9762
+    },
+    {
+     "box": [
+      409,
+      694,
+      426,
+      702
+     ],
+     "text": "on",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      438,
+      691,
+      510,
+      702
+     ],
+     "text": "relinguishing",
+     "score": 0.9547
+    },
+    {
+     "box": [
+      287,
+      699,
+      512,
+      715
+     ],
+     "text": "charge of his duties as Adviser to H\u00eda",
+     "score": 0.9644
+    },
+    {
+     "box": [
+      287,
+      708,
+      510,
+      724
+     ],
+     "text": "Excellency the Governor of Bihar, will",
+     "score": 0.9885
+    },
+    {
+     "box": [
+      286,
+      718,
+      510,
+      735
+     ],
+     "text": "be leaving Patna for Calcutta on Monday",
+     "score": 0.936
+    },
+    {
+     "box": [
+      286,
+      730,
+      435,
+      744
+     ],
+     "text": "the 1st April, 1946.\u2014(U.P.)",
+     "score": 0.9642
+    }
+   ],
+   "text": "Sir Eric Ansorage. on relinguishing charge of his duties as Adviser to H\u00eda Excellency the Governor of Bihar, will be leaving Patna for Calcutta on Monday the 1st April, 1946.\u2014(U.P.)",
+   "ocr_score": 0.9691,
+   "slices": 1
+  },
+  {
+   "box": [
+    1435.4,
+    667.5,
+    1662.8,
+    717.8
+   ],
+   "conf": 0.902,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r032",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1448,
+      666,
+      1661,
+      681
+     ],
+     "text": "Two cable lines, however, continue",
+     "score": 0.9902
+    },
+    {
+     "box": [
+      1437,
+      677,
+      1660,
+      693
+     ],
+     "text": "to function, and the entire traffie is",
+     "score": 0.9859
+    },
+    {
+     "box": [
+      1436,
+      689,
+      1659,
+      705
+     ],
+     "text": "being diverted through this remaining",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      1436,
+      701,
+      1585,
+      714
+     ],
+     "text": "means of communication.",
+     "score": 0.9894
+    }
+   ],
+   "text": "Two cable lines, however, continue to function, and the entire traffie is being diverted through this remaining means of communication.",
+   "ocr_score": 0.9912,
+   "slices": 1
+  },
+  {
+   "box": [
+    517.7,
+    729.3,
+    1093.2,
+    868.6
+   ],
+   "conf": 0.4755,
+   "source_label": "headline",
+   "group": "headline",
+   "alt_labels": [],
+   "id": "r033",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      518,
+      730,
+      1099,
+      779
+     ],
+     "text": "INDIANS' RIGHTS IN BU",
+     "score": 0.9809
+    },
+    {
+     "box": [
+      552,
+      780,
+      932,
+      824
+     ],
+     "text": "DEMANDS FOR JUST",
+     "score": 0.957
+    },
+    {
+     "box": [
+      982,
+      798,
+      1099,
+      835
+     ],
+     "text": "Growing",
+     "score": 1.0
+    },
+    {
+     "box": [
+      624,
+      824,
+      859,
+      863
+     ],
+     "text": "SAFEGUARDS",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1050,
+      830,
+      1099,
+      866
+     ],
+     "text": "Uni",
+     "score": 0.9995
+    }
+   ],
+   "text": "INDIANS' RIGHTS IN BU DEMANDS FOR JUST Growing SAFEGUARDS Uni",
+   "ocr_score": 0.9875,
+   "slices": 1
+  },
+  {
+   "box": [
+    520.6,
+    730.4,
+    1199.8,
+    782.3
+   ],
+   "conf": 0.332,
+   "source_label": "headline",
+   "group": "headline",
+   "alt_labels": [],
+   "id": "r034",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      515,
+      726,
+      1202,
+      782
+     ],
+     "text": "INDIANS' RIGHTS IN BURMA",
+     "score": 0.9836
+    }
+   ],
+   "text": "INDIANS' RIGHTS IN BURMA",
+   "ocr_score": 0.9836,
+   "slices": 1
+  },
+  {
+   "box": [
+    1205.8,
+    713.3,
+    1431.3,
+    819.3
+   ],
+   "conf": 0.9623,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r035",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1218,
+      713,
+      1430,
+      726
+     ],
+     "text": "Replying to debate on the industria)",
+     "score": 0.9857
+    },
+    {
+     "box": [
+      1206,
+      724,
+      1430,
+      738
+     ],
+     "text": "policy of the Government Mr. Bhim-",
+     "score": 0.9821
+    },
+    {
+     "box": [
+      1205,
+      735,
+      1430,
+      749
+     ],
+     "text": "sen Sachhar, Minister for Finance and",
+     "score": 0.9897
+    },
+    {
+     "box": [
+      1205,
+      747,
+      1429,
+      760
+     ],
+     "text": "Industries refused to take responsibi-",
+     "score": 0.9963
+    },
+    {
+     "box": [
+      1205,
+      758,
+      1430,
+      772
+     ],
+     "text": "lity for the past and existing state of",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      1205,
+      769,
+      1430,
+      784
+     ],
+     "text": "things in this sphere. He said the new",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      1205,
+      780,
+      1430,
+      795
+     ],
+     "text": "Ministry must get sometime to settle",
+     "score": 0.9864
+    },
+    {
+     "box": [
+      1205,
+      792,
+      1429,
+      807
+     ],
+     "text": "down and formulate a new policy re-",
+     "score": 0.9887
+    },
+    {
+     "box": [
+      1205,
+      804,
+      1348,
+      817
+     ],
+     "text": "garding industrialisation.",
+     "score": 0.9952
+    }
+   ],
+   "text": "Replying to debate on the industria) policy of the Government Mr. Bhimsen Sachhar, Minister for Finance and Industries refused to take responsibility for the past and existing state of things in this sphere. He said the new Ministry must get sometime to settle down and formulate a new policy regarding industrialisation.",
+   "ocr_score": 0.9912,
+   "slices": 1
+  },
+  {
+   "box": [
+    1436.2,
+    720.5,
+    1661.1,
+    748.5
+   ],
+   "conf": 0.8225,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r036",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1447,
+      720,
+      1659,
+      735
+     ],
+     "text": "It is belleved that sunspots are res-",
+     "score": 0.9871
+    },
+    {
+     "box": [
+      1437,
+      733,
+      1597,
+      744
+     ],
+     "text": "ponsible for the breakdown.",
+     "score": 0.9925
+    }
+   ],
+   "text": "It is belleved that sunspots are responsible for the breakdown.",
+   "ocr_score": 0.9898,
+   "slices": 1
+  },
+  {
+   "box": [
+    285.4,
+    772.2,
+    512.0,
+    1037.0
+   ],
+   "conf": 0.9612,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r037",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      286,
+      774,
+      512,
+      787
+     ],
+     "text": "overriding impression upon me of the",
+     "score": 0.9945
+    },
+    {
+     "box": [
+      285,
+      785,
+      512,
+      800
+     ],
+     "text": "people was not of depression but of",
+     "score": 0.9923
+    },
+    {
+     "box": [
+      285,
+      797,
+      511,
+      811
+     ],
+     "text": "new vitality and even to some extent",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      285,
+      808,
+      511,
+      823
+     ],
+     "text": "of an aggressive spirit which was not",
+     "score": 0.9927
+    },
+    {
+     "box": [
+      286,
+      821,
+      511,
+      834
+     ],
+     "text": "prepared to-tolerate a meek submis-",
+     "score": 0.9889
+    },
+    {
+     "box": [
+      286,
+      832,
+      509,
+      846
+     ],
+     "text": "sion  to external events. Altogether",
+     "score": 0.9655
+    },
+    {
+     "box": [
+      284,
+      845,
+      511,
+      857
+     ],
+     "text": "I found in Malaya a spirit of bub-",
+     "score": 0.9973
+    },
+    {
+     "box": [
+      286,
+      856,
+      511,
+      870
+     ],
+     "text": "bling vitality. It is astonishing how",
+     "score": 0.9658
+    },
+    {
+     "box": [
+      286,
+      868,
+      413,
+      881
+     ],
+     "text": "the tenant labourers",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      411,
+      868,
+      511,
+      881
+     ],
+     "text": "of boththe",
+     "score": 0.9212
+    },
+    {
+     "box": [
+      283,
+      878,
+      513,
+      895
+     ],
+     "text": "states who had joined the I.N.A. or",
+     "score": 0.9828
+    },
+    {
+     "box": [
+      286,
+      891,
+      390,
+      904
+     ],
+     "text": "the I.N.N.O. had",
+     "score": 0.9726
+    },
+    {
+     "box": [
+      395,
+      892,
+      440,
+      905
+     ],
+     "text": "gained",
+     "score": 1.0
+    },
+    {
+     "box": [
+      445,
+      892,
+      511,
+      905
+     ],
+     "text": "in stature",
+     "score": 1.0
+    },
+    {
+     "box": [
+      285,
+      904,
+      397,
+      917
+     ],
+     "text": "and developed a",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      403,
+      904,
+      509,
+      917
+     ],
+     "text": "certain discipline.",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      285,
+      915,
+      511,
+      929
+     ],
+     "text": "Everywhere 1 found these disciplined",
+     "score": 0.9965
+    },
+    {
+     "box": [
+      285,
+      927,
+      440,
+      940
+     ],
+     "text": "men and women, just as",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      439,
+      929,
+      509,
+      939
+     ],
+     "text": "everywhere",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      285,
+      938,
+      434,
+      952
+     ],
+     "text": "I also found semi-naked",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      440,
+      939,
+      507,
+      950
+     ],
+     "text": "and desti-",
+     "score": 0.9959
+    },
+    {
+     "box": [
+      285,
+      950,
+      413,
+      963
+     ],
+     "text": "tute Indian workers.",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      420,
+      950,
+      509,
+      963
+     ],
+     "text": "The economic",
+     "score": 0.9761
+    },
+    {
+     "box": [
+      284,
+      959,
+      434,
+      977
+     ],
+     "text": "position of the workers",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      436,
+      958,
+      511,
+      977
+     ],
+     "text": "will slowly",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      286,
+      974,
+      358,
+      987
+     ],
+     "text": "improve as",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      362,
+      974,
+      426,
+      987
+     ],
+     "text": "conditions",
+     "score": 1.0
+    },
+    {
+     "box": [
+      434,
+      974,
+      466,
+      987
+     ],
+     "text": "go",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      459,
+      974,
+      511,
+      987
+     ],
+     "text": "back to",
+     "score": 0.9975
+    },
+    {
+     "box": [
+      285,
+      985,
+      339,
+      999
+     ],
+     "text": "normal,",
+     "score": 0.945
+    },
+    {
+     "box": [
+      332,
+      985,
+      423,
+      999
+     ],
+     "text": "and the work",
+     "score": 0.9911
+    },
+    {
+     "box": [
+      423,
+      986,
+      511,
+      999
+     ],
+     "text": "in plantations",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      286,
+      998,
+      339,
+      1008
+     ],
+     "text": "renewed.",
+     "score": 1.0
+    },
+    {
+     "box": [
+      346,
+      997,
+      424,
+      1010
+     ],
+     "text": "Nevertheless",
+     "score": 1.0
+    },
+    {
+     "box": [
+      429,
+      997,
+      509,
+      1010
+     ],
+     "text": "the gap-bet-",
+     "score": 0.9495
+    },
+    {
+     "box": [
+      285,
+      1008,
+      431,
+      1022
+     ],
+     "text": "ween prices and their",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      431,
+      1010,
+      509,
+      1021
+     ],
+     "text": "earnings and",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      285,
+      1021,
+      441,
+      1033
+     ],
+     "text": "pay was very big.-(A.P.)",
+     "score": 0.9928
+    }
+   ],
+   "text": "overriding impression upon me of the people was not of depression but of new vitality and even to some extent of an aggressive spirit which was not prepared to-tolerate a meek submission to external events. Altogether I found in Malaya a spirit of bubbling vitality. It is astonishing how the tenant labourers of boththe states who had joined the I.N.A. or the I.N.N.O. had gained in stature and developed a certain discipline. Everywhere 1 found these disciplined men and women, just as everywhere I also found semi-naked and destitute Indian workers. The economic position of the workers will slowly improve as conditions go back to normal, and the work in plantations renewed. Nevertheless the gap-between prices and their earnings and pay was very big.-(A.P.)",
+   "ocr_score": 0.9897,
+   "slices": 1
+  },
+  {
+   "box": [
+    1435.2,
+    750.8,
+    1662.3,
+    801.9
+   ],
+   "conf": 0.8968,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r038",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1448,
+      750,
+      1660,
+      766
+     ],
+     "text": "The India-U.K. overseas telephone is",
+     "score": 0.9913
+    },
+    {
+     "box": [
+      1435,
+      761,
+      1660,
+      779
+     ],
+     "text": "also affected. On Thursday only one",
+     "score": 0.9732
+    },
+    {
+     "box": [
+      1436,
+      774,
+      1494,
+      787
+     ],
+     "text": "call was",
+     "score": 0.9776
+    },
+    {
+     "box": [
+      1501,
+      773,
+      1660,
+      789
+     ],
+     "text": "recelved by India from",
+     "score": 0.9455
+    },
+    {
+     "box": [
+      1436,
+      784,
+      1481,
+      798
+     ],
+     "text": "Britain.",
+     "score": 0.9969
+    }
+   ],
+   "text": "The India-U.K. overseas telephone is also affected. On Thursday only one call was recelved by India from Britain.",
+   "ocr_score": 0.9769,
+   "slices": 1
+  },
+  {
+   "box": [
+    54.2,
+    807.3,
+    282.0,
+    1036.2
+   ],
+   "conf": 0.9555,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r039",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      68,
+      806,
+      281,
+      822
+     ],
+     "text": "The Indians had a lot of experience",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      56,
+      818,
+      279,
+      834
+     ],
+     "text": "and had been associated in some way",
+     "score": 0.9874
+    },
+    {
+     "box": [
+      56,
+      831,
+      144,
+      844
+     ],
+     "text": "or other with",
+     "score": 1.0
+    },
+    {
+     "box": [
+      141,
+      832,
+      167,
+      844
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      175,
+      831,
+      279,
+      845
+     ],
+     "text": "provisional Govt.",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      56,
+      842,
+      142,
+      856
+     ],
+     "text": "or Azad Hind",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      140,
+      843,
+      169,
+      857
+     ],
+     "text": "and",
+     "score": 1.0
+    },
+    {
+     "box": [
+      175,
+      843,
+      205,
+      857
+     ],
+     "text": "in",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      199,
+      843,
+      279,
+      857
+     ],
+     "text": "the national",
+     "score": 0.9854
+    },
+    {
+     "box": [
+      56,
+      855,
+      90,
+      868
+     ],
+     "text": "army",
+     "score": 1.0
+    },
+    {
+     "box": [
+      102,
+      855,
+      142,
+      868
+     ],
+     "text": "Apart",
+     "score": 1.0
+    },
+    {
+     "box": [
+      138,
+      857,
+      173,
+      867
+     ],
+     "text": "from",
+     "score": 1.0
+    },
+    {
+     "box": [
+      176,
+      857,
+      219,
+      867
+     ],
+     "text": "these,",
+     "score": 0.9843
+    },
+    {
+     "box": [
+      221,
+      856,
+      279,
+      869
+     ],
+     "text": "the suf-",
+     "score": 0.9723
+    },
+    {
+     "box": [
+      56,
+      867,
+      176,
+      880
+     ],
+     "text": "ferings involved in",
+     "score": 0.9967
+    },
+    {
+     "box": [
+      173,
+      867,
+      279,
+      880
+     ],
+     "text": "wartime repeated",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      55,
+      877,
+      279,
+      892
+     ],
+     "text": "changes of fortunes, the depreciation",
+     "score": 0.9931
+    },
+    {
+     "box": [
+      54,
+      888,
+      281,
+      906
+     ],
+     "text": "of money and the soaring prices of",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      53,
+      900,
+      281,
+      917
+     ],
+     "text": "commodities had affected the life of",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      55,
+      914,
+      279,
+      927
+     ],
+     "text": "the entire population more especially",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      56,
+      925,
+      129,
+      938
+     ],
+     "text": "of the poor.",
+     "score": 0.9854
+    },
+    {
+     "box": [
+      140,
+      925,
+      180,
+      938
+     ],
+     "text": "Indian",
+     "score": 1.0
+    },
+    {
+     "box": [
+      189,
+      925,
+      279,
+      939
+     ],
+     "text": "workers were",
+     "score": 0.9894
+    },
+    {
+     "box": [
+      55,
+      937,
+      183,
+      950
+     ],
+     "text": "particularly hard hit",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      187,
+      937,
+      279,
+      951
+     ],
+     "text": "by these chan-",
+     "score": 0.9839
+    },
+    {
+     "box": [
+      56,
+      950,
+      87,
+      960
+     ],
+     "text": "ges.",
+     "score": 0.9874
+    },
+    {
+     "box": [
+      85,
+      947,
+      279,
+      962
+     ],
+     "text": "P found the curious combination",
+     "score": 0.9921
+    },
+    {
+     "box": [
+      54,
+      959,
+      279,
+      974
+     ],
+     "text": "of exhilaration and depressions among",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      55,
+      971,
+      92,
+      985
+     ],
+     "text": "these",
+     "score": 1.0
+    },
+    {
+     "box": [
+      96,
+      969,
+      279,
+      987
+     ],
+     "text": "Indians-depression naturally",
+     "score": 0.9884
+    },
+    {
+     "box": [
+      53,
+      981,
+      279,
+      999
+     ],
+     "text": "due to the economic conditions lead-",
+     "score": 0.9917
+    },
+    {
+     "box": [
+      53,
+      993,
+      173,
+      1010
+     ],
+     "text": "ing to the shortage",
+     "score": 1.0
+    },
+    {
+     "box": [
+      166,
+      996,
+      277,
+      1009
+     ],
+     "text": "of food and cloth-",
+     "score": 0.9941
+    },
+    {
+     "box": [
+      53,
+      1005,
+      78,
+      1022
+     ],
+     "text": "ing",
+     "score": 1.0
+    },
+    {
+     "box": [
+      73,
+      1007,
+      117,
+      1020
+     ],
+     "text": "which",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      122,
+      1008,
+      148,
+      1020
+     ],
+     "text": "was",
+     "score": 1.0
+    },
+    {
+     "box": [
+      145,
+      1008,
+      164,
+      1019
+     ],
+     "text": "in",
+     "score": 0.9975
+    },
+    {
+     "box": [
+      174,
+      1007,
+      206,
+      1020
+     ],
+     "text": "later",
+     "score": 1.0
+    },
+    {
+     "box": [
+      211,
+      1008,
+      240,
+      1021
+     ],
+     "text": "case",
+     "score": 0.999
+    },
+    {
+     "box": [
+      250,
+      1010,
+      277,
+      1020
+     ],
+     "text": "very",
+     "score": 1.0
+    },
+    {
+     "box": [
+      55,
+      1018,
+      120,
+      1032
+     ],
+     "text": "acute, and",
+     "score": 0.9979
+    },
+    {
+     "box": [
+      130,
+      1019,
+      146,
+      1031
+     ],
+     "text": "to",
+     "score": 1.0
+    },
+    {
+     "box": [
+      149,
+      1019,
+      220,
+      1033
+     ],
+     "text": "low wages.",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      231,
+      1021,
+      278,
+      1032
+     ],
+     "text": "Yet the",
+     "score": 0.9981
+    }
+   ],
+   "text": "The Indians had a lot of experience and had been associated in some way or other with the provisional Govt. or Azad Hind and in the national army Apart from these, the sufferings involved in wartime repeated changes of fortunes, the depreciation of money and the soaring prices of commodities had affected the life of the entire population more especially of the poor. Indian workers were particularly hard hit by these changes. P found the curious combination of exhilaration and depressions among these Indians-depression naturally due to the economic conditions leading to the shortage of food and clothing which was in later case very acute, and to low wages. Yet the",
+   "ocr_score": 0.9959,
+   "slices": 1
+  },
+  {
+   "box": [
+    84.7,
+    789.6,
+    252.3,
+    807.4
+   ],
+   "conf": 0.4548,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-section-title:0.30"
+   ],
+   "id": "r040",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      88,
+      791,
+      249,
+      805
+     ],
+     "text": "CONDITION OF INDIANS",
+     "score": 0.9989
+    }
+   ],
+   "text": "CONDITION OF INDIANS",
+   "ocr_score": 0.9989,
+   "slices": 1
+  },
+  {
+   "box": [
+    976.5,
+    795.2,
+    1199.1,
+    889.1
+   ],
+   "conf": 0.3761,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r041",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      983,
+      797,
+      1191,
+      834
+     ],
+     "text": "Growing World",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      1047,
+      827,
+      1132,
+      871
+     ],
+     "text": "Unity",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1018,
+      873,
+      1159,
+      895
+     ],
+     "text": "INDIA'S ROLE",
+     "score": 0.9994
+    }
+   ],
+   "text": "Growing World Unity INDIA'S ROLE",
+   "ocr_score": 0.9996,
+   "slices": 1
+  },
+  {
+   "box": [
+    1434.9,
+    804.2,
+    1661.9,
+    910.9
+   ],
+   "conf": 0.9551,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r042",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1445,
+      802,
+      1662,
+      820
+     ],
+     "text": "Globe's London office reports that",
+     "score": 0.9952
+    },
+    {
+     "box": [
+      1434,
+      815,
+      1660,
+      831
+     ],
+     "text": "the electric storm caused by the",
+     "score": 0.9692
+    },
+    {
+     "box": [
+      1433,
+      825,
+      1661,
+      843
+     ],
+     "text": "Aurora Borealis is still seriously inter-",
+     "score": 0.9613
+    },
+    {
+     "box": [
+      1433,
+      837,
+      1661,
+      854
+     ],
+     "text": "fering with transmissions between",
+     "score": 0.9735
+    },
+    {
+     "box": [
+      1433,
+      848,
+      1661,
+      866
+     ],
+     "text": "India and London. Communications",
+     "score": 0.9705
+    },
+    {
+     "box": [
+      1434,
+      860,
+      1660,
+      876
+     ],
+     "text": "between London, America and places",
+     "score": 0.9971
+    },
+    {
+     "box": [
+      1434,
+      871,
+      1658,
+      888
+     ],
+     "text": "on the Far East route are even worse.",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      1434,
+      882,
+      1660,
+      899
+     ],
+     "text": "The direct radio circuit to Bombay is",
+     "score": 0.9861
+    },
+    {
+     "box": [
+      1433,
+      894,
+      1540,
+      909
+     ],
+     "text": "the least affected.",
+     "score": 0.9992
+    }
+   ],
+   "text": "Globe's London office reports that the electric storm caused by the Aurora Borealis is still seriously interfering with transmissions between India and London. Communications between London, America and places on the Far East route are even worse. The direct radio circuit to Bombay is the least affected.",
+   "ocr_score": 0.9835,
+   "slices": 1
+  },
+  {
+   "box": [
+    1205.3,
+    824.0,
+    1430.8,
+    920.1
+   ],
+   "conf": 0.9599,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r043",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1218,
+      824,
+      1378,
+      838
+     ],
+     "text": "Speaking on the Congress",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1381,
+      826,
+      1429,
+      838
+     ],
+     "text": "attitude",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      1206,
+      835,
+      1378,
+      848
+     ],
+     "text": "towards industrialisation Mr.",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      1380,
+      837,
+      1429,
+      850
+     ],
+     "text": "Sachhar",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1205,
+      846,
+      1369,
+      860
+     ],
+     "text": "copiously quoted from the",
+     "score": 0.9717
+    },
+    {
+     "box": [
+      1378,
+      848,
+      1428,
+      861
+     ],
+     "text": "National",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1205,
+      856,
+      1371,
+      871
+     ],
+     "text": "Planning Committee report",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      1374,
+      860,
+      1429,
+      872
+     ],
+     "text": "andthe",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1205,
+      869,
+      1374,
+      882
+     ],
+     "text": "Congress Election Manifesto",
+     "score": 0.9829
+    },
+    {
+     "box": [
+      1375,
+      871,
+      1429,
+      883
+     ],
+     "text": "and said",
+     "score": 0.9915
+    },
+    {
+     "box": [
+      1205,
+      880,
+      1428,
+      895
+     ],
+     "text": "that he and his party stood for state",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      1204,
+      890,
+      1429,
+      907
+     ],
+     "text": "ownership or state control of all key",
+     "score": 0.997
+    },
+    {
+     "box": [
+      1204,
+      901,
+      1391,
+      918
+     ],
+     "text": "Industries and public transport.",
+     "score": 0.999
+    }
+   ],
+   "text": "Speaking on the Congress attitude towards industrialisation Mr. Sachhar copiously quoted from the National Planning Committee report andthe Congress Election Manifesto and said that he and his party stood for state ownership or state control of all key Industries and public transport.",
+   "ocr_score": 0.9951,
+   "slices": 1
+  },
+  {
+   "box": [
+    518.2,
+    882.1,
+    965.9,
+    953.5
+   ],
+   "conf": 0.6764,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-headline:0.51"
+   ],
+   "id": "r044",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      517,
+      881,
+      967,
+      917
+     ],
+     "text": "Indian Chambers' Resolution:",
+     "score": 0.9536
+    },
+    {
+     "box": [
+      528,
+      916,
+      956,
+      950
+     ],
+     "text": "Warning Against Discrimination",
+     "score": 0.9902
+    }
+   ],
+   "text": "Indian Chambers' Resolution: Warning Against Discrimination",
+   "ocr_score": 0.9719,
+   "slices": 1
+  },
+  {
+   "box": [
+    1015.1,
+    876.6,
+    1158.5,
+    900.4
+   ],
+   "conf": 0.282,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r045",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1019,
+      879,
+      1092,
+      896
+     ],
+     "text": "INDIA'S",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1090,
+      879,
+      1156,
+      896
+     ],
+     "text": "ROLE",
+     "score": 0.9997
+    }
+   ],
+   "text": "INDIA'S ROLE",
+   "ocr_score": 0.9998,
+   "slices": 1
+  },
+  {
+   "box": [
+    975.8,
+    911.6,
+    1200.3,
+    947.9
+   ],
+   "conf": 0.3801,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r046",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      977,
+      911,
+      1198,
+      930
+     ],
+     "text": "Sir Sarvapalli On Need Of",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      981,
+      930,
+      1193,
+      946
+     ],
+     "text": "Renaissance Of Spiritualism",
+     "score": 1.0
+    }
+   ],
+   "text": "Sir Sarvapalli On Need Of Renaissance Of Spiritualism",
+   "ocr_score": 1.0,
+   "slices": 1
+  },
+  {
+   "box": [
+    1205.2,
+    922.3,
+    1430.2,
+    982.6
+   ],
+   "conf": 0.9256,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r047",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1217,
+      920,
+      1429,
+      939
+     ],
+     "text": "He laid special emphasis on the need",
+     "score": 0.9675
+    },
+    {
+     "box": [
+      1206,
+      932,
+      1428,
+      949
+     ],
+     "text": "for cottage industry and sald the new",
+     "score": 0.9877
+    },
+    {
+     "box": [
+      1204,
+      943,
+      1428,
+      961
+     ],
+     "text": "Ministry would give equ\u00e1l opportunity",
+     "score": 0.9813
+    },
+    {
+     "box": [
+      1205,
+      953,
+      1410,
+      971
+     ],
+     "text": "to all irrespective of communities.",
+     "score": 0.9849
+    },
+    {
+     "box": [
+      1206,
+      967,
+      1249,
+      979
+     ],
+     "text": "(U.P.)",
+     "score": 0.9996
+    }
+   ],
+   "text": "He laid special emphasis on the need for cottage industry and sald the new Ministry would give equ\u00e1l opportunity to all irrespective of communities. (U.P.)",
+   "ocr_score": 0.9842,
+   "slices": 1
+  },
+  {
+   "box": [
+    1433.7,
+    915.5,
+    1661.7,
+    988.0
+   ],
+   "conf": 0.9433,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r048",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1446,
+      913,
+      1658,
+      931
+     ],
+     "text": "There are no prospects of any im-",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      1433,
+      924,
+      1660,
+      943
+     ],
+     "text": "mediate improvement in tranamiasion",
+     "score": 0.9557
+    },
+    {
+     "box": [
+      1433,
+      935,
+      1659,
+      953
+     ],
+     "text": "conditions. Experts say the effects of",
+     "score": 0.9951
+    },
+    {
+     "box": [
+      1433,
+      947,
+      1659,
+      965
+     ],
+     "text": "the northern lighte are unpredictable",
+     "score": 0.9678
+    },
+    {
+     "box": [
+      1433,
+      959,
+      1658,
+      976
+     ],
+     "text": "and are likely to change abruptly and",
+     "score": 0.9895
+    },
+    {
+     "box": [
+      1433,
+      969,
+      1634,
+      987
+     ],
+     "text": "often within a few days-(Globe).",
+     "score": 0.9814
+    }
+   ],
+   "text": "There are no prospects of any immediate improvement in tranamiasion conditions. Experts say the effects of the northern lighte are unpredictable and are likely to change abruptly and often within a few days-(Globe).",
+   "ocr_score": 0.9813,
+   "slices": 1
+  },
+  {
+   "box": [
+    531.8,
+    971.9,
+    959.6,
+    1130.8
+   ],
+   "conf": 0.9314,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r049",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      558,
+      969,
+      953,
+      990
+     ],
+     "text": "The Federation of Indian Chambers of Commeree and In-",
+     "score": 0.9937
+    },
+    {
+     "box": [
+      534,
+      983,
+      953,
+      1005
+     ],
+     "text": "dustry today passed a resolution on the position of Indians in",
+     "score": 0.9944
+    },
+    {
+     "box": [
+      535,
+      999,
+      953,
+      1016
+     ],
+     "text": "Burma. While recognising the right of Burma to develop her",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      533,
+      1012,
+      953,
+      1031
+     ],
+     "text": "national economy in the best interests of her own people, the",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      535,
+      1029,
+      951,
+      1044
+     ],
+     "text": "resolution said, \"In yiew of the great part which Indians have",
+     "score": 0.9893
+    },
+    {
+     "box": [
+      534,
+      1040,
+      952,
+      1060
+     ],
+     "text": "played in the development of her national life and economy",
+     "score": 0.999
+    },
+    {
+     "box": [
+      535,
+      1055,
+      952,
+      1074
+     ],
+     "text": "for decades past, the Federation is convinced that the right and",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      535,
+      1071,
+      952,
+      1087
+     ],
+     "text": "privilege of \u00cdndians to take their proper place in the rehabilita-",
+     "score": 0.9853
+    },
+    {
+     "box": [
+      534,
+      1085,
+      953,
+      1101
+     ],
+     "text": "tion and reconstruction of Burma and to re-establish themselves",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      535,
+      1099,
+      953,
+      1115
+     ],
+     "text": "in the various activities of that country are irresistible and",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      535,
+      1114,
+      661,
+      1127
+     ],
+     "text": "cannot be denied.\"",
+     "score": 0.9992
+    }
+   ],
+   "text": "The Federation of Indian Chambers of Commeree and Industry today passed a resolution on the position of Indians in Burma. While recognising the right of Burma to develop her national economy in the best interests of her own people, the resolution said, \"In yiew of the great part which Indians have played in the development of her national life and economy for decades past, the Federation is convinced that the right and privilege of \u00cdndians to take their proper place in the rehabilitation and reconstruction of Burma and to re-establish themselves in the various activities of that country are irresistible and cannot be denied.\"",
+   "ocr_score": 0.9957,
+   "slices": 1
+  },
+  {
+   "box": [
+    782.1,
+    957.2,
+    941.1,
+    975.5
+   ],
+   "conf": 0.3854,
+   "source_label": "dateline",
+   "group": "dateline",
+   "alt_labels": [
+    "paragraph:0.30"
+   ],
+   "id": "r050",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      780,
+      958,
+      937,
+      974
+     ],
+     "text": "NEW DELHI, Mar. 31.",
+     "score": 0.9949
+    },
+    {
+     "box": [
+      777,
+      975,
+      818,
+      980
+     ],
+     "text": "asof",
+     "score": 0.3399
+    },
+    {
+     "box": [
+      896,
+      976,
+      946,
+      980
+     ],
+     "text": "Sh W0 ",
+     "score": 0.349
+    }
+   ],
+   "text": "NEW DELHI, Mar. 31. asof Sh W0",
+   "ocr_score": 0.5613,
+   "slices": 1
+  },
+  {
+   "box": [
+    975.6,
+    953.8,
+    1200.4,
+    1069.6
+   ],
+   "conf": 0.9156,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r051",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1059,
+      947,
+      1187,
+      957
+     ],
+     "text": "NEW YORK. Mar. 29.",
+     "score": 0.9428
+    },
+    {
+     "box": [
+      986,
+      956,
+      1199,
+      969
+     ],
+     "text": "In the work of creating a new pat-",
+     "score": 0.9867
+    },
+    {
+     "box": [
+      976,
+      968,
+      1198,
+      981
+     ],
+     "text": "lern of living-a new social mind-",
+     "score": 0.9763
+    },
+    {
+     "box": [
+      975,
+      979,
+      1199,
+      992
+     ],
+     "text": "needed at the present day, some of the",
+     "score": 0.9898
+    },
+    {
+     "box": [
+      975,
+      990,
+      1200,
+      1003
+     ],
+     "text": "fundamental insights of Indian culture",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      974,
+      1000,
+      1200,
+      1014
+     ],
+     "text": "may perhaps be found useful, declared",
+     "score": 0.988
+    },
+    {
+     "box": [
+      975,
+      1012,
+      1199,
+      1025
+     ],
+     "text": "Sir Sarvapalli Radhakrishnan, Vice-",
+     "score": 0.9826
+    },
+    {
+     "box": [
+      975,
+      1023,
+      1199,
+      1036
+     ],
+     "text": "Chancellor of the Benares Hindu Uni-",
+     "score": 0.999
+    },
+    {
+     "box": [
+      976,
+      1034,
+      1199,
+      1047
+     ],
+     "text": "versity, in a broadcast talk entitled",
+     "score": 0.9857
+    },
+    {
+     "box": [
+      976,
+      1045,
+      1199,
+      1058
+     ],
+     "text": "\"The role of India in the present crisis",
+     "score": 0.9952
+    },
+    {
+     "box": [
+      976,
+      1057,
+      1047,
+      1068
+     ],
+     "text": "of the spirit.",
+     "score": 0.9984
+    }
+   ],
+   "text": "NEW YORK. Mar. 29. In the work of creating a new patlern of living-a new social mindneeded at the present day, some of the fundamental insights of Indian culture may perhaps be found useful, declared Sir Sarvapalli Radhakrishnan, Vice- Chancellor of the Benares Hindu University, in a broadcast talk entitled \"The role of India in the present crisis of the spirit.",
+   "ocr_score": 0.9856,
+   "slices": 1
+  },
+  {
+   "box": [
+    1208.4,
+    1010.7,
+    1641.5,
+    1437.6
+   ],
+   "conf": 0.9379,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r052",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1242,
+      1037,
+      1598,
+      1131
+     ],
+     "text": "NEW STANDARD BANK",
+     "score": 0.999
+    },
+    {
+     "box": [
+      1358,
+      1107,
+      1481,
+      1149
+     ],
+     "text": "Limited",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1331,
+      1137,
+      1515,
+      1176
+     ],
+     "text": "Head office-COMILLA",
+     "score": 0.9934
+    },
+    {
+     "box": [
+      1273,
+      1177,
+      1401,
+      1204
+     ],
+     "text": "Authorised Capital",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1476,
+      1170,
+      1587,
+      1192
+     ],
+     "text": "Rs. 1,00,00,000",
+     "score": 0.9918
+    },
+    {
+     "box": [
+      1271,
+      1193,
+      1461,
+      1222
+     ],
+     "text": "Issued & Subseribed Capital",
+     "score": 0.9938
+    },
+    {
+     "box": [
+      1476,
+      1192,
+      1508,
+      1210
+     ],
+     "text": "Rs.",
+     "score": 0.9656
+    },
+    {
+     "box": [
+      1516,
+      1188,
+      1587,
+      1209
+     ],
+     "text": "20,00,000",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1478,
+      1212,
+      1507,
+      1227
+     ],
+     "text": "Ra.",
+     "score": 0.9164
+    },
+    {
+     "box": [
+      1517,
+      1207,
+      1587,
+      1227
+     ],
+     "text": "18,75,000",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1273,
+      1214,
+      1419,
+      1241
+     ],
+     "text": "Paid up Capital over",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      1475,
+      1230,
+      1501,
+      1246
+     ],
+     "text": "Rs.",
+     "score": 0.9299
+    },
+    {
+     "box": [
+      1522,
+      1224,
+      1585,
+      1245
+     ],
+     "text": "3,50,000",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1272,
+      1233,
+      1411,
+      1257
+     ],
+     "text": "Reserve Funds over",
+     "score": 0.9943
+    },
+    {
+     "box": [
+      1390,
+      1258,
+      1467,
+      1276
+     ],
+     "text": "BRANCHES:",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      1284,
+      1266,
+      1577,
+      1297
+     ],
+     "text": "Canning Street, College Street, Ballygunge, Shyam-",
+     "score": 0.9799
+    },
+    {
+     "box": [
+      1284,
+      1282,
+      1576,
+      1313
+     ],
+     "text": "bazar, Mymensingh, Faridpur, Tangail, Asansol,",
+     "score": 0.9735
+    },
+    {
+     "box": [
+      1286,
+      1299,
+      1575,
+      1327
+     ],
+     "text": "Burdwan, Kh\u00fclna, Silchar, Sylhet, Shillong, Tinsukia,",
+     "score": 0.9286
+    },
+    {
+     "box": [
+      1286,
+      1312,
+      1577,
+      1343
+     ],
+     "text": "Jorhat, Chhatak, Rancht, Jubbulpur and Allahabad.",
+     "score": 0.9891
+    },
+    {
+     "box": [
+      1276,
+      1346,
+      1516,
+      1375
+     ],
+     "text": "AGENCY IN ALL IMPOETANT TRADE",
+     "score": 0.9783
+    },
+    {
+     "box": [
+      1511,
+      1344,
+      1584,
+      1362
+     ],
+     "text": "CENTRES",
+     "score": 0.9999
+    }
+   ],
+   "text": "NEW STANDARD BANK Limited Head office-COMILLA Authorised Capital Rs. 1,00,00,000 Issued & Subseribed Capital Rs. 20,00,000 Ra. 18,75,000 Paid up Capital over Rs. 3,50,000 Reserve Funds over BRANCHES: Canning Street, College Street, Ballygunge, Shyambazar, Mymensingh, Faridpur, Tangail, Asansol, Burdwan, Kh\u00fclna, Silchar, Sylhet, Shillong, Tinsukia, Jorhat, Chhatak, Rancht, Jubbulpur and Allahabad. AGENCY IN ALL IMPOETANT TRADE CENTRES",
+   "ocr_score": 0.9824,
+   "slices": 1
+  },
+  {
+   "box": [
+    51.7,
+    1054.0,
+    508.6,
+    1464.4
+   ],
+   "conf": 0.9424,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r053",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      61,
+      1062,
+      499,
+      1167
+     ],
+     "text": "NATH BANK",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      228,
+      1173,
+      328,
+      1193
+     ],
+     "text": "LIMITED",
+     "score": 1.0
+    },
+    {
+     "box": [
+      79,
+      1203,
+      481,
+      1225
+     ],
+     "text": "Head Office:\u2014135, CANNING STREET, CALCUTTA.",
+     "score": 0.9967
+    },
+    {
+     "box": [
+      204,
+      1230,
+      348,
+      1244
+     ],
+     "text": "Phone: Cal. 3253 (3 ines)",
+     "score": 0.971
+    },
+    {
+     "box": [
+      80,
+      1263,
+      274,
+      1280
+     ],
+     "text": "AUTHORISED CAPITAL",
+     "score": 0.9982
+    },
+    {
+     "box": [
+      353,
+      1263,
+      380,
+      1279
+     ],
+     "text": "Rs.",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      395,
+      1262,
+      483,
+      1279
+     ],
+     "text": "10,000,000",
+     "score": 1.0
+    },
+    {
+     "box": [
+      78,
+      1282,
+      341,
+      1302
+     ],
+     "text": "ISSUED & SUBSCRIBED CAPITAL",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      353,
+      1283,
+      379,
+      1302
+     ],
+     "text": "Rs.",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      403,
+      1283,
+      483,
+      1301
+     ],
+     "text": "8,000,000",
+     "score": 1.0
+    },
+    {
+     "box": [
+      78,
+      1305,
+      229,
+      1322
+     ],
+     "text": "PAID UP CAPITAL",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      299,
+      1306,
+      339,
+      1321
+     ],
+     "text": "Over",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      351,
+      1304,
+      380,
+      1323
+     ],
+     "text": "Rs.",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      402,
+      1303,
+      483,
+      1322
+     ],
+     "text": "4,875,000",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      79,
+      1326,
+      207,
+      1343
+     ],
+     "text": "RESERVE FUND",
+     "score": 0.9682
+    },
+    {
+     "box": [
+      316,
+      1327,
+      328,
+      1336
+     ],
+     "text": "99",
+     "score": 0.9962
+    },
+    {
+     "box": [
+      352,
+      1324,
+      380,
+      1344
+     ],
+     "text": "Rs.",
+     "score": 0.9953
+    },
+    {
+     "box": [
+      403,
+      1326,
+      483,
+      1343
+     ],
+     "text": "1,498,000",
+     "score": 1.0
+    },
+    {
+     "box": [
+      78,
+      1345,
+      162,
+      1365
+     ],
+     "text": "DEPOSITS",
+     "score": 1.0
+    },
+    {
+     "box": [
+      316,
+      1348,
+      326,
+      1357
+     ],
+     "text": "99",
+     "score": 0.7762
+    },
+    {
+     "box": [
+      353,
+      1347,
+      382,
+      1363
+     ],
+     "text": "Rs.",
+     "score": 0.9946
+    },
+    {
+     "box": [
+      393,
+      1346,
+      483,
+      1364
+     ],
+     "text": "99,000,000",
+     "score": 1.0
+    },
+    {
+     "box": [
+      279,
+      1372,
+      481,
+      1389
+     ],
+     "text": "as on 31st December, '45.",
+     "score": 0.9846
+    },
+    {
+     "box": [
+      220,
+      1409,
+      339,
+      1426
+     ],
+     "text": "K. N.DALAL,",
+     "score": 0.9479
+    },
+    {
+     "box": [
+      225,
+      1428,
+      334,
+      1443
+     ],
+     "text": "Managing Director.",
+     "score": 0.9885
+    }
+   ],
+   "text": "NATH BANK LIMITED Head Office:\u2014135, CANNING STREET, CALCUTTA. Phone: Cal. 3253 (3 ines) AUTHORISED CAPITAL Rs. 10,000,000 ISSUED & SUBSCRIBED CAPITAL Rs. 8,000,000 PAID UP CAPITAL Over Rs. 4,875,000 RESERVE FUND 99 Rs. 1,498,000 DEPOSITS 99 Rs. 99,000,000 as on 31st December, '45. K. N.DALAL, Managing Director.",
+   "ocr_score": 0.9846,
+   "slices": 1
+  },
+  {
+   "box": [
+    975.6,
+    1068.4,
+    1200.2,
+    1136.3
+   ],
+   "conf": 0.9414,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r054",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      987,
+      1067,
+      1113,
+      1080
+     ],
+     "text": "Sir S. Radhakrishnan",
+     "score": 0.9973
+    },
+    {
+     "box": [
+      1120,
+      1070,
+      1196,
+      1078
+     ],
+     "text": "asserted\"mo-",
+     "score": 0.9608
+    },
+    {
+     "box": [
+      976,
+      1078,
+      1199,
+      1091
+     ],
+     "text": "dern civilisation with its scientific tem-",
+     "score": 0.9923
+    },
+    {
+     "box": [
+      977,
+      1091,
+      1199,
+      1103
+     ],
+     "text": "per and secular humanism is uprooting",
+     "score": 1.0
+    },
+    {
+     "box": [
+      977,
+      1102,
+      1198,
+      1114
+     ],
+     "text": "all over the world customs of long cen-",
+     "score": 0.9946
+    },
+    {
+     "box": [
+      975,
+      1111,
+      1198,
+      1126
+     ],
+     "text": "turies and creating a ferment of rest-",
+     "score": 0.9872
+    },
+    {
+     "box": [
+      976,
+      1123,
+      1022,
+      1136
+     ],
+     "text": "lessness.",
+     "score": 0.9996
+    }
+   ],
+   "text": "Sir S. Radhakrishnan asserted\"modern civilisation with its scientific temper and secular humanism is uprooting all over the world customs of long centuries and creating a ferment of restlessness.",
+   "ocr_score": 0.9903,
+   "slices": 1
+  },
+  {
+   "box": [
+    745.1,
+    1135.0,
+    971.3,
+    1411.1
+   ],
+   "conf": 0.9677,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r055",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      756,
+      1136,
+      967,
+      1146
+     ],
+     "text": "In view of \"some of the recent deve-",
+     "score": 0.9802
+    },
+    {
+     "box": [
+      744,
+      1145,
+      969,
+      1159
+     ],
+     "text": "lopments that have affected prejudicially",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      745,
+      1157,
+      971,
+      1170
+     ],
+     "text": "the rights of Indians in Burma,\" the",
+     "score": 0.9877
+    },
+    {
+     "box": [
+      745,
+      1168,
+      971,
+      1181
+     ],
+     "text": "Federation strongly urged upon the",
+     "score": 0.9934
+    },
+    {
+     "box": [
+      744,
+      1178,
+      971,
+      1192
+     ],
+     "text": "Government of India to take immediate",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      744,
+      1190,
+      970,
+      1203
+     ],
+     "text": "and effective steps to ensure the free",
+     "score": 0.9972
+    },
+    {
+     "box": [
+      744,
+      1201,
+      970,
+      1214
+     ],
+     "text": "movement of Indians to and fro between",
+     "score": 0.9929
+    },
+    {
+     "box": [
+      744,
+      1212,
+      970,
+      1225
+     ],
+     "text": "India and Burma that there shall be no",
+     "score": 0.9974
+    },
+    {
+     "box": [
+      745,
+      1222,
+      970,
+      1236
+     ],
+     "text": "discrimination in any field of activity in",
+     "score": 0.9949
+    },
+    {
+     "box": [
+      745,
+      1233,
+      967,
+      1247
+     ],
+     "text": "Burma in favour of Britishers or natio-",
+     "score": 0.9729
+    },
+    {
+     "box": [
+      744,
+      1245,
+      970,
+      1258
+     ],
+     "text": "nals of other countries and against",
+     "score": 0.9885
+    },
+    {
+     "box": [
+      745,
+      1255,
+      969,
+      1268
+     ],
+     "text": "Indians; that full facilities will be pro-",
+     "score": 0.9796
+    },
+    {
+     "box": [
+      745,
+      1266,
+      970,
+      1279
+     ],
+     "text": "vided to those Indians who desire to",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      744,
+      1277,
+      970,
+      1291
+     ],
+     "text": "return from Burma to India as well as",
+     "score": 0.9951
+    },
+    {
+     "box": [
+      745,
+      1288,
+      970,
+      1301
+     ],
+     "text": "to those who desire to return to Burma",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      744,
+      1299,
+      970,
+      1312
+     ],
+     "text": "from India; the resumption forthwith of",
+     "score": 0.9829
+    },
+    {
+     "box": [
+      746,
+      1312,
+      969,
+      1322
+     ],
+     "text": "the movement of trade through normal",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      744,
+      1321,
+      970,
+      1334
+     ],
+     "text": "channels between India and Burma;",
+     "score": 0.989
+    },
+    {
+     "box": [
+      745,
+      1332,
+      969,
+      1345
+     ],
+     "text": "the earliest inspection of the cnndition",
+     "score": 0.993
+    },
+    {
+     "box": [
+      745,
+      1343,
+      970,
+      1356
+     ],
+     "text": "of agricultural land owned by Indians",
+     "score": 0.9849
+    },
+    {
+     "box": [
+      745,
+      1354,
+      969,
+      1367
+     ],
+     "text": "for enabling them to bring it under cul-",
+     "score": 0.9943
+    },
+    {
+     "box": [
+      745,
+      1365,
+      970,
+      1378
+     ],
+     "text": "tivation of rice in the common interests",
+     "score": 0.9885
+    },
+    {
+     "box": [
+      744,
+      1375,
+      970,
+      1389
+     ],
+     "text": "of Burma and India; and just and",
+     "score": 0.9766
+    },
+    {
+     "box": [
+      744,
+      1386,
+      970,
+      1400
+     ],
+     "text": "reasonable conditions of service, wages",
+     "score": 0.9923
+    },
+    {
+     "box": [
+      744,
+      1397,
+      903,
+      1410
+     ],
+     "text": "and living to Indian labour.",
+     "score": 0.983
+    }
+   ],
+   "text": "In view of \"some of the recent developments that have affected prejudicially the rights of Indians in Burma,\" the Federation strongly urged upon the Government of India to take immediate and effective steps to ensure the free movement of Indians to and fro between India and Burma that there shall be no discrimination in any field of activity in Burma in favour of Britishers or nationals of other countries and against Indians; that full facilities will be provided to those Indians who desire to return from Burma to India as well as to those who desire to return to Burma from India; the resumption forthwith of the movement of trade through normal channels between India and Burma; the earliest inspection of the cnndition of agricultural land owned by Indians for enabling them to bring it under cultivation of rice in the common interests of Burma and India; and just and reasonable conditions of service, wages and living to Indian labour.",
+   "ocr_score": 0.9905,
+   "slices": 1
+  },
+  {
+   "box": [
+    975.8,
+    1135.3,
+    1200.0,
+    1192.5
+   ],
+   "conf": 0.9402,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r056",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      990,
+      1134,
+      1200,
+      1148
+     ],
+     "text": "\"The world has found itself as one",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      976,
+      1145,
+      1199,
+      1158
+     ],
+     "text": "body, but physical unity and economic",
+     "score": 0.9869
+    },
+    {
+     "box": [
+      977,
+      1158,
+      1199,
+      1169
+     ],
+     "text": "inter-dependence are not by themselves",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      976,
+      1169,
+      1199,
+      1180
+     ],
+     "text": "sufficient to create a sense of universal",
+     "score": 0.9806
+    },
+    {
+     "box": [
+      975,
+      1179,
+      1082,
+      1192
+     ],
+     "text": "human community",
+     "score": 0.9995
+    }
+   ],
+   "text": "\"The world has found itself as one body, but physical unity and economic inter-dependence are not by themselves sufficient to create a sense of universal human community",
+   "ocr_score": 0.9928,
+   "slices": 1
+  },
+  {
+   "box": [
+    515.8,
+    1146.4,
+    740.8,
+    1215.3
+   ],
+   "conf": 0.4622,
+   "source_label": "headline",
+   "group": "headline",
+   "alt_labels": [
+    "section-title:0.35"
+   ],
+   "id": "r057",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      515,
+      1151,
+      740,
+      1175
+     ],
+     "text": "PAGESFROM",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      527,
+      1176,
+      728,
+      1200
+     ],
+     "text": "HIDDEN HISTORY",
+     "score": 0.9975
+    },
+    {
+     "box": [
+      525,
+      1209,
+      729,
+      1220
+     ],
+     "text": "PIRRENTRORIS ADMISCIONS",
+     "score": 0.8455
+    }
+   ],
+   "text": "PAGESFROM HIDDEN HISTORY PIRRENTRORIS ADMISCIONS",
+   "ocr_score": 0.9476,
+   "slices": 1
+  },
+  {
+   "box": [
+    521.1,
+    1210.3,
+    731.7,
+    1234.1
+   ],
+   "conf": 0.3315,
+   "source_label": "sub-headline",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-section-title:0.26"
+   ],
+   "id": "r058",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      525,
+      1211,
+      730,
+      1233
+     ],
+     "text": "RIBBENTROP'S ADMISSIONS",
+     "score": 0.9999
+    }
+   ],
+   "text": "RIBBENTROP'S ADMISSIONS",
+   "ocr_score": 0.9999,
+   "slices": 1
+  },
+  {
+   "box": [
+    975.7,
+    1191.3,
+    1199.7,
+    1281.4
+   ],
+   "conf": 0.9471,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r059",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      987,
+      1191,
+      1078,
+      1202
+     ],
+     "text": "\"World mind is",
+     "score": 0.9899
+    },
+    {
+     "box": [
+      1089,
+      1191,
+      1198,
+      1202
+     ],
+     "text": "anarchical and un-",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      976,
+      1201,
+      1200,
+      1215
+     ],
+     "text": "ruly. More than ever before, we are",
+     "score": 0.9751
+    },
+    {
+     "box": [
+      977,
+      1214,
+      1198,
+      1224
+     ],
+     "text": "divided and afflicted by the formidable",
+     "score": 0.9938
+    },
+    {
+     "box": [
+      976,
+      1223,
+      1197,
+      1236
+     ],
+     "text": "evils of suspicion and misunderstanding.",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      977,
+      1236,
+      1198,
+      1247
+     ],
+     "text": "To remove these evils which are origi-",
+     "score": 0.9949
+    },
+    {
+     "box": [
+      974,
+      1244,
+      1199,
+      1259
+     ],
+     "text": "nating the causes of wars-to give soul",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      977,
+      1258,
+      1198,
+      1269
+     ],
+     "text": "to the growing world unity-is the task",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      975,
+      1268,
+      1125,
+      1281
+     ],
+     "text": "assigned to our generation",
+     "score": 0.9997
+    }
+   ],
+   "text": "\"World mind is anarchical and unruly. More than ever before, we are divided and afflicted by the formidable evils of suspicion and misunderstanding. To remove these evils which are originating the causes of wars-to give soul to the growing world unity-is the task assigned to our generation",
+   "ocr_score": 0.9944,
+   "slices": 1
+  },
+  {
+   "box": [
+    522.2,
+    1239.6,
+    736.6,
+    1277.0
+   ],
+   "conf": 0.4338,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-headline:0.42"
+   ],
+   "id": "r060",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      525,
+      1240,
+      731,
+      1257
+     ],
+     "text": "Hitler-Baldwin Meeting Failed",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      576,
+      1259,
+      680,
+      1274
+     ],
+     "text": "At Last Minute",
+     "score": 0.9994
+    }
+   ],
+   "text": "Hitler-Baldwin Meeting Failed At Last Minute",
+   "ocr_score": 0.9996,
+   "slices": 1
+  },
+  {
+   "box": [
+    516.3,
+    1292.5,
+    741.6,
+    1429.1
+   ],
+   "conf": 0.9446,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r061",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      587,
+      1287,
+      726,
+      1293
+     ],
+     "text": "NUREMBERG.Mar.28.",
+     "score": 0.8929
+    },
+    {
+     "box": [
+      528,
+      1293,
+      737,
+      1305
+     ],
+     "text": "The former German Foreign Minis-",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      516,
+      1305,
+      740,
+      1317
+     ],
+     "text": "ter, Joachim von Ribbentrop returned",
+     "score": 0.9977
+    },
+    {
+     "box": [
+      516,
+      1316,
+      739,
+      1328
+     ],
+     "text": "to the witness box at the International",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      517,
+      1327,
+      739,
+      1339
+     ],
+     "text": "War Crimes Trial here to-day to ex-",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      516,
+      1338,
+      740,
+      1351
+     ],
+     "text": "plain his part in Nazis' rise to power.",
+     "score": 0.99
+    },
+    {
+     "box": [
+      516,
+      1349,
+      741,
+      1361
+     ],
+     "text": "He told the court that he arranged",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      516,
+      1360,
+      740,
+      1373
+     ],
+     "text": "before the war for Hitler to fly to",
+     "score": 0.9713
+    },
+    {
+     "box": [
+      516,
+      1371,
+      741,
+      1384
+     ],
+     "text": "Britain to see Earl of Baldwin the",
+     "score": 0.9947
+    },
+    {
+     "box": [
+      516,
+      1383,
+      628,
+      1395
+     ],
+     "text": "then Premier-and",
+     "score": 0.9718
+    },
+    {
+     "box": [
+      635,
+      1384,
+      663,
+      1394
+     ],
+     "text": "that",
+     "score": 1.0
+    },
+    {
+     "box": [
+      671,
+      1384,
+      711,
+      1394
+     ],
+     "text": "Hitler",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      713,
+      1384,
+      740,
+      1394
+     ],
+     "text": "had",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      516,
+      1394,
+      611,
+      1407
+     ],
+     "text": "been agreeable,",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      612,
+      1395,
+      668,
+      1405
+     ],
+     "text": "butthat",
+     "score": 1.0
+    },
+    {
+     "box": [
+      667,
+      1395,
+      739,
+      1405
+     ],
+     "text": "at the last",
+     "score": 0.945
+    },
+    {
+     "box": [
+      516,
+      1405,
+      609,
+      1417
+     ],
+     "text": "minute Earl of",
+     "score": 0.9945
+    },
+    {
+     "box": [
+      612,
+      1406,
+      663,
+      1416
+     ],
+     "text": "Baldwin",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      662,
+      1406,
+      739,
+      1416
+     ],
+     "text": "had declined",
+     "score": 0.985
+    },
+    {
+     "box": [
+      515,
+      1416,
+      593,
+      1429
+     ],
+     "text": "to take part.",
+     "score": 0.9736
+    }
+   ],
+   "text": "NUREMBERG.Mar.28. The former German Foreign Minister, Joachim von Ribbentrop returned to the witness box at the International War Crimes Trial here to-day to explain his part in Nazis' rise to power. He told the court that he arranged before the war for Hitler to fly to Britain to see Earl of Baldwin the then Premier-and that Hitler had been agreeable, butthat at the last minute Earl of Baldwin had declined to take part.",
+   "ocr_score": 0.9855,
+   "slices": 1
+  },
+  {
+   "box": [
+    585.2,
+    1280.5,
+    732.4,
+    1295.0
+   ],
+   "conf": 0.3623,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r062",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      587,
+      1282,
+      726,
+      1293
+     ],
+     "text": "NUREMBERG.Mar.29.",
+     "score": 0.9752
+    },
+    {
+     "box": [
+      579,
+      1294,
+      738,
+      1301
+     ],
+     "text": "cer German Eoroirn inle-",
+     "score": 0.6997
+    }
+   ],
+   "text": "NUREMBERG.Mar.29. cer German Eoroirn inle-",
+   "ocr_score": 0.8375,
+   "slices": 1
+  },
+  {
+   "box": [
+    975.6,
+    1279.8,
+    1199.7,
+    1358.5
+   ],
+   "conf": 0.9344,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r063",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      976,
+      1273,
+      1127,
+      1280
+     ],
+     "text": "assigned to our generation.",
+     "score": 0.9901
+    },
+    {
+     "box": [
+      986,
+      1278,
+      1199,
+      1292
+     ],
+     "text": "Sir S. Radhakrishnan said:\"After",
+     "score": 0.9846
+    },
+    {
+     "box": [
+      976,
+      1291,
+      1199,
+      1303
+     ],
+     "text": "the two wars which this generation has",
+     "score": 0.9961
+    },
+    {
+     "box": [
+      976,
+      1302,
+      1199,
+      1315
+     ],
+     "text": "passed through, we are sensible of the",
+     "score": 0.9935
+    },
+    {
+     "box": [
+      976,
+      1313,
+      1199,
+      1325
+     ],
+     "text": "utter inadequacy of the secular view of",
+     "score": 0.999
+    },
+    {
+     "box": [
+      976,
+      1324,
+      1197,
+      1337
+     ],
+     "text": "life and of the urgent need for a rene-",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      976,
+      1336,
+      1199,
+      1348
+     ],
+     "text": "wal of faith-a renaissance of spiritual",
+     "score": 0.9881
+    },
+    {
+     "box": [
+      975,
+      1347,
+      1014,
+      1357
+     ],
+     "text": "values.",
+     "score": 0.9992
+    }
+   ],
+   "text": "assigned to our generation. Sir S. Radhakrishnan said:\"After the two wars which this generation has passed through, we are sensible of the utter inadequacy of the secular view of life and of the urgent need for a renewal of faith-a renaissance of spiritual values.",
+   "ocr_score": 0.9934,
+   "slices": 1
+  },
+  {
+   "box": [
+    975.3,
+    1357.3,
+    1199.6,
+    1414.3
+   ],
+   "conf": 0.9236,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r064",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      988,
+      1356,
+      1200,
+      1370
+     ],
+     "text": "\"The war which has just ended with",
+     "score": 0.9922
+    },
+    {
+     "box": [
+      976,
+      1368,
+      1200,
+      1382
+     ],
+     "text": "the wiping out of two cities by the",
+     "score": 0.9866
+    },
+    {
+     "box": [
+      976,
+      1379,
+      1199,
+      1393
+     ],
+     "text": "atom bomb, has disclosed the strength",
+     "score": 0.9946
+    },
+    {
+     "box": [
+      975,
+      1390,
+      1198,
+      1403
+     ],
+     "text": "as well as the weakness of our civilisa-",
+     "score": 0.9968
+    },
+    {
+     "box": [
+      976,
+      1402,
+      1005,
+      1414
+     ],
+     "text": "tion.",
+     "score": 0.9995
+    }
+   ],
+   "text": "\"The war which has just ended with the wiping out of two cities by the atom bomb, has disclosed the strength as well as the weakness of our civilisation.",
+   "ocr_score": 0.9939,
+   "slices": 1
+  },
+  {
+   "box": [
+    746.0,
+    1415.7,
+    971.0,
+    1562.9
+   ],
+   "conf": 0.959,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r065",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      765,
+      1409,
+      949,
+      1420
+     ],
+     "text": "QUESTION OF IMMIGRATION",
+     "score": 0.9982
+    },
+    {
+     "box": [
+      756,
+      1419,
+      970,
+      1432
+     ],
+     "text": "The Federation was of the opinion",
+     "score": 0.9947
+    },
+    {
+     "box": [
+      747,
+      1432,
+      967,
+      1442
+     ],
+     "text": "that question connected with the immi-",
+     "score": 0.9865
+    },
+    {
+     "box": [
+      746,
+      1443,
+      969,
+      1453
+     ],
+     "text": "gration of Indians into Burma in the",
+     "score": 0.9864
+    },
+    {
+     "box": [
+      745,
+      1453,
+      969,
+      1466
+     ],
+     "text": "future could only be satisfactorily solved",
+     "score": 0.9968
+    },
+    {
+     "box": [
+      745,
+      1464,
+      970,
+      1477
+     ],
+     "text": "in the mutual interests of India and",
+     "score": 0.9946
+    },
+    {
+     "box": [
+      745,
+      1475,
+      970,
+      1488
+     ],
+     "text": "Burma by a free Burma and a free",
+     "score": 0.999
+    },
+    {
+     "box": [
+      745,
+      1486,
+      969,
+      1498
+     ],
+     "text": "India and that till that time it was im-",
+     "score": 0.9963
+    },
+    {
+     "box": [
+      746,
+      1496,
+      969,
+      1509
+     ],
+     "text": "perative in the interest of both coun-",
+     "score": 0.9909
+    },
+    {
+     "box": [
+      745,
+      1505,
+      970,
+      1520
+     ],
+     "text": "tries that the rights and privileges which",
+     "score": 0.9892
+    },
+    {
+     "box": [
+      745,
+      1516,
+      970,
+      1531
+     ],
+     "text": "Indians would have in Burma should not",
+     "score": 0.993
+    },
+    {
+     "box": [
+      745,
+      1529,
+      970,
+      1542
+     ],
+     "text": "in any way be less than those granted",
+     "score": 0.9893
+    },
+    {
+     "box": [
+      745,
+      1539,
+      967,
+      1552
+     ],
+     "text": "to British subjects of the United King-",
+     "score": 0.983
+    },
+    {
+     "box": [
+      746,
+      1550,
+      774,
+      1562
+     ],
+     "text": "dom.",
+     "score": 0.9998
+    }
+   ],
+   "text": "QUESTION OF IMMIGRATION The Federation was of the opinion that question connected with the immigration of Indians into Burma in the future could only be satisfactorily solved in the mutual interests of India and Burma by a free Burma and a free India and that till that time it was imperative in the interest of both countries that the rights and privileges which Indians would have in Burma should not in any way be less than those granted to British subjects of the United Kingdom.",
+   "ocr_score": 0.9927,
+   "slices": 1
+  },
+  {
+   "box": [
+    975.1,
+    1413.1,
+    1199.8,
+    1470.2
+   ],
+   "conf": 0.9159,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r066",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      986,
+      1410,
+      1199,
+      1426
+     ],
+     "text": "\"It has given evidence of intellectual",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      976,
+      1423,
+      1197,
+      1436
+     ],
+     "text": "concentration and marvellous endurance.",
+     "score": 0.9942
+    },
+    {
+     "box": [
+      976,
+      1435,
+      1198,
+      1448
+     ],
+     "text": "It has also called forth our fundamen-",
+     "score": 0.9914
+    },
+    {
+     "box": [
+      976,
+      1446,
+      1198,
+      1459
+     ],
+     "text": "tal insufficient and our essential lack",
+     "score": 0.9912
+    },
+    {
+     "box": [
+      975,
+      1457,
+      1059,
+      1470
+     ],
+     "text": "of self-control.",
+     "score": 0.9992
+    }
+   ],
+   "text": "\"It has given evidence of intellectual concentration and marvellous endurance. It has also called forth our fundamental insufficient and our essential lack of self-control.",
+   "ocr_score": 0.9951,
+   "slices": 1
+  },
+  {
+   "box": [
+    515.7,
+    1427.5,
+    741.9,
+    1532.4
+   ],
+   "conf": 0.9508,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r067",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      516,
+      1421,
+      595,
+      1429
+     ],
+     "text": "to take part.",
+     "score": 0.989
+    },
+    {
+     "box": [
+      528,
+      1427,
+      739,
+      1440
+     ],
+     "text": "Ribbentrop for the first time allow-",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      516,
+      1438,
+      740,
+      1450
+     ],
+     "text": "ed emotion to creep into his voice as",
+     "score": 0.9945
+    },
+    {
+     "box": [
+      515,
+      1448,
+      741,
+      1462
+     ],
+     "text": "he denled that he had told Hitler that",
+     "score": 0.9826
+    },
+    {
+     "box": [
+      516,
+      1461,
+      740,
+      1473
+     ],
+     "text": "the British were degenbrate and would",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      516,
+      1472,
+      741,
+      1485
+     ],
+     "text": "not fight. \"I told the Fuehrer that",
+     "score": 0.9891
+    },
+    {
+     "box": [
+      515,
+      1482,
+      740,
+      1496
+     ],
+     "text": "the British had a heroic attitude and",
+     "score": 0.9975
+    },
+    {
+     "box": [
+      515,
+      1493,
+      740,
+      1507
+     ],
+     "text": "would be ready to ght to the last",
+     "score": 0.9971
+    },
+    {
+     "box": [
+      516,
+      1506,
+      740,
+      1518
+     ],
+     "text": "man for the,existence of their empire\",",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      515,
+      1517,
+      576,
+      1530
+     ],
+     "text": "he stated.",
+     "score": 0.9978
+    }
+   ],
+   "text": "to take part. Ribbentrop for the first time allowed emotion to creep into his voice as he denled that he had told Hitler that the British were degenbrate and would not fight. \"I told the Fuehrer that the British had a heroic attitude and would be ready to ght to the last man for the,existence of their empire\", he stated.",
+   "ocr_score": 0.9945,
+   "slices": 1
+  },
+  {
+   "box": [
+    1205.3,
+    1445.1,
+    1635.0,
+    2258.9
+   ],
+   "conf": 0.7332,
+   "source_label": "figure",
+   "group": "image",
+   "alt_labels": [
+    "advertisement:0.69"
+   ],
+   "id": "r068",
+   "ocr": false
+  },
+  {
+   "box": [
+    38.4,
+    1471.0,
+    515.9,
+    2261.9
+   ],
+   "conf": 0.9365,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r069",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      96,
+      1473,
+      481,
+      1546
+     ],
+     "text": "VINO PEPSOL",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      182,
+      1560,
+      247,
+      1571
+     ],
+     "text": "omenannnnorace",
+     "score": 0.4446
+    },
+    {
+     "box": [
+      310,
+      1558,
+      441,
+      1589
+     ],
+     "text": "TONIC",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      275,
+      1599,
+      484,
+      1626
+     ],
+     "text": "RESTORATIVE",
+     "score": 1.0
+    },
+    {
+     "box": [
+      325,
+      1670,
+      420,
+      1697
+     ],
+     "text": "ADVISED",
+     "score": 1.0
+    },
+    {
+     "box": [
+      361,
+      1702,
+      383,
+      1720
+     ],
+     "text": "IN",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      325,
+      1724,
+      440,
+      1747
+     ],
+     "text": "M\u00c1LNUTRITION,",
+     "score": 0.9817
+    },
+    {
+     "box": [
+      151,
+      1721,
+      306,
+      1810
+     ],
+     "text": "VINOPEPSOL",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      324,
+      1748,
+      459,
+      1772
+     ],
+     "text": "LOSS OF VIGOUR,",
+     "score": 0.9967
+    },
+    {
+     "box": [
+      326,
+      1772,
+      392,
+      1795
+     ],
+     "text": "ANEMIA,",
+     "score": 0.951
+    },
+    {
+     "box": [
+      325,
+      1796,
+      459,
+      1819
+     ],
+     "text": "LOSS OF APPETITE,",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      204,
+      1821,
+      257,
+      1832
+     ],
+     "text": "INDICATIONS",
+     "score": 0.9965
+    },
+    {
+     "box": [
+      325,
+      1822,
+      452,
+      1842
+     ],
+     "text": "CONVALESCENCE",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      166,
+      1830,
+      293,
+      1845
+     ],
+     "text": "VINOPEPSOL is advived in malnatri-",
+     "score": 0.8593
+    },
+    {
+     "box": [
+      166,
+      1841,
+      293,
+      1855
+     ],
+     "text": "ton. loss of appetite, gempral debility,",
+     "score": 0.6869
+    },
+    {
+     "box": [
+      166,
+      1851,
+      294,
+      1864
+     ],
+     "text": "loss of vigour after child-bith and in",
+     "score": 0.8337
+    },
+    {
+     "box": [
+      326,
+      1846,
+      467,
+      1867
+     ],
+     "text": "AFTER PNEUMONIA,",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      166,
+      1861,
+      294,
+      1874
+     ],
+     "text": "corvalescence afier acute iliness such",
+     "score": 0.9044
+    },
+    {
+     "box": [
+      169,
+      1872,
+      292,
+      1882
+     ],
+     "text": "as typhoid, prerumonia, influenza",
+     "score": 0.703
+    },
+    {
+     "box": [
+      169,
+      1881,
+      217,
+      1891
+     ],
+     "text": "malaria, etc.",
+     "score": 0.8757
+    },
+    {
+     "box": [
+      324,
+      1869,
+      481,
+      1892
+     ],
+     "text": "TYPHOID, INFLUENZA,",
+     "score": 0.9939
+    },
+    {
+     "box": [
+      209,
+      1893,
+      252,
+      1904
+     ],
+     "text": "CONTENTS",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      325,
+      1894,
+      415,
+      1914
+     ],
+     "text": "MALARIA Etc.",
+     "score": 0.951
+    },
+    {
+     "box": [
+      188,
+      1904,
+      271,
+      1917
+     ],
+     "text": "Each dluid cunce contain",
+     "score": 0.9148
+    },
+    {
+     "box": [
+      170,
+      1915,
+      247,
+      1925
+     ],
+     "text": "Vitamin B (Thamine",
+     "score": 0.9249
+    },
+    {
+     "box": [
+      174,
+      1923,
+      231,
+      1935
+     ],
+     "text": "hydrachloride)",
+     "score": 0.7023
+    },
+    {
+     "box": [
+      326,
+      1918,
+      459,
+      1939
+     ],
+     "text": "GENERAL DEBILITY",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      170,
+      1934,
+      260,
+      1944
+     ],
+     "text": "Calcium Clycerophosphate",
+     "score": 0.9407
+    },
+    {
+     "box": [
+      168,
+      1942,
+      267,
+      1954
+     ],
+     "text": "Potassum Clycerophosphate",
+     "score": 0.921
+    },
+    {
+     "box": [
+      170,
+      1953,
+      294,
+      1963
+     ],
+     "text": "Sodium Clycerophosphate 2 grs.",
+     "score": 0.9064
+    },
+    {
+     "box": [
+      326,
+      1943,
+      459,
+      1964
+     ],
+     "text": "OF OLD AGE AND",
+     "score": 0.9881
+    },
+    {
+     "box": [
+      167,
+      1961,
+      292,
+      1974
+     ],
+     "text": "Manganese Clycerophcsphate \u00e0 gr",
+     "score": 0.8033
+    },
+    {
+     "box": [
+      166,
+      1969,
+      293,
+      1984
+     ],
+     "text": "Strychnine Clycerophosphate 3/32 gr",
+     "score": 0.8625
+    },
+    {
+     "box": [
+      170,
+      1982,
+      201,
+      1992
+     ],
+     "text": "Pepsin",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      270,
+      1982,
+      292,
+      1990
+     ],
+     "text": "6 gg",
+     "score": 0.5864
+    },
+    {
+     "box": [
+      326,
+      1967,
+      468,
+      1988
+     ],
+     "text": "AFTER CHILD BIRTH.",
+     "score": 1.0
+    },
+    {
+     "box": [
+      195,
+      1987,
+      270,
+      2003
+     ],
+     "text": "Aleohol 18% proaf",
+     "score": 0.9228
+    },
+    {
+     "box": [
+      167,
+      1997,
+      295,
+      2012
+     ],
+     "text": "Malt and other rudrient ingridients.",
+     "score": 0.8089
+    },
+    {
+     "box": [
+      221,
+      2013,
+      245,
+      2025
+     ],
+     "text": "DOSE",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      353,
+      2002,
+      461,
+      2023
+     ],
+     "text": "A DEPENDABLE",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      169,
+      2033,
+      295,
+      2050
+     ],
+     "text": "after food Chiloren proportionately",
+     "score": 0.8825
+    },
+    {
+     "box": [
+      170,
+      2023,
+      291,
+      2040
+     ],
+     "text": "Adults 2 to 4 tempoorfuls with wat",
+     "score": 0.8996
+    },
+    {
+     "box": [
+      325,
+      2025,
+      423,
+      2046
+     ],
+     "text": "BRAIN FOOD.",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      187,
+      2065,
+      281,
+      2084
+     ],
+     "text": "M. BHAT TACHARYYA & CO",
+     "score": 0.7904
+    },
+    {
+     "box": [
+      196,
+      2076,
+      265,
+      2090
+     ],
+     "text": "LaBonaToRy",
+     "score": 0.5378
+    },
+    {
+     "box": [
+      209,
+      2084,
+      258,
+      2099
+     ],
+     "text": "CALCUTTA",
+     "score": 0.9959
+    },
+    {
+     "box": [
+      102,
+      2172,
+      477,
+      2198
+     ],
+     "text": "M. BHATTACHARYYA & CO",
+     "score": 0.9672
+    },
+    {
+     "box": [
+      213,
+      2197,
+      368,
+      2220
+     ],
+     "text": "LABORATORY",
+     "score": 1.0
+    },
+    {
+     "box": [
+      155,
+      2222,
+      426,
+      2242
+     ],
+     "text": "44/4.CANAL EAST Ro CALCUTTA",
+     "score": 0.9706
+    }
+   ],
+   "text": "VINO PEPSOL omenannnnorace TONIC RESTORATIVE ADVISED IN M\u00c1LNUTRITION, VINOPEPSOL LOSS OF VIGOUR, ANEMIA, LOSS OF APPETITE, INDICATIONS CONVALESCENCE VINOPEPSOL is advived in malnatriton. loss of appetite, gempral debility, loss of vigour after child-bith and in AFTER PNEUMONIA, corvalescence afier acute iliness such as typhoid, prerumonia, influenza malaria, etc. TYPHOID, INFLUENZA, CONTENTS MALARIA Etc. Each dluid cunce contain Vitamin B (Thamine hydrachloride) GENERAL DEBILITY Calcium Clycerophosphate Potassum Clycerophosphate Sodium Clycerophosphate 2 grs. OF OLD AGE AND Manganese Clycerophcsphate \u00e0 gr Strychnine Clycerophosphate 3/32 gr Pepsin 6 gg AFTER CHILD BIRTH. Aleohol 18% proaf Malt and other rudrient ingridients. DOSE A DEPENDABLE after food Chiloren proportionately Adults 2 to 4 tempoorfuls with wat BRAIN FOOD. M. BHAT TACHARYYA & CO LaBonaToRy CALCUTTA M. BHATTACHARYYA & CO LABORATORY 44/4.CANAL EAST Ro CALCUTTA",
+   "ocr_score": 0.9081,
+   "slices": 1
+  },
+  {
+   "box": [
+    975.1,
+    1468.8,
+    1200.2,
+    1503.5
+   ],
+   "conf": 0.885,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r070",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      977,
+      1462,
+      1059,
+      1469
+     ],
+     "text": "or selr-control.",
+     "score": 0.8468
+    },
+    {
+     "box": [
+      992,
+      1469,
+      1197,
+      1480
+     ],
+     "text": "'What we suffer from is not intellee-",
+     "score": 0.9786
+    },
+    {
+     "box": [
+      978,
+      1481,
+      1198,
+      1491
+     ],
+     "text": "tual error or even moral ignorance but",
+     "score": 0.995
+    },
+    {
+     "box": [
+      977,
+      1492,
+      1105,
+      1502
+     ],
+     "text": "its spiritual blindness.\"",
+     "score": 0.9861
+    },
+    {
+     "box": [
+      990,
+      1502,
+      1165,
+      1508
+     ],
+     "text": "Siu S Badhaheiahnen caid that",
+     "score": 0.5672
+    }
+   ],
+   "text": "or selr-control. 'What we suffer from is not intelleetual error or even moral ignorance but its spiritual blindness.\" Siu S Badhaheiahnen caid that",
+   "ocr_score": 0.8747,
+   "slices": 1
+  },
+  {
+   "box": [
+    516.2,
+    1535.1,
+    742.3,
+    1627.3
+   ],
+   "conf": 0.9505,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r071",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      529,
+      1535,
+      738,
+      1546
+     ],
+     "text": "Ribbentrop vesterday described how",
+     "score": 0.9638
+    },
+    {
+     "box": [
+      516,
+      1546,
+      741,
+      1560
+     ],
+     "text": "he had begun the fight against the",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      517,
+      1557,
+      740,
+      1570
+     ],
+     "text": "Treaty of Versailles and excused the",
+     "score": 0.9972
+    },
+    {
+     "box": [
+      515,
+      1568,
+      741,
+      1583
+     ],
+     "text": "rise of Nazism as the outcome of the",
+     "score": 0.9856
+    },
+    {
+     "box": [
+      515,
+      1579,
+      740,
+      1594
+     ],
+     "text": "Treaty. The President of the Court,",
+     "score": 0.9735
+    },
+    {
+     "box": [
+      516,
+      1592,
+      741,
+      1606
+     ],
+     "text": "Lord Justice Lawrence, however, ruled",
+     "score": 0.9909
+    },
+    {
+     "box": [
+      516,
+      1602,
+      741,
+      1617
+     ],
+     "text": "that evidence regarding \"the injustice",
+     "score": 0.993
+    },
+    {
+     "box": [
+      517,
+      1613,
+      696,
+      1627
+     ],
+     "text": "of Versailles\" was inadmissible",
+     "score": 0.9959
+    }
+   ],
+   "text": "Ribbentrop vesterday described how he had begun the fight against the Treaty of Versailles and excused the rise of Nazism as the outcome of the Treaty. The President of the Court, Lord Justice Lawrence, however, ruled that evidence regarding \"the injustice of Versailles\" was inadmissible",
+   "ocr_score": 0.9874,
+   "slices": 1
+  },
+  {
+   "box": [
+    975.5,
+    1502.4,
+    1201.0,
+    1581.5
+   ],
+   "conf": 0.9338,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r072",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      986,
+      1501,
+      1200,
+      1515
+     ],
+     "text": "Sir S. Radhakrishnan said that from",
+     "score": 0.995
+    },
+    {
+     "box": [
+      976,
+      1513,
+      1200,
+      1525
+     ],
+     "text": "the beginning of her history India had",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      975,
+      1523,
+      1200,
+      1537
+     ],
+     "text": "looked upon religion not so much as a",
+     "score": 0.9974
+    },
+    {
+     "box": [
+      975,
+      1534,
+      1201,
+      1548
+     ],
+     "text": "revelation to be attained by faith, out",
+     "score": 0.9807
+    },
+    {
+     "box": [
+      975,
+      1545,
+      1200,
+      1560
+     ],
+     "text": "as an \"effort to unveil the deepest lay-",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      974,
+      1557,
+      1200,
+      1571
+     ],
+     "text": "ers of our being and get into enduring",
+     "score": 0.9972
+    },
+    {
+     "box": [
+      976,
+      1567,
+      1088,
+      1579
+     ],
+     "text": "contact with them.\"",
+     "score": 0.9872
+    }
+   ],
+   "text": "Sir S. Radhakrishnan said that from the beginning of her history India had looked upon religion not so much as a revelation to be attained by faith, out as an \"effort to unveil the deepest layers of our being and get into enduring contact with them.\"",
+   "ocr_score": 0.9937,
+   "slices": 1
+  },
+  {
+   "box": [
+    745.8,
+    1561.6,
+    970.8,
+    1650.0
+   ],
+   "conf": 0.9509,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r073",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      757,
+      1562,
+      968,
+      1573
+     ],
+     "text": "The Federation requested the Govern-",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      746,
+      1572,
+      968,
+      1584
+     ],
+     "text": "ment of India not to conclude any agree-",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      746,
+      1582,
+      969,
+      1595
+     ],
+     "text": "ment with Burma either on immigration",
+     "score": 0.9945
+    },
+    {
+     "box": [
+      746,
+      1594,
+      969,
+      1607
+     ],
+     "text": "or on problems of trade without giving",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      746,
+      1604,
+      968,
+      1617
+     ],
+     "text": "the commercial community full oppor-",
+     "score": 0.9908
+    },
+    {
+     "box": [
+      747,
+      1617,
+      969,
+      1628
+     ],
+     "text": "tunity to express their views and without",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      746,
+      1625,
+      969,
+      1640
+     ],
+     "text": "the concurrence of the Central Legisla-",
+     "score": 0.9876
+    },
+    {
+     "box": [
+      746,
+      1638,
+      773,
+      1650
+     ],
+     "text": "ture.",
+     "score": 0.9486
+    }
+   ],
+   "text": "The Federation requested the Government of India not to conclude any agreement with Burma either on immigration or on problems of trade without giving the commercial community full opportunity to express their views and without the concurrence of the Central Legislature.",
+   "ocr_score": 0.99,
+   "slices": 1
+  },
+  {
+   "box": [
+    975.4,
+    1579.9,
+    1201.0,
+    1681.7
+   ],
+   "conf": 0.9417,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r074",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      975,
+      1573,
+      1084,
+      1581
+     ],
+     "text": "contact with them.",
+     "score": 0.9702
+    },
+    {
+     "box": [
+      991,
+      1580,
+      1083,
+      1592
+     ],
+     "text": "The search for",
+     "score": 0.9963
+    },
+    {
+     "box": [
+      1089,
+      1580,
+      1200,
+      1592
+     ],
+     "text": "world peace-there",
+     "score": 0.9928
+    },
+    {
+     "box": [
+      975,
+      1590,
+      1200,
+      1603
+     ],
+     "text": "can be no other peace-is not a mere",
+     "score": 0.9809
+    },
+    {
+     "box": [
+      976,
+      1602,
+      1200,
+      1614
+     ],
+     "text": "moral aspiration but an urgent political",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      975,
+      1612,
+      1200,
+      1626
+     ],
+     "text": "necessity. Time is so short. The need",
+     "score": 0.9917
+    },
+    {
+     "box": [
+      975,
+      1623,
+      1200,
+      1636
+     ],
+     "text": "is so desperate. If we are to live as",
+     "score": 0.9906
+    },
+    {
+     "box": [
+      976,
+      1635,
+      1200,
+      1648
+     ],
+     "text": "members of a world community, unity",
+     "score": 0.9883
+    },
+    {
+     "box": [
+      976,
+      1646,
+      1200,
+      1659
+     ],
+     "text": "of spiritual aspiration is essential and",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      976,
+      1657,
+      1199,
+      1670
+     ],
+     "text": "we must do our best to develop it.\"-",
+     "score": 0.9822
+    },
+    {
+     "box": [
+      977,
+      1668,
+      1027,
+      1681
+     ],
+     "text": "(Reuter)",
+     "score": 0.9999
+    }
+   ],
+   "text": "contact with them. The search for world peace-there can be no other peace-is not a mere moral aspiration but an urgent political necessity. Time is so short. The need is so desperate. If we are to live as members of a world community, unity of spiritual aspiration is essential and we must do our best to develop it.\"- (Reuter)",
+   "ocr_score": 0.9901,
+   "slices": 1
+  },
+  {
+   "box": [
+    516.5,
+    1625.8,
+    741.7,
+    1695.6
+   ],
+   "conf": 0.9333,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r075",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      518,
+      1620,
+      696,
+      1626
+     ],
+     "text": "or Versalmes\"was naunissible",
+     "score": 0.8165
+    },
+    {
+     "box": [
+      530,
+      1626,
+      740,
+      1638
+     ],
+     "text": "Continuing Ribbentrop declared that",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      517,
+      1637,
+      739,
+      1649
+     ],
+     "text": "Hitler had wanted to reach an agree-",
+     "score": 0.999
+    },
+    {
+     "box": [
+      516,
+      1648,
+      740,
+      1660
+     ],
+     "text": "ment and \"definite friendship\" with",
+     "score": 0.9824
+    },
+    {
+     "box": [
+      517,
+      1659,
+      740,
+      1671
+     ],
+     "text": "Britain. He had a vital interest in all",
+     "score": 0.9927
+    },
+    {
+     "box": [
+      517,
+      1671,
+      740,
+      1683
+     ],
+     "text": "British affairs, the former German",
+     "score": 0.9929
+    },
+    {
+     "box": [
+      517,
+      1682,
+      650,
+      1694
+     ],
+     "text": "Foreign Minister said.",
+     "score": 0.9984
+    }
+   ],
+   "text": "or Versalmes\"was naunissible Continuing Ribbentrop declared that Hitler had wanted to reach an agreement and \"definite friendship\" with Britain. He had a vital interest in all British affairs, the former German Foreign Minister said.",
+   "ocr_score": 0.9688,
+   "slices": 1
+  },
+  {
+   "box": [
+    746.0,
+    1648.9,
+    970.9,
+    1715.9
+   ],
+   "conf": 0.9304,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r076",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      758,
+      1648,
+      969,
+      1661
+     ],
+     "text": "The Federation rejoiced at the libera-",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      746,
+      1658,
+      970,
+      1673
+     ],
+     "text": "tion of Burma and wished the people",
+     "score": 0.9975
+    },
+    {
+     "box": [
+      748,
+      1670,
+      969,
+      1683
+     ],
+     "text": "of Burma godspeed and success in their",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      748,
+      1682,
+      969,
+      1694
+     ],
+     "text": "fight for freedom and independence and",
+     "score": 0.9897
+    },
+    {
+     "box": [
+      746,
+      1691,
+      969,
+      1706
+     ],
+     "text": "assured them of its sympathy and sup-",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      747,
+      1704,
+      901,
+      1716
+     ],
+     "text": "port in achieving that goal.",
+     "score": 0.9855
+    }
+   ],
+   "text": "The Federation rejoiced at the liberation of Burma and wished the people of Burma godspeed and success in their fight for freedom and independence and assured them of its sympathy and support in achieving that goal.",
+   "ocr_score": 0.9953,
+   "slices": 1
+  },
+  {
+   "box": [
+    517.1,
+    1694.9,
+    742.9,
+    1797.1
+   ],
+   "conf": 0.9415,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r077",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      529,
+      1694,
+      741,
+      1707
+     ],
+     "text": "Ribbentrop gave his version of the",
+     "score": 0.9907
+    },
+    {
+     "box": [
+      517,
+      1707,
+      741,
+      1719
+     ],
+     "text": "talks in London and Berlin leading up",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      518,
+      1718,
+      741,
+      1730
+     ],
+     "text": "to the Anglo-German Naval Treaty of",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      518,
+      1729,
+      741,
+      1741
+     ],
+     "text": "1935 allowing Germany 35 per cent.",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      518,
+      1740,
+      741,
+      1753
+     ],
+     "text": "of Britain's big tonnage. It was Hit-",
+     "score": 0.9919
+    },
+    {
+     "box": [
+      518,
+      1751,
+      741,
+      1763
+     ],
+     "text": "ler's view he said that the way to a",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      518,
+      1763,
+      741,
+      1775
+     ],
+     "text": "final agreement with Britain was to",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      517,
+      1774,
+      741,
+      1786
+     ],
+     "text": "acknowledge \"for all time\" her naval",
+     "score": 0.9889
+    },
+    {
+     "box": [
+      518,
+      1787,
+      583,
+      1797
+     ],
+     "text": "supremacy.",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      563,
+      1793,
+      742,
+      1802
+     ],
+     "text": "Jo37 Ribbentron cald there",
+     "score": 0.7535
+    }
+   ],
+   "text": "Ribbentrop gave his version of the talks in London and Berlin leading up to the Anglo-German Naval Treaty of 1935 allowing Germany 35 per cent. of Britain's big tonnage. It was Hitler's view he said that the way to a final agreement with Britain was to acknowledge \"for all time\" her naval supremacy. Jo37 Ribbentron cald there",
+   "ocr_score": 0.9721,
+   "slices": 1
+  },
+  {
+   "box": [
+    992.2,
+    1687.1,
+    1191.3,
+    1714.4
+   ],
+   "conf": 0.38,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r078",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      996,
+      1691,
+      1182,
+      1701
+     ],
+     "text": "CHETTUR DELEGATION BACK",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      1047,
+      1702,
+      1130,
+      1712
+     ],
+     "text": "FROM CHINA",
+     "score": 0.9844
+    },
+    {
+     "box": [
+      1065,
+      1713,
+      1138,
+      1719
+     ],
+     "text": "NEVEYTY",
+     "score": 0.7247
+    }
+   ],
+   "text": "CHETTUR DELEGATION BACK FROM CHINA NEVEYTY",
+   "ocr_score": 0.9028,
+   "slices": 1
+  },
+  {
+   "box": [
+    746.3,
+    1714.6,
+    971.6,
+    1761.5
+   ],
+   "conf": 0.8963,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r079",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      758,
+      1714,
+      967,
+      1726
+     ],
+     "text": "The resolution was moved by Mr. M. A.",
+     "score": 0.9944
+    },
+    {
+     "box": [
+      747,
+      1725,
+      968,
+      1737
+     ],
+     "text": "Master and supported by Mr. N. C.",
+     "score": 0.9822
+    },
+    {
+     "box": [
+      748,
+      1736,
+      968,
+      1749
+     ],
+     "text": "Calliara. Mr. O. N. Jajodia and Mr.",
+     "score": 0.9669
+    },
+    {
+     "box": [
+      747,
+      1746,
+      859,
+      1760
+     ],
+     "text": "Karsondas Thakker.",
+     "score": 0.9817
+    }
+   ],
+   "text": "The resolution was moved by Mr. M. A. Master and supported by Mr. N. C. Calliara. Mr. O. N. Jajodia and Mr. Karsondas Thakker.",
+   "ocr_score": 0.9813,
+   "slices": 1
+  },
+  {
+   "box": [
+    976.5,
+    1721.4,
+    1202.4,
+    1796.8
+   ],
+   "conf": 0.9003,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r080",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1061,
+      1715,
+      1188,
+      1723
+     ],
+     "text": "NEW DELHI. Mar.30.",
+     "score": 0.9203
+    },
+    {
+     "box": [
+      987,
+      1721,
+      1202,
+      1738
+     ],
+     "text": "The Chettur Delegation, sent by the",
+     "score": 0.9941
+    },
+    {
+     "box": [
+      976,
+      1734,
+      1200,
+      1749
+     ],
+     "text": "Commerce Department last month to ex-",
+     "score": 0.9978
+    },
+    {
+     "box": [
+      976,
+      1746,
+      1200,
+      1759
+     ],
+     "text": "plore possibilities of developing Indo-",
+     "score": 0.9943
+    },
+    {
+     "box": [
+      976,
+      1758,
+      1201,
+      1771
+     ],
+     "text": "China'trade, returned this evening to",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      976,
+      1768,
+      1201,
+      1782
+     ],
+     "text": "New Delhi by air after completing its",
+     "score": 0.9978
+    },
+    {
+     "box": [
+      977,
+      1781,
+      1105,
+      1793
+     ],
+     "text": "task in China.-(A.P.)",
+     "score": 0.9745
+    }
+   ],
+   "text": "NEW DELHI. Mar.30. The Chettur Delegation, sent by the Commerce Department last month to explore possibilities of developing Indo- China'trade, returned this evening to New Delhi by air after completing its task in China.-(A.P.)",
+   "ocr_score": 0.9826,
+   "slices": 1
+  },
+  {
+   "box": [
+    747.4,
+    1774.1,
+    972.4,
+    1973.0
+   ],
+   "conf": 0.9553,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r081",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      795,
+      1768,
+      848,
+      1776
+     ],
+     "text": "PARTIAL",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      851,
+      1769,
+      920,
+      1776
+     ],
+     "text": "TREATMENT",
+     "score": 0.9896
+    },
+    {
+     "box": [
+      759,
+      1776,
+      849,
+      1786
+     ],
+     "text": "Mr. Master said",
+     "score": 0.9917
+    },
+    {
+     "box": [
+      852,
+      1776,
+      971,
+      1788
+     ],
+     "text": "that while European",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      748,
+      1785,
+      853,
+      1797
+     ],
+     "text": "firms were allowed",
+     "score": 0.9873
+    },
+    {
+     "box": [
+      850,
+      1786,
+      871,
+      1796
+     ],
+     "text": "to",
+     "score": 1.0
+    },
+    {
+     "box": [
+      868,
+      1786,
+      971,
+      1798
+     ],
+     "text": "send replacements",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      747,
+      1794,
+      876,
+      1808
+     ],
+     "text": "of personnel to Burma.",
+     "score": 0.9865
+    },
+    {
+     "box": [
+      871,
+      1795,
+      971,
+      1808
+     ],
+     "text": "Indian firms were",
+     "score": 0.9893
+    },
+    {
+     "box": [
+      746,
+      1804,
+      846,
+      1818
+     ],
+     "text": "not permitted to",
+     "score": 0.9789
+    },
+    {
+     "box": [
+      843,
+      1806,
+      867,
+      1816
+     ],
+     "text": "do",
+     "score": 1.0
+    },
+    {
+     "box": [
+      864,
+      1808,
+      881,
+      1815
+     ],
+     "text": "80",
+     "score": 0.7084
+    },
+    {
+     "box": [
+      890,
+      1804,
+      971,
+      1818
+     ],
+     "text": "If this policy",
+     "score": 0.9907
+    },
+    {
+     "box": [
+      747,
+      1815,
+      836,
+      1827
+     ],
+     "text": "was continued.",
+     "score": 0.9875
+    },
+    {
+     "box": [
+      845,
+      1816,
+      882,
+      1826
+     ],
+     "text": "nearly",
+     "score": 1.0
+    },
+    {
+     "box": [
+      889,
+      1815,
+      925,
+      1825
+     ],
+     "text": "10,000",
+     "score": 0.9928
+    },
+    {
+     "box": [
+      931,
+      1816,
+      970,
+      1826
+     ],
+     "text": "Indian",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      747,
+      1825,
+      971,
+      1837
+     ],
+     "text": "firms would perhaps have to suspend their",
+     "score": 0.9933
+    },
+    {
+     "box": [
+      748,
+      1836,
+      857,
+      1845
+     ],
+     "text": "business in Burma.",
+     "score": 0.995
+    },
+    {
+     "box": [
+      858,
+      1833,
+      971,
+      1847
+     ],
+     "text": "Another case of dis-",
+     "score": 0.976
+    },
+    {
+     "box": [
+      748,
+      1845,
+      821,
+      1856
+     ],
+     "text": "crimination",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      817,
+      1844,
+      906,
+      1857
+     ],
+     "text": "was that two",
+     "score": 0.999
+    },
+    {
+     "box": [
+      907,
+      1845,
+      970,
+      1856
+     ],
+     "text": "non-Indian",
+     "score": 0.9971
+    },
+    {
+     "box": [
+      747,
+      1855,
+      909,
+      1867
+     ],
+     "text": "firms were appointed agents",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      907,
+      1856,
+      971,
+      1866
+     ],
+     "text": "to procure",
+     "score": 0.9977
+    },
+    {
+     "box": [
+      747,
+      1864,
+      972,
+      1876
+     ],
+     "text": "paddy and rice in Burma but the Burma",
+     "score": 0.9977
+    },
+    {
+     "box": [
+      747,
+      1874,
+      971,
+      1887
+     ],
+     "text": "Government refused to accept the servi-",
+     "score": 0.9975
+    },
+    {
+     "box": [
+      747,
+      1884,
+      971,
+      1896
+     ],
+     "text": "ces of the Indian Rice Syndicate, which",
+     "score": 0.9755
+    },
+    {
+     "box": [
+      747,
+      1894,
+      971,
+      1906
+     ],
+     "text": "was formed with the approval of the Gov-",
+     "score": 0.989
+    },
+    {
+     "box": [
+      748,
+      1905,
+      815,
+      1915
+     ],
+     "text": "ernment of",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      811,
+      1905,
+      850,
+      1915
+     ],
+     "text": "India.",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      859,
+      1905,
+      915,
+      1915
+     ],
+     "text": "A British",
+     "score": 0.9935
+    },
+    {
+     "box": [
+      917,
+      1905,
+      970,
+      1915
+     ],
+     "text": "Oi! Com-",
+     "score": 0.9389
+    },
+    {
+     "box": [
+      748,
+      1915,
+      812,
+      1925
+     ],
+     "text": "mittee has",
+     "score": 0.9951
+    },
+    {
+     "box": [
+      817,
+      1913,
+      849,
+      1926
+     ],
+     "text": "been",
+     "score": 1.0
+    },
+    {
+     "box": [
+      858,
+      1914,
+      911,
+      1924
+     ],
+     "text": "permitted",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      916,
+      1915,
+      970,
+      1925
+     ],
+     "text": "to go to",
+     "score": 0.9955
+    },
+    {
+     "box": [
+      747,
+      1923,
+      855,
+      1936
+     ],
+     "text": "Burma and mining",
+     "score": 0.9864
+    },
+    {
+     "box": [
+      855,
+      1923,
+      972,
+      1936
+     ],
+     "text": "concessions had also",
+     "score": 0.9837
+    },
+    {
+     "box": [
+      747,
+      1932,
+      878,
+      1946
+     ],
+     "text": "been given but Indians,",
+     "score": 0.9794
+    },
+    {
+     "box": [
+      875,
+      1932,
+      972,
+      1946
+     ],
+     "text": "who owned three",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      748,
+      1944,
+      791,
+      1955
+     ],
+     "text": "million",
+     "score": 0.9928
+    },
+    {
+     "box": [
+      789,
+      1943,
+      876,
+      1955
+     ],
+     "text": "acres in Lower",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      873,
+      1942,
+      970,
+      1955
+     ],
+     "text": "Burma, were not",
+     "score": 0.9743
+    },
+    {
+     "box": [
+      747,
+      1953,
+      854,
+      1965
+     ],
+     "text": "allowed to examine",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      851,
+      1954,
+      874,
+      1964
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      872,
+      1953,
+      971,
+      1965
+     ],
+     "text": "condition of their",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      748,
+      1963,
+      776,
+      1974
+     ],
+     "text": "land.",
+     "score": 0.9999
+    }
+   ],
+   "text": "PARTIAL TREATMENT Mr. Master said that while European firms were allowed to send replacements of personnel to Burma. Indian firms were not permitted to do 80 If this policy was continued. nearly 10,000 Indian firms would perhaps have to suspend their business in Burma. Another case of discrimination was that two non-Indian firms were appointed agents to procure paddy and rice in Burma but the Burma Government refused to accept the services of the Indian Rice Syndicate, which was formed with the approval of the Government of India. A British Oi! Committee has been permitted to go to Burma and mining concessions had also been given but Indians, who owned three million acres in Lower Burma, were not allowed to examine the condition of their land.",
+   "ocr_score": 0.9865,
+   "slices": 1
+  },
+  {
+   "box": [
+    793.1,
+    1763.4,
+    923.9,
+    1777.0
+   ],
+   "conf": 0.3505,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-section-title:0.34"
+   ],
+   "id": "r082",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      797,
+      1766,
+      923,
+      1776
+     ],
+     "text": "PARTIAL TREATMENT",
+     "score": 0.9898
+    },
+    {
+     "box": [
+      787,
+      1777,
+      929,
+      1783
+     ],
+     "text": "Master sald thar whileE",
+     "score": 0.8488
+    }
+   ],
+   "text": "PARTIAL TREATMENT Master sald thar whileE",
+   "ocr_score": 0.9193,
+   "slices": 1
+  },
+  {
+   "box": [
+    526.1,
+    1795.7,
+    743.3,
+    1853.3
+   ],
+   "conf": 0.9028,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r083",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      521,
+      1789,
+      582,
+      1797
+     ],
+     "text": "supremacy.",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      540,
+      1794,
+      702,
+      1809
+     ],
+     "text": "In 1937 Ribbentrop sald,",
+     "score": 0.9706
+    },
+    {
+     "box": [
+      707,
+      1796,
+      742,
+      1808
+     ],
+     "text": "there",
+     "score": 1.0
+    },
+    {
+     "box": [
+      531,
+      1808,
+      741,
+      1819
+     ],
+     "text": "were two factions in Britain \"those",
+     "score": 0.967
+    },
+    {
+     "box": [
+      531,
+      1816,
+      740,
+      1832
+     ],
+     "text": "who wanted a pact with Germany",
+     "score": 0.9889
+    },
+    {
+     "box": [
+      532,
+      1829,
+      741,
+      1840
+     ],
+     "text": "and those like Mr. Churchill who",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      532,
+      1840,
+      679,
+      1851
+     ],
+     "text": "were against us\" he said.",
+     "score": 0.9978
+    }
+   ],
+   "text": "supremacy. In 1937 Ribbentrop sald, there were two factions in Britain \"those who wanted a pact with Germany and those like Mr. Churchill who were against us\" he said.",
+   "ocr_score": 0.9888,
+   "slices": 1
+  },
+  {
+   "box": [
+    976.6,
+    1802.4,
+    1201.2,
+    1825.5
+   ],
+   "conf": 0.6683,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r084",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      978,
+      1805,
+      1008,
+      1815
+     ],
+     "text": "lising",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      1020,
+      1804,
+      1074,
+      1816
+     ],
+     "text": "theirraw",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      1085,
+      1805,
+      1133,
+      1815
+     ],
+     "text": "materials",
+     "score": 0.9865
+    },
+    {
+     "box": [
+      1144,
+      1805,
+      1166,
+      1815
+     ],
+     "text": "and",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1170,
+      1806,
+      1199,
+      1816
+     ],
+     "text": "man-",
+     "score": 0.9927
+    },
+    {
+     "box": [
+      978,
+      1816,
+      1011,
+      1825
+     ],
+     "text": "power",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1012,
+      1824,
+      1166,
+      1831
+     ],
+     "text": "SAVEGUARD OE INTERESTS",
+     "score": 0.9603
+    }
+   ],
+   "text": "lising theirraw materials and manpower SAVEGUARD OE INTERESTS",
+   "ocr_score": 0.9911,
+   "slices": 1
+  },
+  {
+   "box": [
+    518.7,
+    1851.8,
+    743.1,
+    1908.9
+   ],
+   "conf": 0.9061,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r085",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      530,
+      1849,
+      742,
+      1864
+     ],
+     "text": "\"As years went on opinion against",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      520,
+      1863,
+      739,
+      1874
+     ],
+     "text": "the German Pact hardened. but Hitler",
+     "score": 0.991
+    },
+    {
+     "box": [
+      518,
+      1873,
+      742,
+      1887
+     ],
+     "text": "remained ardently in favour of it and",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      519,
+      1886,
+      741,
+      1897
+     ],
+     "text": "never intended to 'proceed' against",
+     "score": 0.9838
+    },
+    {
+     "box": [
+      520,
+      1897,
+      686,
+      1908
+     ],
+     "text": "Britain\" asserted Ribbentrop.",
+     "score": 0.9977
+    }
+   ],
+   "text": "\"As years went on opinion against the German Pact hardened. but Hitler remained ardently in favour of it and never intended to 'proceed' against Britain\" asserted Ribbentrop.",
+   "ocr_score": 0.9942,
+   "slices": 1
+  },
+  {
+   "box": [
+    976.9,
+    1832.3,
+    1201.8,
+    2047.3
+   ],
+   "conf": 0.9293,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r086",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1010,
+      1826,
+      1167,
+      1835
+     ],
+     "text": "SAFEGUARD OF INTERESTS",
+     "score": 0.9763
+    },
+    {
+     "box": [
+      988,
+      1833,
+      1201,
+      1846
+     ],
+     "text": "The resolution added: \"Further these",
+     "score": 0.9922
+    },
+    {
+     "box": [
+      978,
+      1844,
+      1200,
+      1854
+     ],
+     "text": "proposals alm at substantial reduction of",
+     "score": 0.9864
+    },
+    {
+     "box": [
+      977,
+      1854,
+      1199,
+      1865
+     ],
+     "text": "tariffs and elimination of tariff preferen-",
+     "score": 0.9852
+    },
+    {
+     "box": [
+      978,
+      1865,
+      1199,
+      1875
+     ],
+     "text": "ces with a view to siabilise, at the high-",
+     "score": 0.9904
+    },
+    {
+     "box": [
+      977,
+      1873,
+      1200,
+      1885
+     ],
+     "text": "est level reached during the war, the",
+     "score": 0.9811
+    },
+    {
+     "box": [
+      977,
+      1884,
+      1200,
+      1894
+     ],
+     "text": "attainment of industrial development and",
+     "score": 0.9967
+    },
+    {
+     "box": [
+      977,
+      1894,
+      1199,
+      1904
+     ],
+     "text": "efficiency and to secure, in consequence,",
+     "score": 0.9883
+    },
+    {
+     "box": [
+      978,
+      1904,
+      1197,
+      1914
+     ],
+     "text": "promolion and maintenance of high level",
+     "score": 0.9868
+    },
+    {
+     "box": [
+      976,
+      1912,
+      1199,
+      1924
+     ],
+     "text": "of employiment among the major indus-",
+     "score": 0.9856
+    },
+    {
+     "box": [
+      975,
+      1921,
+      1201,
+      1935
+     ],
+     "text": "trial nations. Moreover, they tend to res-",
+     "score": 0.9749
+    },
+    {
+     "box": [
+      976,
+      1930,
+      1200,
+      1945
+     ],
+     "text": "trict the right of an industrially back-",
+     "score": 0.9797
+    },
+    {
+     "box": [
+      977,
+      1942,
+      1200,
+      1954
+     ],
+     "text": "ward country to develop its industries",
+     "score": 0.9939
+    },
+    {
+     "box": [
+      978,
+      1953,
+      1028,
+      1963
+     ],
+     "text": "through",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1030,
+      1953,
+      1200,
+      1963
+     ],
+     "text": "suitabledevelopmental tariff",
+     "score": 0.9586
+    },
+    {
+     "box": [
+      978,
+      1962,
+      1199,
+      1972
+     ],
+     "text": "measures, which are necessary for creat-",
+     "score": 0.998
+    },
+    {
+     "box": [
+      976,
+      1971,
+      1200,
+      1983
+     ],
+     "text": "Ing greater employment and raising the",
+     "score": 0.9908
+    },
+    {
+     "box": [
+      976,
+      1981,
+      1200,
+      1993
+     ],
+     "text": "standard of living. It is. therefore, ensen-",
+     "score": 0.9697
+    },
+    {
+     "box": [
+      977,
+      1990,
+      1199,
+      2002
+     ],
+     "text": "tial that India's participation as a mem-",
+     "score": 0.9455
+    },
+    {
+     "box": [
+      976,
+      2000,
+      1200,
+      2012
+     ],
+     "text": "ber in an Inter-nation setup decided upon",
+     "score": 0.9771
+    },
+    {
+     "box": [
+      977,
+      2011,
+      1200,
+      2022
+     ],
+     "text": "at such an international conference",
+     "score": 0.9818
+    },
+    {
+     "box": [
+      975,
+      2018,
+      1200,
+      2034
+     ],
+     "text": "should be conditional upon her vital in-",
+     "score": 0.9928
+    },
+    {
+     "box": [
+      976,
+      2030,
+      1176,
+      2042
+     ],
+     "text": "terests being adequately safeguarded.",
+     "score": 0.9796
+    },
+    {
+     "box": [
+      985,
+      2039,
+      1200,
+      2053
+     ],
+     "text": "On the question of an Indian Delega-",
+     "score": 0.9673
+    }
+   ],
+   "text": "SAFEGUARD OF INTERESTS The resolution added: \"Further these proposals alm at substantial reduction of tariffs and elimination of tariff preferences with a view to siabilise, at the highest level reached during the war, the attainment of industrial development and efficiency and to secure, in consequence, promolion and maintenance of high level of employiment among the major industrial nations. Moreover, they tend to restrict the right of an industrially backward country to develop its industries through suitabledevelopmental tariff measures, which are necessary for creat- Ing greater employment and raising the standard of living. It is. therefore, ensential that India's participation as a member in an Inter-nation setup decided upon at such an international conference should be conditional upon her vital interests being adequately safeguarded. On the question of an Indian Delega-",
+   "ocr_score": 0.9824,
+   "slices": 1
+  },
+  {
+   "box": [
+    988.9,
+    1823.2,
+    1189.1,
+    1835.6
+   ],
+   "conf": 0.2894,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r087",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      982,
+      1817,
+      1011,
+      1824
+     ],
+     "text": "oower",
+     "score": 0.9254
+    },
+    {
+     "box": [
+      1011,
+      1823,
+      1166,
+      1834
+     ],
+     "text": "SAFEGUARD OF INTERESTS",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      988,
+      1833,
+      1195,
+      1841
+     ],
+     "text": "The resolution added: \"Eurther thes",
+     "score": 0.904
+    }
+   ],
+   "text": "oower SAFEGUARD OF INTERESTS The resolution added: \"Eurther thes",
+   "ocr_score": 0.9423,
+   "slices": 1
+  },
+  {
+   "box": [
+    526.5,
+    1907.3,
+    744.1,
+    1999.3
+   ],
+   "conf": 0.9226,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r088",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      544,
+      1906,
+      742,
+      1919
+     ],
+     "text": "Just before the German invasion",
+     "score": 0.9881
+    },
+    {
+     "box": [
+      531,
+      1917,
+      742,
+      1930
+     ],
+     "text": "of Austria, he said, the British",
+     "score": 0.991
+    },
+    {
+     "box": [
+      530,
+      1928,
+      743,
+      1943
+     ],
+     "text": "Premier, Neville Chamberlain sent a",
+     "score": 0.9839
+    },
+    {
+     "box": [
+      531,
+      1940,
+      743,
+      1954
+     ],
+     "text": "message to Hitler expressing the",
+     "score": 0.9893
+    },
+    {
+     "box": [
+      533,
+      1953,
+      742,
+      1964
+     ],
+     "text": "wish for an undersfanding with Ger-",
+     "score": 0.998
+    },
+    {
+     "box": [
+      531,
+      1963,
+      743,
+      1977
+     ],
+     "text": "many and stating that he would do",
+     "score": 0.9826
+    },
+    {
+     "box": [
+      532,
+      1976,
+      742,
+      1987
+     ],
+     "text": "everything in his power to bring one",
+     "score": 0.9861
+    },
+    {
+     "box": [
+      531,
+      1987,
+      567,
+      1997
+     ],
+     "text": "about",
+     "score": 1.0
+    }
+   ],
+   "text": "Just before the German invasion of Austria, he said, the British Premier, Neville Chamberlain sent a message to Hitler expressing the wish for an undersfanding with Germany and stating that he would do everything in his power to bring one about",
+   "ocr_score": 0.9899,
+   "slices": 1
+  },
+  {
+   "box": [
+    785.6,
+    1970.7,
+    932.2,
+    1986.2
+   ],
+   "conf": 0.3094,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "section-title:0.29"
+   ],
+   "id": "r089",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      789,
+      1973,
+      930,
+      1983
+     ],
+     "text": "TREATY & FEDERATION",
+     "score": 0.9691
+    }
+   ],
+   "text": "TREATY & FEDERATION",
+   "ocr_score": 0.9691,
+   "slices": 1
+  },
+  {
+   "box": [
+    519.5,
+    1997.7,
+    744.4,
+    2102.9
+   ],
+   "conf": 0.9374,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r090",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      532,
+      1998,
+      743,
+      2010
+     ],
+     "text": "Ribbentrop stated later \"I want to",
+     "score": 0.9865
+    },
+    {
+     "box": [
+      519,
+      2008,
+      743,
+      2022
+     ],
+     "text": "tell the tribunal and the world that",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      520,
+      2020,
+      653,
+      2033
+     ],
+     "text": "I made every effort",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      651,
+      2020,
+      743,
+      2033
+     ],
+     "text": "to be a good",
+     "score": 0.9873
+    },
+    {
+     "box": [
+      519,
+      2032,
+      743,
+      2044
+     ],
+     "text": "National-Socialist and was proud to",
+     "score": 0.9759
+    },
+    {
+     "box": [
+      519,
+      2042,
+      636,
+      2056
+     ],
+     "text": "belong to a small",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      629,
+      2043,
+      743,
+      2055
+     ],
+     "text": "group of idealists",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      520,
+      2054,
+      694,
+      2066
+     ],
+     "text": "who wanted to do all they",
+     "score": 0.9824
+    },
+    {
+     "box": [
+      689,
+      2055,
+      743,
+      2065
+     ],
+     "text": "could to",
+     "score": 0.9771
+    },
+    {
+     "box": [
+      519,
+      2064,
+      619,
+      2078
+     ],
+     "text": "restore German",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      617,
+      2065,
+      695,
+      2078
+     ],
+     "text": "prestige. I",
+     "score": 0.959
+    },
+    {
+     "box": [
+      693,
+      2064,
+      743,
+      2077
+     ],
+     "text": "did not",
+     "score": 0.9922
+    },
+    {
+     "box": [
+      520,
+      2077,
+      624,
+      2089
+     ],
+     "text": "know about their",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      622,
+      2076,
+      696,
+      2089
+     ],
+     "text": "race theory.",
+     "score": 0.9964
+    },
+    {
+     "box": [
+      705,
+      2077,
+      742,
+      2087
+     ],
+     "text": "Iwas",
+     "score": 0.9946
+    },
+    {
+     "box": [
+      519,
+      2088,
+      685,
+      2100
+     ],
+     "text": "not anti-Jewish.\"-(Reuter).",
+     "score": 0.9986
+    }
+   ],
+   "text": "Ribbentrop stated later \"I want to tell the tribunal and the world that I made every effort to be a good National-Socialist and was proud to belong to a small group of idealists who wanted to do all they could to restore German prestige. I did not know about their race theory. Iwas not anti-Jewish.\"-(Reuter).",
+   "ocr_score": 0.9902,
+   "slices": 1
+  },
+  {
+   "box": [
+    748.1,
+    1989.3,
+    972.1,
+    2110.2
+   ],
+   "conf": 0.9536,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r091",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      759,
+      1989,
+      971,
+      2004
+     ],
+     "text": "Mr. A. D. Shroff who moved a resolu-",
+     "score": 0.9766
+    },
+    {
+     "box": [
+      748,
+      2000,
+      970,
+      2012
+     ],
+     "text": "tion on International conference of trade",
+     "score": 0.9757
+    },
+    {
+     "box": [
+      748,
+      2010,
+      970,
+      2024
+     ],
+     "text": "and employment suggested that Indian",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      749,
+      2021,
+      971,
+      2032
+     ],
+     "text": "political leaders during the negotiations",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      747,
+      2029,
+      901,
+      2042
+     ],
+     "text": "with the Cabinet Mission",
+     "score": 0.998
+    },
+    {
+     "box": [
+      901,
+      2031,
+      971,
+      2042
+     ],
+     "text": "should take",
+     "score": 0.9312
+    },
+    {
+     "box": [
+      748,
+      2040,
+      775,
+      2052
+     ],
+     "text": "the",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      772,
+      2039,
+      903,
+      2053
+     ],
+     "text": "advice of a body like",
+     "score": 0.9662
+    },
+    {
+     "box": [
+      902,
+      2040,
+      970,
+      2052
+     ],
+     "text": "the Federa-",
+     "score": 0.9931
+    },
+    {
+     "box": [
+      749,
+      2049,
+      774,
+      2061
+     ],
+     "text": "tion",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      774,
+      2048,
+      971,
+      2062
+     ],
+     "text": "hefore any treaty was drafted. He",
+     "score": 0.9817
+    },
+    {
+     "box": [
+      746,
+      2058,
+      971,
+      2072
+     ],
+     "text": "said that nothing should be done and",
+     "score": 0.9813
+    },
+    {
+     "box": [
+      746,
+      2067,
+      971,
+      2083
+     ],
+     "text": "no commitments should be entered into",
+     "score": 0.9904
+    },
+    {
+     "box": [
+      749,
+      2080,
+      825,
+      2090
+     ],
+     "text": "which would",
+     "score": 0.9669
+    },
+    {
+     "box": [
+      820,
+      2079,
+      971,
+      2092
+     ],
+     "text": "affect the rights of India",
+     "score": 0.9958
+    },
+    {
+     "box": [
+      748,
+      2088,
+      920,
+      2100
+     ],
+     "text": "to make her own contribution",
+     "score": 0.9838
+    },
+    {
+     "box": [
+      918,
+      2091,
+      937,
+      2099
+     ],
+     "text": "to",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      933,
+      2088,
+      969,
+      2102
+     ],
+     "text": "Inter-",
+     "score": 0.9678
+    },
+    {
+     "box": [
+      747,
+      2097,
+      867,
+      2111
+     ],
+     "text": "national organisations",
+     "score": 0.9986
+    }
+   ],
+   "text": "Mr. A. D. Shroff who moved a resolution on International conference of trade and employment suggested that Indian political leaders during the negotiations with the Cabinet Mission should take the advice of a body like the Federation hefore any treaty was drafted. He said that nothing should be done and no commitments should be entered into which would affect the rights of India to make her own contribution to International organisations",
+   "ocr_score": 0.9843,
+   "slices": 1
+  },
+  {
+   "box": [
+    977.0,
+    2040.4,
+    1200.8,
+    2090.9
+   ],
+   "conf": 0.8656,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r092",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      980,
+      2034,
+      1176,
+      2041
+     ],
+     "text": "tereats being adequately safeguarded.",
+     "score": 0.9733
+    },
+    {
+     "box": [
+      987,
+      2038,
+      1198,
+      2052
+     ],
+     "text": "On the question of an Indian Deiega-",
+     "score": 0.9593
+    },
+    {
+     "box": [
+      977,
+      2049,
+      1199,
+      2061
+     ],
+     "text": "tlon to the Conference the resolution",
+     "score": 0.9859
+    },
+    {
+     "box": [
+      978,
+      2060,
+      1199,
+      2070
+     ],
+     "text": "stated that it should inciude accredited",
+     "score": 0.9761
+    },
+    {
+     "box": [
+      976,
+      2069,
+      1198,
+      2081
+     ],
+     "text": "representatives of Indian commercial and",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      977,
+      2080,
+      1081,
+      2089
+     ],
+     "text": "industrial interests",
+     "score": 0.9931
+    }
+   ],
+   "text": "tereats being adequately safeguarded. On the question of an Indian Deiegatlon to the Conference the resolution stated that it should inciude accredited representatives of Indian commercial and industrial interests",
+   "ocr_score": 0.9812,
+   "slices": 1
+  },
+  {
+   "box": [
+    976.6,
+    2098.4,
+    1200.4,
+    2189.8
+   ],
+   "conf": 0.9249,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r093",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1042,
+      2092,
+      1134,
+      2100
+     ],
+     "text": "CAPITALGOODS",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      988,
+      2097,
+      1198,
+      2110
+     ],
+     "text": "Mr. B. M. Birla seconding the re\u00f1olu-",
+     "score": 0.9516
+    },
+    {
+     "box": [
+      977,
+      2108,
+      1199,
+      2121
+     ],
+     "text": "tlon sald that he was not for any eco-",
+     "score": 0.9838
+    },
+    {
+     "box": [
+      976,
+      2118,
+      1199,
+      2131
+     ],
+     "text": "nomie isolationism but would point out",
+     "score": 0.9734
+    },
+    {
+     "box": [
+      976,
+      2127,
+      1199,
+      2140
+     ],
+     "text": "at the same time, that India should re-",
+     "score": 0.9797
+    },
+    {
+     "box": [
+      976,
+      2137,
+      1199,
+      2150
+     ],
+     "text": "alise that her tnternal market was far",
+     "score": 0.9629
+    },
+    {
+     "box": [
+      977,
+      2149,
+      1199,
+      2160
+     ],
+     "text": "more bigger than her export trade. India",
+     "score": 0.9867
+    },
+    {
+     "box": [
+      977,
+      2159,
+      1198,
+      2169
+     ],
+     "text": "required capital goods so that she could",
+     "score": 0.9933
+    },
+    {
+     "box": [
+      976,
+      2167,
+      1198,
+      2180
+     ],
+     "text": "produce the consumer goods required for",
+     "score": 0.9943
+    },
+    {
+     "box": [
+      976,
+      2177,
+      997,
+      2189
+     ],
+     "text": "her",
+     "score": 0.9999
+    }
+   ],
+   "text": "CAPITALGOODS Mr. B. M. Birla seconding the re\u00f1olutlon sald that he was not for any economie isolationism but would point out at the same time, that India should realise that her tnternal market was far more bigger than her export trade. India required capital goods so that she could produce the consumer goods required for her",
+   "ocr_score": 0.9825,
+   "slices": 1
+  },
+  {
+   "box": [
+    1040.1,
+    2089.1,
+    1137.6,
+    2100.4
+   ],
+   "conf": 0.2964,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r094",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1034,
+      2083,
+      1082,
+      2090
+     ],
+     "text": "interests.",
+     "score": 0.9868
+    },
+    {
+     "box": [
+      1042,
+      2089,
+      1135,
+      2100
+     ],
+     "text": "CAPITALGOODS",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1034,
+      2100,
+      1137,
+      2106
+     ],
+     "text": "M Birla secondinr",
+     "score": 0.8186
+    }
+   ],
+   "text": "interests. CAPITALGOODS M Birla secondinr",
+   "ocr_score": 0.9351,
+   "slices": 1
+  },
+  {
+   "box": [
+    532.4,
+    2113.7,
+    728.7,
+    2132.9
+   ],
+   "conf": 0.3511,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r095",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      535,
+      2117,
+      725,
+      2129
+     ],
+     "text": "MURDER OF RICKSHAW PULLERS",
+     "score": 0.9997
+    }
+   ],
+   "text": "MURDER OF RICKSHAW PULLERS",
+   "ocr_score": 0.9997,
+   "slices": 1
+  },
+  {
+   "box": [
+    747.9,
+    2116.4,
+    972.1,
+    2261.3
+   ],
+   "conf": 0.9574,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r096",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      782,
+      2110,
+      936,
+      2120
+     ],
+     "text": "ECONOMIC CO-OPERATION",
+     "score": 0.9914
+    },
+    {
+     "box": [
+      758,
+      2116,
+      971,
+      2131
+     ],
+     "text": "The resolution which Mr. Shroff moved",
+     "score": 0.9974
+    },
+    {
+     "box": [
+      748,
+      2126,
+      970,
+      2140
+     ],
+     "text": "welcomed every effort to promote inter-",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      748,
+      2136,
+      970,
+      2150
+     ],
+     "text": "national economic co-operation with the",
+     "score": 0.987
+    },
+    {
+     "box": [
+      748,
+      2147,
+      970,
+      2159
+     ],
+     "text": "object of preventing economie and so-",
+     "score": 0.9548
+    },
+    {
+     "box": [
+      748,
+      2156,
+      970,
+      2169
+     ],
+     "text": "clal maladjustiments but pointed out that",
+     "score": 0.978
+    },
+    {
+     "box": [
+      747,
+      2166,
+      970,
+      2181
+     ],
+     "text": "the federation could not endorse the pro-",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      748,
+      2176,
+      970,
+      2191
+     ],
+     "text": "posals submitted by the Government (f",
+     "score": 0.972
+    },
+    {
+     "box": [
+      748,
+      2186,
+      970,
+      2200
+     ],
+     "text": "U.S.A. for consideration by the peoples",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      748,
+      2195,
+      970,
+      2210
+     ],
+     "text": "of the world at an international colfer-",
+     "score": 0.9701
+    },
+    {
+     "box": [
+      748,
+      2207,
+      971,
+      2219
+     ],
+     "text": "ence, as these proposals ignored the claims",
+     "score": 0.9762
+    },
+    {
+     "box": [
+      751,
+      2218,
+      762,
+      2227
+     ],
+     "text": "of",
+     "score": 0.9889
+    },
+    {
+     "box": [
+      759,
+      2216,
+      971,
+      2231
+     ],
+     "text": "under-developed countries, such ns",
+     "score": 0.9589
+    },
+    {
+     "box": [
+      749,
+      2226,
+      971,
+      2241
+     ],
+     "text": "India. China and Egypt, etc., to raise their",
+     "score": 0.9508
+    },
+    {
+     "box": [
+      747,
+      2236,
+      971,
+      2250
+     ],
+     "text": "standard of living by recourse to rapid",
+     "score": 0.9931
+    },
+    {
+     "box": [
+      743,
+      2245,
+      972,
+      2260
+     ],
+     "text": "and healthy industrlalisation and by uti-",
+     "score": 0.955
+    }
+   ],
+   "text": "ECONOMIC CO-OPERATION The resolution which Mr. Shroff moved welcomed every effort to promote international economic co-operation with the object of preventing economie and soclal maladjustiments but pointed out that the federation could not endorse the proposals submitted by the Government (f U.S.A. for consideration by the peoples of the world at an international colference, as these proposals ignored the claims of under-developed countries, such ns India. China and Egypt, etc., to raise their standard of living by recourse to rapid and healthy industrlalisation and by uti-",
+   "ocr_score": 0.9793,
+   "slices": 1
+  },
+  {
+   "box": [
+    775.5,
+    2107.9,
+    937.8,
+    2120.1
+   ],
+   "conf": 0.2686,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r097",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      770,
+      2101,
+      867,
+      2108
+     ],
+     "text": "onal organisations",
+     "score": 0.9536
+    },
+    {
+     "box": [
+      784,
+      2108,
+      934,
+      2118
+     ],
+     "text": "ECONOMIC CO-OPERATION",
+     "score": 0.9965
+    },
+    {
+     "box": [
+      769,
+      2119,
+      943,
+      2126
+     ],
+     "text": "he resolution which Mr Shroff m",
+     "score": 0.9386
+    }
+   ],
+   "text": "onal organisations ECONOMIC CO-OPERATION he resolution which Mr Shroff m",
+   "ocr_score": 0.9629,
+   "slices": 1
+  },
+  {
+   "box": [
+    520.7,
+    2175.7,
+    743.5,
+    2218.7
+   ],
+   "conf": 0.8741,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r098",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      629,
+      2169,
+      735,
+      2178
+     ],
+     "text": "JESSORE.Mar. 28.",
+     "score": 0.9518
+    },
+    {
+     "box": [
+      532,
+      2177,
+      739,
+      2188
+     ],
+     "text": "Five persons belonging to the military",
+     "score": 0.9861
+    },
+    {
+     "box": [
+      523,
+      2187,
+      740,
+      2198
+     ],
+     "text": "have been arrested in connection with",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      523,
+      2198,
+      740,
+      2207
+     ],
+     "text": "the murder of two rickshaw puilers, near",
+     "score": 0.9728
+    },
+    {
+     "box": [
+      522,
+      2207,
+      608,
+      2218
+     ],
+     "text": "the police lines,",
+     "score": 0.978
+    }
+   ],
+   "text": "JESSORE.Mar. 28. Five persons belonging to the military have been arrested in connection with the murder of two rickshaw puilers, near the police lines,",
+   "ocr_score": 0.9776,
+   "slices": 1
+  },
+  {
+   "box": [
+    629.5,
+    2165.7,
+    734.4,
+    2178.5
+   ],
+   "conf": 0.505,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r099",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      631,
+      2168,
+      730,
+      2177
+     ],
+     "text": "JESSORE. Mar. 28.",
+     "score": 0.9495
+    },
+    {
+     "box": [
+      623,
+      2178,
+      740,
+      2184
+     ],
+     "text": "onging to the mllitam",
+     "score": 0.8195
+    }
+   ],
+   "text": "JESSORE. Mar. 28. onging to the mllitam",
+   "ocr_score": 0.8845,
+   "slices": 1
+  },
+  {
+   "box": [
+    519.9,
+    2217.2,
+    743.9,
+    2260.8
+   ],
+   "conf": 0.8756,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r100",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      524,
+      2211,
+      606,
+      2217
+     ],
+     "text": "the boiice hnes",
+     "score": 0.7748
+    },
+    {
+     "box": [
+      532,
+      2215,
+      742,
+      2228
+     ],
+     "text": "All the rickshaw-pullers went on strike",
+     "score": 0.9767
+    },
+    {
+     "box": [
+      523,
+      2227,
+      576,
+      2237
+     ],
+     "text": "yesterday",
+     "score": 0.9908
+    },
+    {
+     "box": [
+      575,
+      2228,
+      601,
+      2237
+     ],
+     "text": "and",
+     "score": 1.0
+    },
+    {
+     "box": [
+      597,
+      2226,
+      742,
+      2238
+     ],
+     "text": "assembled together after",
+     "score": 0.9884
+    },
+    {
+     "box": [
+      520,
+      2236,
+      589,
+      2249
+     ],
+     "text": "a procession",
+     "score": 0.9789
+    },
+    {
+     "box": [
+      601,
+      2236,
+      740,
+      2247
+     ],
+     "text": "They demanded relief for",
+     "score": 0.98
+    },
+    {
+     "box": [
+      521,
+      2246,
+      738,
+      2258
+     ],
+     "text": "the families of the two deceased.-(A.P.)",
+     "score": 0.9745
+    }
+   ],
+   "text": "the boiice hnes All the rickshaw-pullers went on strike yesterday and assembled together after a procession They demanded relief for the families of the two deceased.-(A.P.)",
+   "ocr_score": 0.958,
+   "slices": 1
+  },
+  {
+   "box": [
+    975.8,
+    2188.9,
+    1201.1,
+    2261.0
+   ],
+   "conf": 0.9172,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r101",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      987,
+      2187,
+      1200,
+      2202
+     ],
+     "text": "Mr. Begraj Gupta, President of the",
+     "score": 0.9788
+    },
+    {
+     "box": [
+      976,
+      2198,
+      1200,
+      2212
+     ],
+     "text": "Marwari Chamber of Commerce, Bombay,",
+     "score": 0.9791
+    },
+    {
+     "box": [
+      976,
+      2208,
+      1200,
+      2222
+     ],
+     "text": "Mr. D. C. Ghosh (Calcutta) and Mr.",
+     "score": 0.9742
+    },
+    {
+     "box": [
+      976,
+      2217,
+      1199,
+      2232
+     ],
+     "text": "Seshachelam representing the Andhra",
+     "score": 0.9772
+    },
+    {
+     "box": [
+      976,
+      2227,
+      1198,
+      2241
+     ],
+     "text": "Chamber of Commerce supported the re-",
+     "score": 0.9959
+    },
+    {
+     "box": [
+      975,
+      2238,
+      1201,
+      2251
+     ],
+     "text": "solution which was passed unanimously.",
+     "score": 0.971
+    },
+    {
+     "box": [
+      975,
+      2249,
+      1021,
+      2259
+     ],
+     "text": "-(A.P.)",
+     "score": 0.9538
+    }
+   ],
+   "text": "Mr. Begraj Gupta, President of the Marwari Chamber of Commerce, Bombay, Mr. D. C. Ghosh (Calcutta) and Mr. Seshachelam representing the Andhra Chamber of Commerce supported the resolution which was passed unanimously. -(A.P.)",
+   "ocr_score": 0.9757,
+   "slices": 1
+  },
+  {
+   "box": [
+    1554.2,
+    2239.6,
+    1600.0,
+    2262.0
+   ],
+   "conf": 0.3258,
+   "source_label": "page-number",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r102",
+   "ocr": false
+  }
+ ]
+}

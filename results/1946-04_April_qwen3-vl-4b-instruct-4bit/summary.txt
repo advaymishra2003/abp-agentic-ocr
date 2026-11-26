@@ -1,0 +1,23 @@
+Run: 1946-04_April_qwen3-vl-4b-instruct-4bit
+Model: mlx-community/Qwen3-VL-4B-Instruct-4bit
+Issues: 12   Pages: 100
+Time this run: 0s
+
+Compared with the scraper's filename labels:
+  Qwen alone  - date (pages where Qwen read one): 91/99 (91.9%)
+  Qwen alone  - page (pages where Qwen read one): 75/75 (100.0%)
+  Qwen read no date on 1 pages, no page number on 25 (front/back pages print none)
+  Final       - date:                             100/100 (100.0%)
+  Final       - page number:                      100/100 (100.0%)
+
+Pages where final result disagrees with the label: 0 (see evaluation.csv)
+Pages with at least one flag: 32
+Issue numbers corrected from the sequence: 2 (95->98 on 1946__04_April__09, 93->99 on 1946__04_April__10)
+(flag counts below are per page: an issue-level flag counts once for every page of that issue)
+
+Flag counts:
+  issue_no_corrected_from_sequence: 16
+  page_filled_from_order: 13
+  date_corrected_from_issue: 8
+  weekday_mismatch: 8
+  date_filled_from_issue: 1

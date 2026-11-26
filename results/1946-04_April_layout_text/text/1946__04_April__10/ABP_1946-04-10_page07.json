@@ -1,0 +1,10522 @@
+{
+ "issue": "1946__04_April__10",
+ "file": "ABP_1946-04-10_page07.jpg",
+ "image": "data/raw/1946/04_April/10/ABP_1946-04-10_page07.jpg",
+ "mode": "region",
+ "metadata": {
+  "date": "1946-04-10",
+  "day": "Wednesday",
+  "page": 7,
+  "issue_no": 99,
+  "volume": "LXXVIII",
+  "edition": "TOWN EDITION",
+  "bengali_date": "CHAITRA 27, 1352 B.S.",
+  "is_sunday_edition": false
+ },
+ "seconds": 564.2,
+ "regions": [
+  {
+   "box": [
+    77.3,
+    49.5,
+    289.6,
+    76.0
+   ],
+   "conf": 0.5685,
+   "source_label": "dateline",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r001",
+   "ocr": false
+  },
+  {
+   "box": [
+    168.5,
+    51.5,
+    287.7,
+    75.8
+   ],
+   "conf": 0.5057,
+   "source_label": "dateline",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r002",
+   "ocr": false
+  },
+  {
+   "box": [
+    698.8,
+    58.6,
+    884.9,
+    85.0
+   ],
+   "conf": 0.3112,
+   "source_label": "dateline",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r003",
+   "ocr": false
+  },
+  {
+   "box": [
+    65.4,
+    92.4,
+    512.9,
+    493.0
+   ],
+   "conf": 0.9478,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r004",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      91,
+      111,
+      477,
+      166
+     ],
+     "text": "SURIYA COLONY",
+     "score": 0.989
+    },
+    {
+     "box": [
+      121,
+      162,
+      452,
+      190
+     ],
+     "text": "A NEW SANITORIUM AT HAZARIBAGH ROAD.",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      229,
+      189,
+      347,
+      225
+     ],
+     "text": "(E. I. Ry.)",
+     "score": 0.9415
+    },
+    {
+     "box": [
+      225,
+      232,
+      344,
+      257
+     ],
+     "text": "Special Features",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      91,
+      254,
+      481,
+      286
+     ],
+     "text": "T. A planned town within the spacious country side.",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      93,
+      275,
+      291,
+      301
+     ],
+     "text": "2. Calm, Cool and Clean.",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      92,
+      294,
+      291,
+      320
+     ],
+     "text": "3.An ideal Health resort.",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      93,
+      315,
+      278,
+      341
+     ],
+     "text": "4. Easy Communication.",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      92,
+      335,
+      219,
+      361
+     ],
+     "text": "5. Cheap living.",
+     "score": 0.992
+    },
+    {
+     "box": [
+      91,
+      354,
+      380,
+      385
+     ],
+     "text": "6; Plots at prices to suit every pocket.",
+     "score": 0.9824
+    },
+    {
+     "box": [
+      192,
+      392,
+      381,
+      416
+     ],
+     "text": "All particulars in Book-let.",
+     "score": 0.994
+    },
+    {
+     "box": [
+      107,
+      415,
+      463,
+      448
+     ],
+     "text": "SURIYA COLONY OFFICE",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      106,
+      446,
+      281,
+      469
+     ],
+     "text": "3, & 4, Hare Street,",
+     "score": 0.9911
+    },
+    {
+     "box": [
+      313,
+      454,
+      333,
+      467
+     ],
+     "text": ":1",
+     "score": 0.6819
+    },
+    {
+     "box": [
+      390,
+      449,
+      458,
+      472
+     ],
+     "text": "Calcutta.",
+     "score": 0.9999
+    }
+   ],
+   "text": "SURIYA COLONY A NEW SANITORIUM AT HAZARIBAGH ROAD. (E. I. Ry.) Special Features T. A planned town within the spacious country side. 2. Calm, Cool and Clean. 3.An ideal Health resort. 4. Easy Communication. 5. Cheap living. 6; Plots at prices to suit every pocket. All particulars in Book-let. SURIYA COLONY OFFICE 3, & 4, Hare Street, :1 Calcutta.",
+   "ocr_score": 0.9712,
+   "slices": 1
+  },
+  {
+   "box": [
+    886.9,
+    60.3,
+    1051.3,
+    85.6
+   ],
+   "conf": 0.4425,
+   "source_label": "dateline",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r005",
+   "ocr": false
+  },
+  {
+   "box": [
+    984.5,
+    98.9,
+    1212.5,
+    166.2
+   ],
+   "conf": 0.5992,
+   "source_label": "headline",
+   "group": "headline",
+   "alt_labels": [
+    "section-title:0.45"
+   ],
+   "id": "r006",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      987,
+      94,
+      1214,
+      137
+     ],
+     "text": "Smugglers Of Paddy",
+     "score": 0.9974
+    },
+    {
+     "box": [
+      1060,
+      130,
+      1139,
+      170
+     ],
+     "text": "Chased",
+     "score": 1.0
+    }
+   ],
+   "text": "Smugglers Of Paddy Chased",
+   "ocr_score": 0.9987,
+   "slices": 1
+  },
+  {
+   "box": [
+    1221.3,
+    97.3,
+    1440.9,
+    310.1
+   ],
+   "conf": 0.896,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r007",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1231,
+      95,
+      1429,
+      154
+     ],
+     "text": "StorthatHaifall",
+     "score": 0.8759
+    },
+    {
+     "box": [
+      1215,
+      120,
+      1428,
+      258
+     ],
+     "text": "ELLORAKUNTCH",
+     "score": 0.9796
+    },
+    {
+     "box": [
+      1292,
+      247,
+      1366,
+      267
+     ],
+     "text": "ELLORA",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1233,
+      262,
+      1428,
+      283
+     ],
+     "text": "CHEMICAL&PERFUMERY WORKS",
+     "score": 0.9979
+    },
+    {
+     "box": [
+      1233,
+      277,
+      1426,
+      298
+     ],
+     "text": "isa, Shamahukur Lane, Calculta",
+     "score": 0.918
+    }
+   ],
+   "text": "StorthatHaifall ELLORAKUNTCH ELLORA CHEMICAL&PERFUMERY WORKS isa, Shamahukur Lane, Calculta",
+   "ocr_score": 0.9543,
+   "slices": 1
+  },
+  {
+   "box": [
+    1561.0,
+    61.6,
+    1655.5,
+    85.9
+   ],
+   "conf": 0.5788,
+   "source_label": "page-number",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r008",
+   "ocr": false
+  },
+  {
+   "box": [
+    544.3,
+    106.2,
+    969.2,
+    165.4
+   ],
+   "conf": 0.586,
+   "source_label": "headline",
+   "group": "headline",
+   "alt_labels": [],
+   "id": "r009",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      555,
+      112,
+      957,
+      153
+     ],
+     "text": "TRADE AND COMMERCE",
+     "score": 0.9997
+    }
+   ],
+   "text": "TRADE AND COMMERCE",
+   "ocr_score": 0.9997,
+   "slices": 1
+  },
+  {
+   "box": [
+    1443.0,
+    100.1,
+    1676.3,
+    309.5
+   ],
+   "conf": 0.8876,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r010",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1471,
+      125,
+      1665,
+      146
+     ],
+     "text": "Liquors and other chemical",
+     "score": 0.9928
+    },
+    {
+     "box": [
+      1455,
+      141,
+      1665,
+      164
+     ],
+     "text": "products of interest to",
+     "score": 0.9428
+    },
+    {
+     "box": [
+      1456,
+      161,
+      1665,
+      181
+     ],
+     "text": "Chemists, Druggists and wine",
+     "score": 0.9822
+    },
+    {
+     "box": [
+      1456,
+      179,
+      1642,
+      199
+     ],
+     "text": "merchants \u2014 Enquiries to",
+     "score": 0.9774
+    },
+    {
+     "box": [
+      1455,
+      208,
+      1664,
+      242
+     ],
+     "text": "Asia Imporls Limited,",
+     "score": 0.9847
+    },
+    {
+     "box": [
+      1472,
+      243,
+      1648,
+      263
+     ],
+     "text": "251, Hornby Road, Fort,",
+     "score": 0.9893
+    },
+    {
+     "box": [
+      1524,
+      265,
+      1594,
+      282
+     ],
+     "text": "BOMBAY.",
+     "score": 0.9626
+    }
+   ],
+   "text": "Liquors and other chemical products of interest to Chemists, Druggists and wine merchants \u2014 Enquiries to Asia Imporls Limited, 251, Hornby Road, Fort, BOMBAY.",
+   "ocr_score": 0.976,
+   "slices": 1
+  },
+  {
+   "box": [
+    527.2,
+    174.0,
+    754.9,
+    198.0
+   ],
+   "conf": 0.3497,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-headline:0.35",
+    "section-title:0.28"
+   ],
+   "id": "r011",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      527,
+      176,
+      751,
+      194
+     ],
+     "text": "CALCUTTA STOCK EXCHANGE",
+     "score": 0.9998
+    }
+   ],
+   "text": "CALCUTTA STOCK EXCHANGE",
+   "ocr_score": 0.9998,
+   "slices": 1
+  },
+  {
+   "box": [
+    793.0,
+    175.4,
+    947.7,
+    198.7
+   ],
+   "conf": 0.3124,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "section-title:0.30"
+   ],
+   "id": "r012",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      794,
+      178,
+      944,
+      195
+     ],
+     "text": "CALCUTTA MARKET",
+     "score": 0.9999
+    }
+   ],
+   "text": "CALCUTTA MARKET",
+   "ocr_score": 0.9999,
+   "slices": 1
+  },
+  {
+   "box": [
+    1030.7,
+    175.5,
+    1167.7,
+    200.1
+   ],
+   "conf": 0.287,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r013",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1032,
+      177,
+      1082,
+      196
+     ],
+     "text": "CLASH",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1087,
+      177,
+      1111,
+      196
+     ],
+     "text": "IN",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1117,
+      177,
+      1165,
+      196
+     ],
+     "text": "RIVER",
+     "score": 1.0
+    }
+   ],
+   "text": "CLASH IN RIVER",
+   "ocr_score": 1.0,
+   "slices": 1
+  },
+  {
+   "box": [
+    525.4,
+    219.0,
+    752.8,
+    259.2
+   ],
+   "conf": 0.7978,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r014",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      631,
+      213,
+      740,
+      224
+     ],
+     "text": "CALCUTTA. AprIl 9.",
+     "score": 0.9097
+    },
+    {
+     "box": [
+      537,
+      219,
+      750,
+      232
+     ],
+     "text": "The market continued its upward trend",
+     "score": 0.9872
+    },
+    {
+     "box": [
+      527,
+      228,
+      749,
+      241
+     ],
+     "text": "and almost all the leaders recorded fur-",
+     "score": 0.9873
+    },
+    {
+     "box": [
+      527,
+      237,
+      751,
+      250
+     ],
+     "text": "ther ups. The volume of business was",
+     "score": 0.9733
+    },
+    {
+     "box": [
+      527,
+      247,
+      709,
+      258
+     ],
+     "text": "large. Govt. Securities ruled firm.",
+     "score": 0.9778
+    },
+    {
+     "box": [
+      536,
+      254,
+      748,
+      265
+     ],
+     "text": "To-day's nal transactions up to 2 p.m",
+     "score": 0.9535
+    }
+   ],
+   "text": "CALCUTTA. AprIl 9. The market continued its upward trend and almost all the leaders recorded further ups. The volume of business was large. Govt. Securities ruled firm. To-day's nal transactions up to 2 p.m",
+   "ocr_score": 0.9648,
+   "slices": 1
+  },
+  {
+   "box": [
+    547.5,
+    202.3,
+    733.1,
+    221.6
+   ],
+   "conf": 0.2582,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r015",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      552,
+      202,
+      726,
+      215
+     ],
+     "text": "(Omclal Report And Quotations)",
+     "score": 0.9787
+    },
+    {
+     "box": [
+      630,
+      212,
+      739,
+      223
+     ],
+     "text": "CALCUTTA. AprIL 9.",
+     "score": 0.9044
+    },
+    {
+     "box": [
+      541,
+      221,
+      693,
+      227
+     ],
+     "text": "The market conrinued ite un",
+     "score": 0.9203
+    }
+   ],
+   "text": "(Omclal Report And Quotations) CALCUTTA. AprIL 9. The market conrinued ite un",
+   "ocr_score": 0.9345,
+   "slices": 1
+  },
+  {
+   "box": [
+    756.7,
+    208.1,
+    982.0,
+    258.2
+   ],
+   "conf": 0.8341,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r016",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      860,
+      204,
+      922,
+      216
+     ],
+     "text": "CALCUTTA",
+     "score": 1.0
+    },
+    {
+     "box": [
+      926,
+      206,
+      969,
+      216
+     ],
+     "text": "April 9.",
+     "score": 0.9919
+    },
+    {
+     "box": [
+      768,
+      211,
+      849,
+      223
+     ],
+     "text": "Bullion:-Gold",
+     "score": 0.9636
+    },
+    {
+     "box": [
+      860,
+      214,
+      887,
+      224
+     ],
+     "text": "Bar",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      884,
+      215,
+      920,
+      225
+     ],
+     "text": "(per",
+     "score": 0.999
+    },
+    {
+     "box": [
+      920,
+      214,
+      977,
+      224
+     ],
+     "text": "tolla) Rs",
+     "score": 0.9251
+    },
+    {
+     "box": [
+      759,
+      219,
+      854,
+      232
+     ],
+     "text": "99-2-0: Bora1 Bar",
+     "score": 0.9635
+    },
+    {
+     "box": [
+      854,
+      222,
+      919,
+      233
+     ],
+     "text": "(per tolla)",
+     "score": 0.9902
+    },
+    {
+     "box": [
+      921,
+      222,
+      978,
+      233
+     ],
+     "text": "Rs. 99-1-0;",
+     "score": 0.903
+    },
+    {
+     "box": [
+      758,
+      227,
+      851,
+      243
+     ],
+     "text": "Sovereign (each)",
+     "score": 0.995
+    },
+    {
+     "box": [
+      853,
+      230,
+      915,
+      241
+     ],
+     "text": "Ra. 66-12-0;",
+     "score": 0.964
+    },
+    {
+     "box": [
+      922,
+      230,
+      980,
+      242
+     ],
+     "text": "Silver Bar",
+     "score": 0.9857
+    },
+    {
+     "box": [
+      758,
+      238,
+      812,
+      248
+     ],
+     "text": "full (100",
+     "score": 0.9509
+    },
+    {
+     "box": [
+      807,
+      238,
+      848,
+      250
+     ],
+     "text": "tollas)",
+     "score": 0.9856
+    },
+    {
+     "box": [
+      851,
+      239,
+      913,
+      249
+     ],
+     "text": "Rs. 163-4-0;",
+     "score": 0.9762
+    },
+    {
+     "box": [
+      916,
+      239,
+      979,
+      251
+     ],
+     "text": "Do. portion",
+     "score": 0.9657
+    },
+    {
+     "box": [
+      758,
+      247,
+      810,
+      256
+     ],
+     "text": "full (100",
+     "score": 0.979
+    },
+    {
+     "box": [
+      807,
+      248,
+      845,
+      257
+     ],
+     "text": "tollas",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      850,
+      246,
+      911,
+      258
+     ],
+     "text": "Rs. 163-8-0.",
+     "score": 0.9642
+    }
+   ],
+   "text": "CALCUTTA April 9. Bullion:-Gold Bar (per tolla) Rs 99-2-0: Bora1 Bar (per tolla) Rs. 99-1-0; Sovereign (each) Ra. 66-12-0; Silver Bar full (100 tollas) Rs. 163-4-0; Do. portion full (100 tollas Rs. 163-8-0.",
+   "ocr_score": 0.9737,
+   "slices": 1
+  },
+  {
+   "box": [
+    1007.7,
+    206.6,
+    1190.1,
+    243.9
+   ],
+   "conf": 0.3754,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r017",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1009,
+      205,
+      1187,
+      225
+     ],
+     "text": "Patrol Party Members",
+     "score": 0.9942
+    },
+    {
+     "box": [
+      1069,
+      224,
+      1124,
+      243
+     ],
+     "text": "Injured",
+     "score": 1.0
+    }
+   ],
+   "text": "Patrol Party Members Injured",
+   "ocr_score": 0.9971,
+   "slices": 1
+  },
+  {
+   "box": [
+    525.6,
+    257.1,
+    752.5,
+    327.4
+   ],
+   "conf": 0.8409,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r018",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      535,
+      254,
+      749,
+      267
+     ],
+     "text": "To-day's nal transactions up to 2 p.m.",
+     "score": 0.9605
+    },
+    {
+     "box": [
+      536,
+      263,
+      752,
+      277
+     ],
+     "text": "Govt. Securities:-3i p e. Govt. Paper",
+     "score": 0.9241
+    },
+    {
+     "box": [
+      526,
+      271,
+      751,
+      285
+     ],
+     "text": "-Rs. 103-8 8. 1., 103-6, 103-7; 3 p. c.",
+     "score": 0.9311
+    },
+    {
+     "box": [
+      525,
+      280,
+      751,
+      293
+     ],
+     "text": "Loan (1951-54)-Rs. 102-3, 102-4: 3 p. c.",
+     "score": 0.9595
+    },
+    {
+     "box": [
+      525,
+      289,
+      751,
+      302
+     ],
+     "text": "Victory (1957)--Rs. 102-6; 3 p. c. Loan",
+     "score": 0.9663
+    },
+    {
+     "box": [
+      526,
+      296,
+      752,
+      311
+     ],
+     "text": "(1959-60)\u2014R8 102-11 6. 1., 102-8; 3 p. c.",
+     "score": 0.9123
+    },
+    {
+     "box": [
+      525,
+      306,
+      751,
+      319
+     ],
+     "text": "Loan (1966-68)-Rs. 102-5; 3 p. c. LoaD",
+     "score": 0.9594
+    },
+    {
+     "box": [
+      526,
+      316,
+      729,
+      328
+     ],
+     "text": "(1970-75)-Hs. 103 8. 1., 102-9, 102-10.",
+     "score": 0.9519
+    }
+   ],
+   "text": "To-day's nal transactions up to 2 p.m. Govt. Securities:-3i p e. Govt. Paper -Rs. 103-8 8. 1., 103-6, 103-7; 3 p. c. Loan (1951-54)-Rs. 102-3, 102-4: 3 p. c. Victory (1957)--Rs. 102-6; 3 p. c. Loan (1959-60)\u2014R8 102-11 6. 1., 102-8; 3 p. c. Loan (1966-68)-Rs. 102-5; 3 p. c. LoaD (1970-75)-Hs. 103 8. 1., 102-9, 102-10.",
+   "ocr_score": 0.9456,
+   "slices": 1
+  },
+  {
+   "box": [
+    756.7,
+    256.2,
+    982.2,
+    299.8
+   ],
+   "conf": 0.8209,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r019",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      760,
+      250,
+      781,
+      256
+     ],
+     "text": "1u11",
+     "score": 0.6894
+    },
+    {
+     "box": [
+      810,
+      250,
+      912,
+      258
+     ],
+     "text": "tollas) Rs. 163-8-0.",
+     "score": 0.974
+    },
+    {
+     "box": [
+      767,
+      254,
+      980,
+      267
+     ],
+     "text": "Gunny and Hessian:-The Hestan mar-",
+     "score": 0.959
+    },
+    {
+     "box": [
+      760,
+      263,
+      979,
+      276
+     ],
+     "text": "ket ruled steady with no business of im-",
+     "score": 0.9842
+    },
+    {
+     "box": [
+      758,
+      271,
+      980,
+      284
+     ],
+     "text": "portance. Eleven Porters were quoted at",
+     "score": 0.9924
+    },
+    {
+     "box": [
+      758,
+      279,
+      981,
+      293
+     ],
+     "text": "Ra. 28/- (maximum) for all positions up",
+     "score": 0.9686
+    },
+    {
+     "box": [
+      759,
+      288,
+      843,
+      301
+     ],
+     "text": "to March, 1947.",
+     "score": 0.9283
+    }
+   ],
+   "text": "1u11 tollas) Rs. 163-8-0. Gunny and Hessian:-The Hestan market ruled steady with no business of importance. Eleven Porters were quoted at Ra. 28/- (maximum) for all positions up to March, 1947.",
+   "ocr_score": 0.928,
+   "slices": 1
+  },
+  {
+   "box": [
+    986.4,
+    258.0,
+    1212.0,
+    342.4
+   ],
+   "conf": 0.8976,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r020",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1044,
+      253,
+      1202,
+      260
+     ],
+     "text": "KALNA (Burdwan).April 6.",
+     "score": 0.9339
+    },
+    {
+     "box": [
+      999,
+      262,
+      1208,
+      272
+     ],
+     "text": "Several members of a Civil Supply",
+     "score": 0.9937
+    },
+    {
+     "box": [
+      987,
+      272,
+      1210,
+      285
+     ],
+     "text": "river patrol were injured-two of them",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      988,
+      285,
+      1210,
+      295
+     ],
+     "text": "seriously-and the patrol boat was sunk",
+     "score": 0.9868
+    },
+    {
+     "box": [
+      987,
+      294,
+      1210,
+      308
+     ],
+     "text": "following a clash between the party and",
+     "score": 0.9913
+    },
+    {
+     "box": [
+      987,
+      306,
+      1210,
+      319
+     ],
+     "text": "a number of alleged smugglers of paddy",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      988,
+      319,
+      1208,
+      329
+     ],
+     "text": "on the river Bhagirathi in the early",
+     "score": 0.9888
+    },
+    {
+     "box": [
+      986,
+      329,
+      1080,
+      341
+     ],
+     "text": "hours of April 4.",
+     "score": 0.9731
+    }
+   ],
+   "text": "KALNA (Burdwan).April 6. Several members of a Civil Supply river patrol were injured-two of them seriously-and the patrol boat was sunk following a clash between the party and a number of alleged smugglers of paddy on the river Bhagirathi in the early hours of April 4.",
+   "ocr_score": 0.9834,
+   "slices": 1
+  },
+  {
+   "box": [
+    1036.9,
+    248.8,
+    1206.0,
+    263.1
+   ],
+   "conf": 0.2762,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r021",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1044,
+      250,
+      1198,
+      261
+     ],
+     "text": "KALNA (Burdwan), April 6.",
+     "score": 0.9789
+    },
+    {
+     "box": [
+      1030,
+      261,
+      1212,
+      269
+     ],
+     "text": "al members of a Civil Sunnly",
+     "score": 0.8918
+    }
+   ],
+   "text": "KALNA (Burdwan), April 6. al members of a Civil Sunnly",
+   "ocr_score": 0.9354,
+   "slices": 1
+  },
+  {
+   "box": [
+    757.0,
+    298.3,
+    981.5,
+    328.4
+   ],
+   "conf": 0.7437,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r022",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      759,
+      292,
+      843,
+      300
+     ],
+     "text": "to_March,1947.",
+     "score": 0.9256
+    },
+    {
+     "box": [
+      768,
+      297,
+      842,
+      308
+     ],
+     "text": "Heavy Goods",
+     "score": 0.9511
+    },
+    {
+     "box": [
+      837,
+      298,
+      874,
+      309
+     ],
+     "text": "also",
+     "score": 0.9928
+    },
+    {
+     "box": [
+      880,
+      299,
+      911,
+      308
+     ],
+     "text": "ruled",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      909,
+      299,
+      956,
+      308
+     ],
+     "text": "steady",
+     "score": 0.9816
+    },
+    {
+     "box": [
+      952,
+      299,
+      978,
+      308
+     ],
+     "text": "B",
+     "score": 0.9956
+    },
+    {
+     "box": [
+      758,
+      305,
+      978,
+      318
+     ],
+     "text": "Twills were quoted at Rs. 65-6 July/Sept.",
+     "score": 0.9558
+    },
+    {
+     "box": [
+      758,
+      313,
+      878,
+      326
+     ],
+     "text": "and Rs. 65/- Oct./Dec.",
+     "score": 0.9326
+    }
+   ],
+   "text": "to_March,1947. Heavy Goods also ruled steady B Twills were quoted at Rs. 65-6 July/Sept. and Rs. 65/- Oct./Dec.",
+   "ocr_score": 0.9669,
+   "slices": 1
+  },
+  {
+   "box": [
+    525.7,
+    324.8,
+    751.4,
+    361.6
+   ],
+   "conf": 0.7055,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r023",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      528,
+      318,
+      727,
+      327
+     ],
+     "text": "(1970-75)-Hs. 103 s. 1., 102-9, 102-10.",
+     "score": 0.9363
+    },
+    {
+     "box": [
+      537,
+      324,
+      726,
+      336
+     ],
+     "text": "Banks:-Bharat Bank (Defd.)-Rs.",
+     "score": 0.9715
+    },
+    {
+     "box": [
+      729,
+      326,
+      747,
+      335
+     ],
+     "text": "17",
+     "score": 0.9978
+    },
+    {
+     "box": [
+      527,
+      332,
+      725,
+      346
+     ],
+     "text": "1-8. 1-9: Reserve Bank-Ra. 157, 158;",
+     "score": 0.9449
+    },
+    {
+     "box": [
+      725,
+      335,
+      747,
+      343
+     ],
+     "text": "Inm",
+     "score": 0.708
+    },
+    {
+     "box": [
+      528,
+      342,
+      721,
+      352
+     ],
+     "text": "perial Bank (Fully paid)-Rs. 2471.",
+     "score": 0.9818
+    },
+    {
+     "box": [
+      721,
+      342,
+      748,
+      354
+     ],
+     "text": "2472:",
+     "score": 0.9647
+    },
+    {
+     "box": [
+      527,
+      350,
+      718,
+      362
+     ],
+     "text": "United Commercial Bank-Rs. 100.",
+     "score": 0.964
+    },
+    {
+     "box": [
+      725,
+      359,
+      747,
+      366
+     ],
+     "text": "180",
+     "score": 0.8312
+    }
+   ],
+   "text": "(1970-75)-Hs. 103 s. 1., 102-9, 102-10. Banks:-Bharat Bank (Defd.)-Rs. 17 1-8. 1-9: Reserve Bank-Ra. 157, 158; Inm perial Bank (Fully paid)-Rs. 2471. 2472: United Commercial Bank-Rs. 100. 180",
+   "ocr_score": 0.9222,
+   "slices": 1
+  },
+  {
+   "box": [
+    761.8,
+    331.6,
+    976.6,
+    352.8
+   ],
+   "conf": 0.365,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "headline:0.33"
+   ],
+   "id": "r024",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      765,
+      332,
+      972,
+      350
+     ],
+     "text": "BOMBAY STOCK EXCHANGE",
+     "score": 0.9999
+    }
+   ],
+   "text": "BOMBAY STOCK EXCHANGE",
+   "ocr_score": 0.9999,
+   "slices": 1
+  },
+  {
+   "box": [
+    1215.2,
+    329.6,
+    1688.7,
+    915.2
+   ],
+   "conf": 0.9419,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r025",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1240,
+      353,
+      1655,
+      409
+     ],
+     "text": "DISCOUNT BANK OF INDIA LTD.",
+     "score": 0.9955
+    },
+    {
+     "box": [
+      1284,
+      410,
+      1622,
+      432
+     ],
+     "text": "(A SCHEDULED & CLEARING BANK)",
+     "score": 0.9953
+    },
+    {
+     "box": [
+      1344,
+      439,
+      1550,
+      456
+     ],
+     "text": "Head Office\u2014B O M B A Y.",
+     "score": 0.9129
+    },
+    {
+     "box": [
+      1253,
+      470,
+      1649,
+      498
+     ],
+     "text": "CALCUTTA BRANCH OPENS TO-DAY",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1438,
+      505,
+      1462,
+      521
+     ],
+     "text": "AT",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1294,
+      524,
+      1609,
+      544
+     ],
+     "text": "35, CROSS STREET, 2ND FLOOR, CALCUTTA",
+     "score": 0.9907
+    },
+    {
+     "box": [
+      1368,
+      551,
+      1523,
+      565
+     ],
+     "text": "(Above Allahabad Bank)",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      1374,
+      586,
+      1526,
+      603
+     ],
+     "text": "BOARD OF DIRECTORS.",
+     "score": 0.9965
+    },
+    {
+     "box": [
+      1251,
+      604,
+      1528,
+      623
+     ],
+     "text": "1. SETH RAM RATAN GUPTA (Chairman).",
+     "score": 0.9917
+    },
+    {
+     "box": [
+      1275,
+      617,
+      1596,
+      636
+     ],
+     "text": "Chairman : Empire of India Life Insurance Co., Ltd.",
+     "score": 0.9743
+    },
+    {
+     "box": [
+      1254,
+      636,
+      1266,
+      646
+     ],
+     "text": "2.",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      1273,
+      634,
+      1439,
+      648
+     ],
+     "text": "SETH RAM KUMAR SRI",
+     "score": 0.9961
+    },
+    {
+     "box": [
+      1454,
+      634,
+      1649,
+      652
+     ],
+     "text": "7. YUSUF A. HAROON, Esqr.",
+     "score": 0.9537
+    },
+    {
+     "box": [
+      1275,
+      645,
+      1440,
+      660
+     ],
+     "text": "NIVAS MORARKA,Esqr.",
+     "score": 0.9805
+    },
+    {
+     "box": [
+      1253,
+      661,
+      1268,
+      673
+     ],
+     "text": "3.",
+     "score": 0.9904
+    },
+    {
+     "box": [
+      1268,
+      658,
+      1440,
+      676
+     ],
+     "text": "LALA SANKAR LAL, EsQr.",
+     "score": 0.9797
+    },
+    {
+     "box": [
+      1458,
+      654,
+      1650,
+      671
+     ],
+     "text": "8. SETH KHIMJI TEJOO,",
+     "score": 0.9923
+    },
+    {
+     "box": [
+      1484,
+      668,
+      1570,
+      682
+     ],
+     "text": "KAYA, J. P.",
+     "score": 0.9556
+    },
+    {
+     "box": [
+      1253,
+      679,
+      1266,
+      688
+     ],
+     "text": "4.",
+     "score": 0.9375
+    },
+    {
+     "box": [
+      1270,
+      674,
+      1440,
+      692
+     ],
+     "text": "SETH HARNARAIN GO-",
+     "score": 0.997
+    },
+    {
+     "box": [
+      1276,
+      689,
+      1370,
+      703
+     ],
+     "text": "PALDAS, Esqr.",
+     "score": 0.9915
+    },
+    {
+     "box": [
+      1459,
+      687,
+      1649,
+      704
+     ],
+     "text": "9. M. R, SHERWANI, Esqr.",
+     "score": 0.9728
+    },
+    {
+     "box": [
+      1254,
+      706,
+      1266,
+      715
+     ],
+     "text": "5.",
+     "score": 0.8432
+    },
+    {
+     "box": [
+      1272,
+      702,
+      1441,
+      719
+     ],
+     "text": "GURSARAN LAL,Esqr.",
+     "score": 0.9396
+    },
+    {
+     "box": [
+      1452,
+      705,
+      1650,
+      722
+     ],
+     "text": "10. GULABCHAND JAIN, EsQr.",
+     "score": 0.9799
+    },
+    {
+     "box": [
+      1254,
+      721,
+      1265,
+      731
+     ],
+     "text": "6.",
+     "score": 0.9963
+    },
+    {
+     "box": [
+      1270,
+      717,
+      1439,
+      733
+     ],
+     "text": "RAI BAHADUR RAMESH",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      1276,
+      729,
+      1440,
+      745
+     ],
+     "text": "WAR PRASAD BAGLA.",
+     "score": 0.9597
+    },
+    {
+     "box": [
+      1454,
+      731,
+      1474,
+      743
+     ],
+     "text": "11.",
+     "score": 0.9979
+    },
+    {
+     "box": [
+      1481,
+      730,
+      1649,
+      744
+     ],
+     "text": "RAM PRASAD GUPTA,",
+     "score": 0.9715
+    },
+    {
+     "box": [
+      1274,
+      740,
+      1309,
+      758
+     ],
+     "text": "Esqr.",
+     "score": 0.9359
+    },
+    {
+     "box": [
+      1482,
+      740,
+      1518,
+      758
+     ],
+     "text": "Esqr.",
+     "score": 0.9719
+    },
+    {
+     "box": [
+      1414,
+      771,
+      1492,
+      785
+     ],
+     "text": "BRANCHES:",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1239,
+      788,
+      1663,
+      807
+     ],
+     "text": "Richi Road, Muskati Bazar (Ahmedabad), Aligarh, Allahabad, Zeverl",
+     "score": 0.9766
+    },
+    {
+     "box": [
+      1239,
+      804,
+      1661,
+      823
+     ],
+     "text": "Bazar, Kalba Devi Road, Meston Road, Generalgonj (Cawnpore), Delhi,",
+     "score": 0.9932
+    },
+    {
+     "box": [
+      1239,
+      819,
+      1597,
+      837
+     ],
+     "text": "Khurja, Blundshahar, Hyderabad, Sind, Poona and Karachi.",
+     "score": 0.9862
+    },
+    {
+     "box": [
+      1240,
+      850,
+      1402,
+      864
+     ],
+     "text": "Committee of Management:",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1233,
+      862,
+      1452,
+      880
+     ],
+     "text": "Gulab Chand Jain, Esqr., B.A., LL.B.",
+     "score": 0.9896
+    },
+    {
+     "box": [
+      1540,
+      865,
+      1650,
+      883
+     ],
+     "text": "M. IQBAL, Esqr.,",
+     "score": 0.9467
+    },
+    {
+     "box": [
+      1233,
+      878,
+      1383,
+      896
+     ],
+     "text": "Ramprasad Gupta, Esqr.",
+     "score": 0.998
+    },
+    {
+     "box": [
+      1507,
+      883,
+      1666,
+      896
+     ],
+     "text": "Manager, Calcutta Branch.",
+     "score": 0.9884
+    }
+   ],
+   "text": "DISCOUNT BANK OF INDIA LTD. (A SCHEDULED & CLEARING BANK) Head Office\u2014B O M B A Y. CALCUTTA BRANCH OPENS TO-DAY AT 35, CROSS STREET, 2ND FLOOR, CALCUTTA (Above Allahabad Bank) BOARD OF DIRECTORS. 1. SETH RAM RATAN GUPTA (Chairman). Chairman : Empire of India Life Insurance Co., Ltd. 2. SETH RAM KUMAR SRI 7. YUSUF A. HAROON, Esqr. NIVAS MORARKA,Esqr. 3. LALA SANKAR LAL, EsQr. 8. SETH KHIMJI TEJOO, KAYA, J. P. 4. SETH HARNARAIN GO- PALDAS, Esqr. 9. M. R, SHERWANI, Esqr. 5. GURSARAN LAL,Esqr. 10. GULABCHAND JAIN, EsQr. 6. RAI BAHADUR RAMESH WAR PRASAD BAGLA. 11. RAM PRASAD GUPTA, Esqr. Esqr. BRANCHES: Richi Road, Muskati Bazar (Ahmedabad), Aligarh, Allahabad, Zeverl Bazar, Kalba Devi Road, Meston Road, Generalgonj (Cawnpore), Delhi, Khurja, Blundshahar, Hyderabad, Sind, Poona and Karachi. Committee of Management: Gulab Chand Jain, Esqr., B.A., LL.B. M. IQBAL, Esqr., Ramprasad Gupta, Esqr. Manager, Calcutta Branch.",
+   "ocr_score": 0.9775,
+   "slices": 1
+  },
+  {
+   "box": [
+    525.7,
+    359.5,
+    751.7,
+    404.8
+   ],
+   "conf": 0.7197,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r026",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      528,
+      353,
+      719,
+      362
+     ],
+     "text": "United Commercial Bank-Rs. 100.",
+     "score": 0.9946
+    },
+    {
+     "box": [
+      526,
+      365,
+      750,
+      380
+     ],
+     "text": "16-9, 16-10, 16-12. 16-13, 16-14, 16-15, 17,",
+     "score": 0.9445
+    },
+    {
+     "box": [
+      528,
+      376,
+      560,
+      386
+     ],
+     "text": "17-1.",
+     "score": 0.9685
+    },
+    {
+     "box": [
+      554,
+      375,
+      749,
+      388
+     ],
+     "text": "17-2, 17-3, 17-4: Dunbar-Rs. 522;",
+     "score": 0.9474
+    },
+    {
+     "box": [
+      526,
+      383,
+      749,
+      397
+     ],
+     "text": "Elgin Milis-Rs. 84; Kesoram-Ra. 28-14.",
+     "score": 0.9033
+    },
+    {
+     "box": [
+      525,
+      391,
+      748,
+      406
+     ],
+     "text": "28-15, 29. 29-4; New Victoria\u2014Rs. 8-9, 8-10",
+     "score": 0.9238
+    }
+   ],
+   "text": "United Commercial Bank-Rs. 100. 16-9, 16-10, 16-12. 16-13, 16-14, 16-15, 17, 17-1. 17-2, 17-3, 17-4: Dunbar-Rs. 522; Elgin Milis-Rs. 84; Kesoram-Ra. 28-14. 28-15, 29. 29-4; New Victoria\u2014Rs. 8-9, 8-10",
+   "ocr_score": 0.947,
+   "slices": 1
+  },
+  {
+   "box": [
+    756.8,
+    363.7,
+    981.9,
+    437.0
+   ],
+   "conf": 0.8994,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r027",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      867,
+      359,
+      954,
+      370
+     ],
+     "text": "BOMBAY, April",
+     "score": 0.8964
+    },
+    {
+     "box": [
+      955,
+      361,
+      966,
+      369
+     ],
+     "text": "9",
+     "score": 0.9966
+    },
+    {
+     "box": [
+      767,
+      366,
+      833,
+      377
+     ],
+     "text": "Textiles:-",
+     "score": 0.9739
+    },
+    {
+     "box": [
+      829,
+      366,
+      953,
+      379
+     ],
+     "text": "AhmedabadAdvance",
+     "score": 0.9915
+    },
+    {
+     "box": [
+      949,
+      369,
+      979,
+      379
+     ],
+     "text": "Rs.",
+     "score": 0.9927
+    },
+    {
+     "box": [
+      756,
+      382,
+      978,
+      396
+     ],
+     "text": "ral Indla Ra. 450/- Century Rs. 1035/-:",
+     "score": 0.9062
+    },
+    {
+     "box": [
+      757,
+      392,
+      857,
+      404
+     ],
+     "text": "Colaba Rs. 380/-:",
+     "score": 0.949
+    },
+    {
+     "box": [
+      853,
+      393,
+      980,
+      404
+     ],
+     "text": "Gokak Rs. 348/-; Indla",
+     "score": 0.9722
+    },
+    {
+     "box": [
+      756,
+      399,
+      978,
+      413
+     ],
+     "text": "Bleaching Rs. 233/-: Kohinoor Rs. 817/-;",
+     "score": 0.9077
+    },
+    {
+     "box": [
+      757,
+      408,
+      868,
+      421
+     ],
+     "text": "Phoenix Rs. 1017/8:",
+     "score": 0.9936
+    },
+    {
+     "box": [
+      865,
+      409,
+      979,
+      422
+     ],
+     "text": "Sholapur Rs. 8000/-;",
+     "score": 0.9722
+    },
+    {
+     "box": [
+      755,
+      416,
+      864,
+      430
+     ],
+     "text": "Simplex Rs. 376/8;",
+     "score": 0.9633
+    },
+    {
+     "box": [
+      870,
+      420,
+      979,
+      429
+     ],
+     "text": "Swadeshi Rs. 756/-",
+     "score": 0.9779
+    },
+    {
+     "box": [
+      754,
+      424,
+      850,
+      438
+     ],
+     "text": "Vishnu Rs. 695/-",
+     "score": 0.9345
+    },
+    {
+     "box": [
+      769,
+      436,
+      831,
+      442
+     ],
+     "text": "Miscellanen",
+     "score": 0.9092
+    }
+   ],
+   "text": "BOMBAY, April 9 Textiles:- AhmedabadAdvance Rs. ral Indla Ra. 450/- Century Rs. 1035/-: Colaba Rs. 380/-: Gokak Rs. 348/-; Indla Bleaching Rs. 233/-: Kohinoor Rs. 817/-; Phoenix Rs. 1017/8: Sholapur Rs. 8000/-; Simplex Rs. 376/8; Swadeshi Rs. 756/- Vishnu Rs. 695/- Miscellanen",
+   "ocr_score": 0.9558,
+   "slices": 1
+  },
+  {
+   "box": [
+    986.8,
+    340.9,
+    1212.2,
+    433.1
+   ],
+   "conf": 0.9338,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r028",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      991,
+      334,
+      1080,
+      342
+     ],
+     "text": "hours or April 4.",
+     "score": 0.9352
+    },
+    {
+     "box": [
+      998,
+      342,
+      1211,
+      353
+     ],
+     "text": "It is stated that a boat containing",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      988,
+      353,
+      1211,
+      364
+     ],
+     "text": "paddy, bound for village Beldanga in",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      987,
+      362,
+      1212,
+      377
+     ],
+     "text": "Nadia district, was being chased by the",
+     "score": 0.9954
+    },
+    {
+     "box": [
+      988,
+      376,
+      1210,
+      386
+     ],
+     "text": "patrol party, when about a hundred",
+     "score": 0.9942
+    },
+    {
+     "box": [
+      987,
+      385,
+      1211,
+      399
+     ],
+     "text": "persons started throwing brickbats and",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      988,
+      399,
+      1210,
+      409
+     ],
+     "text": "assaulting the members of the patrol",
+     "score": 0.9813
+    },
+    {
+     "box": [
+      987,
+      408,
+      1211,
+      423
+     ],
+     "text": "with lathis. The patrol boat was sunk",
+     "score": 0.9878
+    },
+    {
+     "box": [
+      986,
+      419,
+      1060,
+      433
+     ],
+     "text": "in the river",
+     "score": 0.972
+    }
+   ],
+   "text": "hours or April 4. It is stated that a boat containing paddy, bound for village Beldanga in Nadia district, was being chased by the patrol party, when about a hundred persons started throwing brickbats and assaulting the members of the patrol with lathis. The patrol boat was sunk in the river",
+   "ocr_score": 0.9848,
+   "slices": 1
+  },
+  {
+   "box": [
+    525.3,
+    392.2,
+    751.7,
+    601.4
+   ],
+   "conf": 0.8297,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r029",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      526,
+      386,
+      749,
+      396
+     ],
+     "text": "Elgin Milis-Rs. 84; Kesoram-Rs. 28-14.",
+     "score": 0.9476
+    },
+    {
+     "box": [
+      526,
+      400,
+      750,
+      415
+     ],
+     "text": "Coals:-Amalgamated-Rs. 68, 70, 70-6.",
+     "score": 0.9136
+    },
+    {
+     "box": [
+      525,
+      408,
+      751,
+      424
+     ],
+     "text": "70-8: Bengal-Rs. 855. 858: Bhaigora-Rs",
+     "score": 0.9165
+    },
+    {
+     "box": [
+      525,
+      434,
+      749,
+      449
+     ],
+     "text": "kur-Rs, 51-8, 51-11, 51-12, 51-14, 52-10.",
+     "score": 0.9244
+    },
+    {
+     "box": [
+      524,
+      442,
+      750,
+      458
+     ],
+     "text": "52-8. 52-4: Central Tndia-Rs. 13-3. 13-4.",
+     "score": 0.9186
+    },
+    {
+     "box": [
+      524,
+      451,
+      751,
+      467
+     ],
+     "text": "13-14. 14; Central Kurkend-Rs. 70; Chu-",
+     "score": 0.9661
+    },
+    {
+     "box": [
+      524,
+      460,
+      751,
+      475
+     ],
+     "text": "rulia-Rs. 14-8. 14-12, 15-4; Dhemo Main",
+     "score": 0.9478
+    },
+    {
+     "box": [
+      524,
+      469,
+      750,
+      484
+     ],
+     "text": "Rs. 26-4, 27; East Indian-Rs 50-12, 51-4,",
+     "score": 0.9374
+    },
+    {
+     "box": [
+      524,
+      503,
+      750,
+      518
+     ],
+     "text": "Beerbhoom-Rs. 52-12, 52-14, 53, 53-1, 53-4",
+     "score": 0.9476
+    },
+    {
+     "box": [
+      525,
+      513,
+      747,
+      526
+     ],
+     "text": "53-8. 53-12. 54-8: New Churulia-Rs. 14-8",
+     "score": 0.9393
+    },
+    {
+     "box": [
+      524,
+      521,
+      747,
+      536
+     ],
+     "text": "14-0, 14-11: Pench Valley-Rs. 65, 64-12;",
+     "score": 0.9696
+    },
+    {
+     "box": [
+      525,
+      529,
+      747,
+      545
+     ],
+     "text": "Raneegunge\u2014Rs. 66. 67, 68, 69, 71: Sear",
+     "score": 0.912
+    },
+    {
+     "box": [
+      525,
+      539,
+      747,
+      553
+     ],
+     "text": "sole-Rs. 12, 12-5, 12-4; Sendra-Rs. 26-15;",
+     "score": 0.9343
+    },
+    {
+     "box": [
+      525,
+      547,
+      748,
+      562
+     ],
+     "text": "South Karanpura-Rs. 46-6 s. 1., 44-3, 45-",
+     "score": 0.9194
+    },
+    {
+     "box": [
+      524,
+      556,
+      749,
+      572
+     ],
+     "text": "12. 45-13, 45-14, 46-10, 46-13, 46-14, 47, 47-3,",
+     "score": 0.9078
+    },
+    {
+     "box": [
+      525,
+      581,
+      749,
+      597
+     ],
+     "text": "Bengal-Rs. 15-2. 15-4: West Laikdih-Ra.",
+     "score": 0.9286
+    }
+   ],
+   "text": "Elgin Milis-Rs. 84; Kesoram-Rs. 28-14. Coals:-Amalgamated-Rs. 68, 70, 70-6. 70-8: Bengal-Rs. 855. 858: Bhaigora-Rs kur-Rs, 51-8, 51-11, 51-12, 51-14, 52-10. 52-8. 52-4: Central Tndia-Rs. 13-3. 13-4. 13-14. 14; Central Kurkend-Rs. 70; Churulia-Rs. 14-8. 14-12, 15-4; Dhemo Main Rs. 26-4, 27; East Indian-Rs 50-12, 51-4, Beerbhoom-Rs. 52-12, 52-14, 53, 53-1, 53-4 53-8. 53-12. 54-8: New Churulia-Rs. 14-8 14-0, 14-11: Pench Valley-Rs. 65, 64-12; Raneegunge\u2014Rs. 66. 67, 68, 69, 71: Sear sole-Rs. 12, 12-5, 12-4; Sendra-Rs. 26-15; South Karanpura-Rs. 46-6 s. 1., 44-3, 45- 12. 45-13, 45-14, 46-10, 46-13, 46-14, 47, 47-3, Bengal-Rs. 15-2. 15-4: West Laikdih-Ra.",
+   "ocr_score": 0.9332,
+   "slices": 1
+  },
+  {
+   "box": [
+    756.0,
+    435.1,
+    981.9,
+    548.3
+   ],
+   "conf": 0.8996,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r030",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      766,
+      433,
+      981,
+      448
+     ],
+     "text": "Miscellaneous:-Alcock Rs. 475/-; Bela-",
+     "score": 0.961
+    },
+    {
+     "box": [
+      756,
+      442,
+      980,
+      456
+     ],
+     "text": "pur Sugar Rs. 280/-: Bombay Burma (Old)",
+     "score": 0.9706
+    },
+    {
+     "box": [
+      756,
+      449,
+      980,
+      465
+     ],
+     "text": "Rs. 621/4: Bombay Burma(New) Ra.",
+     "score": 0.931
+    },
+    {
+     "box": [
+      757,
+      459,
+      979,
+      472
+     ],
+     "text": "219-6: Bombay Steam Ra. 657/8: Bombay",
+     "score": 0.9667
+    },
+    {
+     "box": [
+      757,
+      467,
+      979,
+      482
+     ],
+     "text": "Tram Rs. 157/8: British Burm\u00e1 Petrol Ra.",
+     "score": 0.9609
+    },
+    {
+     "box": [
+      756,
+      475,
+      981,
+      491
+     ],
+     "text": "5/14: Scindia Rs. 38/3: Shivrajpur Rs.",
+     "score": 0.9444
+    },
+    {
+     "box": [
+      757,
+      486,
+      794,
+      495
+     ],
+     "text": "56/-",
+     "score": 0.9586
+    },
+    {
+     "box": [
+      790,
+      486,
+      980,
+      497
+     ],
+     "text": "Andhra Valley Rs. 1882/8: Tata",
+     "score": 0.946
+    },
+    {
+     "box": [
+      757,
+      492,
+      980,
+      507
+     ],
+     "text": "Power Rs. 1983/12: Tata Hydro Rs. 218/-",
+     "score": 0.9774
+    },
+    {
+     "box": [
+      757,
+      502,
+      979,
+      515
+     ],
+     "text": "ex-div.: Tata Steel (Defd.) Rs. 2871/4:",
+     "score": 0.9674
+    },
+    {
+     "box": [
+      757,
+      511,
+      872,
+      524
+     ],
+     "text": "Tata Steel(Ordy.)",
+     "score": 0.9944
+    },
+    {
+     "box": [
+      872,
+      512,
+      981,
+      525
+     ],
+     "text": "Rs. 512/-: Premier",
+     "score": 0.9339
+    },
+    {
+     "box": [
+      755,
+      527,
+      980,
+      542
+     ],
+     "text": "58/2: Burma Corporation Ra. 6/8: Indian",
+     "score": 0.9557
+    },
+    {
+     "box": [
+      756,
+      535,
+      853,
+      548
+     ],
+     "text": "Copper.Rs. 5/4/6.",
+     "score": 0.9431
+    }
+   ],
+   "text": "Miscellaneous:-Alcock Rs. 475/-; Belapur Sugar Rs. 280/-: Bombay Burma (Old) Rs. 621/4: Bombay Burma(New) Ra. 219-6: Bombay Steam Ra. 657/8: Bombay Tram Rs. 157/8: British Burm\u00e1 Petrol Ra. 5/14: Scindia Rs. 38/3: Shivrajpur Rs. 56/- Andhra Valley Rs. 1882/8: Tata Power Rs. 1983/12: Tata Hydro Rs. 218/ex-div.: Tata Steel (Defd.) Rs. 2871/4: Tata Steel(Ordy.) Rs. 512/-: Premier 58/2: Burma Corporation Ra. 6/8: Indian Copper.Rs. 5/4/6.",
+   "ocr_score": 0.9579,
+   "slices": 1
+  },
+  {
+   "box": [
+    986.6,
+    431.8,
+    1211.8,
+    471.1
+   ],
+   "conf": 0.8686,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r031",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      990,
+      426,
+      1060,
+      431
+     ],
+     "text": "nneraver",
+     "score": 0.669
+    },
+    {
+     "box": [
+      999,
+      431,
+      1215,
+      445
+     ],
+     "text": "One constable was removed to hospital",
+     "score": 0.9965
+    },
+    {
+     "box": [
+      989,
+      444,
+      1212,
+      455
+     ],
+     "text": "and detained for treatment. No arrest",
+     "score": 0.9942
+    },
+    {
+     "box": [
+      989,
+      455,
+      1150,
+      466
+     ],
+     "text": "has so far been made.-(A.P.)",
+     "score": 0.9839
+    }
+   ],
+   "text": "nneraver One constable was removed to hospital and detained for treatment. No arrest has so far been made.-(A.P.)",
+   "ocr_score": 0.9109,
+   "slices": 1
+  },
+  {
+   "box": [
+    67.8,
+    491.3,
+    507.9,
+    812.4
+   ],
+   "conf": 0.928,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r032",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      101,
+      505,
+      446,
+      564
+     ],
+     "text": "LOYALBANK",
+     "score": 1.0
+    },
+    {
+     "box": [
+      128,
+      564,
+      166,
+      576
+     ],
+     "text": "'Gram:",
+     "score": 0.9692
+    },
+    {
+     "box": [
+      394,
+      566,
+      436,
+      581
+     ],
+     "text": "\"Phone,",
+     "score": 0.8819
+    },
+    {
+     "box": [
+      113,
+      579,
+      184,
+      590
+     ],
+     "text": "MEMORANDUM",
+     "score": 1.0
+    },
+    {
+     "box": [
+      186,
+      561,
+      379,
+      599
+     ],
+     "text": "LIMITED",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      385,
+      579,
+      440,
+      596
+     ],
+     "text": "CAL 5766",
+     "score": 0.9919
+    },
+    {
+     "box": [
+      128,
+      596,
+      434,
+      616
+     ],
+     "text": "HEAD OFFICE: CHANDPUR ( BENGAL)",
+     "score": 0.9739
+    },
+    {
+     "box": [
+      128,
+      615,
+      432,
+      636
+     ],
+     "text": "CALCUTTA OFFICE: 29. STRAND RD.",
+     "score": 0.9813
+    },
+    {
+     "box": [
+      231,
+      643,
+      324,
+      657
+     ],
+     "text": "BRANCHES:\u2014",
+     "score": 0.9333
+    },
+    {
+     "box": [
+      166,
+      662,
+      389,
+      675
+     ],
+     "text": "Sealdah, Dacca, Narayanganj, Munshi-",
+     "score": 0.9804
+    },
+    {
+     "box": [
+      165,
+      678,
+      389,
+      691
+     ],
+     "text": "ganj, Puranbazar, Maldah, Tangibari,",
+     "score": 0.9793
+    },
+    {
+     "box": [
+      165,
+      694,
+      389,
+      708
+     ],
+     "text": "Serajdigha, Narsingdi, Patkelghata",
+     "score": 0.9734
+    },
+    {
+     "box": [
+      223,
+      709,
+      332,
+      722
+     ],
+     "text": "(Khulna), Gauhati.",
+     "score": 0.98
+    },
+    {
+     "box": [
+      193,
+      730,
+      360,
+      743
+     ],
+     "text": "CHITTAGONG BRANCH",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      172,
+      743,
+      379,
+      760
+     ],
+     "text": "WILL BE OPENED SHORTLY",
+     "score": 1.0
+    }
+   ],
+   "text": "LOYALBANK 'Gram: \"Phone, MEMORANDUM LIMITED CAL 5766 HEAD OFFICE: CHANDPUR ( BENGAL) CALCUTTA OFFICE: 29. STRAND RD. BRANCHES:\u2014 Sealdah, Dacca, Narayanganj, Munshiganj, Puranbazar, Maldah, Tangibari, Serajdigha, Narsingdi, Patkelghata (Khulna), Gauhati. CHITTAGONG BRANCH WILL BE OPENED SHORTLY",
+   "ocr_score": 0.9763,
+   "slices": 1
+  },
+  {
+   "box": [
+    991.3,
+    476.7,
+    1207.7,
+    510.7
+   ],
+   "conf": 0.4644,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "headline:0.31"
+   ],
+   "id": "r033",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      996,
+      479,
+      1201,
+      492
+     ],
+     "text": "3 CHILDREN, 200 GOATS &",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      1026,
+      492,
+      1170,
+      506
+     ],
+     "text": "1 BULLOCK BURNT",
+     "score": 0.9947
+    }
+   ],
+   "text": "3 CHILDREN, 200 GOATS & 1 BULLOCK BURNT",
+   "ocr_score": 0.9964,
+   "slices": 1
+  },
+  {
+   "box": [
+    994.2,
+    516.9,
+    1205.4,
+    548.5
+   ],
+   "conf": 0.3157,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r034",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      996,
+      516,
+      1202,
+      533
+     ],
+     "text": "Devastating Fire Consume 500",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1019,
+      532,
+      1179,
+      546
+     ],
+     "text": "Houses In Toufir Diara",
+     "score": 0.9985
+    }
+   ],
+   "text": "Devastating Fire Consume 500 Houses In Toufir Diara",
+   "ocr_score": 0.9992,
+   "slices": 1
+  },
+  {
+   "box": [
+    756.0,
+    570.5,
+    981.5,
+    597.3
+   ],
+   "conf": 0.7235,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r035",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      758,
+      565,
+      788,
+      571
+     ],
+     "text": "116/6",
+     "score": 0.866
+    },
+    {
+     "box": [
+      768,
+      569,
+      978,
+      582
+     ],
+     "text": "Preference:-Tata (6 p.c 1st Pref.) Rs.",
+     "score": 0.9656
+    },
+    {
+     "box": [
+      758,
+      579,
+      807,
+      589
+     ],
+     "text": "233/12;",
+     "score": 0.9824
+    },
+    {
+     "box": [
+      806,
+      579,
+      979,
+      591
+     ],
+     "text": "Tata (7) p.c. 2nd Pref.) Ra.",
+     "score": 0.9218
+    },
+    {
+     "box": [
+      758,
+      588,
+      790,
+      596
+     ],
+     "text": "178/8",
+     "score": 0.9938
+    },
+    {
+     "box": [
+      768,
+      596,
+      915,
+      602
+     ],
+     "text": "PonkeiaContrelDanla Da",
+     "score": 0.6189
+    }
+   ],
+   "text": "116/6 Preference:-Tata (6 p.c 1st Pref.) Rs. 233/12; Tata (7) p.c. 2nd Pref.) Ra. 178/8 PonkeiaContrelDanla Da",
+   "ocr_score": 0.8914,
+   "slices": 1
+  },
+  {
+   "box": [
+    757.1,
+    546.7,
+    981.1,
+    572.7
+   ],
+   "conf": 0.7217,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r036",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      759,
+      541,
+      853,
+      547
+     ],
+     "text": "UUper.Rs.5/4/B.",
+     "score": 0.7296
+    },
+    {
+     "box": [
+      768,
+      545,
+      978,
+      557
+     ],
+     "text": "Cenent:-Associated Cements Rs. 250/-",
+     "score": 0.9822
+    },
+    {
+     "box": [
+      768,
+      554,
+      978,
+      566
+     ],
+     "text": "Insurance:-New Indla Insurance Ra.",
+     "score": 0.9487
+    },
+    {
+     "box": [
+      758,
+      563,
+      788,
+      571
+     ],
+     "text": "116/6",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      769,
+      571,
+      976,
+      577
+     ],
+     "text": "Preferenee:-Tete(s n a Jak Deef) De",
+     "score": 0.6213
+    }
+   ],
+   "text": "UUper.Rs.5/4/B. Cenent:-Associated Cements Rs. 250/- Insurance:-New Indla Insurance Ra. 116/6 Preferenee:-Tete(s n a Jak Deef) De",
+   "ocr_score": 0.856,
+   "slices": 1
+  },
+  {
+   "box": [
+    994.7,
+    568.2,
+    1203.5,
+    636.5
+   ],
+   "conf": 0.8979,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r037",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1009,
+      568,
+      1199,
+      581
+     ],
+     "text": "Three children, 1 bullock, 200 goats",
+     "score": 0.9699
+    },
+    {
+     "box": [
+      998,
+      580,
+      1057,
+      592
+     ],
+     "text": "have-been",
+     "score": 0.9615
+    },
+    {
+     "box": [
+      1068,
+      580,
+      1140,
+      592
+     ],
+     "text": "killed, while",
+     "score": 0.9841
+    },
+    {
+     "box": [
+      1148,
+      580,
+      1198,
+      592
+     ],
+     "text": "over 500",
+     "score": 0.9634
+    },
+    {
+     "box": [
+      998,
+      591,
+      1197,
+      603
+     ],
+     "text": "houses have been completely gutted",
+     "score": 0.9978
+    },
+    {
+     "box": [
+      998,
+      601,
+      1197,
+      613
+     ],
+     "text": "as a result of an out\u00dfreak of fire in",
+     "score": 0.991
+    },
+    {
+     "box": [
+      997,
+      611,
+      1079,
+      626
+     ],
+     "text": "Toufir Diara,",
+     "score": 0.9943
+    },
+    {
+     "box": [
+      1075,
+      613,
+      1199,
+      626
+     ],
+     "text": "reports our Monghyr",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      998,
+      623,
+      1079,
+      636
+     ],
+     "text": "Correspondent.",
+     "score": 0.9927
+    }
+   ],
+   "text": "Three children, 1 bullock, 200 goats have-been killed, while over 500 houses have been completely gutted as a result of an out\u00dfreak of fire in Toufir Diara, reports our Monghyr Correspondent.",
+   "ocr_score": 0.9838,
+   "slices": 1
+  },
+  {
+   "box": [
+    1000.9,
+    546.7,
+    1197.3,
+    570.9
+   ],
+   "conf": 0.2559,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r038",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1018,
+      541,
+      1178,
+      546
+     ],
+     "text": "ImouoconiotnmDiana",
+     "score": 0.4748
+    },
+    {
+     "box": [
+      1005,
+      548,
+      1192,
+      559
+     ],
+     "text": "(From Our Special Correspondent)",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      1095,
+      558,
+      1188,
+      571
+     ],
+     "text": "PATNAApril 9.",
+     "score": 0.9615
+    },
+    {
+     "box": [
+      1009,
+      568,
+      1196,
+      576
+     ],
+     "text": "Theee ahll\u00e4ren L hulleenJon gente",
+     "score": 0.6259
+    }
+   ],
+   "text": "ImouoconiotnmDiana (From Our Special Correspondent) PATNAApril 9. Theee ahll\u00e4ren L hulleenJon gente",
+   "ocr_score": 0.7653,
+   "slices": 1
+  },
+  {
+   "box": [
+    524.6,
+    600.6,
+    751.9,
+    847.6
+   ],
+   "conf": 0.9149,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r039",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      524,
+      624,
+      750,
+      642
+     ],
+     "text": "63-8, 63-6, 63-13, 64, 64-4: Anglo-India-Rs.",
+     "score": 0.9159
+    },
+    {
+     "box": [
+      523,
+      651,
+      724,
+      666
+     ],
+     "text": "gai-Rs. 40-4: B1rla\u2014Rs. 67-10.68: CH",
+     "score": 0.8811
+    },
+    {
+     "box": [
+      523,
+      660,
+      725,
+      675
+     ],
+     "text": "dany\u2014Rs. 389, 390, 391, 392, 393, 395.",
+     "score": 0.9149
+    },
+    {
+     "box": [
+      524,
+      668,
+      726,
+      684
+     ],
+     "text": "Chitavalsah-Rs. 63-4. 63-8. 64: Craig-",
+     "score": 0.9639
+    },
+    {
+     "box": [
+      523,
+      676,
+      737,
+      693
+     ],
+     "text": "14-8; Dalhousie\u2014Rs. 508, 506, 505,5",
+     "score": 0.8663
+    },
+    {
+     "box": [
+      524,
+      685,
+      744,
+      702
+     ],
+     "text": "Empire-Rs. 88-8, 89, 89-8: Ft Wiliam-",
+     "score": 0.9258
+    },
+    {
+     "box": [
+      665,
+      706,
+      749,
+      718
+     ],
+     "text": "Gourepore-Rs.",
+     "score": 0.9879
+    },
+    {
+     "box": [
+      523,
+      710,
+      662,
+      729
+     ],
+     "text": "1280, 1290: Hooghly-Rs.",
+     "score": 0.9703
+    },
+    {
+     "box": [
+      664,
+      714,
+      749,
+      728
+     ],
+     "text": "106: Howrah-",
+     "score": 0.9581
+    },
+    {
+     "box": [
+      523,
+      737,
+      750,
+      755
+     ],
+     "text": "606, 607, 612: Lawrence\u2014Rs. 503, 505, 506,",
+     "score": 0.9362
+    },
+    {
+     "box": [
+      524,
+      728,
+      749,
+      746
+     ],
+     "text": "rah-Rs. 840: Kelvin-1935: Kinnison Ra.",
+     "score": 0.9191
+    },
+    {
+     "box": [
+      524,
+      746,
+      751,
+      764
+     ],
+     "text": "508: Lothian (Pref.)-Rs. 202 s. t.; Megna",
+     "score": 0.9139
+    },
+    {
+     "box": [
+      524,
+      755,
+      750,
+      771
+     ],
+     "text": "\u2014Rs. 262, 263, 264, 265, 270, 275; Naihati",
+     "score": 0.9285
+    },
+    {
+     "box": [
+      524,
+      772,
+      750,
+      789
+     ],
+     "text": "59-14; National\u2014Rs. 43-8. 43-10. 44-8. 45.",
+     "score": 0.9569
+    },
+    {
+     "box": [
+      526,
+      763,
+      750,
+      781
+     ],
+     "text": "\u2014Rs. 540, 542-8, 548: Nellimaria\u2014Rs. 58-12.",
+     "score": 0.9452
+    },
+    {
+     "box": [
+      524,
+      797,
+      749,
+      817
+     ],
+     "text": "192-8, 193, 193-8, 194-8, 195; Presidency\u2014",
+     "score": 0.9392
+    },
+    {
+     "box": [
+      523,
+      814,
+      749,
+      834
+     ],
+     "text": "22: Rellance\u2014Rs. 116, 116-4, 116-8, 116-12,",
+     "score": 0.9124
+    }
+   ],
+   "text": "63-8, 63-6, 63-13, 64, 64-4: Anglo-India-Rs. gai-Rs. 40-4: B1rla\u2014Rs. 67-10.68: CH dany\u2014Rs. 389, 390, 391, 392, 393, 395. Chitavalsah-Rs. 63-4. 63-8. 64: Craig- 14-8; Dalhousie\u2014Rs. 508, 506, 505,5 Empire-Rs. 88-8, 89, 89-8: Ft Wiliam- Gourepore-Rs. 1280, 1290: Hooghly-Rs. 106: Howrah- 606, 607, 612: Lawrence\u2014Rs. 503, 505, 506, rah-Rs. 840: Kelvin-1935: Kinnison Ra. 508: Lothian (Pref.)-Rs. 202 s. t.; Megna \u2014Rs. 262, 263, 264, 265, 270, 275; Naihati 59-14; National\u2014Rs. 43-8. 43-10. 44-8. 45. \u2014Rs. 540, 542-8, 548: Nellimaria\u2014Rs. 58-12. 192-8, 193, 193-8, 194-8, 195; Presidency\u2014 22: Rellance\u2014Rs. 116, 116-4, 116-8, 116-12,",
+   "ocr_score": 0.9315,
+   "slices": 1
+  },
+  {
+   "box": [
+    755.5,
+    595.6,
+    981.7,
+    640.9
+   ],
+   "conf": 0.8338,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r040",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      757,
+      589,
+      792,
+      598
+     ],
+     "text": "178/8.",
+     "score": 0.97
+    },
+    {
+     "box": [
+      766,
+      593,
+      980,
+      609
+     ],
+     "text": "Banks:-Central Bank Rs. 123/4; Im-",
+     "score": 0.9809
+    },
+    {
+     "box": [
+      758,
+      605,
+      980,
+      617
+     ],
+     "text": "perial Bank (Fully Paid) Rs. 2490/-: Im-",
+     "score": 0.978
+    },
+    {
+     "box": [
+      756,
+      611,
+      979,
+      626
+     ],
+     "text": "perial Bank (Partly Paid) Ra. 638/12;",
+     "score": 0.9493
+    },
+    {
+     "box": [
+      756,
+      620,
+      980,
+      634
+     ],
+     "text": "Bank of India Rs. 237/-; Reserve Bank",
+     "score": 0.9756
+    },
+    {
+     "box": [
+      758,
+      631,
+      809,
+      640
+     ],
+     "text": "Rs.169/8",
+     "score": 0.9896
+    },
+    {
+     "box": [
+      924,
+      639,
+      975,
+      645
+     ],
+     "text": "11048.50",
+     "score": 0.783
+    }
+   ],
+   "text": "178/8. Banks:-Central Bank Rs. 123/4; Imperial Bank (Fully Paid) Rs. 2490/-: Imperial Bank (Partly Paid) Ra. 638/12; Bank of India Rs. 237/-; Reserve Bank Rs.169/8 11048.50",
+   "ocr_score": 0.9466,
+   "slices": 1
+  },
+  {
+   "box": [
+    755.0,
+    638.8,
+    981.2,
+    717.2
+   ],
+   "conf": 0.872,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r041",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      756,
+      632,
+      811,
+      641
+     ],
+     "text": "Rs.169/8.",
+     "score": 0.9751
+    },
+    {
+     "box": [
+      763,
+      636,
+      977,
+      651
+     ],
+     "text": "Govt. Securities:\u20142-3/4 p.c. (1948-52)",
+     "score": 0.9586
+    },
+    {
+     "box": [
+      755,
+      654,
+      977,
+      668
+     ],
+     "text": "101/9;  3 p.c. (1949-52) Loan Rs. 102/2;",
+     "score": 0.9492
+    },
+    {
+     "box": [
+      755,
+      662,
+      979,
+      677
+     ],
+     "text": "3 p.c. (1951-54) Rs. 102/2: 3 p.c. (1953-55)",
+     "score": 0.9605
+    },
+    {
+     "box": [
+      755,
+      671,
+      977,
+      685
+     ],
+     "text": "Rs. 102/2: 3 p.c. (1963-65) Rs. 102/13/6",
+     "score": 0.972
+    },
+    {
+     "box": [
+      755,
+      679,
+      980,
+      694
+     ],
+     "text": "8 p.c. (1966-68) Rs. 102/9: 34 p.c. (1947-",
+     "score": 0.966
+    },
+    {
+     "box": [
+      758,
+      705,
+      862,
+      717
+     ],
+     "text": "1950-80) Rs. 118/-.",
+     "score": 0.9001
+    }
+   ],
+   "text": "Rs.169/8. Govt. Securities:\u20142-3/4 p.c. (1948-52) 101/9; 3 p.c. (1949-52) Loan Rs. 102/2; 3 p.c. (1951-54) Rs. 102/2: 3 p.c. (1953-55) Rs. 102/2: 3 p.c. (1963-65) Rs. 102/13/6 8 p.c. (1966-68) Rs. 102/9: 34 p.c. (1947- 1950-80) Rs. 118/-.",
+   "ocr_score": 0.9545,
+   "slices": 1
+  },
+  {
+   "box": [
+    994.4,
+    635.0,
+    1203.7,
+    716.2
+   ],
+   "conf": 0.9076,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r042",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1008,
+      635,
+      1200,
+      647
+     ],
+     "text": "The District Magistrate has sent",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      997,
+      645,
+      1200,
+      658
+     ],
+     "text": "an initial aid of Rs. 1,000 to the",
+     "score": 0.9752
+    },
+    {
+     "box": [
+      997,
+      657,
+      1199,
+      670
+     ],
+     "text": "afflicted but more help is imme-",
+     "score": 0.9972
+    },
+    {
+     "box": [
+      998,
+      668,
+      1200,
+      680
+     ],
+     "text": "diately necessary. The people made",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      997,
+      679,
+      1200,
+      692
+     ],
+     "text": "homeless are residing in rich men's",
+     "score": 0.9874
+    },
+    {
+     "box": [
+      998,
+      690,
+      1200,
+      703
+     ],
+     "text": "dwellings and depend on daily alms",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      996,
+      702,
+      1076,
+      714
+     ],
+     "text": "for existence.",
+     "score": 0.9999
+    }
+   ],
+   "text": "The District Magistrate has sent an initial aid of Rs. 1,000 to the afflicted but more help is immediately necessary. The people made homeless are residing in rich men's dwellings and depend on daily alms for existence.",
+   "ocr_score": 0.9941,
+   "slices": 1
+  },
+  {
+   "box": [
+    756.7,
+    714.1,
+    982.0,
+    736.7
+   ],
+   "conf": 0.6728,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r043",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      765,
+      709,
+      859,
+      716
+     ],
+     "text": "4950-80)R6.118/-",
+     "score": 0.8871
+    },
+    {
+     "box": [
+      769,
+      715,
+      924,
+      726
+     ],
+     "text": "Electrics:-AjmereRs. 14/14",
+     "score": 0.9538
+    },
+    {
+     "box": [
+      936,
+      716,
+      979,
+      727
+     ],
+     "text": "Bombay",
+     "score": 0.999
+    },
+    {
+     "box": [
+      758,
+      724,
+      917,
+      735
+     ],
+     "text": "Subarban Rs. 236/4.-(A. P.).",
+     "score": 0.9696
+    }
+   ],
+   "text": "4950-80)R6.118/- Electrics:-AjmereRs. 14/14 Bombay Subarban Rs. 236/4.-(A. P.).",
+   "ocr_score": 0.9524,
+   "slices": 1
+  },
+  {
+   "box": [
+    796.8,
+    737.9,
+    939.1,
+    758.0
+   ],
+   "conf": 0.3633,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r044",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      799,
+      739,
+      936,
+      756
+     ],
+     "text": "BOMBAY BULLION",
+     "score": 0.9994
+    }
+   ],
+   "text": "BOMBAY BULLION",
+   "ocr_score": 0.9994,
+   "slices": 1
+  },
+  {
+   "box": [
+    1005.1,
+    720.7,
+    1192.1,
+    739.3
+   ],
+   "conf": 0.4122,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r045",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1009,
+      724,
+      1188,
+      735
+     ],
+     "text": "DARJEELING MUNICIPALITY",
+     "score": 0.9999
+    }
+   ],
+   "text": "DARJEELING MUNICIPALITY",
+   "ocr_score": 0.9999,
+   "slices": 1
+  },
+  {
+   "box": [
+    755.4,
+    771.3,
+    982.8,
+    855.3
+   ],
+   "conf": 0.9062,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r046",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      865,
+      766,
+      918,
+      776
+     ],
+     "text": "BOMBAY.",
+     "score": 0.9781
+    },
+    {
+     "box": [
+      919,
+      767,
+      969,
+      777
+     ],
+     "text": "April9.",
+     "score": 0.883
+    },
+    {
+     "box": [
+      765,
+      772,
+      981,
+      786
+     ],
+     "text": "Silver Ready opened at Rs. 164-10 and",
+     "score": 0.9826
+    },
+    {
+     "box": [
+      756,
+      782,
+      981,
+      794
+     ],
+     "text": "closed at Rs. 163-6; Porward opened at",
+     "score": 0.9695
+    },
+    {
+     "box": [
+      756,
+      790,
+      981,
+      803
+     ],
+     "text": "Rs. 162-10 and closed at Rs. 161-6; Gold",
+     "score": 0.9837
+    },
+    {
+     "box": [
+      756,
+      799,
+      979,
+      811
+     ],
+     "text": "Ready opened at Rs. 99/- and closed at",
+     "score": 0.9867
+    },
+    {
+     "box": [
+      755,
+      806,
+      982,
+      821
+     ],
+     "text": "Rs. 98-8: Forward aws unquoted at the",
+     "score": 0.9937
+    },
+    {
+     "box": [
+      756,
+      816,
+      981,
+      828
+     ],
+     "text": "opening but closed at Rs. 92-4; Sovereign",
+     "score": 0.9794
+    },
+    {
+     "box": [
+      756,
+      825,
+      978,
+      837
+     ],
+     "text": "opened unquoted and closed at Rs. 68-8",
+     "score": 0.9709
+    },
+    {
+     "box": [
+      756,
+      833,
+      875,
+      846
+     ],
+     "text": "The market ppened",
+     "score": 0.9647
+    },
+    {
+     "box": [
+      873,
+      836,
+      979,
+      846
+     ],
+     "text": "quiet and closed",
+     "score": 0.934
+    },
+    {
+     "box": [
+      756,
+      842,
+      837,
+      854
+     ],
+     "text": "quietly steady.",
+     "score": 0.9793
+    }
+   ],
+   "text": "BOMBAY. April9. Silver Ready opened at Rs. 164-10 and closed at Rs. 163-6; Porward opened at Rs. 162-10 and closed at Rs. 161-6; Gold Ready opened at Rs. 99/- and closed at Rs. 98-8: Forward aws unquoted at the opening but closed at Rs. 92-4; Sovereign opened unquoted and closed at Rs. 68-8 The market ppened quiet and closed quietly steady.",
+   "ocr_score": 0.9671,
+   "slices": 1
+  },
+  {
+   "box": [
+    985.4,
+    755.9,
+    1212.3,
+    807.0
+   ],
+   "conf": 0.8417,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r047",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1066,
+      750,
+      1201,
+      757
+     ],
+     "text": "DARJEELING.ADriI 7.",
+     "score": 0.8782
+    },
+    {
+     "box": [
+      997,
+      756,
+      1209,
+      769
+     ],
+     "text": "The next general election of the com-",
+     "score": 0.9935
+    },
+    {
+     "box": [
+      988,
+      770,
+      1209,
+      780
+     ],
+     "text": "missioners to the Municipal Board of",
+     "score": 0.999
+    },
+    {
+     "box": [
+      986,
+      779,
+      1208,
+      792
+     ],
+     "text": "Darjeeling will be held on 2nd Novem",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      986,
+      790,
+      1096,
+      803
+     ],
+     "text": "ber, 1946.-(A. P.).",
+     "score": 0.9542
+    }
+   ],
+   "text": "DARJEELING.ADriI 7. The next general election of the commissioners to the Municipal Board of Darjeeling will be held on 2nd Novem ber, 1946.-(A. P.).",
+   "ocr_score": 0.9649,
+   "slices": 1
+  },
+  {
+   "box": [
+    60.8,
+    815.3,
+    510.7,
+    1225.4
+   ],
+   "conf": 0.9421,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r048",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      174,
+      835,
+      396,
+      855
+     ],
+     "text": "BANK YOUR BALANCE WITH US",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      70,
+      852,
+      487,
+      928
+     ],
+     "text": "CONTINENTALBANK",
+     "score": 1.0
+    },
+    {
+     "box": [
+      122,
+      921,
+      437,
+      956
+     ],
+     "text": " OF ASIA LTD O",
+     "score": 0.9048
+    },
+    {
+     "box": [
+      109,
+      961,
+      327,
+      977
+     ],
+     "text": "Head Offce :-12, CLIVE STREET,",
+     "score": 0.9505
+    },
+    {
+     "box": [
+      330,
+      964,
+      452,
+      978
+     ],
+     "text": ":: CALCUTTA",
+     "score": 0.8751
+    },
+    {
+     "box": [
+      86,
+      981,
+      233,
+      996
+     ],
+     "text": "Telegram- CONBASIA",
+     "score": 0.9632
+    },
+    {
+     "box": [
+      340,
+      981,
+      478,
+      1000
+     ],
+     "text": "PHONE \u2014CAL. 5890.",
+     "score": 0.9444
+    },
+    {
+     "box": [
+      239,
+      1019,
+      324,
+      1037
+     ],
+     "text": "BRANCHES",
+     "score": 1.0
+    },
+    {
+     "box": [
+      105,
+      1040,
+      456,
+      1061
+     ],
+     "text": "South Calcutta, Dacca, Mirkadim,: Lohajang, Gopaldi,",
+     "score": 0.965
+    },
+    {
+     "box": [
+      107,
+      1056,
+      455,
+      1076
+     ],
+     "text": "Narayanganj, Narsingdi (Dacca), Chhatak, Sachna, Sunam-",
+     "score": 0.9728
+    },
+    {
+     "box": [
+      106,
+      1072,
+      456,
+      1090
+     ],
+     "text": "ganj (Sylhet), Charmuguria, Madaripur (Faridpur), Barisal,",
+     "score": 0.9782
+    },
+    {
+     "box": [
+      106,
+      1087,
+      456,
+      1106
+     ],
+     "text": "Bhola (Barisal), Jessore, Kanchrapara (24 Parganas),",
+     "score": 0.9951
+    },
+    {
+     "box": [
+      106,
+      1102,
+      456,
+      1121
+     ],
+     "text": "Berhampore (Bengal), Chittagong, Shillong (Assam),",
+     "score": 0.9804
+    },
+    {
+     "box": [
+      107,
+      1117,
+      455,
+      1138
+     ],
+     "text": "Brindabon (Muttra), Barhaj (Gorokhpur), Bijnor, Agra,",
+     "score": 0.9895
+    },
+    {
+     "box": [
+      233,
+      1135,
+      348,
+      1151
+     ],
+     "text": "Dehra-Dun (U. P.)",
+     "score": 0.9881
+    },
+    {
+     "box": [
+      89,
+      1171,
+      478,
+      1194
+     ],
+     "text": "PROMPT SERVICE & PERSONAL CARE A SPECIALITY.",
+     "score": 0.9916
+    }
+   ],
+   "text": "BANK YOUR BALANCE WITH US CONTINENTALBANK OF ASIA LTD O Head Offce :-12, CLIVE STREET, :: CALCUTTA Telegram- CONBASIA PHONE \u2014CAL. 5890. BRANCHES South Calcutta, Dacca, Mirkadim,: Lohajang, Gopaldi, Narayanganj, Narsingdi (Dacca), Chhatak, Sachna, Sunamganj (Sylhet), Charmuguria, Madaripur (Faridpur), Barisal, Bhola (Barisal), Jessore, Kanchrapara (24 Parganas), Berhampore (Bengal), Chittagong, Shillong (Assam), Brindabon (Muttra), Barhaj (Gorokhpur), Bijnor, Agra, Dehra-Dun (U. P.) PROMPT SERVICE & PERSONAL CARE A SPECIALITY.",
+   "ocr_score": 0.9687,
+   "slices": 1
+  },
+  {
+   "box": [
+    985.0,
+    815.5,
+    1215.6,
+    1233.7
+   ],
+   "conf": 0.9322,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r049",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      993,
+      817,
+      1210,
+      928
+     ],
+     "text": "Safety",
+     "score": 0.9945
+    },
+    {
+     "box": [
+      1025,
+      923,
+      1154,
+      954
+     ],
+     "text": "SAVING is a social",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      1027,
+      940,
+      1156,
+      973
+     ],
+     "text": "need that turns into",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1032,
+      983,
+      1111,
+      1008
+     ],
+     "text": "efficiency.",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      1103,
+      975,
+      1163,
+      998
+     ],
+     "text": "Cultivate",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      1034,
+      993,
+      1165,
+      1027
+     ],
+     "text": "the habit of saving",
+     "score": 0.988
+    },
+    {
+     "box": [
+      1040,
+      1009,
+      1170,
+      1043
+     ],
+     "text": "and invest y our",
+     "score": 0.9833
+    },
+    {
+     "box": [
+      1038,
+      1023,
+      1171,
+      1061
+     ],
+     "text": "savings in a sound",
+     "score": 0.9923
+    },
+    {
+     "box": [
+      1044,
+      1066,
+      1121,
+      1093
+     ],
+     "text": "your money",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1115,
+      1057,
+      1171,
+      1082
+     ],
+     "text": "is safe",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      1094,
+      1118,
+      1178,
+      1128
+     ],
+     "text": "Calcutta Office:",
+     "score": 0.9701
+    },
+    {
+     "box": [
+      1078,
+      1127,
+      1187,
+      1140
+     ],
+     "text": "8B Lalbazar Street,",
+     "score": 0.9121
+    },
+    {
+     "box": [
+      1078,
+      1139,
+      1191,
+      1149
+     ],
+     "text": "Dharamtolla Branch:",
+     "score": 0.9577
+    },
+    {
+     "box": [
+      1071,
+      1147,
+      1198,
+      1160
+     ],
+     "text": "80 Dharamtolla Street.",
+     "score": 0.978
+    },
+    {
+     "box": [
+      1005,
+      1169,
+      1193,
+      1186
+     ],
+     "text": "MANINDRA BANKING",
+     "score": 0.9919
+    },
+    {
+     "box": [
+      1005,
+      1189,
+      1195,
+      1204
+     ],
+     "text": "CORPORATION LIMITED",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      1005,
+      1204,
+      1195,
+      1217
+     ],
+     "text": "Head Offee:-BERHAMPUR (BENGAL)",
+     "score": 0.9316
+    }
+   ],
+   "text": "Safety SAVING is a social need that turns into efficiency. Cultivate the habit of saving and invest y our savings in a sound your money is safe Calcutta Office: 8B Lalbazar Street, Dharamtolla Branch: 80 Dharamtolla Street. MANINDRA BANKING CORPORATION LIMITED Head Offee:-BERHAMPUR (BENGAL)",
+   "ocr_score": 0.982,
+   "slices": 1
+  },
+  {
+   "box": [
+    525.7,
+    845.7,
+    750.1,
+    890.0
+   ],
+   "conf": 0.8325,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r050",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      550,
+      839,
+      687,
+      848
+     ],
+     "text": "WaVerley-Rs. 21-4. 21-6.",
+     "score": 0.9585
+    },
+    {
+     "box": [
+      524,
+      860,
+      748,
+      876
+     ],
+     "text": "pura Development-Rs. 72, 69-12, 70-12;",
+     "score": 0.9559
+    },
+    {
+     "box": [
+      525,
+      850,
+      748,
+      868
+     ],
+     "text": "6-9: Indian Copper-Rs. 5-5. 5-6: Karan-",
+     "score": 0.9652
+    },
+    {
+     "box": [
+      524,
+      868,
+      749,
+      884
+     ],
+     "text": "Consolidated Tin-Rs. 4-14: Tavoy Tin-",
+     "score": 0.9883
+    },
+    {
+     "box": [
+      525,
+      877,
+      591,
+      889
+     ],
+     "text": "Rs. 3-2. 3-4",
+     "score": 0.9301
+    }
+   ],
+   "text": "WaVerley-Rs. 21-4. 21-6. pura Development-Rs. 72, 69-12, 70-12; 6-9: Indian Copper-Rs. 5-5. 5-6: Karan- Consolidated Tin-Rs. 4-14: Tavoy Tin- Rs. 3-2. 3-4",
+   "ocr_score": 0.9596,
+   "slices": 1
+  },
+  {
+   "box": [
+    793.9,
+    857.8,
+    940.6,
+    875.2
+   ],
+   "conf": 0.3631,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r051",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      798,
+      858,
+      938,
+      874
+     ],
+     "text": "BOMBAY COTTONS",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      871,
+      874,
+      946,
+      881
+     ],
+     "text": "BOMBAY An",
+     "score": 0.9384
+    }
+   ],
+   "text": "BOMBAY COTTONS BOMBAY An",
+   "ocr_score": 0.9688,
+   "slices": 1
+  },
+  {
+   "box": [
+    525.7,
+    887.7,
+    749.9,
+    908.0
+   ],
+   "conf": 0.4972,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r052",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      526,
+      881,
+      592,
+      889
+     ],
+     "text": "1R8.3-2.3-4",
+     "score": 0.8719
+    },
+    {
+     "box": [
+      526,
+      894,
+      693,
+      908
+     ],
+     "text": "28-5: Dalmia Cement-Rs. 17-6.",
+     "score": 0.964
+    },
+    {
+     "box": [
+      537,
+      887,
+      746,
+      901
+     ],
+     "text": "Cements:-Assam Bengal Cement-Rs",
+     "score": 0.977
+    },
+    {
+     "box": [
+      537,
+      904,
+      747,
+      914
+     ],
+     "text": "Chemical:-Alkalland Chemical\u2014Re",
+     "score": 0.8085
+    }
+   ],
+   "text": "1R8.3-2.3-4 28-5: Dalmia Cement-Rs. 17-6. Cements:-Assam Bengal Cement-Rs Chemical:-Alkalland Chemical\u2014Re",
+   "ocr_score": 0.9053,
+   "slices": 1
+  },
+  {
+   "box": [
+    526.2,
+    895.2,
+    750.5,
+    931.1
+   ],
+   "conf": 0.7423,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r053",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      527,
+      894,
+      693,
+      909
+     ],
+     "text": "28-5: Dalmia Cement-Rs. 17-6.",
+     "score": 0.9339
+    },
+    {
+     "box": [
+      673,
+      889,
+      747,
+      902
+     ],
+     "text": "Cement-Rs",
+     "score": 0.9883
+    },
+    {
+     "box": [
+      536,
+      903,
+      747,
+      918
+     ],
+     "text": "Chemical:-Alkall and Chemical-Rs",
+     "score": 0.9495
+    },
+    {
+     "box": [
+      527,
+      921,
+      547,
+      929
+     ],
+     "text": "145",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      537,
+      929,
+      563,
+      936
+     ],
+     "text": "Fleet",
+     "score": 0.7488
+    }
+   ],
+   "text": "28-5: Dalmia Cement-Rs. 17-6. Cement-Rs Chemical:-Alkall and Chemical-Rs 145 Fleet",
+   "ocr_score": 0.924,
+   "slices": 1
+  },
+  {
+   "box": [
+    755.4,
+    880.1,
+    981.3,
+    918.3
+   ],
+   "conf": 0.7589,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r054",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      870,
+      874,
+      968,
+      885
+     ],
+     "text": "BOMBAY. April 9.",
+     "score": 0.9557
+    },
+    {
+     "box": [
+      768,
+      879,
+      906,
+      893
+     ],
+     "text": "Jharrilla. May-Monday's",
+     "score": 0.9777
+    },
+    {
+     "box": [
+      913,
+      883,
+      979,
+      894
+     ],
+     "text": "Closing-Rs.",
+     "score": 0.9939
+    },
+    {
+     "box": [
+      757,
+      889,
+      978,
+      902
+     ],
+     "text": "454-4; To-day's Opening-Rs. 452-8 to Rs.",
+     "score": 0.9712
+    },
+    {
+     "box": [
+      756,
+      897,
+      980,
+      911
+     ],
+     "text": "453: Later Prices-Rs. 452-4: To-day's",
+     "score": 0.9709
+    },
+    {
+     "box": [
+      757,
+      907,
+      861,
+      918
+     ],
+     "text": "Closing-Rs.456-12.",
+     "score": 0.961
+    },
+    {
+     "box": [
+      766,
+      915,
+      978,
+      924
+     ],
+     "text": "Jharrilla. July--Monday's Closing-Rs",
+     "score": 0.9285
+    }
+   ],
+   "text": "BOMBAY. April 9. Jharrilla. May-Monday's Closing-Rs. 454-4; To-day's Opening-Rs. 452-8 to Rs. 453: Later Prices-Rs. 452-4: To-day's Closing-Rs.456-12. Jharrilla. July--Monday's Closing-Rs",
+   "ocr_score": 0.9656,
+   "slices": 1
+  },
+  {
+   "box": [
+    527.3,
+    929.8,
+    750.5,
+    950.0
+   ],
+   "conf": 0.637,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r055",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      527,
+      923,
+      549,
+      930
+     ],
+     "text": "145.",
+     "score": 0.994
+    },
+    {
+     "box": [
+      536,
+      929,
+      707,
+      942
+     ],
+     "text": "Electries:-CalcuttaElec.-Rs.",
+     "score": 0.9571
+    },
+    {
+     "box": [
+      716,
+      932,
+      747,
+      943
+     ],
+     "text": "42-12",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      527,
+      937,
+      693,
+      950
+     ],
+     "text": "42-15, 43,43-1, 43-4, 43-6. 43-10.",
+     "score": 0.9048
+    },
+    {
+     "box": [
+      536,
+      947,
+      709,
+      956
+     ],
+     "text": "Eng. Comnanies:Bhartia Elec",
+     "score": 0.7556
+    },
+    {
+     "box": [
+      709,
+      950,
+      746,
+      955
+     ],
+     "text": "eteot",
+     "score": 0.458
+    }
+   ],
+   "text": "145. Electries:-CalcuttaElec.-Rs. 42-12 42-15, 43,43-1, 43-4, 43-6. 43-10. Eng. Comnanies:Bhartia Elec eteot",
+   "ocr_score": 0.8449,
+   "slices": 1
+  },
+  {
+   "box": [
+    755.0,
+    916.2,
+    981.5,
+    951.7
+   ],
+   "conf": 0.8399,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r056",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      759,
+      910,
+      860,
+      917
+     ],
+     "text": "Closing-Rs:456-12",
+     "score": 0.9649
+    },
+    {
+     "box": [
+      768,
+      916,
+      979,
+      926
+     ],
+     "text": "Jharrilla. July-Monday's Closing-Rs.",
+     "score": 0.9754
+    },
+    {
+     "box": [
+      756,
+      922,
+      979,
+      936
+     ],
+     "text": "463-12; To-day's Opening-Rs. 462 to Rs.",
+     "score": 0.987
+    },
+    {
+     "box": [
+      756,
+      931,
+      981,
+      945
+     ],
+     "text": "462-8; Later Prices-Rs. 468-12; To-day's",
+     "score": 0.9674
+    },
+    {
+     "box": [
+      758,
+      941,
+      855,
+      950
+     ],
+     "text": "Closing-Rs. 465-8",
+     "score": 0.9644
+    },
+    {
+     "box": [
+      765,
+      950,
+      848,
+      956
+     ],
+     "text": "Tharrille Sent",
+     "score": 0.7651
+    },
+    {
+     "box": [
+      860,
+      948,
+      980,
+      957
+     ],
+     "text": "Monday's Closing-Rs",
+     "score": 0.8856
+    }
+   ],
+   "text": "Closing-Rs:456-12 Jharrilla. July-Monday's Closing-Rs. 463-12; To-day's Opening-Rs. 462 to Rs. 462-8; Later Prices-Rs. 468-12; To-day's Closing-Rs. 465-8 Tharrille Sent Monday's Closing-Rs",
+   "ocr_score": 0.93,
+   "slices": 1
+  },
+  {
+   "box": [
+    1221.1,
+    919.1,
+    1678.4,
+    1240.8
+   ],
+   "conf": 0.917,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r057",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1313,
+      930,
+      1659,
+      1005
+     ],
+     "text": "OSTERMILK",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1492,
+      1007,
+      1655,
+      1036
+     ],
+     "text": "mearus safe milk",
+     "score": 0.8443
+    },
+    {
+     "box": [
+      1302,
+      1015,
+      1461,
+      1085
+     ],
+     "text": "PURE, GERM-FREE, RICH",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      1492,
+      1027,
+      1657,
+      1069
+     ],
+     "text": "for your baby",
+     "score": 0.9348
+    }
+   ],
+   "text": "OSTERMILK mearus safe milk PURE, GERM-FREE, RICH for your baby",
+   "ocr_score": 0.9446,
+   "slices": 1
+  },
+  {
+   "box": [
+    525.4,
+    947.0,
+    751.0,
+    1094.0
+   ],
+   "conf": 0.9058,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r058",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      557,
+      941,
+      692,
+      951
+     ],
+     "text": "43, 43-1, 43-4, 43-6, 43-10.",
+     "score": 0.915
+    },
+    {
+     "box": [
+      525,
+      970,
+      750,
+      988
+     ],
+     "text": "18-14, 19-2. 19, 19-3, 19-4, 19-5, 19-6, 19-7,",
+     "score": 0.9587
+    },
+    {
+     "box": [
+      524,
+      1004,
+      749,
+      1021
+     ],
+     "text": "32-15. 33. 33-2. 33-3, 33-4, 33-5. 33-6: Ku-",
+     "score": 0.9161
+    },
+    {
+     "box": [
+      524,
+      1013,
+      749,
+      1028
+     ],
+     "text": "mardhubi Eng.Rs. 13-8. 13-6. 13-4: Mar-",
+     "score": 0.9544
+    },
+    {
+     "box": [
+      524,
+      1021,
+      749,
+      1037
+     ],
+     "text": "8halls-Rs. 10-6. 10-7, 10-9. 10-11, 10-12.",
+     "score": 0.929
+    },
+    {
+     "box": [
+      532,
+      1081,
+      748,
+      1097
+     ],
+     "text": "Flour Mill:-Bengal Flour-Rs. 27-14",
+     "score": 0.955
+    }
+   ],
+   "text": "43, 43-1, 43-4, 43-6, 43-10. 18-14, 19-2. 19, 19-3, 19-4, 19-5, 19-6, 19-7, 32-15. 33. 33-2. 33-3, 33-4, 33-5. 33-6: Kumardhubi Eng.Rs. 13-8. 13-6. 13-4: Mar- 8halls-Rs. 10-6. 10-7, 10-9. 10-11, 10-12. Flour Mill:-Bengal Flour-Rs. 27-14",
+   "ocr_score": 0.938,
+   "slices": 1
+  },
+  {
+   "box": [
+    755.2,
+    949.9,
+    981.7,
+    977.9
+   ],
+   "conf": 0.7967,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r059",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      758,
+      943,
+      856,
+      951
+     ],
+     "text": "Closing-Rs.465-8.",
+     "score": 0.9785
+    },
+    {
+     "box": [
+      769,
+      951,
+      860,
+      959
+     ],
+     "text": "Jharrilla.Sept.",
+     "score": 0.9559
+    },
+    {
+     "box": [
+      860,
+      950,
+      979,
+      961
+     ],
+     "text": "Monday's Closing-Rs.",
+     "score": 0.9925
+    },
+    {
+     "box": [
+      756,
+      956,
+      979,
+      971
+     ],
+     "text": "470-4; To-day's Opening-Rs. 468-8 to Rs.",
+     "score": 0.964
+    },
+    {
+     "box": [
+      757,
+      965,
+      932,
+      977
+     ],
+     "text": "469: To-day's Closing-Rs. 472-8.",
+     "score": 0.9665
+    },
+    {
+     "box": [
+      768,
+      975,
+      937,
+      983
+     ],
+     "text": "Themarket onened quter:",
+     "score": 0.8716
+    },
+    {
+     "box": [
+      933,
+      975,
+      978,
+      982
+     ],
+     "text": "heeame",
+     "score": 0.6843
+    }
+   ],
+   "text": "Closing-Rs.465-8. Jharrilla.Sept. Monday's Closing-Rs. 470-4; To-day's Opening-Rs. 468-8 to Rs. 469: To-day's Closing-Rs. 472-8. Themarket onened quter: heeame",
+   "ocr_score": 0.9162,
+   "slices": 1
+  },
+  {
+   "box": [
+    755.4,
+    976.0,
+    982.1,
+    1022.5
+   ],
+   "conf": 0.841,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r060",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      761,
+      970,
+      932,
+      976
+     ],
+     "text": "169: 10-day'5 C10s10g-Rs. 472-8.",
+     "score": 0.8018
+    },
+    {
+     "box": [
+      764,
+      974,
+      981,
+      987
+     ],
+     "text": "The market opened quiet: became",
+     "score": 0.9797
+    },
+    {
+     "box": [
+      755,
+      982,
+      981,
+      995
+     ],
+     "text": "steady later on and closed firm. The",
+     "score": 0.9693
+    },
+    {
+     "box": [
+      756,
+      991,
+      979,
+      1004
+     ],
+     "text": "highest and lowest prices of Jharrills,",
+     "score": 0.9726
+    },
+    {
+     "box": [
+      756,
+      999,
+      978,
+      1013
+     ],
+     "text": "May, were respectively Ra. 458 and Ra",
+     "score": 0.9458
+    },
+    {
+     "box": [
+      757,
+      1010,
+      848,
+      1019
+     ],
+     "text": "448-8 to Ra. 449.",
+     "score": 0.9666
+    }
+   ],
+   "text": "169: 10-day'5 C10s10g-Rs. 472-8. The market opened quiet: became steady later on and closed firm. The highest and lowest prices of Jharrills, May, were respectively Ra. 458 and Ra 448-8 to Ra. 449.",
+   "ocr_score": 0.9393,
+   "slices": 1
+  },
+  {
+   "box": [
+    757.9,
+    1059.2,
+    981.2,
+    1080.3
+   ],
+   "conf": 0.6362,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r061",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      871,
+      1054,
+      968,
+      1065
+     ],
+     "text": "LONDON.Apr1l 9.",
+     "score": 0.8843
+    },
+    {
+     "box": [
+      768,
+      1062,
+      980,
+      1075
+     ],
+     "text": "The following were the closing prices",
+     "score": 0.9882
+    },
+    {
+     "box": [
+      758,
+      1071,
+      794,
+      1081
+     ],
+     "text": "to-day:",
+     "score": 0.9422
+    },
+    {
+     "box": [
+      770,
+      1079,
+      979,
+      1086
+     ],
+     "text": "Fundsi-24 pa Brit Consols -co4-s/8:",
+     "score": 0.6383
+    }
+   ],
+   "text": "LONDON.Apr1l 9. The following were the closing prices to-day: Fundsi-24 pa Brit Consols -co4-s/8:",
+   "ocr_score": 0.8633,
+   "slices": 1
+  },
+  {
+   "box": [
+    759.4,
+    1025.7,
+    975.2,
+    1047.2
+   ],
+   "conf": 0.4075,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "headline:0.30"
+   ],
+   "id": "r062",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      762,
+      1027,
+      971,
+      1043
+     ],
+     "text": "LONDON STOCK EXCHANGE",
+     "score": 0.9999
+    }
+   ],
+   "text": "LONDON STOCK EXCHANGE",
+   "ocr_score": 0.9999,
+   "slices": 1
+  },
+  {
+   "box": [
+    525.7,
+    1084.6,
+    751.0,
+    1102.2
+   ],
+   "conf": 0.5831,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r063",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      526,
+      1078,
+      725,
+      1086
+     ],
+     "text": "Britannla Eng.-Rs. 27-12. 27-8. 27-10.",
+     "score": 0.9169
+    },
+    {
+     "box": [
+      526,
+      1091,
+      540,
+      1101
+     ],
+     "text": "29",
+     "score": 0.9939
+    },
+    {
+     "box": [
+      536,
+      1084,
+      746,
+      1096
+     ],
+     "text": "Flour Mili:-Bengal Flour-Rs. 27-14",
+     "score": 0.9608
+    },
+    {
+     "box": [
+      536,
+      1100,
+      746,
+      1108
+     ],
+     "text": "Misccllaneous:\u2014Angeto Bros 3z 8:",
+     "score": 0.7653
+    }
+   ],
+   "text": "Britannla Eng.-Rs. 27-12. 27-8. 27-10. 29 Flour Mili:-Bengal Flour-Rs. 27-14 Misccllaneous:\u2014Angeto Bros 3z 8:",
+   "ocr_score": 0.9092,
+   "slices": 1
+  },
+  {
+   "box": [
+    755.1,
+    1078.2,
+    981.8,
+    1124.5
+   ],
+   "conf": 0.855,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r064",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      757,
+      1072,
+      807,
+      1081
+     ],
+     "text": "to-day:-",
+     "score": 0.9749
+    },
+    {
+     "box": [
+      758,
+      1076,
+      979,
+      1091
+     ],
+     "text": "F'unds:-21 p.c. Brit. Consols-\u00a394-5/8;",
+     "score": 0.9145
+    },
+    {
+     "box": [
+      755,
+      1086,
+      979,
+      1101
+     ],
+     "text": "34 p.c. Conversion-\u00a3109-1/8: 4 p.c. Fg.",
+     "score": 0.9608
+    },
+    {
+     "box": [
+      755,
+      1096,
+      979,
+      1109
+     ],
+     "text": "Loan-\u00a3115-5/16: 34 p.c. War Loan",
+     "score": 0.9458
+    },
+    {
+     "box": [
+      755,
+      1112,
+      911,
+      1125
+     ],
+     "text": "4 p.c. Vic. Bonds-\u00a3116-9/16.",
+     "score": 0.9221
+    }
+   ],
+   "text": "to-day:- F'unds:-21 p.c. Brit. Consols-\u00a394-5/8; 34 p.c. Conversion-\u00a3109-1/8: 4 p.c. Fg. Loan-\u00a3115-5/16: 34 p.c. War Loan 4 p.c. Vic. Bonds-\u00a3116-9/16.",
+   "ocr_score": 0.9436,
+   "slices": 1
+  },
+  {
+   "box": [
+    523.9,
+    1100.2,
+    750.7,
+    1214.5
+   ],
+   "conf": 0.8839,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r065",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      525,
+      1097,
+      749,
+      1114
+     ],
+     "text": "Miscellaneous:\u2014Angelo Bros.\u201437-8: B.",
+     "score": 0.9486
+    },
+    {
+     "box": [
+      524,
+      1115,
+      749,
+      1130
+     ],
+     "text": "10-12: Indlan Cables\u2014Rs. 60-4. 60-8. 61-6.",
+     "score": 0.923
+    },
+    {
+     "box": [
+      524,
+      1123,
+      749,
+      1139
+     ],
+     "text": "59-12, 63. 63-4, 65, 70: Indian National",
+     "score": 0.9274
+    },
+    {
+     "box": [
+      524,
+      1132,
+      749,
+      1148
+     ],
+     "text": "Alrways-Rs. 44-8. 44-10, 44-12; Do.",
+     "score": 0.9195
+    },
+    {
+     "box": [
+      523,
+      1149,
+      748,
+      1165
+     ],
+     "text": "Corpn.\u2014Rs. 10-2: National Tobacco\u2014Rs",
+     "score": 0.932
+    },
+    {
+     "box": [
+      524,
+      1140,
+      749,
+      1157
+     ],
+     "text": "(De\u00edd.)\u2014Rs. 13-13. 13-14, 14. 14-3: Metal",
+     "score": 0.9472
+    },
+    {
+     "box": [
+      523,
+      1158,
+      748,
+      1174
+     ],
+     "text": "93-12, 94-8, 95-4, 95-6, 96, 97, 97-2, 97-8.",
+     "score": 0.9496
+    },
+    {
+     "box": [
+      523,
+      1166,
+      748,
+      1183
+     ],
+     "text": "97-12, 97-14,98-4,98-8.94-12,99.90-4,99-8",
+     "score": 0.9075
+    },
+    {
+     "box": [
+      523,
+      1175,
+      748,
+      1192
+     ],
+     "text": "99-10, 99-12: Rohtas Industries-Rs. 17.",
+     "score": 0.9687
+    },
+    {
+     "box": [
+      523,
+      1183,
+      748,
+      1199
+     ],
+     "text": "17-4: Balmer Lawrie-581: Metal Corpn.",
+     "score": 0.9316
+    },
+    {
+     "box": [
+      524,
+      1191,
+      748,
+      1208
+     ],
+     "text": "(Defd.)-Rs. 4-12. 4-14: Walford Trans-",
+     "score": 0.9345
+    },
+    {
+     "box": [
+      524,
+      1202,
+      656,
+      1216
+     ],
+     "text": "port-Rs. 6 0.1., 6-3, 6-4.",
+     "score": 0.9369
+    }
+   ],
+   "text": "Miscellaneous:\u2014Angelo Bros.\u201437-8: B. 10-12: Indlan Cables\u2014Rs. 60-4. 60-8. 61-6. 59-12, 63. 63-4, 65, 70: Indian National Alrways-Rs. 44-8. 44-10, 44-12; Do. Corpn.\u2014Rs. 10-2: National Tobacco\u2014Rs (De\u00edd.)\u2014Rs. 13-13. 13-14, 14. 14-3: Metal 93-12, 94-8, 95-4, 95-6, 96, 97, 97-2, 97-8. 97-12, 97-14,98-4,98-8.94-12,99.90-4,99-8 99-10, 99-12: Rohtas Industries-Rs. 17. 17-4: Balmer Lawrie-581: Metal Corpn. (Defd.)-Rs. 4-12. 4-14: Walford Transport-Rs. 6 0.1., 6-3, 6-4.",
+   "ocr_score": 0.9355,
+   "slices": 1
+  },
+  {
+   "box": [
+    755.0,
+    1122.3,
+    982.1,
+    1271.0
+   ],
+   "conf": 0.7958,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r066",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      755,
+      1116,
+      910,
+      1125
+     ],
+     "text": "4 p.c. Vic. Bonds-\u00a3116-9/16.",
+     "score": 0.9269
+    },
+    {
+     "box": [
+      761,
+      1121,
+      933,
+      1133
+     ],
+     "text": "Industrlals:-Standard Motors.",
+     "score": 0.9602
+    },
+    {
+     "box": [
+      944,
+      1122,
+      981,
+      1133
+     ],
+     "text": "Ord.-",
+     "score": 0.8782
+    },
+    {
+     "box": [
+      952,
+      1131,
+      979,
+      1142
+     ],
+     "text": "Elec.",
+     "score": 0.9868
+    },
+    {
+     "box": [
+      756,
+      1138,
+      979,
+      1150
+     ],
+     "text": "Mus. Industrials-32/9: Pinchin Johnson",
+     "score": 0.9774
+    },
+    {
+     "box": [
+      755,
+      1146,
+      981,
+      1160
+     ],
+     "text": "-38/3: Imp. Chemicals Ord.-40/9: Wool-",
+     "score": 0.9533
+    },
+    {
+     "box": [
+      756,
+      1155,
+      981,
+      1169
+     ],
+     "text": "worth Ord.89/3: San Paulo 7 p.c. Coffee",
+     "score": 0.9842
+    },
+    {
+     "box": [
+      756,
+      1164,
+      979,
+      1177
+     ],
+     "text": "(1980)\u2014\u00a379/-: Dunlop Rubber Ord.",
+     "score": 0.906
+    },
+    {
+     "box": [
+      756,
+      1172,
+      978,
+      1185
+     ],
+     "text": "55/101: Lever Bro.-50/9: Ford Motors\u2014",
+     "score": 0.9168
+    },
+    {
+     "box": [
+      758,
+      1182,
+      977,
+      1192
+     ],
+     "text": "42/8: Cable snd Wireless New Ord.\u00a396",
+     "score": 0.9515
+    },
+    {
+     "box": [
+      758,
+      1199,
+      976,
+      1209
+     ],
+     "text": "-\u00a38-1/8: Imp. Tob., Ord.\u2014\u00a374: P. and O",
+     "score": 0.9079
+    },
+    {
+     "box": [
+      755,
+      1206,
+      978,
+      1220
+     ],
+     "text": "Def.-52/104: Distillers-119/9: Bradford",
+     "score": 0.9194
+    },
+    {
+     "box": [
+      798,
+      1215,
+      977,
+      1229
+     ],
+     "text": "Ord.-25/7\u00e8: Britiah Celanese",
+     "score": 0.9421
+    },
+    {
+     "box": [
+      788,
+      1226,
+      976,
+      1236
+     ],
+     "text": "J. and P. Coates, Ord.-55/1:",
+     "score": 0.9259
+    },
+    {
+     "box": [
+      758,
+      1234,
+      979,
+      1244
+     ],
+     "text": "Courtaulds, Ord.-55/-: Fine Cotton Spin-",
+     "score": 0.9781
+    },
+    {
+     "box": [
+      755,
+      1241,
+      981,
+      1254
+     ],
+     "text": "ners-22/104; Vickers, Ord.-20/9: Inter-",
+     "score": 0.9043
+    },
+    {
+     "box": [
+      756,
+      1251,
+      979,
+      1261
+     ],
+     "text": "national Nickel-852-1/4; Indian Iron and",
+     "score": 0.9786
+    },
+    {
+     "box": [
+      756,
+      1259,
+      961,
+      1269
+     ],
+     "text": "Steel-86/3: Assd. Port Cement-56/6.",
+     "score": 0.9769
+    },
+    {
+     "box": [
+      765,
+      1265,
+      981,
+      1277
+     ],
+     "text": "Tea Shares:-Assam-20/3: Dooars Tea",
+     "score": 0.9694
+    }
+   ],
+   "text": "4 p.c. Vic. Bonds-\u00a3116-9/16. Industrlals:-Standard Motors. Ord.- Elec. Mus. Industrials-32/9: Pinchin Johnson -38/3: Imp. Chemicals Ord.-40/9: Woolworth Ord.89/3: San Paulo 7 p.c. Coffee (1980)\u2014\u00a379/-: Dunlop Rubber Ord. 55/101: Lever Bro.-50/9: Ford Motors\u2014 42/8: Cable snd Wireless New Ord.\u00a396 -\u00a38-1/8: Imp. Tob., Ord.\u2014\u00a374: P. and O Def.-52/104: Distillers-119/9: Bradford Ord.-25/7\u00e8: Britiah Celanese J. and P. Coates, Ord.-55/1: Courtaulds, Ord.-55/-: Fine Cotton Spinners-22/104; Vickers, Ord.-20/9: International Nickel-852-1/4; Indian Iron and Steel-86/3: Assd. Port Cement-56/6. Tea Shares:-Assam-20/3: Dooars Tea",
+   "ocr_score": 0.9444,
+   "slices": 1
+  },
+  {
+   "box": [
+    523.4,
+    1212.1,
+    750.5,
+    1238.3
+   ],
+   "conf": 0.7368,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r067",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      526,
+      1206,
+      657,
+      1214
+     ],
+     "text": "port-Rs. 6 0.1.,6-3,6-4.",
+     "score": 0.8834
+    },
+    {
+     "box": [
+      535,
+      1210,
+      748,
+      1225
+     ],
+     "text": "Oil Shares:-British Burma Petroleum",
+     "score": 0.9638
+    },
+    {
+     "box": [
+      525,
+      1227,
+      557,
+      1239
+     ],
+     "text": "38-12.",
+     "score": 0.9968
+    },
+    {
+     "box": [
+      527,
+      1218,
+      747,
+      1234
+     ],
+     "text": "-Rs. 5-14. 5-15: Tide Water Oi1-Ra",
+     "score": 0.907
+    },
+    {
+     "box": [
+      537,
+      1237,
+      739,
+      1243
+     ],
+     "text": "PanerMlllei-TndtaDareeula",
+     "score": 0.5583
+    }
+   ],
+   "text": "port-Rs. 6 0.1.,6-3,6-4. Oil Shares:-British Burma Petroleum 38-12. -Rs. 5-14. 5-15: Tide Water Oi1-Ra PanerMlllei-TndtaDareeula",
+   "ocr_score": 0.8619,
+   "slices": 1
+  },
+  {
+   "box": [
+    48.8,
+    1245.4,
+    518.0,
+    2255.9
+   ],
+   "conf": 0.9358,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r068",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      76,
+      1260,
+      494,
+      1296
+     ],
+     "text": "REGULAR COMMISSIONS",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      124,
+      1315,
+      450,
+      1349
+     ],
+     "text": "IN THE POST-WAR",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      164,
+      1372,
+      411,
+      1406
+     ],
+     "text": "INDIAN ARMY",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      139,
+      1474,
+      439,
+      1504
+     ],
+     "text": "SECOND COURSE",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      131,
+      1507,
+      444,
+      1529
+     ],
+     "text": "(INDIAN MILITARY ACADEMY, DEHRA DUN)",
+     "score": 0.9963
+    },
+    {
+     "box": [
+      91,
+      1539,
+      480,
+      1559
+     ],
+     "text": "The closing date for applications for the Second Course",
+     "score": 1.0
+    },
+    {
+     "box": [
+      90,
+      1559,
+      459,
+      1580
+     ],
+     "text": "for the Regular Officer cadre of the Indian Army",
+     "score": 0.9974
+    },
+    {
+     "box": [
+      88,
+      1575,
+      440,
+      1601
+     ],
+     "text": "has now been extended to 30th April, 1946.",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      91,
+      1613,
+      273,
+      1630
+     ],
+     "text": "1. A candidate must be. a",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      299,
+      1611,
+      481,
+      1628
+     ],
+     "text": "bridge, School Leaving Cer-",
+     "score": 0.9916
+    },
+    {
+     "box": [
+      90,
+      1630,
+      273,
+      1649
+     ],
+     "text": "British subject of Indian do-",
+     "score": 0.9877
+    },
+    {
+     "box": [
+      301,
+      1631,
+      483,
+      1648
+     ],
+     "text": "tificate or the Indian Army",
+     "score": 0.9904
+    },
+    {
+     "box": [
+      90,
+      1650,
+      274,
+      1669
+     ],
+     "text": "micile or descent or a subject",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      302,
+      1650,
+      483,
+      1667
+     ],
+     "text": "Special Certificate. A high",
+     "score": 0.9806
+    },
+    {
+     "box": [
+      90,
+      1669,
+      207,
+      1688
+     ],
+     "text": "of an Indian State.",
+     "score": 0.9975
+    },
+    {
+     "box": [
+      301,
+      1669,
+      484,
+      1686
+     ],
+     "text": "measure of proficiency in",
+     "score": 0.9919
+    },
+    {
+     "box": [
+      90,
+      1694,
+      274,
+      1713
+     ],
+     "text": "2. A candidate for the Se",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      301,
+      1686,
+      421,
+      1705
+     ],
+     "text": "English is essential.",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      91,
+      1714,
+      273,
+      1733
+     ],
+     "text": "cond Course, which starts in",
+     "score": 0.9818
+    },
+    {
+     "box": [
+      301,
+      1710,
+      485,
+      1732
+     ],
+     "text": "4. All candidates will have",
+     "score": 0.9932
+    },
+    {
+     "box": [
+      92,
+      1733,
+      275,
+      1752
+     ],
+     "text": "August 1946, must have pass-",
+     "score": 0.9645
+    },
+    {
+     "box": [
+      301,
+      1731,
+      485,
+      1750
+     ],
+     "text": "to pass a Services Selection",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      93,
+      1753,
+      275,
+      1770
+     ],
+     "text": "ed his 18th birthday but not",
+     "score": 0.9686
+    },
+    {
+     "box": [
+      301,
+      1749,
+      476,
+      1768
+     ],
+     "text": "Board and a Medical Board.",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      92,
+      1772,
+      275,
+      1789
+     ],
+     "text": "have attained his 21st on 1st",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      302,
+      1775,
+      485,
+      1796
+     ],
+     "text": "5. The Second Course will",
+     "score": 0.9846
+    },
+    {
+     "box": [
+      92,
+      1791,
+      156,
+      1810
+     ],
+     "text": "July 1946.",
+     "score": 0.9827
+    },
+    {
+     "box": [
+      302,
+      1795,
+      484,
+      1815
+     ],
+     "text": "be of sixteen months' du-",
+     "score": 0.9884
+    },
+    {
+     "box": [
+      94,
+      1817,
+      274,
+      1834
+     ],
+     "text": "3. The minimum education-",
+     "score": 0.9885
+    },
+    {
+     "box": [
+      302,
+      1814,
+      485,
+      1834
+     ],
+     "text": "ration. It will be conducted",
+     "score": 0.9833
+    },
+    {
+     "box": [
+      94,
+      1837,
+      276,
+      1854
+     ],
+     "text": "al standards acceptable are",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      302,
+      1834,
+      485,
+      1853
+     ],
+     "text": "at the Indian Military Aca",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      95,
+      1856,
+      276,
+      1873
+     ],
+     "text": "Matriculation, Senior Cam-",
+     "score": 0.9939
+    },
+    {
+     "box": [
+      303,
+      1854,
+      415,
+      1871
+     ],
+     "text": "demy, Dehra Dun",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      218,
+      1888,
+      361,
+      1907
+     ],
+     "text": "APPLICATIONS",
+     "score": 1.0
+    },
+    {
+     "box": [
+      96,
+      1918,
+      485,
+      1939
+     ],
+     "text": "Applications forms can be obtained from any of the following:",
+     "score": 0.993
+    },
+    {
+     "box": [
+      151,
+      1947,
+      373,
+      1964
+     ],
+     "text": "Headquarters of a Military Brigade,",
+     "score": 0.9807
+    },
+    {
+     "box": [
+      166,
+      1965,
+      325,
+      1979
+     ],
+     "text": "Brigade Area or Sub Area.",
+     "score": 0.9935
+    },
+    {
+     "box": [
+      150,
+      1980,
+      259,
+      1997
+     ],
+     "text": "Recruiting Office.",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      151,
+      1995,
+      285,
+      2012
+     ],
+     "text": "University or College.",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      98,
+      2019,
+      488,
+      2038
+     ],
+     "text": "These forms, on completion, will be forwarded to the nearest",
+     "score": 0.9966
+    },
+    {
+     "box": [
+      98,
+      2035,
+      487,
+      2055
+     ],
+     "text": "Military Brigade, Brigade Area or Sub-Area Headquarters.",
+     "score": 0.9982
+    },
+    {
+     "box": [
+      98,
+      2051,
+      488,
+      2072
+     ],
+     "text": "On receipt of the completed form, the military commander",
+     "score": 0.9922
+    },
+    {
+     "box": [
+      98,
+      2067,
+      486,
+      2087
+     ],
+     "text": "concerned will call up suitable candidates for interview",
+     "score": 1.0
+    },
+    {
+     "box": [
+      92,
+      2104,
+      496,
+      2137
+     ],
+     "text": "EXTENDED CLOSING DATE FOR APPLICATIONS",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      99,
+      2141,
+      486,
+      2165
+     ],
+     "text": "As no applications which are received after the 3Oth April",
+     "score": 0.9942
+    },
+    {
+     "box": [
+      99,
+      2156,
+      488,
+      2179
+     ],
+     "text": "1946, can be considered by the Director of Selection of Per.",
+     "score": 0.9982
+    },
+    {
+     "box": [
+      98,
+      2169,
+      489,
+      2193
+     ],
+     "text": "sonnel, Meerut, candidates must apply in sufficient time to",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      99,
+      2182,
+      489,
+      2207
+     ],
+     "text": "enable the military commander concerned to call them for",
+     "score": 0.991
+    },
+    {
+     "box": [
+      99,
+      2197,
+      489,
+      2220
+     ],
+     "text": "interview, and to communicate the result to the Director of",
+     "score": 0.9941
+    },
+    {
+     "box": [
+      171,
+      2212,
+      416,
+      2233
+     ],
+     "text": "Selection of Personnel before that date.",
+     "score": 0.9891
+    },
+    {
+     "box": [
+      437,
+      2225,
+      487,
+      2235
+     ],
+     "text": "NO.651A",
+     "score": 0.9939
+    }
+   ],
+   "text": "REGULAR COMMISSIONS IN THE POST-WAR INDIAN ARMY SECOND COURSE (INDIAN MILITARY ACADEMY, DEHRA DUN) The closing date for applications for the Second Course for the Regular Officer cadre of the Indian Army has now been extended to 30th April, 1946. 1. A candidate must be. a bridge, School Leaving Cer- British subject of Indian dotificate or the Indian Army micile or descent or a subject Special Certificate. A high of an Indian State. measure of proficiency in 2. A candidate for the Se English is essential. cond Course, which starts in 4. All candidates will have August 1946, must have passto pass a Services Selection ed his 18th birthday but not Board and a Medical Board. have attained his 21st on 1st 5. The Second Course will July 1946. be of sixteen months' du- 3. The minimum educationration. It will be conducted al standards acceptable are at the Indian Military Aca Matriculation, Senior Camdemy, Dehra Dun APPLICATIONS Applications forms can be obtained from any of the following: Headquarters of a Military Brigade, Brigade Area or Sub Area. Recruiting Office. University or College. These forms, on completion, will be forwarded to the nearest Military Brigade, Brigade Area or Sub-Area Headquarters. On receipt of the completed form, the military commander concerned will call up suitable candidates for interview EXTENDED CLOSING DATE FOR APPLICATIONS As no applications which are received after the 3Oth April 1946, can be considered by the Director of Selection of Per. sonnel, Meerut, candidates must apply in sufficient time to enable the military commander concerned to call them for interview, and to communicate the result to the Director of Selection of Personnel before that date. NO.651A",
+   "ocr_score": 0.9936,
+   "slices": 2
+  },
+  {
+   "box": [
+    523.4,
+    1237.1,
+    750.4,
+    1283.2
+   ],
+   "conf": 0.7405,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r069",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      526,
+      1231,
+      560,
+      1239
+     ],
+     "text": "88-12.",
+     "score": 0.9494
+    },
+    {
+     "box": [
+      532,
+      1235,
+      749,
+      1250
+     ],
+     "text": "Paper Milis:-India Paper Pulp-Rs.",
+     "score": 0.9564
+    },
+    {
+     "box": [
+      524,
+      1243,
+      749,
+      1259
+     ],
+     "text": "305; Orient Paper-Rs. 46;  Titaghur",
+     "score": 0.8921
+    },
+    {
+     "box": [
+      524,
+      1252,
+      748,
+      1267
+     ],
+     "text": "Paper\u2014Rs. 64-13, 64-4, 64-6. 64-8, 64-14.",
+     "score": 0.9324
+    },
+    {
+     "box": [
+      524,
+      1260,
+      747,
+      1276
+     ],
+     "text": "65. 65-2, 65-6, 65-4, 65-8. 65-12, 06, 66-2.",
+     "score": 0.9159
+    }
+   ],
+   "text": "88-12. Paper Milis:-India Paper Pulp-Rs. 305; Orient Paper-Rs. 46; Titaghur Paper\u2014Rs. 64-13, 64-4, 64-6. 64-8, 64-14. 65. 65-2, 65-6, 65-4, 65-8. 65-12, 06, 66-2.",
+   "ocr_score": 0.9292,
+   "slices": 1
+  },
+  {
+   "box": [
+    993.9,
+    1249.2,
+    1660.0,
+    2249.4
+   ],
+   "conf": 0.9184,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r070",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1049,
+      1283,
+      1606,
+      1356
+     ],
+     "text": "Washing this way prevents",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1281,
+      1350,
+      1599,
+      1399
+     ],
+     "text": "\"damage-by-beating",
+     "score": 0.9941
+    },
+    {
+     "box": [
+      1022,
+      1691,
+      1221,
+      1709
+     ],
+     "text": "Holes, tears, frayed seams... so",
+     "score": 0.9682
+    },
+    {
+     "box": [
+      1023,
+      1707,
+      1220,
+      1721
+     ],
+     "text": "much needless and expensive",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      1023,
+      1721,
+      1220,
+      1735
+     ],
+     "text": "damage is always being done to",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1023,
+      1735,
+      1221,
+      1749
+     ],
+     "text": "clothes when they're washed by",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1022,
+      1747,
+      1222,
+      1763
+     ],
+     "text": "the out-of-date custom of",
+     "score": 0.9842
+    },
+    {
+     "box": [
+      1021,
+      1760,
+      1220,
+      1778
+     ],
+     "text": "beating them to get them clean,",
+     "score": 0.9914
+    },
+    {
+     "box": [
+      1028,
+      1798,
+      1452,
+      1818
+     ],
+     "text": "OOK at these numbered pictures. They show you how to wash clothes",
+     "score": 0.9932
+    },
+    {
+     "box": [
+      1035,
+      1816,
+      1198,
+      1836
+     ],
+     "text": "without harming them.",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1021,
+      1834,
+      1452,
+      1854
+     ],
+     "text": "(1) Thoroughly soak the garment to be washed\u2014it makes no difference",
+     "score": 0.9821
+    },
+    {
+     "box": [
+      1021,
+      1851,
+      1451,
+      1870
+     ],
+     "text": "whether you do it under a tap, or in a tub or tank or stream. (2) When",
+     "score": 0.9858
+    },
+    {
+     "box": [
+      1466,
+      1817,
+      1505,
+      1882
+     ],
+     "text": "2",
+     "score": 0.9875
+    },
+    {
+     "box": [
+      1020,
+      1868,
+      1450,
+      1887
+     ],
+     "text": "you've made the garment very wet, rub Sunlight Soap all over it (rub",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1021,
+      1884,
+      1450,
+      1904
+     ],
+     "text": "Sunlight very generously on the dirtiest parts). (3) Knead the soapy garment",
+     "score": 0.9889
+    },
+    {
+     "box": [
+      1021,
+      1901,
+      1450,
+      1920
+     ],
+     "text": "gently but thoroughly. Don't beat it. Just knead (in the way you knead",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      1021,
+      1934,
+      1450,
+      1953
+     ],
+     "text": "and through the texture of the cloth. There's no need for the cloth to be",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      1022,
+      1917,
+      1451,
+      1938
+     ],
+     "text": "dough when making chappattis), squeezing the soapy lather right into",
+     "score": 0.9975
+    },
+    {
+     "box": [
+      1468,
+      1899,
+      1498,
+      1969
+     ],
+     "text": "3",
+     "score": 0.9968
+    },
+    {
+     "box": [
+      1021,
+      1950,
+      1450,
+      1970
+     ],
+     "text": "rubbed hard, or roughly handled at all. Sunlight's \"self-acting\" lather",
+     "score": 0.9871
+    },
+    {
+     "box": [
+      1020,
+      1965,
+      1450,
+      1988
+     ],
+     "text": "will gently lift out all the dirt if you make sure, by thorough",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      1021,
+      1982,
+      1450,
+      2004
+     ],
+     "text": "kneading, that Sunlight's \" self-acting\" lather reaches all the dirt.",
+     "score": 0.9897
+    },
+    {
+     "box": [
+      1021,
+      1999,
+      1451,
+      2023
+     ],
+     "text": "The \"live\" soap in this energetic lather loosens dirt almost as soon",
+     "score": 0.9871
+    },
+    {
+     "box": [
+      1021,
+      2023,
+      1450,
+      2038
+     ],
+     "text": "as it touches it-detaches the dirt from the cloth and absorbs it",
+     "score": 0.9967
+    },
+    {
+     "box": [
+      1020,
+      2036,
+      1450,
+      2056
+     ],
+     "text": "into the lather, so that when yon rinse the cloth free from lather",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      1019,
+      2054,
+      1450,
+      2076
+     ],
+     "text": "you rinse it free from dirt. (4) Rinse the garment free from the",
+     "score": 0.9974
+    },
+    {
+     "box": [
+      1020,
+      2073,
+      1258,
+      2092
+     ],
+     "text": "lather, which now contains the dirt.",
+     "score": 0.9847
+    },
+    {
+     "box": [
+      1020,
+      2089,
+      1427,
+      2113
+     ],
+     "text": "Clothes washed this gentle Sunlight way last much, much longer.",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      1016,
+      2111,
+      1389,
+      2170
+     ],
+     "text": "SUNLIGHT SOAP",
+     "score": 0.9971
+    },
+    {
+     "box": [
+      1440,
+      2116,
+      1580,
+      2208
+     ],
+     "text": "SUNLIGHT",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1066,
+      2169,
+      1415,
+      2222
+     ],
+     "text": "SAVES CLOTHES",
+     "score": 0.983
+    },
+    {
+     "box": [
+      1018,
+      2230,
+      1056,
+      2245
+     ],
+     "text": "874-60",
+     "score": 0.8304
+    },
+    {
+     "box": [
+      1448,
+      2232,
+      1633,
+      2252
+     ],
+     "text": "LEVEE BBOTHERS (INDIA) LOUTED",
+     "score": 0.8118
+    }
+   ],
+   "text": "Washing this way prevents \"damage-by-beating Holes, tears, frayed seams... so much needless and expensive damage is always being done to clothes when they're washed by the out-of-date custom of beating them to get them clean, OOK at these numbered pictures. They show you how to wash clothes without harming them. (1) Thoroughly soak the garment to be washed\u2014it makes no difference whether you do it under a tap, or in a tub or tank or stream. (2) When 2 you've made the garment very wet, rub Sunlight Soap all over it (rub Sunlight very generously on the dirtiest parts). (3) Knead the soapy garment gently but thoroughly. Don't beat it. Just knead (in the way you knead and through the texture of the cloth. There's no need for the cloth to be dough when making chappattis), squeezing the soapy lather right into 3 rubbed hard, or roughly handled at all. Sunlight's \"self-acting\" lather will gently lift out all the dirt if you make sure, by thorough kneading, that Sunlight's \" self-acting\" lather reaches all the dirt. The \"live\" soap in this energetic lather loosens dirt almost as soon as it touches it-detaches the dirt from the cloth and absorbs it into the lather, so that when yon rinse the cloth free from lather you rinse it free from dirt. (4) Rinse the garment free from the lather, which now contains the dirt. Clothes washed this gentle Sunlight way last much, much longer. SUNLIGHT SOAP SUNLIGHT SAVES CLOTHES 874-60 LEVEE BBOTHERS (INDIA) LOUTED",
+   "ocr_score": 0.9827,
+   "slices": 2
+  },
+  {
+   "box": [
+    525.6,
+    1280.0,
+    750.2,
+    1311.2
+   ],
+   "conf": 0.625,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r071",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      527,
+      1274,
+      722,
+      1283
+     ],
+     "text": "66-4, 66-5, 66-6, 66-10, 66-8, 66-12, 67.",
+     "score": 0.9059
+    },
+    {
+     "box": [
+      536,
+      1279,
+      742,
+      1292
+     ],
+     "text": "Pressing:-Central Hydraulic-Rs. 185.",
+     "score": 0.9693
+    },
+    {
+     "box": [
+      527,
+      1296,
+      613,
+      1307
+     ],
+     "text": "-Rs.194 s.1ot.",
+     "score": 0.9025
+    },
+    {
+     "box": [
+      536,
+      1287,
+      747,
+      1302
+     ],
+     "text": "Real Property:-Midnapore Zemindary",
+     "score": 0.9943
+    },
+    {
+     "box": [
+      536,
+      1304,
+      747,
+      1317
+     ],
+     "text": "Saw Milis:-Assam Saws-Rs. 8-7, 8-9",
+     "score": 0.9488
+    }
+   ],
+   "text": "66-4, 66-5, 66-6, 66-10, 66-8, 66-12, 67. Pressing:-Central Hydraulic-Rs. 185. -Rs.194 s.1ot. Real Property:-Midnapore Zemindary Saw Milis:-Assam Saws-Rs. 8-7, 8-9",
+   "ocr_score": 0.9442,
+   "slices": 1
+  },
+  {
+   "box": [
+    754.8,
+    1293.1,
+    982.0,
+    1327.6
+   ],
+   "conf": 0.7951,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r072",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      758,
+      1287,
+      811,
+      1294
+     ],
+     "text": "101--20/9.",
+     "score": 0.897
+    },
+    {
+     "box": [
+      768,
+      1292,
+      974,
+      1302
+     ],
+     "text": "Jute Share:-Barnagore-\u00a335 nominal.",
+     "score": 0.9628
+    },
+    {
+     "box": [
+      769,
+      1301,
+      808,
+      1309
+     ],
+     "text": "Rubber",
+     "score": 0.9546
+    },
+    {
+     "box": [
+      821,
+      1301,
+      873,
+      1311
+     ],
+     "text": "Shares:-",
+     "score": 0.9769
+    },
+    {
+     "box": [
+      874,
+      1301,
+      979,
+      1311
+     ],
+     "text": "Anglo-Dutch-20-9.",
+     "score": 0.9722
+    },
+    {
+     "box": [
+      756,
+      1308,
+      979,
+      1321
+     ],
+     "text": "Gula Kalumpong-20, Rubber Plantation",
+     "score": 0.9761
+    },
+    {
+     "box": [
+      756,
+      1316,
+      863,
+      1327
+     ],
+     "text": "Invest. Trust-23-9.",
+     "score": 0.9645
+    },
+    {
+     "box": [
+      767,
+      1326,
+      810,
+      1333
+     ],
+     "text": "Mining",
+     "score": 0.9554
+    },
+    {
+     "box": [
+      812,
+      1325,
+      977,
+      1332
+     ],
+     "text": "SharesNundydroog--le-10:",
+     "score": 0.7772
+    }
+   ],
+   "text": "101--20/9. Jute Share:-Barnagore-\u00a335 nominal. Rubber Shares:- Anglo-Dutch-20-9. Gula Kalumpong-20, Rubber Plantation Invest. Trust-23-9. Mining SharesNundydroog--le-10:",
+   "ocr_score": 0.9374,
+   "slices": 1
+  },
+  {
+   "box": [
+    755.3,
+    1267.6,
+    982.6,
+    1295.1
+   ],
+   "conf": 0.7077,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r073",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      758,
+      1262,
+      971,
+      1268
+     ],
+     "text": "Bteel-88/3:Assd.PortCement-b6/8.",
+     "score": 0.8353
+    },
+    {
+     "box": [
+      768,
+      1267,
+      980,
+      1278
+     ],
+     "text": "Tea Shares:-Assam-20/3: Dooars Tea",
+     "score": 0.9812
+    },
+    {
+     "box": [
+      758,
+      1275,
+      980,
+      1287
+     ],
+     "text": "(Ordy.)-41/3; Empire of India and Cey-",
+     "score": 0.9881
+    },
+    {
+     "box": [
+      758,
+      1285,
+      811,
+      1293
+     ],
+     "text": "1on-20/9.",
+     "score": 0.9352
+    },
+    {
+     "box": [
+      765,
+      1290,
+      977,
+      1301
+     ],
+     "text": "Jute Share:-Barnagore-35 nominal.",
+     "score": 0.9708
+    }
+   ],
+   "text": "Bteel-88/3:Assd.PortCement-b6/8. Tea Shares:-Assam-20/3: Dooars Tea (Ordy.)-41/3; Empire of India and Cey- 1on-20/9. Jute Share:-Barnagore-35 nominal.",
+   "ocr_score": 0.9421,
+   "slices": 1
+  },
+  {
+   "box": [
+    524.2,
+    1321.6,
+    750.8,
+    1358.0
+   ],
+   "conf": 0.8058,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r074",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      527,
+      1315,
+      580,
+      1323
+     ],
+     "text": "8-11.8-12.",
+     "score": 0.9797
+    },
+    {
+     "box": [
+      535,
+      1320,
+      749,
+      1335
+     ],
+     "text": "Shipping:-Cal: Landing and Shipping",
+     "score": 0.9574
+    },
+    {
+     "box": [
+      525,
+      1330,
+      747,
+      1343
+     ],
+     "text": "Rs. 35-4: Port Shipping-Rs. 37-2 c.t.: In-",
+     "score": 0.9416
+    },
+    {
+     "box": [
+      527,
+      1348,
+      546,
+      1356
+     ],
+     "text": "324",
+     "score": 0.9943
+    },
+    {
+     "box": [
+      572,
+      1356,
+      746,
+      1363
+     ],
+     "text": "Shares:-Champaran--Ra -4s-14",
+     "score": 0.7211
+    }
+   ],
+   "text": "8-11.8-12. Shipping:-Cal: Landing and Shipping Rs. 35-4: Port Shipping-Rs. 37-2 c.t.: In- 324 Shares:-Champaran--Ra -4s-14",
+   "ocr_score": 0.9188,
+   "slices": 1
+  },
+  {
+   "box": [
+    525.1,
+    1302.0,
+    749.9,
+    1324.1
+   ],
+   "conf": 0.5843,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r075",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      527,
+      1296,
+      602,
+      1307
+     ],
+     "text": "-Rs.194 s.lot.",
+     "score": 0.8929
+    },
+    {
+     "box": [
+      536,
+      1305,
+      746,
+      1317
+     ],
+     "text": "Saw Milis:-Assam Saws-Rs. 8-7, 8-9",
+     "score": 0.9748
+    },
+    {
+     "box": [
+      526,
+      1313,
+      580,
+      1323
+     ],
+     "text": "8-11.8-12.",
+     "score": 0.9707
+    },
+    {
+     "box": [
+      537,
+      1323,
+      748,
+      1330
+     ],
+     "text": "Shluning:-Cal Tanding and Shinning",
+     "score": 0.8462
+    }
+   ],
+   "text": "-Rs.194 s.lot. Saw Milis:-Assam Saws-Rs. 8-7, 8-9 8-11.8-12. Shluning:-Cal Tanding and Shinning",
+   "ocr_score": 0.9212,
+   "slices": 1
+  },
+  {
+   "box": [
+    754.8,
+    1325.6,
+    982.2,
+    1377.0
+   ],
+   "conf": 0.8823,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r076",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      756,
+      1319,
+      793,
+      1327
+     ],
+     "text": "Invest.",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      797,
+      1320,
+      831,
+      1327
+     ],
+     "text": "Irust.",
+     "score": 0.8091
+    },
+    {
+     "box": [
+      830,
+      1320,
+      860,
+      1327
+     ],
+     "text": "-23-9",
+     "score": 0.985
+    },
+    {
+     "box": [
+      764,
+      1324,
+      806,
+      1337
+     ],
+     "text": "Mining",
+     "score": 0.999
+    },
+    {
+     "box": [
+      816,
+      1325,
+      862,
+      1335
+     ],
+     "text": "Shares",
+     "score": 0.9978
+    },
+    {
+     "box": [
+      858,
+      1322,
+      979,
+      1337
+     ],
+     "text": "\u2014Nundydroog-16-10i.",
+     "score": 0.9249
+    },
+    {
+     "box": [
+      756,
+      1333,
+      794,
+      1344
+     ],
+     "text": "Burma",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      796,
+      1332,
+      858,
+      1344
+     ],
+     "text": "Corpn.-14.",
+     "score": 0.9746
+    },
+    {
+     "box": [
+      861,
+      1332,
+      932,
+      1345
+     ],
+     "text": "Rio Tintos-",
+     "score": 0.9792
+    },
+    {
+     "box": [
+      928,
+      1330,
+      980,
+      1347
+     ],
+     "text": "\u00a3121 no",
+     "score": 0.8627
+    },
+    {
+     "box": [
+      755,
+      1341,
+      791,
+      1354
+     ],
+     "text": "minal,",
+     "score": 0.9685
+    },
+    {
+     "box": [
+      800,
+      1342,
+      832,
+      1352
+     ],
+     "text": "East",
+     "score": 0.9978
+    },
+    {
+     "box": [
+      901,
+      1341,
+      932,
+      1354
+     ],
+     "text": "Rand",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      934,
+      1341,
+      973,
+      1354
+     ],
+     "text": "Mines",
+     "score": 0.9904
+    },
+    {
+     "box": [
+      791,
+      1349,
+      829,
+      1361
+     ],
+     "text": "Crown",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      905,
+      1349,
+      931,
+      1362
+     ],
+     "text": "Sub",
+     "score": 0.9971
+    },
+    {
+     "box": [
+      940,
+      1351,
+      969,
+      1361
+     ],
+     "text": "Nigel",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      755,
+      1357,
+      849,
+      1369
+     ],
+     "text": "\u00a35-7/16.Spring",
+     "score": 0.9616
+    },
+    {
+     "box": [
+      947,
+      1359,
+      980,
+      1370
+     ],
+     "text": "Union",
+     "score": 1.0
+    },
+    {
+     "box": [
+      800,
+      1367,
+      830,
+      1377
+     ],
+     "text": "247-6",
+     "score": 0.9975
+    }
+   ],
+   "text": "Invest. Irust. -23-9 Mining Shares \u2014Nundydroog-16-10i. Burma Corpn.-14. Rio Tintos- \u00a3121 no minal, East Rand Mines Crown Sub Nigel \u00a35-7/16.Spring Union 247-6",
+   "ocr_score": 0.9722,
+   "slices": 1
+  },
+  {
+   "box": [
+    524.3,
+    1356.7,
+    750.6,
+    1401.3
+   ],
+   "conf": 0.8695,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r077",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      525,
+      1350,
+      549,
+      1358
+     ],
+     "text": "324.",
+     "score": 0.9343
+    },
+    {
+     "box": [
+      534,
+      1356,
+      570,
+      1366
+     ],
+     "text": "Sugar",
+     "score": 0.9876
+    },
+    {
+     "box": [
+      571,
+      1354,
+      748,
+      1368
+     ],
+     "text": "Shares:-Champaran-Ra. 46-14.",
+     "score": 0.9798
+    },
+    {
+     "box": [
+      525,
+      1364,
+      574,
+      1374
+     ],
+     "text": "47.47-3.",
+     "score": 0.9842
+    },
+    {
+     "box": [
+      568,
+      1362,
+      748,
+      1377
+     ],
+     "text": "47-4. 47-6. 47-8: Carew and Co.",
+     "score": 0.9871
+    },
+    {
+     "box": [
+      524,
+      1371,
+      747,
+      1386
+     ],
+     "text": "Rs. 39-14, 40-2, 40-4. 40-5, 40-8. 40-10.",
+     "score": 0.93
+    },
+    {
+     "box": [
+      524,
+      1379,
+      748,
+      1394
+     ],
+     "text": "40-12: Ramnugger Cane-Rs. 27-12. 27-14,",
+     "score": 0.9664
+    },
+    {
+     "box": [
+      523,
+      1387,
+      725,
+      1402
+     ],
+     "text": "27-15, 28. 28-2. 28-4: Ryam-Rs. 60-8.",
+     "score": 0.9366
+    },
+    {
+     "box": [
+      715,
+      1399,
+      744,
+      1405
+     ],
+     "text": "21-10",
+     "score": 0.7659
+    }
+   ],
+   "text": "324. Sugar Shares:-Champaran-Ra. 46-14. 47.47-3. 47-4. 47-6. 47-8: Carew and Co. Rs. 39-14, 40-2, 40-4. 40-5, 40-8. 40-10. 40-12: Ramnugger Cane-Rs. 27-12. 27-14, 27-15, 28. 28-2. 28-4: Ryam-Rs. 60-8. 21-10",
+   "ocr_score": 0.9413,
+   "slices": 1
+  },
+  {
+   "box": [
+    754.6,
+    1375.1,
+    981.8,
+    1417.9
+   ],
+   "conf": 0.8806,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r078",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      759,
+      1370,
+      792,
+      1376
+     ],
+     "text": "coron.",
+     "score": 0.7763
+    },
+    {
+     "box": [
+      799,
+      1369,
+      831,
+      1377
+     ],
+     "text": "-247-6.",
+     "score": 0.9555
+    },
+    {
+     "box": [
+      767,
+      1375,
+      796,
+      1384
+     ],
+     "text": "o1",
+     "score": 0.5421
+    },
+    {
+     "box": [
+      791,
+      1373,
+      979,
+      1386
+     ],
+     "text": "Shares:-Venezuela (Ordy.)-66-3,",
+     "score": 0.9383
+    },
+    {
+     "box": [
+      758,
+      1384,
+      950,
+      1393
+     ],
+     "text": "Anglo-Iranlan-105,Burma-71-3,",
+     "score": 0.9499
+    },
+    {
+     "box": [
+      949,
+      1384,
+      979,
+      1393
+     ],
+     "text": "Mexi-",
+     "score": 0.8848
+    },
+    {
+     "box": [
+      758,
+      1393,
+      855,
+      1401
+     ],
+     "text": "canEagle-14-74.",
+     "score": 0.9628
+    },
+    {
+     "box": [
+      860,
+      1392,
+      979,
+      1403
+     ],
+     "text": "Shell Transport-\u00a34",
+     "score": 0.9614
+    },
+    {
+     "box": [
+      756,
+      1399,
+      980,
+      1410
+     ],
+     "text": "Royal Dutch-\u00a332, Trinidad Leaseholds-",
+     "score": 0.9433
+    },
+    {
+     "box": [
+      758,
+      1409,
+      799,
+      1417
+     ],
+     "text": "4-15/16.",
+     "score": 0.9673
+    }
+   ],
+   "text": "coron. -247-6. o1 Shares:-Venezuela (Ordy.)-66-3, Anglo-Iranlan-105,Burma-71-3, MexicanEagle-14-74. Shell Transport-\u00a34 Royal Dutch-\u00a332, Trinidad Leaseholds- 4-15/16.",
+   "ocr_score": 0.8882,
+   "slices": 1
+  },
+  {
+   "box": [
+    524.3,
+    1398.6,
+    750.7,
+    1471.7
+   ],
+   "conf": 0.8801,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r079",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      523,
+      1392,
+      725,
+      1401
+     ],
+     "text": "27-15, 28, 28-2, 28-4; Ryam-Rs. 60-8.",
+     "score": 0.9244
+    },
+    {
+     "box": [
+      534,
+      1397,
+      749,
+      1411
+     ],
+     "text": "Tea Shares:-Bateli-Rs. 21-8. 21-10:",
+     "score": 0.9577
+    },
+    {
+     "box": [
+      524,
+      1406,
+      746,
+      1419
+     ],
+     "text": "Betjan-Rs. 40-8: Central Cachar-Rs",
+     "score": 0.9394
+    },
+    {
+     "box": [
+      525,
+      1416,
+      748,
+      1427
+     ],
+     "text": "153; East India-Rs. 28-14: Jutlibari-Rs.",
+     "score": 0.971
+    },
+    {
+     "box": [
+      525,
+      1425,
+      746,
+      1436
+     ],
+     "text": "19-12; Hasimara-Rs. 93, 91-8, 90-8, 88-8;",
+     "score": 0.9186
+    },
+    {
+     "box": [
+      525,
+      1434,
+      748,
+      1445
+     ],
+     "text": "Naga Hills-Ra. 23-8: New Samanbagh-",
+     "score": 0.9602
+    },
+    {
+     "box": [
+      525,
+      1442,
+      746,
+      1453
+     ],
+     "text": "Rs. 44-4: North Western C\u00e5char-Rs",
+     "score": 0.9442
+    },
+    {
+     "box": [
+      525,
+      1450,
+      746,
+      1462
+     ],
+     "text": "462-8: Tengpani-Rs. 32-10; Tezpore",
+     "score": 0.9561
+    },
+    {
+     "box": [
+      526,
+      1459,
+      576,
+      1468
+     ],
+     "text": "Rs.28-12",
+     "score": 0.9831
+    }
+   ],
+   "text": "27-15, 28, 28-2, 28-4; Ryam-Rs. 60-8. Tea Shares:-Bateli-Rs. 21-8. 21-10: Betjan-Rs. 40-8: Central Cachar-Rs 153; East India-Rs. 28-14: Jutlibari-Rs. 19-12; Hasimara-Rs. 93, 91-8, 90-8, 88-8; Naga Hills-Ra. 23-8: New Samanbagh- Rs. 44-4: North Western C\u00e5char-Rs 462-8: Tengpani-Rs. 32-10; Tezpore Rs.28-12",
+   "ocr_score": 0.9505,
+   "slices": 1
+  },
+  {
+   "box": [
+    754.8,
+    1416.0,
+    982.2,
+    1472.0
+   ],
+   "conf": 0.8667,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r080",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      759,
+      1410,
+      799,
+      1417
+     ],
+     "text": "4-15/16.",
+     "score": 0.963
+    },
+    {
+     "box": [
+      766,
+      1416,
+      801,
+      1427
+     ],
+     "text": "Home",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      800,
+      1414,
+      920,
+      1427
+     ],
+     "text": "Ralls:-Great Western",
+     "score": 0.9912
+    },
+    {
+     "box": [
+      930,
+      1416,
+      964,
+      1427
+     ],
+     "text": "(Ordy.",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      756,
+      1421,
+      795,
+      1437
+     ],
+     "text": "\u00a3551.",
+     "score": 0.8606
+    },
+    {
+     "box": [
+      947,
+      1432,
+      972,
+      1443
+     ],
+     "text": "(Def",
+     "score": 0.9496
+    },
+    {
+     "box": [
+      800,
+      1441,
+      851,
+      1451
+     ],
+     "text": "London",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      862,
+      1441,
+      917,
+      1451
+     ],
+     "text": "Passenger",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      946,
+      1451,
+      978,
+      1459
+     ],
+     "text": "Trans-",
+     "score": 0.9332
+    },
+    {
+     "box": [
+      756,
+      1458,
+      829,
+      1468
+     ],
+     "text": "port Board",
+     "score": 0.9708
+    },
+    {
+     "box": [
+      862,
+      1458,
+      937,
+      1468
+     ],
+     "text": "-\u00a3561.-Reuter",
+     "score": 0.9081
+    }
+   ],
+   "text": "4-15/16. Home Ralls:-Great Western (Ordy. \u00a3551. (Def London Passenger Transport Board -\u00a3561.-Reuter",
+   "ocr_score": 0.9614,
+   "slices": 1
+  },
+  {
+   "box": [
+    524.9,
+    1489.2,
+    751.2,
+    1526.9
+   ],
+   "conf": 0.3392,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "headline:0.32"
+   ],
+   "id": "r081",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      519,
+      1484,
+      757,
+      1529
+     ],
+     "text": "Rly.TimeTable",
+     "score": 0.9965
+    }
+   ],
+   "text": "Rly.TimeTable",
+   "ocr_score": 0.9965,
+   "slices": 1
+  },
+  {
+   "box": [
+    790.0,
+    1475.0,
+    938.3,
+    1495.2
+   ],
+   "conf": 0.3787,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r082",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      791,
+      1475,
+      936,
+      1492
+     ],
+     "text": "I. N. A. PERSONNEL",
+     "score": 0.9535
+    }
+   ],
+   "text": "I. N. A. PERSONNEL",
+   "ocr_score": 0.9535,
+   "slices": 1
+  },
+  {
+   "box": [
+    837.8,
+    1499.2,
+    971.3,
+    1515.5
+   ],
+   "conf": 0.2718,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r083",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      845,
+      1502,
+      977,
+      1514
+     ],
+     "text": "NEW DELHI, April 9.",
+     "score": 0.9744
+    },
+    {
+     "box": [
+      836,
+      1514,
+      977,
+      1521
+     ],
+     "text": "Central Committee it I",
+     "score": 0.9344
+    }
+   ],
+   "text": "NEW DELHI, April 9. Central Committee it I",
+   "ocr_score": 0.9544,
+   "slices": 1
+  },
+  {
+   "box": [
+    754.8,
+    1511.0,
+    982.4,
+    1615.9
+   ],
+   "conf": 0.902,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r084",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      845,
+      1505,
+      975,
+      1514
+     ],
+     "text": "NEW DELHI, April 9.",
+     "score": 0.9682
+    },
+    {
+     "box": [
+      767,
+      1511,
+      981,
+      1525
+     ],
+     "text": "The I.N.A. Central Committee, it Is",
+     "score": 0.9725
+    },
+    {
+     "box": [
+      756,
+      1524,
+      980,
+      1536
+     ],
+     "text": "understood, has decided to increase the",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      756,
+      1535,
+      980,
+      1547
+     ],
+     "text": "allowance paid to the I.N.A. personnel",
+     "score": 0.9823
+    },
+    {
+     "box": [
+      756,
+      1546,
+      979,
+      1558
+     ],
+     "text": "by the Committee. From now the scale",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      755,
+      1556,
+      981,
+      1569
+     ],
+     "text": "of allowance will be, from Sepoy to",
+     "score": 0.9645
+    },
+    {
+     "box": [
+      755,
+      1567,
+      980,
+      1580
+     ],
+     "text": "Havildar-Rs. 50|-: Sub-Officer to Cap-",
+     "score": 0.9833
+    },
+    {
+     "box": [
+      757,
+      1579,
+      813,
+      1589
+     ],
+     "text": "tain-Rs.",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      810,
+      1578,
+      905,
+      1591
+     ],
+     "text": "75|-. Major to",
+     "score": 0.9727
+    },
+    {
+     "box": [
+      910,
+      1580,
+      977,
+      1590
+     ],
+     "text": "Colonel-Rs",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      755,
+      1588,
+      846,
+      1602
+     ],
+     "text": "100-and from",
+     "score": 0.9912
+    },
+    {
+     "box": [
+      856,
+      1589,
+      902,
+      1602
+     ],
+     "text": "Colonel",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      910,
+      1591,
+      976,
+      1601
+     ],
+     "text": "onward-Rs",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      756,
+      1600,
+      835,
+      1613
+     ],
+     "text": "150|-.-(U. P.)",
+     "score": 0.9263
+    }
+   ],
+   "text": "NEW DELHI, April 9. The I.N.A. Central Committee, it Is understood, has decided to increase the allowance paid to the I.N.A. personnel by the Committee. From now the scale of allowance will be, from Sepoy to Havildar-Rs. 50|-: Sub-Officer to Captain-Rs. 75|-. Major to Colonel-Rs 100-and from Colonel onward-Rs 150|-.-(U. P.)",
+   "ocr_score": 0.9826,
+   "slices": 1
+  },
+  {
+   "box": [
+    522.3,
+    1559.1,
+    754.1,
+    2173.3
+   ],
+   "conf": 0.6655,
+   "source_label": "table",
+   "group": "table",
+   "alt_labels": [
+    "advertisement:0.65",
+    "table-of-contents:0.46"
+   ],
+   "id": "r085",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      604,
+      1553,
+      671,
+      1564
+     ],
+     "text": "in all cases",
+     "score": 0.9528
+    },
+    {
+     "box": [
+      646,
+      1562,
+      694,
+      1573
+     ],
+     "text": "Arrival.",
+     "score": 0.9572
+    },
+    {
+     "box": [
+      692,
+      1562,
+      748,
+      1573
+     ],
+     "text": "Departure.",
+     "score": 0.9553
+    },
+    {
+     "box": [
+      526,
+      1569,
+      641,
+      1581
+     ],
+     "text": "Delhi Mail via Grand",
+     "score": 0.9617
+    },
+    {
+     "box": [
+      534,
+      1577,
+      640,
+      1589
+     ],
+     "text": "Chord (A) (R) .",
+     "score": 0.9124
+    },
+    {
+     "box": [
+      635,
+      1577,
+      749,
+      1590
+     ],
+     "text": "12-00 noon 6-25 P.M.",
+     "score": 0.9889
+    },
+    {
+     "box": [
+      526,
+      1585,
+      618,
+      1598
+     ],
+     "text": "Bombay Mail via",
+     "score": 0.8143
+    },
+    {
+     "box": [
+      535,
+      1595,
+      608,
+      1607
+     ],
+     "text": "Grand Chord",
+     "score": 0.985
+    },
+    {
+     "box": [
+      537,
+      1605,
+      586,
+      1615
+     ],
+     "text": "(A) (R)",
+     "score": 0.9317
+    },
+    {
+     "box": [
+      642,
+      1603,
+      749,
+      1616
+     ],
+     "text": "2-45 p.m 10-00 p.m.",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      526,
+      1612,
+      617,
+      1624
+     ],
+     "text": "Punjab Mail via",
+     "score": 0.9297
+    },
+    {
+     "box": [
+      533,
+      1621,
+      617,
+      1631
+     ],
+     "text": "Main Line (R)",
+     "score": 0.9779
+    },
+    {
+     "box": [
+      636,
+      1618,
+      749,
+      1633
+     ],
+     "text": "12-10 p.m. 8-45 p.m.",
+     "score": 0.9974
+    },
+    {
+     "box": [
+      525,
+      1626,
+      610,
+      1643
+     ],
+     "text": "Toolan Express",
+     "score": 0.9542
+    },
+    {
+     "box": [
+      535,
+      1637,
+      632,
+      1650
+     ],
+     "text": "via Grand Chord",
+     "score": 0.9847
+    },
+    {
+     "box": [
+      642,
+      1637,
+      749,
+      1650
+     ],
+     "text": "5-05 p.m. 11-00 a.m.",
+     "score": 0.9953
+    },
+    {
+     "box": [
+      526,
+      1645,
+      622,
+      1659
+     ],
+     "text": "Deini Express via",
+     "score": 0.9538
+    },
+    {
+     "box": [
+      531,
+      1656,
+      599,
+      1665
+     ],
+     "text": "Main Line",
+     "score": 0.9952
+    },
+    {
+     "box": [
+      642,
+      1654,
+      749,
+      1666
+     ],
+     "text": "6-45 a.m. 10-30 p.m.",
+     "score": 0.9734
+    },
+    {
+     "box": [
+      526,
+      1663,
+      622,
+      1675
+     ],
+     "text": "Doon Express via",
+     "score": 0.9824
+    },
+    {
+     "box": [
+      537,
+      1672,
+      617,
+      1682
+     ],
+     "text": "Grand Chord",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      640,
+      1669,
+      749,
+      1684
+     ],
+     "text": "7-55 a.m. 8-00 p.m.",
+     "score": 0.9841
+    },
+    {
+     "box": [
+      526,
+      1679,
+      612,
+      1691
+     ],
+     "text": "Punjab Express",
+     "score": 0.9605
+    },
+    {
+     "box": [
+      533,
+      1688,
+      616,
+      1700
+     ],
+     "text": "via Main Line",
+     "score": 0.9709
+    },
+    {
+     "box": [
+      635,
+      1686,
+      749,
+      1702
+     ],
+     "text": "10-15 p.m. 12-00 noon",
+     "score": 0.9869
+    },
+    {
+     "box": [
+      526,
+      1696,
+      614,
+      1708
+     ],
+     "text": "Loop Express to",
+     "score": 0.9788
+    },
+    {
+     "box": [
+      537,
+      1706,
+      607,
+      1716
+     ],
+     "text": "Dinapore via",
+     "score": 0.99
+    },
+    {
+     "box": [
+      535,
+      1712,
+      593,
+      1725
+     ],
+     "text": "Sahlogunj",
+     "score": 0.8698
+    },
+    {
+     "box": [
+      639,
+      1714,
+      693,
+      1725
+     ],
+     "text": "10-45 a.m.",
+     "score": 0.9905
+    },
+    {
+     "box": [
+      695,
+      1712,
+      749,
+      1727
+     ],
+     "text": "7-30 p.m.",
+     "score": 0.9751
+    },
+    {
+     "box": [
+      526,
+      1721,
+      622,
+      1734
+     ],
+     "text": "Mogamen Express",
+     "score": 0.938
+    },
+    {
+     "box": [
+      536,
+      1731,
+      621,
+      1741
+     ],
+     "text": "via Main Line",
+     "score": 0.9883
+    },
+    {
+     "box": [
+      632,
+      1729,
+      749,
+      1744
+     ],
+     "text": "10-35 a.m 6-35 p.m",
+     "score": 0.9964
+    },
+    {
+     "box": [
+      526,
+      1737,
+      617,
+      1752
+     ],
+     "text": "Moghalsaral Pas",
+     "score": 0.9425
+    },
+    {
+     "box": [
+      535,
+      1747,
+      626,
+      1759
+     ],
+     "text": "senger via Main",
+     "score": 0.9501
+    },
+    {
+     "box": [
+      537,
+      1755,
+      563,
+      1766
+     ],
+     "text": "Line",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      642,
+      1754,
+      749,
+      1769
+     ],
+     "text": "7-25 a.m. 10-05 p.m.",
+     "score": 0.9832
+    },
+    {
+     "box": [
+      525,
+      1761,
+      632,
+      1776
+     ],
+     "text": "Mokameh Passenger",
+     "score": 0.9192
+    },
+    {
+     "box": [
+      526,
+      1770,
+      634,
+      1786
+     ],
+     "text": "via Sahibgunj",
+     "score": 0.7528
+    },
+    {
+     "box": [
+      526,
+      1780,
+      625,
+      1792
+     ],
+     "text": "Passenger to Bar-",
+     "score": 0.9802
+    },
+    {
+     "box": [
+      642,
+      1771,
+      750,
+      1786
+     ],
+     "text": "9-10 p.m. 8-35 a.m.",
+     "score": 0.9954
+    },
+    {
+     "box": [
+      536,
+      1789,
+      629,
+      1801
+     ],
+     "text": "harwa via Sahib-",
+     "score": 0.9429
+    },
+    {
+     "box": [
+      537,
+      1799,
+      596,
+      1808
+     ],
+     "text": "gunj Loop",
+     "score": 0.9751
+    },
+    {
+     "box": [
+      640,
+      1796,
+      749,
+      1811
+     ],
+     "text": "4-05 p.m. 1-55 p.m.",
+     "score": 0.9856
+    },
+    {
+     "box": [
+      525,
+      1804,
+      691,
+      1819
+     ],
+     "text": "HOWRAH-BENGAL-NAGPUR",
+     "score": 0.9494
+    },
+    {
+     "box": [
+      526,
+      1813,
+      599,
+      1825
+     ],
+     "text": "Bombay Mail",
+     "score": 0.9572
+    },
+    {
+     "box": [
+      695,
+      1808,
+      749,
+      1819
+     ],
+     "text": "RAILWAY",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      636,
+      1816,
+      689,
+      1827
+     ],
+     "text": "11-10 a.m",
+     "score": 0.9516
+    },
+    {
+     "box": [
+      697,
+      1817,
+      748,
+      1827
+     ],
+     "text": "4-55 0.m.",
+     "score": 0.8558
+    },
+    {
+     "box": [
+      527,
+      1823,
+      598,
+      1834
+     ],
+     "text": "Madras Mall",
+     "score": 0.9588
+    },
+    {
+     "box": [
+      633,
+      1821,
+      691,
+      1837
+     ],
+     "text": "12-10 p.m",
+     "score": 0.9967
+    },
+    {
+     "box": [
+      697,
+      1824,
+      748,
+      1836
+     ],
+     "text": "5-35 p.m",
+     "score": 0.9322
+    },
+    {
+     "box": [
+      526,
+      1829,
+      596,
+      1844
+     ],
+     "text": "Puri Express",
+     "score": 0.8584
+    },
+    {
+     "box": [
+      640,
+      1833,
+      689,
+      1844
+     ],
+     "text": "8-00 a.m",
+     "score": 0.958
+    },
+    {
+     "box": [
+      699,
+      1834,
+      746,
+      1844
+     ],
+     "text": "8-50 p.m",
+     "score": 0.9736
+    },
+    {
+     "box": [
+      526,
+      1839,
+      592,
+      1850
+     ],
+     "text": "Ranchi Fast",
+     "score": 0.9952
+    },
+    {
+     "box": [
+      525,
+      1853,
+      623,
+      1868
+     ],
+     "text": "Tatanagar Passen-",
+     "score": 0.9125
+    },
+    {
+     "box": [
+      534,
+      1847,
+      588,
+      1857
+     ],
+     "text": "Passenger",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      640,
+      1846,
+      692,
+      1861
+     ],
+     "text": "5-15 a.m.",
+     "score": 0.9761
+    },
+    {
+     "box": [
+      694,
+      1847,
+      748,
+      1862
+     ],
+     "text": "9-15 p.m.",
+     "score": 0.9885
+    },
+    {
+     "box": [
+      536,
+      1865,
+      608,
+      1876
+     ],
+     "text": "ger via Adra",
+     "score": 0.9461
+    },
+    {
+     "box": [
+      641,
+      1863,
+      748,
+      1879
+     ],
+     "text": "6-15 a.m. 9-35 p.m.",
+     "score": 0.9972
+    },
+    {
+     "box": [
+      526,
+      1872,
+      621,
+      1885
+     ],
+     "text": "Nagpur Passenger",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      536,
+      1881,
+      625,
+      1892
+     ],
+     "text": "(13 Dn-14 Up)",
+     "score": 0.9715
+    },
+    {
+     "box": [
+      641,
+      1880,
+      747,
+      1894
+     ],
+     "text": "7-00 a.m. 10-00 p.m",
+     "score": 0.99
+    },
+    {
+     "box": [
+      525,
+      1887,
+      623,
+      1902
+     ],
+     "text": "Nagpur Passenger",
+     "score": 0.9858
+    },
+    {
+     "box": [
+      534,
+      1899,
+      626,
+      1909
+     ],
+     "text": "(11 Dn.-12 Up)",
+     "score": 0.9885
+    },
+    {
+     "box": [
+      644,
+      1896,
+      747,
+      1911
+     ],
+     "text": "5-53 p.m. 9-25 a.m.",
+     "score": 0.9882
+    },
+    {
+     "box": [
+      526,
+      1904,
+      621,
+      1920
+     ],
+     "text": "Gomoh Passenger",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      526,
+      1914,
+      607,
+      1926
+     ],
+     "text": "Purl Passenger",
+     "score": 0.9432
+    },
+    {
+     "box": [
+      640,
+      1906,
+      746,
+      1920
+     ],
+     "text": "9-10 p.m. 7-20 a.m",
+     "score": 0.9838
+    },
+    {
+     "box": [
+      640,
+      1914,
+      748,
+      1929
+     ],
+     "text": "6-00 a.m. 10-15 p.m",
+     "score": 0.9888
+    },
+    {
+     "box": [
+      526,
+      1923,
+      590,
+      1935
+     ],
+     "text": "Vizag Town",
+     "score": 0.9922
+    },
+    {
+     "box": [
+      536,
+      1931,
+      589,
+      1943
+     ],
+     "text": "Passenger",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      642,
+      1932,
+      749,
+      1944
+     ],
+     "text": "4-47 p.m. 12-50 p.m.",
+     "score": 0.9884
+    },
+    {
+     "box": [
+      527,
+      1940,
+      594,
+      1951
+     ],
+     "text": "SEALDAH-",
+     "score": 0.9782
+    },
+    {
+     "box": [
+      598,
+      1938,
+      749,
+      1954
+     ],
+     "text": "BENGAL ASSAM RAILWAY",
+     "score": 0.9733
+    },
+    {
+     "box": [
+      525,
+      1947,
+      612,
+      1962
+     ],
+     "text": "Darjeeling Mal",
+     "score": 0.9161
+    },
+    {
+     "box": [
+      638,
+      1949,
+      690,
+      1961
+     ],
+     "text": "1-30 a.m",
+     "score": 0.928
+    },
+    {
+     "box": [
+      695,
+      1951,
+      746,
+      1961
+     ],
+     "text": "8-30 p.m",
+     "score": 0.9083
+    },
+    {
+     "box": [
+      527,
+      1958,
+      590,
+      1969
+     ],
+     "text": "Assam Mail",
+     "score": 0.9635
+    },
+    {
+     "box": [
+      640,
+      1959,
+      687,
+      1970
+     ],
+     "text": "2-30 p.m",
+     "score": 0.9256
+    },
+    {
+     "box": [
+      695,
+      1960,
+      746,
+      1970
+     ],
+     "text": "1-30 0.m",
+     "score": 0.944
+    },
+    {
+     "box": [
+      526,
+      1965,
+      586,
+      1978
+     ],
+     "text": "Chittagong",
+     "score": 0.9967
+    },
+    {
+     "box": [
+      537,
+      1975,
+      579,
+      1985
+     ],
+     "text": "Express",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      645,
+      1974,
+      747,
+      1987
+     ],
+     "text": "9-30 p.m. 6-30 a.m.",
+     "score": 0.9878
+    },
+    {
+     "box": [
+      526,
+      1982,
+      608,
+      1995
+     ],
+     "text": "Dacca expresa",
+     "score": 0.8816
+    },
+    {
+     "box": [
+      639,
+      1981,
+      748,
+      1997
+     ],
+     "text": "6-15 a.m 10-00 p.m.",
+     "score": 0.9701
+    },
+    {
+     "box": [
+      527,
+      1992,
+      592,
+      2002
+     ],
+     "text": "Surma Mall",
+     "score": 0.9816
+    },
+    {
+     "box": [
+      639,
+      1990,
+      748,
+      2005
+     ],
+     "text": "5-45 D.m. 9-00 a.24.",
+     "score": 0.7689
+    },
+    {
+     "box": [
+      527,
+      2001,
+      598,
+      2011
+     ],
+     "text": "North Bengal",
+     "score": 0.9779
+    },
+    {
+     "box": [
+      534,
+      2010,
+      582,
+      2020
+     ],
+     "text": "Express",
+     "score": 0.9973
+    },
+    {
+     "box": [
+      642,
+      2008,
+      691,
+      2020
+     ],
+     "text": "5-45 a.m",
+     "score": 0.9822
+    },
+    {
+     "box": [
+      697,
+      2008,
+      747,
+      2020
+     ],
+     "text": "9-30 p.m",
+     "score": 0.9844
+    },
+    {
+     "box": [
+      526,
+      2017,
+      618,
+      2029
+     ],
+     "text": "Barisal Express",
+     "score": 0.9807
+    },
+    {
+     "box": [
+      624,
+      2015,
+      689,
+      2030
+     ],
+     "text": "11-35 am.",
+     "score": 0.9226
+    },
+    {
+     "box": [
+      696,
+      2016,
+      747,
+      2030
+     ],
+     "text": "2-10 p.m",
+     "score": 0.9942
+    },
+    {
+     "box": [
+      527,
+      2026,
+      597,
+      2036
+     ],
+     "text": "Passenger to",
+     "score": 0.9963
+    },
+    {
+     "box": [
+      536,
+      2033,
+      625,
+      2046
+     ],
+     "text": "Moghalsarai Ex-",
+     "score": 0.8868
+    },
+    {
+     "box": [
+      536,
+      2042,
+      624,
+      2055
+     ],
+     "text": "press thence to",
+     "score": 0.9893
+    },
+    {
+     "box": [
+      537,
+      2051,
+      567,
+      2062
+     ],
+     "text": "Delhi",
+     "score": 0.9524
+    },
+    {
+     "box": [
+      641,
+      2051,
+      688,
+      2062
+     ],
+     "text": "4-20 p.m",
+     "score": 0.985
+    },
+    {
+     "box": [
+      689,
+      2051,
+      746,
+      2062
+     ],
+     "text": "1-50 p.m",
+     "score": 0.9375
+    },
+    {
+     "box": [
+      526,
+      2059,
+      637,
+      2071
+     ],
+     "text": "(A) Alr-conditioned",
+     "score": 0.9964
+    },
+    {
+     "box": [
+      632,
+      2060,
+      750,
+      2069
+     ],
+     "text": "first class coach rune",
+     "score": 0.9382
+    },
+    {
+     "box": [
+      537,
+      2067,
+      634,
+      2080
+     ],
+     "text": "between Howrah",
+     "score": 0.9783
+    },
+    {
+     "box": [
+      633,
+      2067,
+      720,
+      2077
+     ],
+     "text": "and Bomhay",
+     "score": 0.9305
+    },
+    {
+     "box": [
+      717,
+      2068,
+      750,
+      2079
+     ],
+     "text": "and",
+     "score": 1.0
+    },
+    {
+     "box": [
+      537,
+      2076,
+      750,
+      2089
+     ],
+     "text": "Howrah & Delhi as per details shown",
+     "score": 0.9647
+    },
+    {
+     "box": [
+      538,
+      2086,
+      579,
+      2097
+     ],
+     "text": "below:",
+     "score": 0.9942
+    },
+    {
+     "box": [
+      526,
+      2093,
+      750,
+      2106
+     ],
+     "text": "Howrah-Delhl-Ex Howrah on Tuesdays,",
+     "score": 0.975
+    },
+    {
+     "box": [
+      537,
+      2104,
+      678,
+      2113
+     ],
+     "text": "Thursdays and Saturdays",
+     "score": 0.9973
+    },
+    {
+     "box": [
+      527,
+      2111,
+      675,
+      2123
+     ],
+     "text": "Delht-Howrah-Ex. Delhi",
+     "score": 0.9407
+    },
+    {
+     "box": [
+      676,
+      2112,
+      689,
+      2120
+     ],
+     "text": "on",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      700,
+      2112,
+      749,
+      2122
+     ],
+     "text": "Mondays,",
+     "score": 0.9936
+    },
+    {
+     "box": [
+      536,
+      2119,
+      677,
+      2132
+     ],
+     "text": "Thursdays and Saturdays.",
+     "score": 0.9687
+    },
+    {
+     "box": [
+      526,
+      2127,
+      749,
+      2140
+     ],
+     "text": "Howrah-Bomhay-Ex. Howrah on Wednes-",
+     "score": 0.9771
+    },
+    {
+     "box": [
+      537,
+      2138,
+      646,
+      2148
+     ],
+     "text": "days and Saturdays",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      526,
+      2145,
+      688,
+      2157
+     ],
+     "text": "Bombay-Howrah-Ex. Bombay",
+     "score": 0.9916
+    },
+    {
+     "box": [
+      692,
+      2145,
+      716,
+      2156
+     ],
+     "text": "on",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      718,
+      2144,
+      750,
+      2157
+     ],
+     "text": "Mon-",
+     "score": 0.9956
+    },
+    {
+     "box": [
+      536,
+      2154,
+      638,
+      2166
+     ],
+     "text": "days and Pridays.",
+     "score": 0.9733
+    },
+    {
+     "box": [
+      528,
+      2163,
+      642,
+      2173
+     ],
+     "text": "(R) Restaurant Cars",
+     "score": 0.9937
+    }
+   ],
+   "text": "in all cases Arrival. Departure. Delhi Mail via Grand Chord (A) (R) . 12-00 noon 6-25 P.M. Bombay Mail via Grand Chord (A) (R) 2-45 p.m 10-00 p.m. Punjab Mail via Main Line (R) 12-10 p.m. 8-45 p.m. Toolan Express via Grand Chord 5-05 p.m. 11-00 a.m. Deini Express via Main Line 6-45 a.m. 10-30 p.m. Doon Express via Grand Chord 7-55 a.m. 8-00 p.m. Punjab Express via Main Line 10-15 p.m. 12-00 noon Loop Express to Dinapore via Sahlogunj 10-45 a.m. 7-30 p.m. Mogamen Express via Main Line 10-35 a.m 6-35 p.m Moghalsaral Pas senger via Main Line 7-25 a.m. 10-05 p.m. Mokameh Passenger via Sahibgunj Passenger to Bar- 9-10 p.m. 8-35 a.m. harwa via Sahibgunj Loop 4-05 p.m. 1-55 p.m. HOWRAH-BENGAL-NAGPUR Bombay Mail RAILWAY 11-10 a.m 4-55 0.m. Madras Mall 12-10 p.m 5-35 p.m Puri Express 8-00 a.m 8-50 p.m Ranchi Fast Tatanagar Passen- Passenger 5-15 a.m. 9-15 p.m. ger via Adra 6-15 a.m. 9-35 p.m. Nagpur Passenger (13 Dn-14 Up) 7-00 a.m. 10-00 p.m Nagpur Passenger (11 Dn.-12 Up) 5-53 p.m. 9-25 a.m. Gomoh Passenger Purl Passenger 9-10 p.m. 7-20 a.m 6-00 a.m. 10-15 p.m Vizag Town Passenger 4-47 p.m. 12-50 p.m. SEALDAH- BENGAL ASSAM RAILWAY Darjeeling Mal 1-30 a.m 8-30 p.m Assam Mail 2-30 p.m 1-30 0.m Chittagong Express 9-30 p.m. 6-30 a.m. Dacca expresa 6-15 a.m 10-00 p.m. Surma Mall 5-45 D.m. 9-00 a.24. North Bengal Express 5-45 a.m 9-30 p.m Barisal Express 11-35 am. 2-10 p.m Passenger to Moghalsarai Express thence to Delhi 4-20 p.m 1-50 p.m (A) Alr-conditioned first class coach rune between Howrah and Bomhay and Howrah & Delhi as per details shown below: Howrah-Delhl-Ex Howrah on Tuesdays, Thursdays and Saturdays Delht-Howrah-Ex. Delhi on Mondays, Thursdays and Saturdays. Howrah-Bomhay-Ex. Howrah on Wednesdays and Saturdays Bombay-Howrah-Ex. Bombay on Mondays and Pridays. (R) Restaurant Cars",
+   "ocr_score": 0.9642,
+   "slices": 1
+  },
+  {
+   "box": [
+    755.8,
+    1630.3,
+    980.3,
+    1667.1
+   ],
+   "conf": 0.5687,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "headline:0.36"
+   ],
+   "id": "r086",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      749,
+      1624,
+      986,
+      1672
+     ],
+     "text": "Weather Chart",
+     "score": 0.9978
+    }
+   ],
+   "text": "Weather Chart",
+   "ocr_score": 0.9978,
+   "slices": 1
+  },
+  {
+   "box": [
+    773.2,
+    1674.3,
+    965.0,
+    1705.6
+   ],
+   "conf": 0.4395,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-headline:0.36"
+   ],
+   "id": "r087",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      779,
+      1675,
+      956,
+      1691
+     ],
+     "text": "Thundershowers Likely In",
+     "score": 0.9958
+    },
+    {
+     "box": [
+      809,
+      1690,
+      926,
+      1704
+     ],
+     "text": "North-West India",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      886,
+      1704,
+      969,
+      1710
+     ],
+     "text": "POONA 4nL 9",
+     "score": 0.8796
+    }
+   ],
+   "text": "Thundershowers Likely In North-West India POONA 4nL 9",
+   "ocr_score": 0.9584,
+   "slices": 1
+  },
+  {
+   "box": [
+    754.4,
+    1723.9,
+    981.5,
+    1796.1
+   ],
+   "conf": 0.6449,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r088",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      755,
+      1720,
+      904,
+      1731
+     ],
+     "text": "mary for Tuesday, the 9th",
+     "score": 0.9957
+    },
+    {
+     "box": [
+      904,
+      1721,
+      934,
+      1730
+     ],
+     "text": "April.",
+     "score": 0.9837
+    },
+    {
+     "box": [
+      766,
+      1728,
+      894,
+      1739
+     ],
+     "text": "Thundershowershave",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      905,
+      1729,
+      932,
+      1738
+     ],
+     "text": "been",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      943,
+      1729,
+      980,
+      1738
+     ],
+     "text": "nearly",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      755,
+      1736,
+      981,
+      1748
+     ],
+     "text": "general in North-East India and along the",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      757,
+      1744,
+      980,
+      1756
+     ],
+     "text": "hills of the United Provinces, and local",
+     "score": 0.9828
+    },
+    {
+     "box": [
+      755,
+      1752,
+      981,
+      1764
+     ],
+     "text": "in the plains of the East United Provinces.",
+     "score": 0.9951
+    },
+    {
+     "box": [
+      757,
+      1762,
+      978,
+      1771
+     ],
+     "text": "Light thundershowers have also occurred",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      755,
+      1769,
+      980,
+      1781
+     ],
+     "text": "at a few stations in the East Central Pro-",
+     "score": 0.9946
+    },
+    {
+     "box": [
+      754,
+      1777,
+      981,
+      1789
+     ],
+     "text": "vinces, South Hyderabad and Bouth-East",
+     "score": 0.9594
+    },
+    {
+     "box": [
+      755,
+      1787,
+      796,
+      1796
+     ],
+     "text": "Madras",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      893,
+      1795,
+      978,
+      1801
+     ],
+     "text": "markediy ahove",
+     "score": 0.9111
+    }
+   ],
+   "text": "mary for Tuesday, the 9th April. Thundershowershave been nearly general in North-East India and along the hills of the United Provinces, and local in the plains of the East United Provinces. Light thundershowers have also occurred at a few stations in the East Central Provinces, South Hyderabad and Bouth-East Madras markediy ahove",
+   "ocr_score": 0.9859,
+   "slices": 1
+  },
+  {
+   "box": [
+    755.7,
+    1709.9,
+    980.5,
+    1732.1
+   ],
+   "conf": 0.4504,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r089",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      887,
+      1703,
+      967,
+      1714
+     ],
+     "text": "POONA, Apl. 9.",
+     "score": 0.9284
+    },
+    {
+     "box": [
+      768,
+      1711,
+      847,
+      1722
+     ],
+     "text": "The following",
+     "score": 0.9979
+    },
+    {
+     "box": [
+      852,
+      1712,
+      863,
+      1721
+     ],
+     "text": "is",
+     "score": 0.9551
+    },
+    {
+     "box": [
+      868,
+      1711,
+      897,
+      1722
+     ],
+     "text": "daily",
+     "score": 0.9853
+    },
+    {
+     "box": [
+      903,
+      1713,
+      946,
+      1722
+     ],
+     "text": "weather",
+     "score": 1.0
+    },
+    {
+     "box": [
+      952,
+      1713,
+      978,
+      1722
+     ],
+     "text": "sum-",
+     "score": 0.993
+    },
+    {
+     "box": [
+      758,
+      1721,
+      855,
+      1730
+     ],
+     "text": "mary for Tuesday,",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      859,
+      1721,
+      900,
+      1730
+     ],
+     "text": "the 9th",
+     "score": 0.9792
+    },
+    {
+     "box": [
+      905,
+      1721,
+      934,
+      1730
+     ],
+     "text": "April.",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      768,
+      1729,
+      853,
+      1738
+     ],
+     "text": "Thundershowers",
+     "score": 1.0
+    },
+    {
+     "box": [
+      865,
+      1729,
+      890,
+      1737
+     ],
+     "text": "have",
+     "score": 1.0
+    },
+    {
+     "box": [
+      906,
+      1729,
+      931,
+      1737
+     ],
+     "text": "been",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      944,
+      1729,
+      979,
+      1738
+     ],
+     "text": "nearly",
+     "score": 0.9999
+    }
+   ],
+   "text": "POONA, Apl. 9. The following is daily weather summary for Tuesday, the 9th April. Thundershowers have been nearly",
+   "ocr_score": 0.9874,
+   "slices": 1
+  },
+  {
+   "box": [
+    754.3,
+    1794.4,
+    980.8,
+    1821.6
+   ],
+   "conf": 0.7194,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r090",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      758,
+      1789,
+      796,
+      1795
+     ],
+     "text": "Madras.",
+     "score": 0.8463
+    },
+    {
+     "box": [
+      768,
+      1794,
+      979,
+      1804
+     ],
+     "text": "Day temperatures were markedly above",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      757,
+      1803,
+      979,
+      1813
+     ],
+     "text": "normal in the North-West Prontfer Pro-",
+     "score": 0.9903
+    },
+    {
+     "box": [
+      758,
+      1812,
+      928,
+      1820
+     ],
+     "text": "vince. Kashmir and the Punjab.",
+     "score": 0.9845
+    },
+    {
+     "box": [
+      766,
+      1818,
+      979,
+      1827
+     ],
+     "text": "Forecast until the 1oth evening: Thun-",
+     "score": 0.9219
+    }
+   ],
+   "text": "Madras. Day temperatures were markedly above normal in the North-West Prontfer Province. Kashmir and the Punjab. Forecast until the 1oth evening: Thun-",
+   "ocr_score": 0.9485,
+   "slices": 1
+  },
+  {
+   "box": [
+    754.4,
+    1819.3,
+    981.0,
+    1878.5
+   ],
+   "conf": 0.8385,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r091",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      758,
+      1813,
+      839,
+      1821
+     ],
+     "text": "vince,Kashmir",
+     "score": 0.9946
+    },
+    {
+     "box": [
+      839,
+      1813,
+      928,
+      1821
+     ],
+     "text": "and the Punjab.",
+     "score": 0.9768
+    },
+    {
+     "box": [
+      763,
+      1819,
+      937,
+      1830
+     ],
+     "text": "Forecast until the 10th evening",
+     "score": 0.9884
+    },
+    {
+     "box": [
+      942,
+      1817,
+      980,
+      1830
+     ],
+     "text": "Thun-",
+     "score": 0.9912
+    },
+    {
+     "box": [
+      755,
+      1835,
+      980,
+      1846
+     ],
+     "text": "East Indis, and at a few stations in the",
+     "score": 0.9917
+    },
+    {
+     "box": [
+      755,
+      1842,
+      980,
+      1855
+     ],
+     "text": "East United Provinces, Kashmir and the",
+     "score": 0.9897
+    }
+   ],
+   "text": "vince,Kashmir and the Punjab. Forecast until the 10th evening Thun- East Indis, and at a few stations in the East United Provinces, Kashmir and the",
+   "ocr_score": 0.9887,
+   "slices": 1
+  },
+  {
+   "box": [
+    754.5,
+    1876.9,
+    980.9,
+    1931.5
+   ],
+   "conf": 0.8518,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r092",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      756,
+      1870,
+      881,
+      1879
+     ],
+     "text": "West United Provinces.",
+     "score": 0.9894
+    },
+    {
+     "box": [
+      760,
+      1875,
+      887,
+      1886
+     ],
+     "text": "Following is the daily",
+     "score": 0.9647
+    },
+    {
+     "box": [
+      897,
+      1876,
+      979,
+      1887
+     ],
+     "text": "weather chart",
+     "score": 0.9676
+    },
+    {
+     "box": [
+      891,
+      1884,
+      979,
+      1896
+     ],
+     "text": "andminimum",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      758,
+      1895,
+      860,
+      1902
+     ],
+     "text": "temperaturesand",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      865,
+      1893,
+      937,
+      1904
+     ],
+     "text": "rainfallin",
+     "score": 0.9944
+    },
+    {
+     "box": [
+      938,
+      1895,
+      978,
+      1902
+     ],
+     "text": "inches",
+     "score": 0.9727
+    },
+    {
+     "box": [
+      755,
+      1900,
+      979,
+      1913
+     ],
+     "text": "during the past 24 hours from the 1st",
+     "score": 0.9848
+    },
+    {
+     "box": [
+      754,
+      1908,
+      980,
+      1922
+     ],
+     "text": "April and departure from normal recorded",
+     "score": 0.9853
+    },
+    {
+     "box": [
+      754,
+      1916,
+      907,
+      1931
+     ],
+     "text": "at 8 A.M. I. S. T. on April 9.",
+     "score": 0.9304
+    }
+   ],
+   "text": "West United Provinces. Following is the daily weather chart andminimum temperaturesand rainfallin inches during the past 24 hours from the 1st April and departure from normal recorded at 8 A.M. I. S. T. on April 9.",
+   "ocr_score": 0.9786,
+   "slices": 1
+  },
+  {
+   "box": [
+    754.2,
+    1932.6,
+    985.4,
+    2252.2
+   ],
+   "conf": 0.8293,
+   "source_label": "table",
+   "group": "table",
+   "alt_labels": [],
+   "id": "r093",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      779,
+      1933,
+      813,
+      1945
+     ],
+     "text": "Temp.",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      817,
+      1934,
+      832,
+      1945
+     ],
+     "text": "in",
+     "score": 0.9746
+    },
+    {
+     "box": [
+      834,
+      1933,
+      869,
+      1945
+     ],
+     "text": "Shade",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      907,
+      1934,
+      949,
+      1945
+     ],
+     "text": "Rainfall",
+     "score": 0.9721
+    },
+    {
+     "box": [
+      839,
+      1963,
+      856,
+      1992
+     ],
+     "text": "siaa",
+     "score": 0.6896
+    },
+    {
+     "box": [
+      866,
+      1964,
+      877,
+      1988
+     ],
+     "text": "Min",
+     "score": 0.9393
+    },
+    {
+     "box": [
+      888,
+      1952,
+      904,
+      1997
+     ],
+     "text": "Pa 1s4",
+     "score": 0.4757
+    },
+    {
+     "box": [
+      899,
+      1956,
+      912,
+      1995
+     ],
+     "text": "ours",
+     "score": 0.8782
+    },
+    {
+     "box": [
+      921,
+      1961,
+      931,
+      1991
+     ],
+     "text": "Sine",
+     "score": 0.6531
+    },
+    {
+     "box": [
+      927,
+      1954,
+      943,
+      1995
+     ],
+     "text": "a1",
+     "score": 0.6436
+    },
+    {
+     "box": [
+      948,
+      1947,
+      962,
+      2005
+     ],
+     "text": "Deprom",
+     "score": 0.7411
+    },
+    {
+     "box": [
+      961,
+      1957,
+      971,
+      1999
+     ],
+     "text": "Normn",
+     "score": 0.7316
+    },
+    {
+     "box": [
+      919,
+      2015,
+      925,
+      2025
+     ],
+     "text": "0",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      963,
+      2014,
+      970,
+      2026
+     ],
+     "text": "0",
+     "score": 0.9794
+    },
+    {
+     "box": [
+      766,
+      2018,
+      773,
+      2042
+     ],
+     "text": "\u4e09",
+     "score": 0.2148
+    },
+    {
+     "box": [
+      840,
+      2029,
+      848,
+      2042
+     ],
+     "text": "1",
+     "score": 0.9971
+    },
+    {
+     "box": [
+      888,
+      2054,
+      894,
+      2065
+     ],
+     "text": "0",
+     "score": 0.9922
+    },
+    {
+     "box": [
+      916,
+      2037,
+      926,
+      2067
+     ],
+     "text": "000",
+     "score": 0.9719
+    },
+    {
+     "box": [
+      942,
+      2039,
+      952,
+      2067
+     ],
+     "text": "+++",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      810,
+      2081,
+      819,
+      2090
+     ],
+     "text": "151",
+     "score": 0.5752
+    },
+    {
+     "box": [
+      883,
+      2080,
+      890,
+      2090
+     ],
+     "text": "1",
+     "score": 0.9934
+    },
+    {
+     "box": [
+      786,
+      2099,
+      791,
+      2107
+     ],
+     "text": "e",
+     "score": 0.5117
+    },
+    {
+     "box": [
+      789,
+      2079,
+      801,
+      2108
+     ],
+     "text": "axi",
+     "score": 0.5743
+    },
+    {
+     "box": [
+      888,
+      2086,
+      895,
+      2108
+     ],
+     "text": ":00",
+     "score": 0.8677
+    },
+    {
+     "box": [
+      943,
+      2072,
+      953,
+      2130
+     ],
+     "text": "1+++1+",
+     "score": 0.9946
+    },
+    {
+     "box": [
+      962,
+      2037,
+      971,
+      2144
+     ],
+     "text": "0000321000",
+     "score": 0.8248
+    },
+    {
+     "box": [
+      813,
+      2110,
+      836,
+      2135
+     ],
+     "text": "Dd.",
+     "score": 0.6013
+    },
+    {
+     "box": [
+      835,
+      2106,
+      848,
+      2150
+     ],
+     "text": "1111",
+     "score": 0.7831
+    },
+    {
+     "box": [
+      923,
+      2012,
+      935,
+      2242
+     ],
+     "text": "600800004650400000000010530",
+     "score": 0.8286
+    },
+    {
+     "box": [
+      840,
+      2178,
+      847,
+      2192
+     ],
+     "text": "1",
+     "score": 0.9623
+    },
+    {
+     "box": [
+      801,
+      2187,
+      814,
+      2200
+     ],
+     "text": "hi",
+     "score": 0.991
+    },
+    {
+     "box": [
+      887,
+      2193,
+      896,
+      2234
+     ],
+     "text": "001",
+     "score": 0.9283
+    },
+    {
+     "box": [
+      916,
+      2194,
+      926,
+      2233
+     ],
+     "text": "007",
+     "score": 0.5641
+    },
+    {
+     "box": [
+      943,
+      2156,
+      953,
+      2233
+     ],
+     "text": "11+1+1++",
+     "score": 0.9906
+    },
+    {
+     "box": [
+      963,
+      2154,
+      972,
+      2233
+     ],
+     "text": "00000000",
+     "score": 0.9335
+    }
+   ],
+   "text": "Temp. in Shade Rainfall siaa Min Pa 1s4 ours Sine a1 Deprom Normn 0 0 \u4e09 1 0 000 +++ 151 1 e axi :00 1+++1+ 0000321000 Dd. 1111 600800004650400000000010530 1 hi 001 007 11+1+1++ 00000000",
+   "ocr_score": 0.8221,
+   "slices": 1
+  },
+  {
+   "box": [
+    524.1,
+    2176.7,
+    753.2,
+    2255.3
+   ],
+   "conf": 0.4622,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r094",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      556,
+      2181,
+      721,
+      2195
+     ],
+     "text": "AIRWAYS TIME TABLE",
+     "score": 0.9974
+    },
+    {
+     "box": [
+      596,
+      2199,
+      681,
+      2213
+     ],
+     "text": "Bengal Time",
+     "score": 0.9805
+    },
+    {
+     "box": [
+      528,
+      2213,
+      749,
+      2225
+     ],
+     "text": "DUM DUM INDIAN NATIONALAIRWAYS",
+     "score": 0.9777
+    },
+    {
+     "box": [
+      648,
+      2223,
+      689,
+      2233
+     ],
+     "text": "Arrival.",
+     "score": 0.996
+    },
+    {
+     "box": [
+      693,
+      2223,
+      748,
+      2233
+     ],
+     "text": "Departure",
+     "score": 1.0
+    },
+    {
+     "box": [
+      529,
+      2232,
+      616,
+      2241
+     ],
+     "text": "\"East Indiaman\"",
+     "score": 0.9752
+    },
+    {
+     "box": [
+      635,
+      2230,
+      688,
+      2243
+     ],
+     "text": "12-55 p.m.",
+     "score": 0.9377
+    },
+    {
+     "box": [
+      695,
+      2232,
+      748,
+      2241
+     ],
+     "text": "15-30 p.m.",
+     "score": 0.9255
+    },
+    {
+     "box": [
+      529,
+      2241,
+      614,
+      2251
+     ],
+     "text": "(Calcutta-Delhi)",
+     "score": 0.9849
+    }
+   ],
+   "text": "AIRWAYS TIME TABLE Bengal Time DUM DUM INDIAN NATIONALAIRWAYS Arrival. Departure \"East Indiaman\" 12-55 p.m. 15-30 p.m. (Calcutta-Delhi)",
+   "ocr_score": 0.975,
+   "slices": 1
+  }
+ ]
+}

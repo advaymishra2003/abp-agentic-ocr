@@ -1,0 +1,10387 @@
+{
+ "issue": "1946__04_April__07",
+ "file": "ABP_1946-04-07_page11.jpg",
+ "image": "data/raw/1946/04_April/07/ABP_1946-04-07_page11.jpg",
+ "mode": "region",
+ "metadata": {
+  "date": "1946-04-07",
+  "day": "Sunday",
+  "page": 11,
+  "issue_no": 96,
+  "volume": "LXXVIII",
+  "edition": "TOWN EDITION",
+  "bengali_date": "CHAITRA 24, 1352 B.S.",
+  "is_sunday_edition": true
+ },
+ "seconds": 576.1,
+ "regions": [
+  {
+   "box": [
+    74.9,
+    54.1,
+    190.1,
+    80.1
+   ],
+   "conf": 0.4921,
+   "source_label": "page-number",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r001",
+   "ocr": false
+  },
+  {
+   "box": [
+    50.8,
+    94.7,
+    498.8,
+    919.1
+   ],
+   "conf": 0.8637,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r002",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      114,
+      654,
+      368,
+      687
+     ],
+     "text": "Fhat inimitable Frayrance!",
+     "score": 0.9931
+    },
+    {
+     "box": [
+      116,
+      687,
+      448,
+      703
+     ],
+     "text": "f'hat exhilerating fragranee of \"Oo\u010dota\" wnicn is its distinctive",
+     "score": 0.9045
+    },
+    {
+     "box": [
+      117,
+      706,
+      200,
+      716
+     ],
+     "text": "pon-availabiiity",
+     "score": 0.9273
+    },
+    {
+     "box": [
+      211,
+      698,
+      448,
+      711
+     ],
+     "text": "Impaired to some extent on account of the",
+     "score": 0.9635
+    },
+    {
+     "box": [
+      114,
+      712,
+      450,
+      729
+     ],
+     "text": "Since the termination of the war these special ingredients are",
+     "score": 0.9484
+    },
+    {
+     "box": [
+      115,
+      721,
+      450,
+      737
+     ],
+     "text": "\u00c9ncreasingly obtainable and once again your rastidioua taste",
+     "score": 0.8695
+    },
+    {
+     "box": [
+      115,
+      729,
+      293,
+      744
+     ],
+     "text": "will be sattsfled by the original",
+     "score": 0.9217
+    },
+    {
+     "box": [
+      288,
+      732,
+      357,
+      744
+     ],
+     "text": " uninipaired",
+     "score": 0.9128
+    },
+    {
+     "box": [
+      359,
+      733,
+      448,
+      745
+     ],
+     "text": "andpleasing",
+     "score": 0.9858
+    },
+    {
+     "box": [
+      124,
+      741,
+      415,
+      823
+     ],
+     "text": "COCOLA",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      172,
+      816,
+      299,
+      840
+     ],
+     "text": "HAIR",
+     "score": 0.8957
+    },
+    {
+     "box": [
+      125,
+      847,
+      462,
+      904
+     ],
+     "text": "JEWEL OF INDIA:CALCUTTA",
+     "score": 0.981
+    }
+   ],
+   "text": "Fhat inimitable Frayrance! f'hat exhilerating fragranee of \"Oo\u010dota\" wnicn is its distinctive pon-availabiiity Impaired to some extent on account of the Since the termination of the war these special ingredients are \u00c9ncreasingly obtainable and once again your rastidioua taste will be sattsfled by the original uninipaired andpleasing COCOLA HAIR JEWEL OF INDIA:CALCUTTA",
+   "ocr_score": 0.9419,
+   "slices": 1
+  },
+  {
+   "box": [
+    685.3,
+    63.8,
+    1024.2,
+    90.5
+   ],
+   "conf": 0.551,
+   "source_label": "folio",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r003",
+   "ocr": false
+  },
+  {
+   "box": [
+    872.2,
+    64.7,
+    1022.4,
+    90.2
+   ],
+   "conf": 0.2994,
+   "source_label": "contact-info",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r004",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      866,
+      68,
+      1021,
+      85
+     ],
+     "text": "BAZAR PATRIKA",
+     "score": 0.9989
+    }
+   ],
+   "text": "BAZAR PATRIKA",
+   "ocr_score": 0.9989,
+   "slices": 1
+  },
+  {
+   "box": [
+    1545.2,
+    67.3,
+    1648.7,
+    92.0
+   ],
+   "conf": 0.6376,
+   "source_label": "page-number",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r005",
+   "ocr": false
+  },
+  {
+   "box": [
+    518.9,
+    100.3,
+    1194.9,
+    156.7
+   ],
+   "conf": 0.7113,
+   "source_label": "headline",
+   "group": "headline",
+   "alt_labels": [
+    "section-title:0.40"
+   ],
+   "id": "r006",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      519,
+      97,
+      1192,
+      151
+     ],
+     "text": "BOOKS AND REVIEWS",
+     "score": 0.9998
+    }
+   ],
+   "text": "BOOKS AND REVIEWS",
+   "ocr_score": 0.9998,
+   "slices": 1
+  },
+  {
+   "box": [
+    1216.1,
+    108.9,
+    1666.7,
+    618.7
+   ],
+   "conf": 0.9522,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r007",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1286,
+      127,
+      1634,
+      159
+     ],
+     "text": "a Building or a Factory",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1280,
+      161,
+      1633,
+      193
+     ],
+     "text": "- if it is still a vision...",
+     "score": 0.9695
+    },
+    {
+     "box": [
+      1262,
+      209,
+      1454,
+      228
+     ],
+     "text": "FEDERAL ENGINEERING CO.",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      1245,
+      247,
+      1443,
+      262
+     ],
+     "text": "Pioneers the needs of the bullders",
+     "score": 0.9841
+    },
+    {
+     "box": [
+      1452,
+      246,
+      1554,
+      265
+     ],
+     "text": "FIRST CLASS",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      1246,
+      261,
+      1438,
+      274
+     ],
+     "text": "and civil engineering contractors.",
+     "score": 0.989
+    },
+    {
+     "box": [
+      1504,
+      265,
+      1582,
+      279
+     ],
+     "text": "Design Office",
+     "score": 0.9574
+    },
+    {
+     "box": [
+      1246,
+      273,
+      1440,
+      287
+     ],
+     "text": "Federal Engineering Co., has at",
+     "score": 0.9901
+    },
+    {
+     "box": [
+      1504,
+      276,
+      1594,
+      291
+     ],
+     "text": "Drawing Office",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1246,
+      287,
+      1441,
+      300
+     ],
+     "text": "ita disposal the vast experiences",
+     "score": 0.9886
+    },
+    {
+     "box": [
+      1484,
+      292,
+      1494,
+      301
+     ],
+     "text": "0",
+     "score": 0.1633
+    },
+    {
+     "box": [
+      1505,
+      289,
+      1572,
+      300
+     ],
+     "text": "Estimating",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1246,
+      298,
+      1440,
+      313
+     ],
+     "text": "of its associated Engineers in",
+     "score": 0.9627
+    },
+    {
+     "box": [
+      1506,
+      300,
+      1578,
+      311
+     ],
+     "text": "Construction",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      1245,
+      311,
+      1441,
+      326
+     ],
+     "text": "progressive design. plannery and",
+     "score": 0.9709
+    },
+    {
+     "box": [
+      1504,
+      309,
+      1574,
+      325
+     ],
+     "text": "Supervision",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      1247,
+      325,
+      1440,
+      339
+     ],
+     "text": "construction of varled types of",
+     "score": 0.9789
+    },
+    {
+     "box": [
+      1454,
+      331,
+      1632,
+      346
+     ],
+     "text": "BOARD OF ENGINEERS:",
+     "score": 0.964
+    },
+    {
+     "box": [
+      1247,
+      339,
+      1441,
+      352
+     ],
+     "text": "civil, architectural, structural as",
+     "score": 0.9879
+    },
+    {
+     "box": [
+      1246,
+      352,
+      1440,
+      365
+     ],
+     "text": "well as mechanical engineering",
+     "score": 0.9926
+    },
+    {
+     "box": [
+      1455,
+      350,
+      1553,
+      363
+     ],
+     "text": "PRESIDENT:-",
+     "score": 0.9629
+    },
+    {
+     "box": [
+      1246,
+      364,
+      1439,
+      377
+     ],
+     "text": "work to supply the needs of to-",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      1481,
+      361,
+      1605,
+      374
+     ],
+     "text": "M. N. Das. Esq.",
+     "score": 0.9289
+    },
+    {
+     "box": [
+      1603,
+      360,
+      1636,
+      374
+     ],
+     "text": "B.Sc.",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      1247,
+      376,
+      1364,
+      390
+     ],
+     "text": "day and to-morrow.",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1481,
+      372,
+      1638,
+      385
+     ],
+     "text": "Hons. (Cal.), B.Sc., Hons.",
+     "score": 0.9243
+    },
+    {
+     "box": [
+      1482,
+      383,
+      1638,
+      397
+     ],
+     "text": "(Glas.), Civil Eng., A.M.L.",
+     "score": 0.9046
+    },
+    {
+     "box": [
+      1247,
+      402,
+      1439,
+      415
+     ],
+     "text": "All technical matters confiden-",
+     "score": 0.9803
+    },
+    {
+     "box": [
+      1482,
+      396,
+      1630,
+      409
+     ],
+     "text": "Mech.E., A.I.M.E. (India).",
+     "score": 0.9574
+    },
+    {
+     "box": [
+      1247,
+      414,
+      1344,
+      427
+     ],
+     "text": "tially dealt with.",
+     "score": 0.9972
+    },
+    {
+     "box": [
+      1456,
+      409,
+      1586,
+      422
+     ],
+     "text": "VICE-PRESIDENT:",
+     "score": 0.993
+    },
+    {
+     "box": [
+      1479,
+      422,
+      1610,
+      435
+     ],
+     "text": "S. C. Mukherjee,",
+     "score": 0.9385
+    },
+    {
+     "box": [
+      1606,
+      422,
+      1635,
+      433
+     ],
+     "text": "Esq.",
+     "score": 0.8973
+    },
+    {
+     "box": [
+      1577,
+      433,
+      1635,
+      445
+     ],
+     "text": "B.A.,B.E",
+     "score": 0.9768
+    },
+    {
+     "box": [
+      1376,
+      453,
+      1452,
+      471
+     ],
+     "text": "CONSULT",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1249,
+      512,
+      1631,
+      554
+     ],
+     "text": "FEDERAL ENGINEERING CO.",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      1247,
+      556,
+      1636,
+      578
+     ],
+     "text": "Managing Agents:\u2014UNION INVESTMENT LIMITED,",
+     "score": 0.9816
+    },
+    {
+     "box": [
+      1245,
+      574,
+      1642,
+      590
+     ],
+     "text": "5, Commercial Buildings, 102, Clive St., Calcutta. Phone : Cal. 5778.",
+     "score": 0.9651
+    },
+    {
+     "box": [
+      1245,
+      590,
+      1300,
+      605
+     ],
+     "text": "U1/5-UPS.",
+     "score": 0.9946
+    }
+   ],
+   "text": "a Building or a Factory - if it is still a vision... FEDERAL ENGINEERING CO. Pioneers the needs of the bullders FIRST CLASS and civil engineering contractors. Design Office Federal Engineering Co., has at Drawing Office ita disposal the vast experiences 0 Estimating of its associated Engineers in Construction progressive design. plannery and Supervision construction of varled types of BOARD OF ENGINEERS: civil, architectural, structural as well as mechanical engineering PRESIDENT:work to supply the needs of to- M. N. Das. Esq. B.Sc. day and to-morrow. Hons. (Cal.), B.Sc., Hons. (Glas.), Civil Eng., A.M.L. All technical matters confiden- Mech.E., A.I.M.E. (India). tially dealt with. VICE-PRESIDENT: S. C. Mukherjee, Esq. B.A.,B.E CONSULT FEDERAL ENGINEERING CO. Managing Agents:\u2014UNION INVESTMENT LIMITED, 5, Commercial Buildings, 102, Clive St., Calcutta. Phone : Cal. 5778. U1/5-UPS.",
+   "ocr_score": 0.9562,
+   "slices": 1
+  },
+  {
+   "box": [
+    518.1,
+    160.7,
+    741.2,
+    219.9
+   ],
+   "conf": 0.855,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [
+    "sub-section-title:0.29"
+   ],
+   "id": "r008",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      515,
+      160,
+      738,
+      174
+     ],
+     "text": "INCOME TAX LAW & PRACTICE IN",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      537,
+      172,
+      739,
+      187
+     ],
+     "text": "BRITISH INDIA: By Anandagopal",
+     "score": 0.9968
+    },
+    {
+     "box": [
+      538,
+      185,
+      598,
+      196
+     ],
+     "text": "Banerjee.",
+     "score": 0.9605
+    },
+    {
+     "box": [
+      598,
+      185,
+      738,
+      196
+     ],
+     "text": "M.A., B.Com. Prabartak",
+     "score": 0.9911
+    },
+    {
+     "box": [
+      537,
+      196,
+      737,
+      207
+     ],
+     "text": "Publishers, 61, Bowhazar Street,",
+     "score": 0.945
+    },
+    {
+     "box": [
+      537,
+      207,
+      646,
+      218
+     ],
+     "text": "Calcutta. Rs. 128-",
+     "score": 0.9473
+    }
+   ],
+   "text": "INCOME TAX LAW & PRACTICE IN BRITISH INDIA: By Anandagopal Banerjee. M.A., B.Com. Prabartak Publishers, 61, Bowhazar Street, Calcutta. Rs. 128-",
+   "ocr_score": 0.9734,
+   "slices": 1
+  },
+  {
+   "box": [
+    744.5,
+    161.4,
+    955.7,
+    176.7
+   ],
+   "conf": 0.3076,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r009",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      746,
+      162,
+      827,
+      175
+     ],
+     "text": "HAND-BOOK",
+     "score": 1.0
+    },
+    {
+     "box": [
+      836,
+      164,
+      858,
+      175
+     ],
+     "text": "OF",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      866,
+      165,
+      916,
+      175
+     ],
+     "text": "SUGAR",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      910,
+      164,
+      961,
+      177
+     ],
+     "text": "& GU",
+     "score": 0.9164
+    },
+    {
+     "box": [
+      760,
+      176,
+      832,
+      182
+     ],
+     "text": "INDUSTRY.",
+     "score": 0.9336
+    }
+   ],
+   "text": "HAND-BOOK OF SUGAR & GU INDUSTRY.",
+   "ocr_score": 0.9699,
+   "slices": 1
+  },
+  {
+   "box": [
+    748.5,
+    164.3,
+    971.7,
+    221.9
+   ],
+   "conf": 0.7914,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r010",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      744,
+      160,
+      827,
+      176
+     ],
+     "text": "HAND-BOOK",
+     "score": 1.0
+    },
+    {
+     "box": [
+      833,
+      161,
+      970,
+      177
+     ],
+     "text": "OF SUGAR & GUR",
+     "score": 0.9568
+    },
+    {
+     "box": [
+      759,
+      174,
+      836,
+      186
+     ],
+     "text": "INDUSTRY:",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      838,
+      173,
+      970,
+      189
+     ],
+     "text": "By H. Bhattacharyya.",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      768,
+      184,
+      968,
+      200
+     ],
+     "text": "Published by the author from 11B,",
+     "score": 0.9844
+    },
+    {
+     "box": [
+      768,
+      196,
+      969,
+      212
+     ],
+     "text": "Fern Road, Ballygunge, Calcutta.",
+     "score": 0.9939
+    },
+    {
+     "box": [
+      770,
+      209,
+      815,
+      221
+     ],
+     "text": "Rs.28",
+     "score": 0.9919
+    }
+   ],
+   "text": "HAND-BOOK OF SUGAR & GUR INDUSTRY: By H. Bhattacharyya. Published by the author from 11B, Fern Road, Ballygunge, Calcutta. Rs.28",
+   "ocr_score": 0.9894,
+   "slices": 1
+  },
+  {
+   "box": [
+    977.3,
+    164.9,
+    1202.5,
+    233.0
+   ],
+   "conf": 0.8413,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r011",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      974,
+      163,
+      1200,
+      180
+     ],
+     "text": "BASANTER RANI: By Nanda Gopal",
+     "score": 0.989
+    },
+    {
+     "box": [
+      997,
+      177,
+      1200,
+      190
+     ],
+     "text": "Sen Gupta. Subir Sishu Grantha-",
+     "score": 0.9946
+    },
+    {
+     "box": [
+      996,
+      187,
+      1199,
+      201
+     ],
+     "text": "mala. General Printers and Pub-",
+     "score": 0.9901
+    },
+    {
+     "box": [
+      996,
+      198,
+      1201,
+      213
+     ],
+     "text": "lishers Ltd., 119, Dhurrumtolla",
+     "score": 0.991
+    },
+    {
+     "box": [
+      997,
+      210,
+      1038,
+      222
+     ],
+     "text": "Street,",
+     "score": 0.9979
+    },
+    {
+     "box": [
+      1047,
+      210,
+      1200,
+      223
+     ],
+     "text": "Calcutta. Price As. -8-",
+     "score": 0.9622
+    },
+    {
+     "box": [
+      999,
+      222,
+      1025,
+      232
+     ],
+     "text": "only.",
+     "score": 0.9498
+    },
+    {
+     "box": [
+      999,
+      232,
+      1029,
+      238
+     ],
+     "text": "ent",
+     "score": 0.5379
+    }
+   ],
+   "text": "BASANTER RANI: By Nanda Gopal Sen Gupta. Subir Sishu Granthamala. General Printers and Publishers Ltd., 119, Dhurrumtolla Street, Calcutta. Price As. -8only. ent",
+   "ocr_score": 0.9266,
+   "slices": 1
+  },
+  {
+   "box": [
+    513.8,
+    218.6,
+    741.1,
+    485.1
+   ],
+   "conf": 0.9559,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r012",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      527,
+      217,
+      651,
+      229
+     ],
+     "text": "How is income tax to",
+     "score": 0.9753
+    },
+    {
+     "box": [
+      650,
+      219,
+      719,
+      229
+     ],
+     "text": "be defined?",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      515,
+      229,
+      644,
+      242
+     ],
+     "text": "has been described by",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      651,
+      229,
+      738,
+      242
+     ],
+     "text": "competent stu-",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      515,
+      240,
+      739,
+      253
+     ],
+     "text": "dents of jurisprudence as the tax on the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      515,
+      252,
+      739,
+      264
+     ],
+     "text": "annual or periodical yield in money or",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      516,
+      264,
+      668,
+      274
+     ],
+     "text": "reducible to money value,",
+     "score": 0.9928
+    },
+    {
+     "box": [
+      665,
+      264,
+      738,
+      274
+     ],
+     "text": "arising from",
+     "score": 0.999
+    },
+    {
+     "box": [
+      515,
+      274,
+      738,
+      287
+     ],
+     "text": "the use of real or personal property or",
+     "score": 1.0
+    },
+    {
+     "box": [
+      515,
+      285,
+      738,
+      297
+     ],
+     "text": "from labour or services rendered bear-",
+     "score": 0.9826
+    },
+    {
+     "box": [
+      515,
+      295,
+      739,
+      308
+     ],
+     "text": "ing in mind that in some cases, e.g., in-",
+     "score": 0.9881
+    },
+    {
+     "box": [
+      515,
+      306,
+      661,
+      319
+     ],
+     "text": "come derived from house",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      661,
+      307,
+      739,
+      320
+     ],
+     "text": "property, the",
+     "score": 0.9547
+    },
+    {
+     "box": [
+      515,
+      318,
+      596,
+      330
+     ],
+     "text": "yield must be",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      596,
+      319,
+      663,
+      329
+     ],
+     "text": "taken as a",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      661,
+      318,
+      739,
+      330
+     ],
+     "text": "bonafide and",
+     "score": 0.9961
+    },
+    {
+     "box": [
+      515,
+      328,
+      709,
+      341
+     ],
+     "text": "not necessarily as the actual yield.",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      705,
+      329,
+      739,
+      340
+     ],
+     "text": "The",
+     "score": 1.0
+    },
+    {
+     "box": [
+      515,
+      340,
+      739,
+      352
+     ],
+     "text": "Income Tax was introduced into India",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      515,
+      351,
+      648,
+      363
+     ],
+     "text": "by the British in 1860.",
+     "score": 0.9933
+    },
+    {
+     "box": [
+      643,
+      350,
+      738,
+      362
+     ],
+     "text": "The system of",
+     "score": 1.0
+    },
+    {
+     "box": [
+      513,
+      359,
+      577,
+      375
+     ],
+     "text": "assessment",
+     "score": 0.999
+    },
+    {
+     "box": [
+      591,
+      361,
+      622,
+      375
+     ],
+     "text": "went",
+     "score": 1.0
+    },
+    {
+     "box": [
+      637,
+      362,
+      683,
+      373
+     ],
+     "text": "through",
+     "score": 1.0
+    },
+    {
+     "box": [
+      699,
+      362,
+      738,
+      373
+     ],
+     "text": "radical",
+     "score": 1.0
+    },
+    {
+     "box": [
+      516,
+      373,
+      578,
+      382
+     ],
+     "text": "changes in",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      576,
+      372,
+      666,
+      385
+     ],
+     "text": "1916 and 1918.",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      664,
+      374,
+      694,
+      384
+     ],
+     "text": "An",
+     "score": 1.0
+    },
+    {
+     "box": [
+      701,
+      374,
+      738,
+      384
+     ],
+     "text": "expert",
+     "score": 1.0
+    },
+    {
+     "box": [
+      515,
+      383,
+      739,
+      396
+     ],
+     "text": "committee was set up in 1921 and the",
+     "score": 0.9967
+    },
+    {
+     "box": [
+      515,
+      395,
+      682,
+      408
+     ],
+     "text": "Act of 1922 which is now in",
+     "score": 0.9816
+    },
+    {
+     "box": [
+      688,
+      395,
+      739,
+      406
+     ],
+     "text": "force is",
+     "score": 0.9918
+    },
+    {
+     "box": [
+      516,
+      407,
+      568,
+      417
+     ],
+     "text": "based on",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      575,
+      406,
+      739,
+      418
+     ],
+     "text": "the recommendation of the",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      515,
+      418,
+      574,
+      428
+     ],
+     "text": "committee.",
+     "score": 0.9875
+    },
+    {
+     "box": [
+      589,
+      415,
+      706,
+      430
+     ],
+     "text": "Another committee",
+     "score": 0.9955
+    },
+    {
+     "box": [
+      713,
+      418,
+      738,
+      429
+     ],
+     "text": "was",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      515,
+      429,
+      556,
+      440
+     ],
+     "text": "formed",
+     "score": 1.0
+    },
+    {
+     "box": [
+      569,
+      429,
+      585,
+      440
+     ],
+     "text": "in",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      599,
+      428,
+      624,
+      439
+     ],
+     "text": "1935",
+     "score": 1.0
+    },
+    {
+     "box": [
+      623,
+      428,
+      738,
+      441
+     ],
+     "text": "and the law went",
+     "score": 1.0
+    },
+    {
+     "box": [
+      515,
+      439,
+      682,
+      451
+     ],
+     "text": "through several modifications",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      687,
+      440,
+      736,
+      450
+     ],
+     "text": "in 1939.",
+     "score": 0.9223
+    },
+    {
+     "box": [
+      515,
+      451,
+      579,
+      462
+     ],
+     "text": "During the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      579,
+      451,
+      642,
+      462
+     ],
+     "text": "last War",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      642,
+      450,
+      738,
+      463
+     ],
+     "text": "the Government",
+     "score": 0.9941
+    },
+    {
+     "box": [
+      515,
+      461,
+      642,
+      474
+     ],
+     "text": "imposed on the public",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      643,
+      463,
+      737,
+      473
+     ],
+     "text": "the more drastic",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      514,
+      472,
+      621,
+      484
+     ],
+     "text": "Excess Profits Tax.",
+     "score": 0.9597
+    }
+   ],
+   "text": "How is income tax to be defined? has been described by competent students of jurisprudence as the tax on the annual or periodical yield in money or reducible to money value, arising from the use of real or personal property or from labour or services rendered bearing in mind that in some cases, e.g., income derived from house property, the yield must be taken as a bonafide and not necessarily as the actual yield. The Income Tax was introduced into India by the British in 1860. The system of assessment went through radical changes in 1916 and 1918. An expert committee was set up in 1921 and the Act of 1922 which is now in force is based on the recommendation of the committee. Another committee was formed in 1935 and the law went through several modifications in 1939. During the last War the Government imposed on the public the more drastic Excess Profits Tax.",
+   "ocr_score": 0.9939,
+   "slices": 1
+  },
+  {
+   "box": [
+    744.4,
+    220.5,
+    971.2,
+    311.5
+   ],
+   "conf": 0.9165,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r013",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      757,
+      217,
+      971,
+      233
+     ],
+     "text": "With the fiseal protection from the",
+     "score": 0.9872
+    },
+    {
+     "box": [
+      745,
+      229,
+      969,
+      245
+     ],
+     "text": "Government the Indian sugar industry",
+     "score": 0.999
+    },
+    {
+     "box": [
+      744,
+      241,
+      969,
+      256
+     ],
+     "text": "has achieved remarkable progress. To-",
+     "score": 0.9702
+    },
+    {
+     "box": [
+      744,
+      251,
+      969,
+      268
+     ],
+     "text": "day India can manufacture more su-",
+     "score": 0.9901
+    },
+    {
+     "box": [
+      745,
+      264,
+      968,
+      278
+     ],
+     "text": "gar than she requires. 1n 1931-32 In-",
+     "score": 0.9896
+    },
+    {
+     "box": [
+      744,
+      275,
+      970,
+      290
+     ],
+     "text": "dia produced about 471 thousand tons",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      743,
+      286,
+      970,
+      302
+     ],
+     "text": "of sugar. The gures for 1944-1945 are",
+     "score": 0.9861
+    },
+    {
+     "box": [
+      745,
+      299,
+      808,
+      311
+     ],
+     "text": "1,210 tons.",
+     "score": 0.9537
+    }
+   ],
+   "text": "With the fiseal protection from the Government the Indian sugar industry has achieved remarkable progress. Today India can manufacture more sugar than she requires. 1n 1931-32 India produced about 471 thousand tons of sugar. The gures for 1944-1945 are 1,210 tons.",
+   "ocr_score": 0.9843,
+   "slices": 1
+  },
+  {
+   "box": [
+    975.2,
+    232.2,
+    1202.8,
+    447.6
+   ],
+   "conf": 0.9297,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r014",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      986,
+      230,
+      1179,
+      245
+     ],
+     "text": "Basanter Rani is a collection of",
+     "score": 0.9923
+    },
+    {
+     "box": [
+      1174,
+      234,
+      1201,
+      245
+     ],
+     "text": "five",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      975,
+      241,
+      1201,
+      257
+     ],
+     "text": "playlets written by Sj. Nandagopal Sen",
+     "score": 0.9828
+    },
+    {
+     "box": [
+      975,
+      252,
+      1201,
+      269
+     ],
+     "text": "Gupta who needs no introduction as a",
+     "score": 0.9825
+    },
+    {
+     "box": [
+      975,
+      263,
+      1201,
+      280
+     ],
+     "text": "distinguished writer. That he is also an",
+     "score": 0.9873
+    },
+    {
+     "box": [
+      975,
+      275,
+      1201,
+      290
+     ],
+     "text": "equally good performer in juvenile litera-",
+     "score": 0.9934
+    },
+    {
+     "box": [
+      974,
+      286,
+      1200,
+      301
+     ],
+     "text": "ture is amply borne out by this delight-",
+     "score": 0.9902
+    },
+    {
+     "box": [
+      974,
+      297,
+      1201,
+      312
+     ],
+     "text": "full book. The playlets are highly enter-",
+     "score": 0.9905
+    },
+    {
+     "box": [
+      974,
+      308,
+      1201,
+      323
+     ],
+     "text": "taining, realistic, and full of fun and",
+     "score": 0.9698
+    },
+    {
+     "box": [
+      974,
+      319,
+      1201,
+      334
+     ],
+     "text": "carry that touch of imagination which",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      974,
+      329,
+      1201,
+      347
+     ],
+     "text": "is bound to be appealing to our young",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      976,
+      344,
+      1022,
+      354
+     ],
+     "text": "readers.",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1028,
+      341,
+      1201,
+      357
+     ],
+     "text": "These playlets are simple in",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      974,
+      352,
+      1201,
+      368
+     ],
+     "text": "technique and the stage directions are",
+     "score": 0.9958
+    },
+    {
+     "box": [
+      974,
+      363,
+      1201,
+      378
+     ],
+     "text": "such as can make them act well both",
+     "score": 0.9966
+    },
+    {
+     "box": [
+      974,
+      374,
+      1201,
+      390
+     ],
+     "text": "at home and in social functions. The",
+     "score": 0.9741
+    },
+    {
+     "box": [
+      974,
+      385,
+      1201,
+      400
+     ],
+     "text": "book is beautifully printed with an at-",
+     "score": 0.9936
+    },
+    {
+     "box": [
+      974,
+      396,
+      1200,
+      413
+     ],
+     "text": "tractive cover design and is priced cheap.",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      975,
+      407,
+      1201,
+      424
+     ],
+     "text": "Our schoolboys and girls will surely ap-",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      978,
+      421,
+      1051,
+      432
+     ],
+     "text": "preciate this",
+     "score": 0.9849
+    },
+    {
+     "box": [
+      1066,
+      421,
+      1199,
+      434
+     ],
+     "text": "interesting addition to",
+     "score": 0.9971
+    },
+    {
+     "box": [
+      975,
+      431,
+      1064,
+      444
+     ],
+     "text": "juvenile drama.",
+     "score": 0.9936
+    },
+    {
+     "box": [
+      1144,
+      442,
+      1189,
+      453
+     ],
+     "text": "(R2821).",
+     "score": 0.9863
+    }
+   ],
+   "text": "Basanter Rani is a collection of five playlets written by Sj. Nandagopal Sen Gupta who needs no introduction as a distinguished writer. That he is also an equally good performer in juvenile literature is amply borne out by this delightfull book. The playlets are highly entertaining, realistic, and full of fun and carry that touch of imagination which is bound to be appealing to our young readers. These playlets are simple in technique and the stage directions are such as can make them act well both at home and in social functions. The book is beautifully printed with an attractive cover design and is priced cheap. Our schoolboys and girls will surely appreciate this interesting addition to juvenile drama. (R2821).",
+   "ocr_score": 0.9914,
+   "slices": 1
+  },
+  {
+   "box": [
+    744.6,
+    310.4,
+    971.1,
+    401.8
+   ],
+   "conf": 0.9188,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r015",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      755,
+      308,
+      970,
+      324
+     ],
+     "text": "In the volume under review Mr.",
+     "score": 0.9963
+    },
+    {
+     "box": [
+      744,
+      319,
+      970,
+      336
+     ],
+     "text": "Bhattacharyya supplies us with valua-",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      744,
+      331,
+      971,
+      347
+     ],
+     "text": "ble information; statistics and data",
+     "score": 0.9898
+    },
+    {
+     "box": [
+      744,
+      343,
+      971,
+      359
+     ],
+     "text": "about the sugar and gur industry and",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      744,
+      353,
+      971,
+      369
+     ],
+     "text": "their process of manufacturing. Ac.",
+     "score": 0.9803
+    },
+    {
+     "box": [
+      744,
+      364,
+      970,
+      380
+     ],
+     "text": "cording to the author \"Gur\" is supe-",
+     "score": 0.9907
+    },
+    {
+     "box": [
+      743,
+      376,
+      970,
+      392
+     ],
+     "text": "rior to white sugar and sugar-candy",
+     "score": 0.9758
+    },
+    {
+     "box": [
+      745,
+      389,
+      828,
+      402
+     ],
+     "text": "in food value.",
+     "score": 0.9903
+    }
+   ],
+   "text": "In the volume under review Mr. Bhattacharyya supplies us with valuable information; statistics and data about the sugar and gur industry and their process of manufacturing. Ac. cording to the author \"Gur\" is superior to white sugar and sugar-candy in food value.",
+   "ocr_score": 0.9902,
+   "slices": 1
+  },
+  {
+   "box": [
+    744.8,
+    400.8,
+    971.4,
+    450.3
+   ],
+   "conf": 0.879,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r016",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      757,
+      399,
+      970,
+      414
+     ],
+     "text": "The volume answers precisely many",
+     "score": 0.996
+    },
+    {
+     "box": [
+      746,
+      410,
+      970,
+      425
+     ],
+     "text": "of the questions that you want to",
+     "score": 0.9949
+    },
+    {
+     "box": [
+      747,
+      422,
+      969,
+      435
+     ],
+     "text": "know about the subject. We commend",
+     "score": 0.9903
+    },
+    {
+     "box": [
+      746,
+      433,
+      951,
+      447
+     ],
+     "text": "the volume to our readers. (R 2755)",
+     "score": 0.991
+    }
+   ],
+   "text": "The volume answers precisely many of the questions that you want to know about the subject. We commend the volume to our readers. (R 2755)",
+   "ocr_score": 0.993,
+   "slices": 1
+  },
+  {
+   "box": [
+    513.3,
+    483.6,
+    741.2,
+    677.7
+   ],
+   "conf": 0.955,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r017",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      525,
+      482,
+      674,
+      495
+     ],
+     "text": "In the highly useful and",
+     "score": 0.9848
+    },
+    {
+     "box": [
+      689,
+      485,
+      738,
+      495
+     ],
+     "text": "carefully",
+     "score": 1.0
+    },
+    {
+     "box": [
+      515,
+      495,
+      738,
+      506
+     ],
+     "text": "written volume Mr. Banerjee sees to it",
+     "score": 0.9948
+    },
+    {
+     "box": [
+      514,
+      504,
+      738,
+      519
+     ],
+     "text": "that his work meets fully the demands",
+     "score": 0.9942
+    },
+    {
+     "box": [
+      514,
+      516,
+      738,
+      529
+     ],
+     "text": "of the students, the tax-payers and the",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      515,
+      529,
+      739,
+      539
+     ],
+     "text": "lawyers. He approaches his objective",
+     "score": 0.9843
+    },
+    {
+     "box": [
+      514,
+      537,
+      739,
+      552
+     ],
+     "text": "with a clear view and earnestness. The",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      515,
+      551,
+      572,
+      562
+     ],
+     "text": "practising",
+     "score": 1.0
+    },
+    {
+     "box": [
+      579,
+      551,
+      660,
+      562
+     ],
+     "text": "accountants,",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      660,
+      551,
+      739,
+      562
+     ],
+     "text": "thestudents",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      515,
+      562,
+      604,
+      572
+     ],
+     "text": "sitting for the",
+     "score": 0.9779
+    },
+    {
+     "box": [
+      605,
+      562,
+      630,
+      572
+     ],
+     "text": "R.A.",
+     "score": 0.8869
+    },
+    {
+     "box": [
+      635,
+      561,
+      739,
+      575
+     ],
+     "text": "Examination, the",
+     "score": 0.9518
+    },
+    {
+     "box": [
+      514,
+      571,
+      605,
+      585
+     ],
+     "text": "layewrs dealing",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      606,
+      570,
+      739,
+      584
+     ],
+     "text": "with income-tax cases",
+     "score": 0.991
+    },
+    {
+     "box": [
+      514,
+      582,
+      608,
+      596
+     ],
+     "text": "and the general",
+     "score": 0.9714
+    },
+    {
+     "box": [
+      608,
+      584,
+      739,
+      595
+     ],
+     "text": "public who often finds",
+     "score": 0.9924
+    },
+    {
+     "box": [
+      513,
+      592,
+      740,
+      608
+     ],
+     "text": "itself in difficult situation will find the",
+     "score": 0.9861
+    },
+    {
+     "box": [
+      514,
+      605,
+      739,
+      619
+     ],
+     "text": "book highly useful. The detailed table of",
+     "score": 0.9932
+    },
+    {
+     "box": [
+      515,
+      618,
+      673,
+      628
+     ],
+     "text": "contents and the carefully",
+     "score": 0.9945
+    },
+    {
+     "box": [
+      682,
+      618,
+      738,
+      628
+     ],
+     "text": "compiled",
+     "score": 1.0
+    },
+    {
+     "box": [
+      514,
+      627,
+      739,
+      641
+     ],
+     "text": "Index aid the readers to find the sqlu-",
+     "score": 0.9598
+    },
+    {
+     "box": [
+      514,
+      638,
+      721,
+      651
+     ],
+     "text": "tion of his problem in a trice. We wh",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      512,
+      648,
+      715,
+      664
+     ],
+     "text": "heartedly commend the volume to",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      511,
+      658,
+      558,
+      676
+     ],
+     "text": "readers.",
+     "score": 0.999
+    },
+    {
+     "box": [
+      682,
+      671,
+      723,
+      683
+     ],
+     "text": "(R2828)",
+     "score": 0.9999
+    }
+   ],
+   "text": "In the highly useful and carefully written volume Mr. Banerjee sees to it that his work meets fully the demands of the students, the tax-payers and the lawyers. He approaches his objective with a clear view and earnestness. The practising accountants, thestudents sitting for the R.A. Examination, the layewrs dealing with income-tax cases and the general public who often finds itself in difficult situation will find the book highly useful. The detailed table of contents and the carefully compiled Index aid the readers to find the sqlution of his problem in a trice. We wh heartedly commend the volume to readers. (R2828)",
+   "ocr_score": 0.9868,
+   "slices": 1
+  },
+  {
+   "box": [
+    745.9,
+    463.6,
+    972.5,
+    525.9
+   ],
+   "conf": 0.3883,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "paragraph:0.38",
+    "section-title:0.31"
+   ],
+   "id": "r018",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      746,
+      464,
+      820,
+      475
+     ],
+     "text": "THE FIRST",
+     "score": 0.9897
+    },
+    {
+     "box": [
+      818,
+      464,
+      879,
+      478
+     ],
+     "text": "DECADE",
+     "score": 1.0
+    },
+    {
+     "box": [
+      893,
+      465,
+      914,
+      478
+     ],
+     "text": "OF",
+     "score": 0.9929
+    },
+    {
+     "box": [
+      928,
+      465,
+      968,
+      478
+     ],
+     "text": "BATA-",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      766,
+      474,
+      969,
+      491
+     ],
+     "text": "NAGAR: By Jan Baros. Published",
+     "score": 0.996
+    },
+    {
+     "box": [
+      767,
+      487,
+      968,
+      501
+     ],
+     "text": "by the Club for the Graduate of",
+     "score": 0.9617
+    },
+    {
+     "box": [
+      767,
+      497,
+      969,
+      513
+     ],
+     "text": "Bata School, Batanagar, 24-Par-",
+     "score": 0.9869
+    },
+    {
+     "box": [
+      767,
+      509,
+      935,
+      524
+     ],
+     "text": "ganas. Price-not mentioned.",
+     "score": 0.9875
+    }
+   ],
+   "text": "THE FIRST DECADE OF BATA- NAGAR: By Jan Baros. Published by the Club for the Graduate of Bata School, Batanagar, 24-Parganas. Price-not mentioned.",
+   "ocr_score": 0.9892,
+   "slices": 1
+  },
+  {
+   "box": [
+    978.3,
+    463.1,
+    1203.5,
+    543.3
+   ],
+   "conf": 0.8917,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r019",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      975,
+      462,
+      1102,
+      476
+     ],
+     "text": "SAHITYER-SVARUP:",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1099,
+      466,
+      1169,
+      476
+     ],
+     "text": "(Revised",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      1174,
+      466,
+      1201,
+      477
+     ],
+     "text": "and",
+     "score": 1.0
+    },
+    {
+     "box": [
+      996,
+      473,
+      1202,
+      490
+     ],
+     "text": "enlarged second edition)-By Dr.",
+     "score": 0.9868
+    },
+    {
+     "box": [
+      996,
+      485,
+      1202,
+      500
+     ],
+     "text": "Shashi Bhusan Das Gupta, M.A.,",
+     "score": 0.9978
+    },
+    {
+     "box": [
+      996,
+      495,
+      1202,
+      512
+     ],
+     "text": "P.R.S., Ph.D., in Bengali. To be",
+     "score": 0.9843
+    },
+    {
+     "box": [
+      996,
+      507,
+      1201,
+      522
+     ],
+     "text": "had of Sriguru Library, 204, Corn-",
+     "score": 0.9962
+    },
+    {
+     "box": [
+      996,
+      517,
+      1201,
+      534
+     ],
+     "text": "wallis Street, Calcutta. Price Rs.",
+     "score": 0.9779
+    },
+    {
+     "box": [
+      995,
+      528,
+      1053,
+      543
+     ],
+     "text": "2 8|- only.",
+     "score": 0.9044
+    }
+   ],
+   "text": "SAHITYER-SVARUP: (Revised and enlarged second edition)-By Dr. Shashi Bhusan Das Gupta, M.A., P.R.S., Ph.D., in Bengali. To be had of Sriguru Library, 204, Cornwallis Street, Calcutta. Price Rs. 2 8|- only.",
+   "ocr_score": 0.983,
+   "slices": 1
+  },
+  {
+   "box": [
+    743.8,
+    528.3,
+    971.3,
+    576.5
+   ],
+   "conf": 0.8994,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r020",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      757,
+      528,
+      970,
+      542
+     ],
+     "text": "The book sketches the history of the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      745,
+      539,
+      970,
+      554
+     ],
+     "text": "foundation of Batanagar and the gra-",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      745,
+      550,
+      970,
+      564
+     ],
+     "text": "dual development of the Bata Shoe Co.,",
+     "score": 0.9917
+    },
+    {
+     "box": [
+      745,
+      562,
+      824,
+      574
+     ],
+     "text": "Ltd., in India",
+     "score": 0.9673
+    }
+   ],
+   "text": "The book sketches the history of the foundation of Batanagar and the gradual development of the Bata Shoe Co., Ltd., in India",
+   "ocr_score": 0.9897,
+   "slices": 1
+  },
+  {
+   "box": [
+    744.0,
+    575.7,
+    972.5,
+    711.2
+   ],
+   "conf": 0.9347,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r021",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      756,
+      575,
+      881,
+      588
+     ],
+     "text": "Thomas Bata of Zlin",
+     "score": 0.9934
+    },
+    {
+     "box": [
+      895,
+      578,
+      907,
+      587
+     ],
+     "text": "in",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      924,
+      577,
+      969,
+      587
+     ],
+     "text": "Moravia",
+     "score": 0.9954
+    },
+    {
+     "box": [
+      747,
+      587,
+      837,
+      600
+     ],
+     "text": "(Czechoslovakia)",
+     "score": 0.998
+    },
+    {
+     "box": [
+      848,
+      589,
+      881,
+      600
+     ],
+     "text": "came",
+     "score": 1.0
+    },
+    {
+     "box": [
+      880,
+      587,
+      970,
+      600
+     ],
+     "text": "of a family of",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      746,
+      599,
+      822,
+      611
+     ],
+     "text": "shoe-makers.",
+     "score": 1.0
+    },
+    {
+     "box": [
+      823,
+      599,
+      970,
+      611
+     ],
+     "text": "The hard life of the shoe-",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      746,
+      610,
+      970,
+      622
+     ],
+     "text": "makers directed Thomas's attention to-",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      745,
+      620,
+      971,
+      634
+     ],
+     "text": "wards a possible mechanisation of the",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      746,
+      634,
+      899,
+      643
+     ],
+     "text": "shoe-industry which would",
+     "score": 0.9754
+    },
+    {
+     "box": [
+      899,
+      634,
+      942,
+      643
+     ],
+     "text": "result",
+     "score": 0.9982
+    },
+    {
+     "box": [
+      745,
+      642,
+      970,
+      656
+     ],
+     "text": "cheaper productlon and increased out-",
+     "score": 0.9918
+    },
+    {
+     "box": [
+      746,
+      655,
+      778,
+      665
+     ],
+     "text": "put.",
+     "score": 0.999
+    },
+    {
+     "box": [
+      775,
+      653,
+      970,
+      667
+     ],
+     "text": "His whole life was devoted to the",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      746,
+      666,
+      819,
+      677
+     ],
+     "text": "fulfilment of",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      832,
+      665,
+      970,
+      678
+     ],
+     "text": "this great idea and the",
+     "score": 0.9895
+    },
+    {
+     "box": [
+      746,
+      676,
+      822,
+      688
+     ],
+     "text": "present Bata",
+     "score": 0.995
+    },
+    {
+     "box": [
+      821,
+      677,
+      896,
+      689
+     ],
+     "text": "Company is",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      895,
+      677,
+      970,
+      689
+     ],
+     "text": "a living tri-",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      745,
+      686,
+      970,
+      700
+     ],
+     "text": "te to the achievements of this great",
+     "score": 0.9877
+    },
+    {
+     "box": [
+      746,
+      699,
+      813,
+      710
+     ],
+     "text": "indtrialist",
+     "score": 0.9423
+    }
+   ],
+   "text": "Thomas Bata of Zlin in Moravia (Czechoslovakia) came of a family of shoe-makers. The hard life of the shoemakers directed Thomas's attention towards a possible mechanisation of the shoe-industry which would result cheaper productlon and increased output. His whole life was devoted to the fulfilment of this great idea and the present Bata Company is a living trite to the achievements of this great indtrialist",
+   "ocr_score": 0.9936,
+   "slices": 1
+  },
+  {
+   "box": [
+    975.7,
+    541.7,
+    1204.0,
+    741.3
+   ],
+   "conf": 0.9462,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r022",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      987,
+      540,
+      1059,
+      554
+     ],
+     "text": "We are very",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1059,
+      541,
+      1150,
+      555
+     ],
+     "text": "glad to see the",
+     "score": 0.9908
+    },
+    {
+     "box": [
+      1162,
+      544,
+      1200,
+      554
+     ],
+     "text": "second",
+     "score": 1.0
+    },
+    {
+     "box": [
+      977,
+      552,
+      1058,
+      564
+     ],
+     "text": "edition of Dr.",
+     "score": 0.999
+    },
+    {
+     "box": [
+      1061,
+      554,
+      1089,
+      564
+     ],
+     "text": "Das",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1087,
+      553,
+      1136,
+      566
+     ],
+     "text": "Gupta's",
+     "score": 0.9881
+    },
+    {
+     "box": [
+      1151,
+      555,
+      1200,
+      565
+     ],
+     "text": "atise on",
+     "score": 0.9979
+    },
+    {
+     "box": [
+      975,
+      561,
+      1073,
+      577
+     ],
+     "text": "the essentials of",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1078,
+      565,
+      1134,
+      576
+     ],
+     "text": "literature.",
+     "score": 0.9967
+    },
+    {
+     "box": [
+      1143,
+      562,
+      1202,
+      579
+     ],
+     "text": "The dis-",
+     "score": 0.976
+    },
+    {
+     "box": [
+      976,
+      573,
+      1065,
+      587
+     ],
+     "text": "tinctive feature",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1062,
+      574,
+      1202,
+      588
+     ],
+     "text": "of the book is that here",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      976,
+      584,
+      1064,
+      598
+     ],
+     "text": "the author has",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      1063,
+      585,
+      1202,
+      599
+     ],
+     "text": "something to say which",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      976,
+      595,
+      1066,
+      610
+     ],
+     "text": "is his own and",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1069,
+      596,
+      1167,
+      609
+     ],
+     "text": "which will make",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1180,
+      598,
+      1201,
+      609
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      976,
+      607,
+      1013,
+      620
+     ],
+     "text": "reader",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1027,
+      608,
+      1062,
+      621
+     ],
+     "text": "pause",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      1068,
+      608,
+      1130,
+      621
+     ],
+     "text": "and think.",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      1138,
+      608,
+      1201,
+      621
+     ],
+     "text": "The writer",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      977,
+      618,
+      1028,
+      632
+     ],
+     "text": "does not",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1026,
+      618,
+      1067,
+      632
+     ],
+     "text": "follow",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      1064,
+      618,
+      1201,
+      633
+     ],
+     "text": "the royal path of criti-",
+     "score": 0.9703
+    },
+    {
+     "box": [
+      977,
+      631,
+      1027,
+      641
+     ],
+     "text": "cism; he",
+     "score": 0.9796
+    },
+    {
+     "box": [
+      1025,
+      629,
+      1202,
+      644
+     ],
+     "text": "is alive to the new problems of",
+     "score": 0.997
+    },
+    {
+     "box": [
+      975,
+      639,
+      1026,
+      654
+     ],
+     "text": "life and",
+     "score": 0.9959
+    },
+    {
+     "box": [
+      1028,
+      641,
+      1089,
+      654
+     ],
+     "text": "literature",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      1083,
+      640,
+      1158,
+      655
+     ],
+     "text": "and he has",
+     "score": 0.9247
+    },
+    {
+     "box": [
+      1171,
+      644,
+      1201,
+      654
+     ],
+     "text": "dealt",
+     "score": 1.0
+    },
+    {
+     "box": [
+      975,
+      649,
+      1203,
+      668
+     ],
+     "text": "with all these modern problems with a",
+     "score": 0.997
+    },
+    {
+     "box": [
+      976,
+      662,
+      1083,
+      676
+     ],
+     "text": "dispassionate view.",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      1088,
+      663,
+      1203,
+      678
+     ],
+     "text": "His historical sense",
+     "score": 0.989
+    },
+    {
+     "box": [
+      977,
+      674,
+      1071,
+      687
+     ],
+     "text": "has always been",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1083,
+      674,
+      1202,
+      688
+     ],
+     "text": "an useful aid to his",
+     "score": 0.9944
+    },
+    {
+     "box": [
+      976,
+      684,
+      1103,
+      699
+     ],
+     "text": "literary sense and the",
+     "score": 0.9789
+    },
+    {
+     "box": [
+      1098,
+      685,
+      1203,
+      700
+     ],
+     "text": "forceful style has",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      977,
+      697,
+      1033,
+      707
+     ],
+     "text": "made his",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      1039,
+      695,
+      1099,
+      710
+     ],
+     "text": "assertions",
+     "score": 0.999
+    },
+    {
+     "box": [
+      1106,
+      698,
+      1170,
+      711
+     ],
+     "text": "convincing.",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      1182,
+      699,
+      1202,
+      709
+     ],
+     "text": "We",
+     "score": 1.0
+    },
+    {
+     "box": [
+      976,
+      705,
+      1202,
+      722
+     ],
+     "text": "hope, this enlarged edition of the book",
+     "score": 0.9864
+    },
+    {
+     "box": [
+      976,
+      717,
+      1201,
+      733
+     ],
+     "text": "will be received heartily by the readers.",
+     "score": 0.9822
+    },
+    {
+     "box": [
+      1144,
+      728,
+      1190,
+      743
+     ],
+     "text": "(R2826).",
+     "score": 0.9981
+    }
+   ],
+   "text": "We are very glad to see the second edition of Dr. Das Gupta's atise on the essentials of literature. The distinctive feature of the book is that here the author has something to say which is his own and which will make the reader pause and think. The writer does not follow the royal path of criticism; he is alive to the new problems of life and literature and he has dealt with all these modern problems with a dispassionate view. His historical sense has always been an useful aid to his literary sense and the forceful style has made his assertions convincing. We hope, this enlarged edition of the book will be received heartily by the readers. (R2826).",
+   "ocr_score": 0.9939,
+   "slices": 1
+  },
+  {
+   "box": [
+    1216.4,
+    634.8,
+    1668.9,
+    1194.9
+   ],
+   "conf": 0.8715,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r023",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1246,
+      643,
+      1637,
+      675
+     ],
+     "text": "ROHTAS INDUSTRIES LIMITED",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1335,
+      683,
+      1549,
+      697
+     ],
+     "text": "NOTICE TO SHAREHOLDERS",
+     "score": 0.9767
+    },
+    {
+     "box": [
+      1230,
+      700,
+      1657,
+      714
+     ],
+     "text": "Is hereby given that the consent of the Central Government has been obtatned",
+     "score": 0.9877
+    },
+    {
+     "box": [
+      1232,
+      713,
+      1656,
+      723
+     ],
+     "text": "to the following issue, which the Directora have decided to issue on the",
+     "score": 0.978
+    },
+    {
+     "box": [
+      1233,
+      723,
+      1655,
+      733
+     ],
+     "text": "terms and conditions given below. It must be distinctly understood that in",
+     "score": 0.9853
+    },
+    {
+     "box": [
+      1231,
+      732,
+      1656,
+      745
+     ],
+     "text": "giving this consent, the Government of India do not take any responsibtlity",
+     "score": 0.9825
+    },
+    {
+     "box": [
+      1232,
+      743,
+      1655,
+      753
+     ],
+     "text": "for the financial soundness of any schemes or for the correctness of any of",
+     "score": 0.9944
+    },
+    {
+     "box": [
+      1232,
+      753,
+      1586,
+      763
+     ],
+     "text": "the statements made or opinions expressed with regard to them",
+     "score": 0.9858
+    },
+    {
+     "box": [
+      1321,
+      762,
+      1563,
+      776
+     ],
+     "text": "50,000 Preference Shares of Rs. 100/- each.",
+     "score": 0.9583
+    },
+    {
+     "box": [
+      1242,
+      775,
+      1656,
+      785
+     ],
+     "text": "The Preference shares will carry cumulative preferential dividend at the rate",
+     "score": 0.9956
+    },
+    {
+     "box": [
+      1231,
+      784,
+      1657,
+      797
+     ],
+     "text": "of 4\u2020 per cent. per annum, income-tax free, and they will rank pari pasu in",
+     "score": 0.9832
+    },
+    {
+     "box": [
+      1231,
+      794,
+      1657,
+      807
+     ],
+     "text": "all other respects with the existing preference shares. The dividend will be",
+     "score": 0.983
+    },
+    {
+     "box": [
+      1231,
+      804,
+      1468,
+      817
+     ],
+     "text": "payable from the date the amount is paid",
+     "score": 0.9975
+    },
+    {
+     "box": [
+      1241,
+      815,
+      1656,
+      828
+     ],
+     "text": "This issue is at first being offered to the existing shareholders including",
+     "score": 0.9771
+    },
+    {
+     "box": [
+      1229,
+      825,
+      1656,
+      839
+     ],
+     "text": "both ordinary and preference, under Section I05C of the Indian Companies",
+     "score": 0.9591
+    },
+    {
+     "box": [
+      1231,
+      836,
+      1563,
+      848
+     ],
+     "text": "Act. 1913. Publie is also invited to apply for these shares.",
+     "score": 0.9853
+    },
+    {
+     "box": [
+      1240,
+      846,
+      1655,
+      859
+     ],
+     "text": "For the above purposes, the Directors have decided to close the share-",
+     "score": 0.9756
+    },
+    {
+     "box": [
+      1230,
+      855,
+      1611,
+      870
+     ],
+     "text": "holders' Register from 15th to 20th April, 1946, both days inclusive.",
+     "score": 0.9575
+    },
+    {
+     "box": [
+      1240,
+      866,
+      1656,
+      880
+     ],
+     "text": "The Shareholders whose names will appear on the Shareholders' Register on",
+     "score": 0.9942
+    },
+    {
+     "box": [
+      1230,
+      876,
+      1656,
+      891
+     ],
+     "text": "20th Aprll, 1946, or who will prove to the satisfactfons of the Directora that",
+     "score": 0.9577
+    },
+    {
+     "box": [
+      1231,
+      887,
+      1655,
+      901
+     ],
+     "text": "they are the actual holders of these shares on the said date will be entitled",
+     "score": 0.9811
+    },
+    {
+     "box": [
+      1232,
+      898,
+      1345,
+      911
+     ],
+     "text": "to the present issue.",
+     "score": 0.9956
+    },
+    {
+     "box": [
+      1240,
+      907,
+      1650,
+      922
+     ],
+     "text": "The Public as well as the Shareholders may obtain applicatlon form from",
+     "score": 0.9927
+    },
+    {
+     "box": [
+      1252,
+      918,
+      1487,
+      931
+     ],
+     "text": "(a) The Registered Offce of the Company.",
+     "score": 0.9863
+    },
+    {
+     "box": [
+      1251,
+      928,
+      1656,
+      944
+     ],
+     "text": "(b) Dalmia Cement & Paper Marketing Co. Ltd., Caleutta, Bombay.",
+     "score": 0.9585
+    },
+    {
+     "box": [
+      1278,
+      939,
+      1535,
+      953
+     ],
+     "text": "Madras, Lahore, Delhi, Cawnpore \u00e1nd Karachi.",
+     "score": 0.9434
+    },
+    {
+     "box": [
+      1257,
+      955,
+      1273,
+      963
+     ],
+     "text": "(c)",
+     "score": 0.9824
+    },
+    {
+     "box": [
+      1271,
+      952,
+      1501,
+      962
+     ],
+     "text": "All Branches of Imperial Bank of India",
+     "score": 0.9868
+    },
+    {
+     "box": [
+      1255,
+      963,
+      1501,
+      976
+     ],
+     "text": "(d) All Branches of Bharat Bank Limited.",
+     "score": 0.9917
+    },
+    {
+     "box": [
+      1239,
+      972,
+      1656,
+      987
+     ],
+     "text": "The appilcatlon, with'full money, should be deposited with the Registered",
+     "score": 0.9875
+    },
+    {
+     "box": [
+      1230,
+      983,
+      1656,
+      996
+     ],
+     "text": "Omce of the Company or with the Company's Bankers in the preseribed form",
+     "score": 0.9832
+    },
+    {
+     "box": [
+      1230,
+      992,
+      1417,
+      1007
+     ],
+     "text": "on or before the 30th April, 1946.",
+     "score": 0.9957
+    },
+    {
+     "box": [
+      1532,
+      1002,
+      1656,
+      1015
+     ],
+     "text": "By Order of the Board",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1232,
+      1015,
+      1338,
+      1025
+     ],
+     "text": "Dated.Dalmianagar",
+     "score": 0.9516
+    },
+    {
+     "box": [
+      1574,
+      1013,
+      1634,
+      1024
+     ],
+     "text": "S. P. Jain,",
+     "score": 0.8756
+    },
+    {
+     "box": [
+      1231,
+      1023,
+      1327,
+      1036
+     ],
+     "text": "25th March. 1946.",
+     "score": 0.9771
+    },
+    {
+     "box": [
+      1542,
+      1024,
+      1643,
+      1034
+     ],
+     "text": "Managing Director.",
+     "score": 0.9815
+    },
+    {
+     "box": [
+      1242,
+      1044,
+      1656,
+      1057
+     ],
+     "text": "Where application forms cannot be had, they may be written or typed as",
+     "score": 0.9856
+    },
+    {
+     "box": [
+      1232,
+      1055,
+      1328,
+      1068
+     ],
+     "text": "per form below",
+     "score": 0.9827
+    },
+    {
+     "box": [
+      1333,
+      1063,
+      1554,
+      1076
+     ],
+     "text": "FORM OF APPLICATION FOR SHARES.",
+     "score": 0.9905
+    },
+    {
+     "box": [
+      1232,
+      1075,
+      1248,
+      1087
+     ],
+     "text": "To",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1255,
+      1085,
+      1330,
+      1096
+     ],
+     "text": "The Directors,",
+     "score": 0.9759
+    },
+    {
+     "box": [
+      1252,
+      1094,
+      1410,
+      1107
+     ],
+     "text": "ROHTAS INDUSTRIES LTD.,",
+     "score": 0.9936
+    },
+    {
+     "box": [
+      1252,
+      1104,
+      1367,
+      1117
+     ],
+     "text": "Dalmianagar (Bihar)",
+     "score": 0.9448
+    },
+    {
+     "box": [
+      1233,
+      1116,
+      1296,
+      1126
+     ],
+     "text": "Gentlemen,",
+     "score": 0.9974
+    },
+    {
+     "box": [
+      1262,
+      1124,
+      1591,
+      1136
+     ],
+     "text": "Having pald to the Company's Bankers the sum of Rupees",
+     "score": 0.9882
+    },
+    {
+     "box": [
+      1231,
+      1133,
+      1558,
+      1147
+     ],
+     "text": "Rs. 100/- being full value of each Preference share, on ....",
+     "score": 0.976
+    },
+    {
+     "box": [
+      1596,
+      1133,
+      1656,
+      1145
+     ],
+     "text": "Preference",
+     "score": 0.998
+    },
+    {
+     "box": [
+      1231,
+      1144,
+      1656,
+      1157
+     ],
+     "text": "Shares, I request you for the allotment of the said or less number of shares",
+     "score": 0.9973
+    },
+    {
+     "box": [
+      1231,
+      1153,
+      1532,
+      1167
+     ],
+     "text": "as per your Directors' Notice dated 25th March, 1948.",
+     "score": 0.9864
+    },
+    {
+     "box": [
+      1260,
+      1162,
+      1656,
+      1177
+     ],
+     "text": "I hereby agree to accept the same or any smaller number of shares thas",
+     "score": 0.9716
+    },
+    {
+     "box": [
+      1232,
+      1174,
+      1362,
+      1186
+     ],
+     "text": "may be allotted to me.",
+     "score": 0.9783
+    },
+    {
+     "box": [
+      1263,
+      1184,
+      1491,
+      1197
+     ],
+     "text": "I hold the following number of shares",
+     "score": 0.9991
+    }
+   ],
+   "text": "ROHTAS INDUSTRIES LIMITED NOTICE TO SHAREHOLDERS Is hereby given that the consent of the Central Government has been obtatned to the following issue, which the Directora have decided to issue on the terms and conditions given below. It must be distinctly understood that in giving this consent, the Government of India do not take any responsibtlity for the financial soundness of any schemes or for the correctness of any of the statements made or opinions expressed with regard to them 50,000 Preference Shares of Rs. 100/- each. The Preference shares will carry cumulative preferential dividend at the rate of 4\u2020 per cent. per annum, income-tax free, and they will rank pari pasu in all other respects with the existing preference shares. The dividend will be payable from the date the amount is paid This issue is at first being offered to the existing shareholders including both ordinary and preference, under Section I05C of the Indian Companies Act. 1913. Publie is also invited to apply for these shares. For the above purposes, the Directors have decided to close the shareholders' Register from 15th to 20th April, 1946, both days inclusive. The Shareholders whose names will appear on the Shareholders' Register on 20th Aprll, 1946, or who will prove to the satisfactfons of the Directora that they are the actual holders of these shares on the said date will be entitled to the present issue. The Public as well as the Shareholders may obtain applicatlon form from (a) The Registered Offce of the Company. (b) Dalmia Cement & Paper Marketing Co. Ltd., Caleutta, Bombay. Madras, Lahore, Delhi, Cawnpore \u00e1nd Karachi. (c) All Branches of Imperial Bank of India (d) All Branches of Bharat Bank Limited. The appilcatlon, with'full money, should be deposited with the Registered Omce of the Company or with the Company's Bankers in the preseribed form on or before the 30th April, 1946. By Order of the Board Dated.Dalmianagar S. P. Jain, 25th March. 1946. Managing Director. Where application forms cannot be had, they may be written or typed as per form below FORM OF APPLICATION FOR SHARES. To The Directors, ROHTAS INDUSTRIES LTD., Dalmianagar (Bihar) Gentlemen, Having pald to the Company's Bankers the sum of Rupees Rs. 100/- being full value of each Preference share, on .... Preference Shares, I request you for the allotment of the said or less number of shares as per your Directors' Notice dated 25th March, 1948. I hereby agree to accept the same or any smaller number of shares thas may be allotted to me. I hold the following number of shares",
+   "ocr_score": 0.9802,
+   "slices": 1
+  },
+  {
+   "box": [
+    514.9,
+    691.8,
+    739.7,
+    751.6
+   ],
+   "conf": 0.8507,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r024",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      515,
+      693,
+      581,
+      704
+     ],
+     "text": "CHEMICAL",
+     "score": 0.9731
+    },
+    {
+     "box": [
+      594,
+      694,
+      661,
+      705
+     ],
+     "text": "INDUSTRY",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      673,
+      695,
+      692,
+      704
+     ],
+     "text": "IN",
+     "score": 0.9899
+    },
+    {
+     "box": [
+      696,
+      694,
+      737,
+      706
+     ],
+     "text": "INDIA",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      538,
+      705,
+      589,
+      718
+     ],
+     "text": "(A. L. M.",
+     "score": 0.7857
+    },
+    {
+     "box": [
+      616,
+      706,
+      737,
+      718
+     ],
+     "text": "Monograph No. 7):",
+     "score": 0.9586
+    },
+    {
+     "box": [
+      535,
+      715,
+      590,
+      729
+     ],
+     "text": "Published",
+     "score": 1.0
+    },
+    {
+     "box": [
+      600,
+      718,
+      735,
+      729
+     ],
+     "text": "by the All-India Manu-",
+     "score": 0.999
+    },
+    {
+     "box": [
+      536,
+      728,
+      589,
+      740
+     ],
+     "text": "facturer's",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      601,
+      728,
+      677,
+      740
+     ],
+     "text": "Organisation,",
+     "score": 0.998
+    },
+    {
+     "box": [
+      689,
+      729,
+      737,
+      740
+     ],
+     "text": "Bombay,",
+     "score": 0.9917
+    },
+    {
+     "box": [
+      536,
+      738,
+      589,
+      750
+     ],
+     "text": "Price Rs.",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      592,
+      740,
+      614,
+      749
+     ],
+     "text": "512",
+     "score": 0.9999
+    }
+   ],
+   "text": "CHEMICAL INDUSTRY IN INDIA (A. L. M. Monograph No. 7): Published by the All-India Manufacturer's Organisation, Bombay, Price Rs. 512",
+   "ocr_score": 0.9765,
+   "slices": 1
+  },
+  {
+   "box": [
+    679.9,
+    671.7,
+    727.0,
+    686.8
+   ],
+   "conf": 0.5038,
+   "source_label": "jumpline",
+   "group": "jumpline",
+   "alt_labels": [],
+   "id": "r025",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      681,
+      673,
+      726,
+      685
+     ],
+     "text": "(R2828).",
+     "score": 0.9992
+    }
+   ],
+   "text": "(R2828).",
+   "ocr_score": 0.9992,
+   "slices": 1
+  },
+  {
+   "box": [
+    743.4,
+    709.7,
+    971.4,
+    770.0
+   ],
+   "conf": 0.8802,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r026",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      756,
+      709,
+      945,
+      720
+     ],
+     "text": "The volume under review offers",
+     "score": 0.9864
+    },
+    {
+     "box": [
+      959,
+      711,
+      969,
+      721
+     ],
+     "text": "B",
+     "score": 0.4905
+    },
+    {
+     "box": [
+      746,
+      721,
+      969,
+      733
+     ],
+     "text": "clear picture of the achievements of the",
+     "score": 0.9957
+    },
+    {
+     "box": [
+      746,
+      732,
+      968,
+      743
+     ],
+     "text": "Bata Ltd., in India. The volume is pro-",
+     "score": 0.984
+    },
+    {
+     "box": [
+      746,
+      743,
+      968,
+      754
+     ],
+     "text": "fusely illustrated and provides stimula-",
+     "score": 0.9954
+    },
+    {
+     "box": [
+      745,
+      753,
+      816,
+      766
+     ],
+     "text": "ting reading",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      913,
+      763,
+      960,
+      776
+     ],
+     "text": "(R2773).",
+     "score": 0.9919
+    }
+   ],
+   "text": "The volume under review offers B clear picture of the achievements of the Bata Ltd., in India. The volume is profusely illustrated and provides stimulating reading (R2773).",
+   "ocr_score": 0.9202,
+   "slices": 1
+  },
+  {
+   "box": [
+    512.1,
+    750.4,
+    739.7,
+    851.0
+   ],
+   "conf": 0.9321,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r027",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      523,
+      748,
+      738,
+      763
+     ],
+     "text": "The chemical industry occuples a key",
+     "score": 0.9947
+    },
+    {
+     "box": [
+      512,
+      761,
+      736,
+      774
+     ],
+     "text": "position in the economy of every coun-",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      513,
+      771,
+      738,
+      784
+     ],
+     "text": "try. We are using chemicals in one",
+     "score": 0.9874
+    },
+    {
+     "box": [
+      512,
+      783,
+      739,
+      796
+     ],
+     "text": "form or other in our daily life. It not",
+     "score": 0.9715
+    },
+    {
+     "box": [
+      513,
+      794,
+      739,
+      807
+     ],
+     "text": "only provides the raw materials on",
+     "score": 0.9886
+    },
+    {
+     "box": [
+      512,
+      805,
+      739,
+      818
+     ],
+     "text": "which a number of other industries are",
+     "score": 0.9919
+    },
+    {
+     "box": [
+      512,
+      815,
+      739,
+      830
+     ],
+     "text": "vitally dependent but also provides the",
+     "score": 0.9864
+    },
+    {
+     "box": [
+      513,
+      828,
+      740,
+      840
+     ],
+     "text": "ingredientsrequired for national",
+     "score": 0.9812
+    },
+    {
+     "box": [
+      511,
+      837,
+      561,
+      853
+     ],
+     "text": "defence.",
+     "score": 1.0
+    },
+    {
+     "box": [
+      648,
+      849,
+      733,
+      855
+     ],
+     "text": "2",
+     "score": 0.3683
+    }
+   ],
+   "text": "The chemical industry occuples a key position in the economy of every country. We are using chemicals in one form or other in our daily life. It not only provides the raw materials on which a number of other industries are vitally dependent but also provides the ingredientsrequired for national defence. 2",
+   "ocr_score": 0.927,
+   "slices": 1
+  },
+  {
+   "box": [
+    978.2,
+    753.4,
+    1204.0,
+    812.5
+   ],
+   "conf": 0.7983,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [
+    "section-title:0.34"
+   ],
+   "id": "r028",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      975,
+      749,
+      1202,
+      768
+     ],
+     "text": "RATIONING IN INDIA: By Prof. R.",
+     "score": 0.9962
+    },
+    {
+     "box": [
+      1000,
+      762,
+      1202,
+      779
+     ],
+     "text": "N. Chatterjee M.A. published by",
+     "score": 0.9961
+    },
+    {
+     "box": [
+      1000,
+      772,
+      1202,
+      790
+     ],
+     "text": "H. Chatterjee & Co. Ltd., 19,",
+     "score": 0.9764
+    },
+    {
+     "box": [
+      999,
+      785,
+      1202,
+      801
+     ],
+     "text": "Shama Charan Dey Street, Cal.",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      988,
+      796,
+      1122,
+      813
+     ],
+     "text": "cutta-Price 8 Annas.",
+     "score": 0.9702
+    }
+   ],
+   "text": "RATIONING IN INDIA: By Prof. R. N. Chatterjee M.A. published by H. Chatterjee & Co. Ltd., 19, Shama Charan Dey Street, Cal. cutta-Price 8 Annas.",
+   "ocr_score": 0.9875,
+   "slices": 1
+  },
+  {
+   "box": [
+    744.9,
+    793.4,
+    971.4,
+    842.3
+   ],
+   "conf": 0.8268,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [
+    "sub-section-title:0.31"
+   ],
+   "id": "r029",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      745,
+      795,
+      844,
+      807
+     ],
+     "text": "GALI-O-GALPA:",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      854,
+      796,
+      882,
+      806
+     ],
+     "text": "Bv",
+     "score": 0.8781
+    },
+    {
+     "box": [
+      878,
+      795,
+      970,
+      808
+     ],
+     "text": "Pramatha Nath",
+     "score": 0.9676
+    },
+    {
+     "box": [
+      768,
+      807,
+      803,
+      817
+     ],
+     "text": "Bisi.",
+     "score": 0.9297
+    },
+    {
+     "box": [
+      802,
+      808,
+      847,
+      817
+     ],
+     "text": "General",
+     "score": 0.9831
+    },
+    {
+     "box": [
+      858,
+      805,
+      918,
+      821
+     ],
+     "text": "Printers",
+     "score": 0.9939
+    },
+    {
+     "box": [
+      917,
+      808,
+      967,
+      818
+     ],
+     "text": "& Pub-",
+     "score": 0.9163
+    },
+    {
+     "box": [
+      765,
+      815,
+      806,
+      831
+     ],
+     "text": "lishers",
+     "score": 0.9808
+    },
+    {
+     "box": [
+      818,
+      818,
+      845,
+      829
+     ],
+     "text": "Ltd.,",
+     "score": 0.9814
+    },
+    {
+     "box": [
+      862,
+      818,
+      889,
+      829
+     ],
+     "text": "119.",
+     "score": 0.8819
+    },
+    {
+     "box": [
+      889,
+      816,
+      970,
+      831
+     ],
+     "text": "Dhurrumtolla",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      767,
+      828,
+      811,
+      841
+     ],
+     "text": "Street.",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      811,
+      829,
+      898,
+      841
+     ],
+     "text": "Price Rs. 18-.",
+     "score": 0.9829
+    },
+    {
+     "box": [
+      815,
+      840,
+      873,
+      847
+     ],
+     "text": "colleation",
+     "score": 0.9387
+    }
+   ],
+   "text": "GALI-O-GALPA: Bv Pramatha Nath Bisi. General Printers & Publishers Ltd., 119. Dhurrumtolla Street. Price Rs. 18-. colleation",
+   "ocr_score": 0.9595,
+   "slices": 1
+  },
+  {
+   "box": [
+    976.3,
+    810.6,
+    1204.2,
+    917.2
+   ],
+   "conf": 0.9343,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r030",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      988,
+      808,
+      1203,
+      824
+     ],
+     "text": "This book-let contains very useful",
+     "score": 0.9892
+    },
+    {
+     "box": [
+      977,
+      820,
+      1203,
+      836
+     ],
+     "text": "informations about the principles of",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      977,
+      832,
+      1202,
+      847
+     ],
+     "text": "rationing system, which is one of the",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      977,
+      843,
+      1202,
+      858
+     ],
+     "text": "many war-time innovations in India.",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      976,
+      854,
+      1203,
+      869
+     ],
+     "text": "The author has touched upon various",
+     "score": 0.9924
+    },
+    {
+     "box": [
+      977,
+      866,
+      1203,
+      880
+     ],
+     "text": "aspects of rationing which will be of",
+     "score": 0.9964
+    },
+    {
+     "box": [
+      977,
+      877,
+      1202,
+      891
+     ],
+     "text": "great help to students of political eco-",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      976,
+      889,
+      1155,
+      903
+     ],
+     "text": "nomy and commerce, as well",
+     "score": 0.962
+    },
+    {
+     "box": [
+      1153,
+      892,
+      1202,
+      903
+     ],
+     "text": "asto",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      977,
+      900,
+      1145,
+      914
+     ],
+     "text": "the general publie (R 2840).",
+     "score": 0.9907
+    }
+   ],
+   "text": "This book-let contains very useful informations about the principles of rationing system, which is one of the many war-time innovations in India. The author has touched upon various aspects of rationing which will be of great help to students of political economy and commerce, as well asto the general publie (R 2840).",
+   "ocr_score": 0.9926,
+   "slices": 1
+  },
+  {
+   "box": [
+    512.2,
+    850.2,
+    739.4,
+    907.8
+   ],
+   "conf": 0.8955,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r031",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      524,
+      850,
+      683,
+      861
+     ],
+     "text": "The Monograph traces the",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      684,
+      848,
+      736,
+      863
+     ],
+     "text": "develop-",
+     "score": 0.9944
+    },
+    {
+     "box": [
+      515,
+      862,
+      736,
+      873
+     ],
+     "text": "ment of the industry in India from the",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      515,
+      873,
+      736,
+      884
+     ],
+     "text": "19th century. The impetus received",
+     "score": 0.989
+    },
+    {
+     "box": [
+      513,
+      883,
+      738,
+      896
+     ],
+     "text": "during the First Great War carried the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      515,
+      896,
+      709,
+      907
+     ],
+     "text": "industry over the first few hurdles.",
+     "score": 0.9919
+    }
+   ],
+   "text": "The Monograph traces the development of the industry in India from the 19th century. The impetus received during the First Great War carried the industry over the first few hurdles.",
+   "ocr_score": 0.9958,
+   "slices": 1
+  },
+  {
+   "box": [
+    743.0,
+    839.9,
+    972.1,
+    1026.3
+   ],
+   "conf": 0.9368,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r032",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      769,
+      833,
+      806,
+      840
+     ],
+     "text": "Street.",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      814,
+      833,
+      896,
+      840
+     ],
+     "text": "Price Rs. 18-.",
+     "score": 0.8645
+    },
+    {
+     "box": [
+      757,
+      840,
+      810,
+      852
+     ],
+     "text": "This is a",
+     "score": 0.9587
+    },
+    {
+     "box": [
+      819,
+      840,
+      872,
+      852
+     ],
+     "text": "collection",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      887,
+      841,
+      901,
+      852
+     ],
+     "text": "of",
+     "score": 1.0
+    },
+    {
+     "box": [
+      914,
+      840,
+      969,
+      852
+     ],
+     "text": "humorous",
+     "score": 1.0
+    },
+    {
+     "box": [
+      745,
+      851,
+      970,
+      864
+     ],
+     "text": "sketches from the pen of a distinguish-",
+     "score": 0.9954
+    },
+    {
+     "box": [
+      745,
+      863,
+      799,
+      874
+     ],
+     "text": "ed writer",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      812,
+      862,
+      970,
+      875
+     ],
+     "text": "who has speclalised in this",
+     "score": 0.9912
+    },
+    {
+     "box": [
+      745,
+      874,
+      863,
+      885
+     ],
+     "text": "form of literary art.",
+     "score": 0.9982
+    },
+    {
+     "box": [
+      874,
+      872,
+      970,
+      886
+     ],
+     "text": "The title of the",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      745,
+      884,
+      970,
+      897
+     ],
+     "text": "book is no less provoking than the con-",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      745,
+      896,
+      785,
+      908
+     ],
+     "text": "tents.",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      784,
+      896,
+      809,
+      908
+     ],
+     "text": "For",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      808,
+      895,
+      970,
+      909
+     ],
+     "text": "Sj. Bisi, the Bengall disciple",
+     "score": 0.9761
+    },
+    {
+     "box": [
+      745,
+      908,
+      810,
+      918
+     ],
+     "text": "of Bernard",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      808,
+      907,
+      970,
+      920
+     ],
+     "text": "Shaw, believes in pinehing",
+     "score": 0.9904
+    },
+    {
+     "box": [
+      745,
+      919,
+      832,
+      929
+     ],
+     "text": "andpinching",
+     "score": 1.0
+    },
+    {
+     "box": [
+      844,
+      917,
+      970,
+      930
+     ],
+     "text": "hard. He uses satire",
+     "score": 0.9967
+    },
+    {
+     "box": [
+      744,
+      928,
+      830,
+      942
+     ],
+     "text": "effectively and",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      826,
+      928,
+      970,
+      942
+     ],
+     "text": "types and objects of his",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      745,
+      941,
+      789,
+      951
+     ],
+     "text": "ridicule",
+     "score": 1.0
+    },
+    {
+     "box": [
+      801,
+      941,
+      824,
+      952
+     ],
+     "text": "are",
+     "score": 1.0
+    },
+    {
+     "box": [
+      830,
+      939,
+      970,
+      952
+     ],
+     "text": "thereby lifted from the",
+     "score": 0.987
+    },
+    {
+     "box": [
+      745,
+      951,
+      793,
+      963
+     ],
+     "text": "common",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      799,
+      951,
+      850,
+      963
+     ],
+     "text": "groove.",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      847,
+      950,
+      970,
+      964
+     ],
+     "text": "Sj. Bisi has a fertile",
+     "score": 0.9814
+    },
+    {
+     "box": [
+      745,
+      963,
+      802,
+      974
+     ],
+     "text": "brain and",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      805,
+      963,
+      857,
+      974
+     ],
+     "text": "a faclle",
+     "score": 0.9668
+    },
+    {
+     "box": [
+      867,
+      963,
+      890,
+      974
+     ],
+     "text": "pen",
+     "score": 1.0
+    },
+    {
+     "box": [
+      902,
+      960,
+      970,
+      975
+     ],
+     "text": "Though at",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      745,
+      971,
+      968,
+      984
+     ],
+     "text": "times, he is fertile and facile to a fault.",
+     "score": 0.9736
+    },
+    {
+     "box": [
+      744,
+      983,
+      854,
+      997
+     ],
+     "text": "he can tell a story",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      851,
+      983,
+      970,
+      997
+     ],
+     "text": "charmingly when he",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      744,
+      995,
+      890,
+      1008
+     ],
+     "text": "is serious and not posing.",
+     "score": 0.9842
+    },
+    {
+     "box": [
+      899,
+      996,
+      970,
+      1007
+     ],
+     "text": "The present",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      745,
+      1007,
+      803,
+      1019
+     ],
+     "text": "book fully",
+     "score": 0.9735
+    },
+    {
+     "box": [
+      801,
+      1006,
+      890,
+      1020
+     ],
+     "text": "maintains his",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      888,
+      1007,
+      950,
+      1019
+     ],
+     "text": "reputation.",
+     "score": 0.9903
+    },
+    {
+     "box": [
+      911,
+      1016,
+      957,
+      1031
+     ],
+     "text": "(R2822).",
+     "score": 0.99
+    }
+   ],
+   "text": "Street. Price Rs. 18-. This is a collection of humorous sketches from the pen of a distinguished writer who has speclalised in this form of literary art. The title of the book is no less provoking than the contents. For Sj. Bisi, the Bengall disciple of Bernard Shaw, believes in pinehing andpinching hard. He uses satire effectively and types and objects of his ridicule are thereby lifted from the common groove. Sj. Bisi has a fertile brain and a faclle pen Though at times, he is fertile and facile to a fault. he can tell a story charmingly when he is serious and not posing. The present book fully maintains his reputation. (R2822).",
+   "ocr_score": 0.9902,
+   "slices": 1
+  },
+  {
+   "box": [
+    182.6,
+    926.6,
+    364.9,
+    946.1
+   ],
+   "conf": 0.3342,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r033",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      187,
+      930,
+      360,
+      943
+     ],
+     "text": "FOREST DEPARTMENT, BIHAR",
+     "score": 0.9743
+    }
+   ],
+   "text": "FOREST DEPARTMENT, BIHAR",
+   "ocr_score": 0.9743,
+   "slices": 1
+  },
+  {
+   "box": [
+    511.9,
+    906.2,
+    739.2,
+    940.1
+   ],
+   "conf": 0.8593,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r034",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      519,
+      901,
+      710,
+      906
+     ],
+     "text": "nuustayDvertie lrst lewmurdlea.",
+     "score": 0.6141
+    },
+    {
+     "box": [
+      525,
+      906,
+      737,
+      919
+     ],
+     "text": "The Second Great War hasalso",
+     "score": 0.9914
+    },
+    {
+     "box": [
+      512,
+      917,
+      736,
+      929
+     ],
+     "text": "helped the industry to further develop-",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      513,
+      929,
+      545,
+      939
+     ],
+     "text": "ment.",
+     "score": 0.9196
+    },
+    {
+     "box": [
+      525,
+      938,
+      735,
+      945
+     ],
+     "text": "The hook disousses at lenath  with",
+     "score": 0.8002
+    }
+   ],
+   "text": "nuustayDvertie lrst lewmurdlea. The Second Great War hasalso helped the industry to further development. The hook disousses at lenath with",
+   "ocr_score": 0.865,
+   "slices": 1
+  },
+  {
+   "box": [
+    512.0,
+    938.8,
+    739.0,
+    984.9
+   ],
+   "conf": 0.8904,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r035",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      513,
+      932,
+      547,
+      940
+     ],
+     "text": "ment.",
+     "score": 0.999
+    },
+    {
+     "box": [
+      525,
+      938,
+      738,
+      951
+     ],
+     "text": "The book discusses at length, with",
+     "score": 0.9963
+    },
+    {
+     "box": [
+      513,
+      949,
+      736,
+      961
+     ],
+     "text": "facts and figures, the present position",
+     "score": 0.9864
+    },
+    {
+     "box": [
+      513,
+      960,
+      736,
+      972
+     ],
+     "text": "of the industry in India and its future",
+     "score": 0.9839
+    },
+    {
+     "box": [
+      513,
+      972,
+      547,
+      985
+     ],
+     "text": "scope.",
+     "score": 0.9919
+    }
+   ],
+   "text": "ment. The book discusses at length, with facts and figures, the present position of the industry in India and its future scope.",
+   "ocr_score": 0.9915,
+   "slices": 1
+  },
+  {
+   "box": [
+    979.6,
+    935.0,
+    1201.8,
+    1330.7
+   ],
+   "conf": 0.9058,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [
+    "figure:0.35"
+   ],
+   "id": "r036",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1017,
+      972,
+      1190,
+      1013
+     ],
+     "text": "GrandFatherCalling",
+     "score": 0.9655
+    },
+    {
+     "box": [
+      1086,
+      1066,
+      1162,
+      1118
+     ],
+     "text": "PROLONG",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      1110,
+      1094,
+      1190,
+      1136
+     ],
+     "text": "LONGEVITY",
+     "score": 0.9939
+    },
+    {
+     "box": [
+      1124,
+      1128,
+      1178,
+      1152
+     ],
+     "text": "Withan",
+     "score": 0.9539
+    },
+    {
+     "box": [
+      1082,
+      1197,
+      1194,
+      1263
+     ],
+     "text": "EQUITABLE",
+     "score": 0.9715
+    },
+    {
+     "box": [
+      984,
+      1293,
+      1197,
+      1318
+     ],
+     "text": "INDIA EQUITABLE INSURANCE (LT",
+     "score": 0.9219
+    },
+    {
+     "box": [
+      989,
+      1325,
+      1193,
+      1335
+     ],
+     "text": "B. SOTTHERN AVENUE CALCUTTA",
+     "score": 0.9412
+    }
+   ],
+   "text": "GrandFatherCalling PROLONG LONGEVITY Withan EQUITABLE INDIA EQUITABLE INSURANCE (LT B. SOTTHERN AVENUE CALCUTTA",
+   "ocr_score": 0.9638,
+   "slices": 1
+  },
+  {
+   "box": [
+    45.3,
+    961.9,
+    502.4,
+    1014.3
+   ],
+   "conf": 0.6492,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r037",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      51,
+      962,
+      496,
+      976
+     ],
+     "text": "1.  ogs, ballles, telegraph poles and sawn timber of different species and",
+     "score": 0.9724
+    },
+    {
+     "box": [
+      77,
+      970,
+      496,
+      985
+     ],
+     "text": " sizes which were purchased by the Forest Department, Bihar on behalf of",
+     "score": 0.967
+    },
+    {
+     "box": [
+      50,
+      979,
+      495,
+      995
+     ],
+     "text": "the Department of Supply, Timber Directorate. Government of Indla and which",
+     "score": 0.9115
+    },
+    {
+     "box": [
+      49,
+      989,
+      495,
+      1004
+     ],
+     "text": "are lying on the diferent railway stations, will be sold in lots by public auc",
+     "score": 0.9422
+    },
+    {
+     "box": [
+      49,
+      997,
+      282,
+      1012
+     ],
+     "text": "tions to be held as per particulars below",
+     "score": 0.9753
+    }
+   ],
+   "text": "1. ogs, ballles, telegraph poles and sawn timber of different species and sizes which were purchased by the Forest Department, Bihar on behalf of the Department of Supply, Timber Directorate. Government of Indla and which are lying on the diferent railway stations, will be sold in lots by public auc tions to be held as per particulars below",
+   "ocr_score": 0.9537,
+   "slices": 1
+  },
+  {
+   "box": [
+    45.2,
+    1014.1,
+    502.2,
+    1249.8
+   ],
+   "conf": 0.8616,
+   "source_label": "table",
+   "group": "table",
+   "alt_labels": [],
+   "id": "r038",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      290,
+      1016,
+      379,
+      1028
+     ],
+     "text": "Date and time",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      50,
+      1022,
+      78,
+      1036
+     ],
+     "text": ":tem",
+     "score": 0.9924
+    },
+    {
+     "box": [
+      103,
+      1024,
+      148,
+      1035
+     ],
+     "text": "Place of",
+     "score": 0.999
+    },
+    {
+     "box": [
+      170,
+      1024,
+      237,
+      1035
+     ],
+     "text": "Area affected",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      316,
+      1026,
+      332,
+      1034
+     ],
+     "text": "of",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      391,
+      1025,
+      447,
+      1035
+     ],
+     "text": "Auctioning",
+     "score": 0.9752
+    },
+    {
+     "box": [
+      59,
+      1033,
+      79,
+      1045
+     ],
+     "text": "No.",
+     "score": 0.9931
+    },
+    {
+     "box": [
+      107,
+      1034,
+      148,
+      1044
+     ],
+     "text": "auction",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      293,
+      1033,
+      377,
+      1046
+     ],
+     "text": "commencement",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      390,
+      1034,
+      444,
+      1044
+     ],
+     "text": "Authority",
+     "score": 0.9966
+    },
+    {
+     "box": [
+      307,
+      1044,
+      370,
+      1053
+     ],
+     "text": "of auctions",
+     "score": 0.9879
+    },
+    {
+     "box": [
+      55,
+      1054,
+      65,
+      1063
+     ],
+     "text": "1",
+     "score": 0.6454
+    },
+    {
+     "box": [
+      96,
+      1053,
+      149,
+      1064
+     ],
+     "text": "Chaibassa",
+     "score": 0.9918
+    },
+    {
+     "box": [
+      173,
+      1054,
+      280,
+      1064
+     ],
+     "text": "Stations on B.N.R",
+     "score": 0.9852
+    },
+    {
+     "box": [
+      294,
+      1053,
+      374,
+      1066
+     ],
+     "text": "15th April' 46",
+     "score": 0.9643
+    },
+    {
+     "box": [
+      390,
+      1054,
+      442,
+      1064
+     ],
+     "text": "Divisional",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      454,
+      1054,
+      488,
+      1065
+     ],
+     "text": "Porest",
+     "score": 0.9522
+    },
+    {
+     "box": [
+      98,
+      1062,
+      150,
+      1073
+     ],
+     "text": "(Office of",
+     "score": 0.9967
+    },
+    {
+     "box": [
+      172,
+      1062,
+      281,
+      1075
+     ],
+     "text": "lying between Bisra-",
+     "score": 0.9435
+    },
+    {
+     "box": [
+      295,
+      1063,
+      338,
+      1074
+     ],
+     "text": "11 a.m.",
+     "score": 0.9735
+    },
+    {
+     "box": [
+      390,
+      1063,
+      436,
+      1074
+     ],
+     "text": "Omeer.",
+     "score": 0.8811
+    },
+    {
+     "box": [
+      444,
+      1063,
+      487,
+      1074
+     ],
+     "text": "Garanda",
+     "score": 0.9504
+    },
+    {
+     "box": [
+      97,
+      1070,
+      151,
+      1080
+     ],
+     "text": "the Divi-",
+     "score": 0.8664
+    },
+    {
+     "box": [
+      171,
+      1069,
+      282,
+      1083
+     ],
+     "text": "Chakradharpur-Chai-",
+     "score": 0.9529
+    },
+    {
+     "box": [
+      390,
+      1072,
+      436,
+      1081
+     ],
+     "text": "Division.",
+     "score": 0.9943
+    },
+    {
+     "box": [
+      95,
+      1078,
+      151,
+      1090
+     ],
+     "text": "sional",
+     "score": 0.9805
+    },
+    {
+     "box": [
+      174,
+      1080,
+      229,
+      1090
+     ],
+     "text": "bassa-Gua.",
+     "score": 0.9929
+    },
+    {
+     "box": [
+      93,
+      1087,
+      150,
+      1099
+     ],
+     "text": "Forest",
+     "score": 0.9894
+    },
+    {
+     "box": [
+      94,
+      1096,
+      150,
+      1108
+     ],
+     "text": "Omcer.",
+     "score": 0.8749
+    },
+    {
+     "box": [
+      93,
+      1102,
+      150,
+      1116
+     ],
+     "text": "Saranda",
+     "score": 0.8833
+    },
+    {
+     "box": [
+      95,
+      1114,
+      131,
+      1125
+     ],
+     "text": "Divn.)",
+     "score": 0.9784
+    },
+    {
+     "box": [
+      56,
+      1127,
+      65,
+      1135
+     ],
+     "text": "2",
+     "score": 0.8504
+    },
+    {
+     "box": [
+      96,
+      1126,
+      150,
+      1136
+     ],
+     "text": "Girldih",
+     "score": 0.9072
+    },
+    {
+     "box": [
+      173,
+      1126,
+      228,
+      1136
+     ],
+     "text": "Simultola,",
+     "score": 0.9546
+    },
+    {
+     "box": [
+      240,
+      1126,
+      282,
+      1136
+     ],
+     "text": "Jasidih,",
+     "score": 0.8649
+    },
+    {
+     "box": [
+      294,
+      1125,
+      373,
+      1137
+     ],
+     "text": "10th April '46",
+     "score": 0.9706
+    },
+    {
+     "box": [
+      392,
+      1126,
+      444,
+      1136
+     ],
+     "text": "Divisional",
+     "score": 0.9547
+    },
+    {
+     "box": [
+      456,
+      1126,
+      490,
+      1136
+     ],
+     "text": "Forest",
+     "score": 0.9891
+    },
+    {
+     "box": [
+      95,
+      1134,
+      150,
+      1145
+     ],
+     "text": "(Munici-",
+     "score": 0.8613
+    },
+    {
+     "box": [
+      172,
+      1135,
+      281,
+      1145
+     ],
+     "text": "Madhupur,Jagdish-",
+     "score": 0.9398
+    },
+    {
+     "box": [
+      296,
+      1135,
+      335,
+      1145
+     ],
+     "text": "11 a.m",
+     "score": 0.9571
+    },
+    {
+     "box": [
+      392,
+      1134,
+      429,
+      1145
+     ],
+     "text": "Officer.",
+     "score": 0.9201
+    },
+    {
+     "box": [
+      454,
+      1134,
+      489,
+      1145
+     ],
+     "text": "Santal",
+     "score": 0.9742
+    },
+    {
+     "box": [
+      94,
+      1143,
+      151,
+      1154
+     ],
+     "text": "pal Omice)",
+     "score": 0.8173
+    },
+    {
+     "box": [
+      169,
+      1141,
+      281,
+      1156
+     ],
+     "text": "pur. Mahesmunda.",
+     "score": 0.7693
+    },
+    {
+     "box": [
+      389,
+      1141,
+      489,
+      1154
+     ],
+     "text": "Parganas Division.",
+     "score": 0.9503
+    },
+    {
+     "box": [
+      172,
+      1153,
+      280,
+      1162
+     ],
+     "text": "& Giridih. E. L. R",
+     "score": 0.8543
+    },
+    {
+     "box": [
+      55,
+      1165,
+      64,
+      1175
+     ],
+     "text": "S",
+     "score": 0.8885
+    },
+    {
+     "box": [
+      95,
+      1163,
+      150,
+      1175
+     ],
+     "text": "Daiton-",
+     "score": 0.939
+    },
+    {
+     "box": [
+      172,
+      1164,
+      281,
+      1174
+     ],
+     "text": "Stations on C. I. C.",
+     "score": 0.9657
+    },
+    {
+     "box": [
+      295,
+      1164,
+      373,
+      1174
+     ],
+     "text": "22nd April '46",
+     "score": 0.9849
+    },
+    {
+     "box": [
+      390,
+      1162,
+      448,
+      1174
+     ],
+     "text": "Divisional",
+     "score": 0.8852
+    },
+    {
+     "box": [
+      455,
+      1163,
+      490,
+      1174
+     ],
+     "text": "Forest",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      95,
+      1173,
+      148,
+      1184
+     ],
+     "text": "gunj, Di-",
+     "score": 0.9186
+    },
+    {
+     "box": [
+      172,
+      1174,
+      259,
+      1184
+     ],
+     "text": "section..E. I R.",
+     "score": 0.9011
+    },
+    {
+     "box": [
+      295,
+      1173,
+      337,
+      1183
+     ],
+     "text": "11 a.m.",
+     "score": 0.8363
+    },
+    {
+     "box": [
+      391,
+      1172,
+      440,
+      1183
+     ],
+     "text": "Officer.",
+     "score": 0.9577
+    },
+    {
+     "box": [
+      442,
+      1172,
+      489,
+      1183
+     ],
+     "text": "Palamau",
+     "score": 0.99
+    },
+    {
+     "box": [
+      95,
+      1182,
+      149,
+      1192
+     ],
+     "text": "visional",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      393,
+      1182,
+      438,
+      1191
+     ],
+     "text": "Division.",
+     "score": 0.9914
+    },
+    {
+     "box": [
+      94,
+      1189,
+      150,
+      1200
+     ],
+     "text": "Forest",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      94,
+      1199,
+      128,
+      1210
+     ],
+     "text": "Office",
+     "score": 0.9662
+    },
+    {
+     "box": [
+      98,
+      1211,
+      137,
+      1220
+     ],
+     "text": "Purnea",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      175,
+      1211,
+      283,
+      1220
+     ],
+     "text": "Purnea. Kasba, Barst",
+     "score": 0.9198
+    },
+    {
+     "box": [
+      299,
+      1209,
+      376,
+      1221
+     ],
+     "text": "10th April '46",
+     "score": 0.9914
+    },
+    {
+     "box": [
+      397,
+      1210,
+      470,
+      1220
+     ],
+     "text": "Forest Ofcer,",
+     "score": 0.9623
+    },
+    {
+     "box": [
+      97,
+      1218,
+      252,
+      1231
+     ],
+     "text": "(Rly, Station) Banmankhi,",
+     "score": 0.9347
+    },
+    {
+     "box": [
+      299,
+      1219,
+      340,
+      1230
+     ],
+     "text": "11 a.m.",
+     "score": 0.8647
+    },
+    {
+     "box": [
+      397,
+      1219,
+      439,
+      1229
+     ],
+     "text": "Bettiah.",
+     "score": 0.9614
+    },
+    {
+     "box": [
+      175,
+      1228,
+      203,
+      1239
+     ],
+     "text": "bant,",
+     "score": 0.9256
+    },
+    {
+     "box": [
+      225,
+      1227,
+      283,
+      1238
+     ],
+     "text": "Karhagola",
+     "score": 0.9974
+    },
+    {
+     "box": [
+      174,
+      1235,
+      261,
+      1248
+     ],
+     "text": "Road (O. T. R.)",
+     "score": 0.9656
+    }
+   ],
+   "text": "Date and time :tem Place of Area affected of Auctioning No. auction commencement Authority of auctions 1 Chaibassa Stations on B.N.R 15th April' 46 Divisional Porest (Office of lying between Bisra- 11 a.m. Omeer. Garanda the Divi- Chakradharpur-Chai- Division. sional bassa-Gua. Forest Omcer. Saranda Divn.) 2 Girldih Simultola, Jasidih, 10th April '46 Divisional Forest (Munici- Madhupur,Jagdish- 11 a.m Officer. Santal pal Omice) pur. Mahesmunda. Parganas Division. & Giridih. E. L. R S Daiton- Stations on C. I. C. 22nd April '46 Divisional Forest gunj, Disection..E. I R. 11 a.m. Officer. Palamau visional Division. Forest Office Purnea Purnea. Kasba, Barst 10th April '46 Forest Ofcer, (Rly, Station) Banmankhi, 11 a.m. Bettiah. bant, Karhagola Road (O. T. R.)",
+   "ocr_score": 0.9447,
+   "slices": 1
+  },
+  {
+   "box": [
+    512.1,
+    983.3,
+    739.4,
+    1084.5
+   ],
+   "conf": 0.9299,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r039",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      512,
+      977,
+      548,
+      985
+     ],
+     "text": "scope.",
+     "score": 0.8546
+    },
+    {
+     "box": [
+      524,
+      982,
+      738,
+      995
+     ],
+     "text": "The necessity of exploring all the",
+     "score": 0.9836
+    },
+    {
+     "box": [
+      513,
+      995,
+      606,
+      1006
+     ],
+     "text": "avenues for the",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      618,
+      995,
+      738,
+      1006
+     ],
+     "text": "utmost expansion of",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      513,
+      1006,
+      738,
+      1018
+     ],
+     "text": "the industry, a proper valuation and",
+     "score": 0.9917
+    },
+    {
+     "box": [
+      512,
+      1016,
+      738,
+      1029
+     ],
+     "text": "conservation of the raw materials avail-",
+     "score": 0.9882
+    },
+    {
+     "box": [
+      513,
+      1027,
+      739,
+      1040
+     ],
+     "text": "able, the co-ordination between the",
+     "score": 0.9952
+    },
+    {
+     "box": [
+      512,
+      1038,
+      738,
+      1051
+     ],
+     "text": "various industries for the maximum",
+     "score": 0.9893
+    },
+    {
+     "box": [
+      513,
+      1050,
+      738,
+      1062
+     ],
+     "text": "utilization of the bye-products and the",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      512,
+      1062,
+      736,
+      1073
+     ],
+     "text": "basic products are given proper import-",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      511,
+      1072,
+      543,
+      1085
+     ],
+     "text": "ance.",
+     "score": 0.9995
+    }
+   ],
+   "text": "scope. The necessity of exploring all the avenues for the utmost expansion of the industry, a proper valuation and conservation of the raw materials available, the co-ordination between the various industries for the maximum utilization of the bye-products and the basic products are given proper importance.",
+   "ocr_score": 0.9816,
+   "slices": 1
+  },
+  {
+   "box": [
+    744.8,
+    1045.5,
+    972.1,
+    1096.5
+   ],
+   "conf": 0.5114,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "section-title:0.38"
+   ],
+   "id": "r040",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      745,
+      1046,
+      970,
+      1061
+     ],
+     "text": "SIVAJI MAHARAJ: By BraJendranath",
+     "score": 0.9918
+    },
+    {
+     "box": [
+      768,
+      1060,
+      813,
+      1071
+     ],
+     "text": "Banerji,",
+     "score": 0.9942
+    },
+    {
+     "box": [
+      819,
+      1059,
+      969,
+      1071
+     ],
+     "text": "General Printers & Pub-",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      765,
+      1068,
+      807,
+      1085
+     ],
+     "text": "lishers",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      816,
+      1070,
+      850,
+      1083
+     ],
+     "text": "Ltd.,",
+     "score": 0.9957
+    },
+    {
+     "box": [
+      859,
+      1071,
+      880,
+      1082
+     ],
+     "text": "119,",
+     "score": 0.9963
+    },
+    {
+     "box": [
+      893,
+      1071,
+      970,
+      1083
+     ],
+     "text": "Dhurrumtolla",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      766,
+      1081,
+      941,
+      1094
+     ],
+     "text": "Street, Calcutta, Price Re. 1-.",
+     "score": 0.9738
+    }
+   ],
+   "text": "SIVAJI MAHARAJ: By BraJendranath Banerji, General Printers & Publishers Ltd., 119, Dhurrumtolla Street, Calcutta, Price Re. 1-.",
+   "ocr_score": 0.9938,
+   "slices": 1
+  },
+  {
+   "box": [
+    1218.0,
+    1040.3,
+    1667.6,
+    1332.6
+   ],
+   "conf": 0.7297,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r041",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1243,
+      1044,
+      1656,
+      1056
+     ],
+     "text": "Where application forms cannot be had, they may be written or typed as",
+     "score": 0.9867
+    },
+    {
+     "box": [
+      1232,
+      1055,
+      1317,
+      1067
+     ],
+     "text": "per form below",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1335,
+      1064,
+      1553,
+      1074
+     ],
+     "text": "FORM OF APPLICATION FOR SHARES",
+     "score": 0.9953
+    },
+    {
+     "box": [
+      1232,
+      1074,
+      1249,
+      1087
+     ],
+     "text": "To",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1254,
+      1085,
+      1329,
+      1096
+     ],
+     "text": "The Directors",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1252,
+      1092,
+      1410,
+      1106
+     ],
+     "text": "ROHTAS INDUSTRIES LTD.,",
+     "score": 0.9855
+    },
+    {
+     "box": [
+      1253,
+      1103,
+      1365,
+      1116
+     ],
+     "text": "Daimlanagar (Bihar)",
+     "score": 0.9415
+    },
+    {
+     "box": [
+      1233,
+      1115,
+      1294,
+      1125
+     ],
+     "text": "Gentlemen,",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      1263,
+      1124,
+      1659,
+      1137
+     ],
+     "text": "Having pald to the Company's Bankers the sum of Rupees..........at",
+     "score": 0.9776
+    },
+    {
+     "box": [
+      1232,
+      1134,
+      1658,
+      1147
+     ],
+     "text": "Rs. 100/- being full value of each Preference share, on ............Preference",
+     "score": 0.972
+    },
+    {
+     "box": [
+      1231,
+      1144,
+      1658,
+      1157
+     ],
+     "text": "Shares, I request you for the allotment of the said or less number of shares",
+     "score": 0.9941
+    },
+    {
+     "box": [
+      1231,
+      1153,
+      1533,
+      1167
+     ],
+     "text": "as per your Directors' Notice dated 25th March, 1948.",
+     "score": 0.9872
+    },
+    {
+     "box": [
+      1258,
+      1162,
+      1657,
+      1177
+     ],
+     "text": "I hereby agres to accept the same or any smaler number of shares thas",
+     "score": 0.976
+    },
+    {
+     "box": [
+      1230,
+      1173,
+      1371,
+      1188
+     ],
+     "text": "may be allotted to me.",
+     "score": 0.9445
+    },
+    {
+     "box": [
+      1261,
+      1182,
+      1503,
+      1196
+     ],
+     "text": "I hold the following number of shares :",
+     "score": 0.97
+    },
+    {
+     "box": [
+      1233,
+      1196,
+      1312,
+      1205
+     ],
+     "text": "Class of shares",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1361,
+      1194,
+      1432,
+      1204
+     ],
+     "text": "No, of shares",
+     "score": 0.9498
+    },
+    {
+     "box": [
+      1506,
+      1193,
+      1619,
+      1205
+     ],
+     "text": "Distinctive Numbers.",
+     "score": 0.9622
+    },
+    {
+     "box": [
+      1417,
+      1221,
+      1501,
+      1236
+     ],
+     "text": "Name in Full",
+     "score": 0.9694
+    },
+    {
+     "box": [
+      1419,
+      1234,
+      1461,
+      1245
+     ],
+     "text": "Address",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1231,
+      1253,
+      1264,
+      1267
+     ],
+     "text": "Date",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1421,
+      1254,
+      1472,
+      1265
+     ],
+     "text": "Signature",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      1343,
+      1274,
+      1544,
+      1287
+     ],
+     "text": "ROHTAS INDUSTRIES LIMITED",
+     "score": 0.9978
+    },
+    {
+     "box": [
+      1263,
+      1288,
+      1370,
+      1300
+     ],
+     "text": "Received from Mr.",
+     "score": 0.9891
+    },
+    {
+     "box": [
+      1636,
+      1290,
+      1658,
+      1301
+     ],
+     "text": "the",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1230,
+      1297,
+      1303,
+      1312
+     ],
+     "text": "sum of Rs.",
+     "score": 0.9755
+    },
+    {
+     "box": [
+      1233,
+      1310,
+      1273,
+      1321
+     ],
+     "text": "Dated.",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1511,
+      1310,
+      1609,
+      1320
+     ],
+     "text": "General Becretary.",
+     "score": 0.951
+    },
+    {
+     "box": [
+      1622,
+      1310,
+      1656,
+      1321
+     ],
+     "text": "4142K",
+     "score": 0.9071
+    }
+   ],
+   "text": "Where application forms cannot be had, they may be written or typed as per form below FORM OF APPLICATION FOR SHARES To The Directors ROHTAS INDUSTRIES LTD., Daimlanagar (Bihar) Gentlemen, Having pald to the Company's Bankers the sum of Rupees..........at Rs. 100/- being full value of each Preference share, on ............Preference Shares, I request you for the allotment of the said or less number of shares as per your Directors' Notice dated 25th March, 1948. I hereby agres to accept the same or any smaler number of shares thas may be allotted to me. I hold the following number of shares : Class of shares No, of shares Distinctive Numbers. Name in Full Address Date Signature ROHTAS INDUSTRIES LIMITED Received from Mr. the sum of Rs. Dated. General Becretary. 4142K",
+   "ocr_score": 0.9803,
+   "slices": 1
+  },
+  {
+   "box": [
+    512.2,
+    1083.0,
+    739.5,
+    1154.5
+   ],
+   "conf": 0.9131,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r042",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      512,
+      1077,
+      543,
+      1085
+     ],
+     "text": "ance.",
+     "score": 0.9462
+    },
+    {
+     "box": [
+      524,
+      1083,
+      738,
+      1095
+     ],
+     "text": "The monograph offers important in-",
+     "score": 0.999
+    },
+    {
+     "box": [
+      512,
+      1093,
+      638,
+      1106
+     ],
+     "text": "formation statistical",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      634,
+      1095,
+      738,
+      1106
+     ],
+     "text": "and otherwise on",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      513,
+      1106,
+      738,
+      1118
+     ],
+     "text": "industries and topics of industrial in-",
+     "score": 0.9959
+    },
+    {
+     "box": [
+      515,
+      1118,
+      560,
+      1127
+     ],
+     "text": "terest",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      558,
+      1118,
+      584,
+      1128
+     ],
+     "text": "and",
+     "score": 1.0
+    },
+    {
+     "box": [
+      595,
+      1117,
+      736,
+      1129
+     ],
+     "text": "should provide valuable",
+     "score": 0.9977
+    },
+    {
+     "box": [
+      513,
+      1128,
+      586,
+      1140
+     ],
+     "text": "guidance to",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      588,
+      1128,
+      661,
+      1140
+     ],
+     "text": "businessmen",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      667,
+      1128,
+      736,
+      1140
+     ],
+     "text": "and indus-",
+     "score": 0.9719
+    },
+    {
+     "box": [
+      513,
+      1139,
+      644,
+      1151
+     ],
+     "text": "trialists of the country.",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      680,
+      1138,
+      725,
+      1151
+     ],
+     "text": "(R2530).",
+     "score": 0.9994
+    }
+   ],
+   "text": "ance. The monograph offers important information statistical and otherwise on industries and topics of industrial interest and should provide valuable guidance to businessmen and industrialists of the country. (R2530).",
+   "ocr_score": 0.9929,
+   "slices": 1
+  },
+  {
+   "box": [
+    743.7,
+    1099.8,
+    973.4,
+    1329.0
+   ],
+   "conf": 0.9466,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r043",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      756,
+      1100,
+      970,
+      1112
+     ],
+     "text": "Sivali Mahara1 is the latest volume of",
+     "score": 0.9607
+    },
+    {
+     "box": [
+      746,
+      1114,
+      969,
+      1123
+     ],
+     "text": "Subir-Sishu Granthamsla sponsored by",
+     "score": 0.9889
+    },
+    {
+     "box": [
+      745,
+      1122,
+      970,
+      1135
+     ],
+     "text": "Sj. Suresh Chandra Das in memory of",
+     "score": 0.995
+    },
+    {
+     "box": [
+      743,
+      1133,
+      806,
+      1148
+     ],
+     "text": "his son.",
+     "score": 0.943
+    },
+    {
+     "box": [
+      802,
+      1135,
+      970,
+      1147
+     ],
+     "text": "It should be noted that the",
+     "score": 0.997
+    },
+    {
+     "box": [
+      744,
+      1145,
+      971,
+      1159
+     ],
+     "text": "publishers are trying their level best to",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      745,
+      1157,
+      970,
+      1170
+     ],
+     "text": "make the serles a success and acquiring",
+     "score": 0.9897
+    },
+    {
+     "box": [
+      744,
+      1167,
+      970,
+      1181
+     ],
+     "text": "the services of our talented writers and",
+     "score": 0.9923
+    },
+    {
+     "box": [
+      743,
+      1177,
+      789,
+      1192
+     ],
+     "text": "artists.",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      795,
+      1181,
+      809,
+      1190
+     ],
+     "text": "Sj",
+     "score": 0.6206
+    },
+    {
+     "box": [
+      821,
+      1179,
+      880,
+      1189
+     ],
+     "text": "Braiendra",
+     "score": 0.9342
+    },
+    {
+     "box": [
+      879,
+      1179,
+      969,
+      1191
+     ],
+     "text": "Nath Banerji",
+     "score": 0.9702
+    },
+    {
+     "box": [
+      745,
+      1190,
+      970,
+      1203
+     ],
+     "text": "the writer of the present volume, is the",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      745,
+      1202,
+      970,
+      1214
+     ],
+     "text": "distinguished chronicler of Bengal with",
+     "score": 0.996
+    },
+    {
+     "box": [
+      744,
+      1211,
+      971,
+      1225
+     ],
+     "text": "years of research to his credit and the",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      744,
+      1222,
+      971,
+      1237
+     ],
+     "text": "reputed author of many historical trea-",
+     "score": 0.9843
+    },
+    {
+     "box": [
+      744,
+      1233,
+      971,
+      1248
+     ],
+     "text": "tises, \"Sivaji Maharaj\" is a most time-",
+     "score": 0.9718
+    },
+    {
+     "box": [
+      746,
+      1246,
+      855,
+      1258
+     ],
+     "text": "ly contribution to",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      855,
+      1244,
+      970,
+      1257
+     ],
+     "text": "the series in these",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      746,
+      1257,
+      851,
+      1270
+     ],
+     "text": "days of resurgent",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      852,
+      1257,
+      937,
+      1269
+     ],
+     "text": "nationalism.",
+     "score": 0.9863
+    },
+    {
+     "box": [
+      935,
+      1257,
+      970,
+      1268
+     ],
+     "text": "Itis",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      745,
+      1267,
+      971,
+      1281
+     ],
+     "text": "written in a clear simple and interest-",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      745,
+      1278,
+      971,
+      1292
+     ],
+     "text": "ing style with particular stress on the",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      746,
+      1291,
+      899,
+      1303
+     ],
+     "text": "outstanding episodes in",
+     "score": 0.981
+    },
+    {
+     "box": [
+      893,
+      1291,
+      969,
+      1303
+     ],
+     "text": "Sivaji's life",
+     "score": 0.9614
+    },
+    {
+     "box": [
+      746,
+      1302,
+      969,
+      1314
+     ],
+     "text": "The book will command extensive popu-",
+     "score": 0.988
+    },
+    {
+     "box": [
+      746,
+      1313,
+      908,
+      1326
+     ],
+     "text": "larity which it well deserves.",
+     "score": 0.9842
+    },
+    {
+     "box": [
+      914,
+      1324,
+      959,
+      1334
+     ],
+     "text": "(R2823).",
+     "score": 0.9713
+    }
+   ],
+   "text": "Sivali Mahara1 is the latest volume of Subir-Sishu Granthamsla sponsored by Sj. Suresh Chandra Das in memory of his son. It should be noted that the publishers are trying their level best to make the serles a success and acquiring the services of our talented writers and artists. Sj Braiendra Nath Banerji the writer of the present volume, is the distinguished chronicler of Bengal with years of research to his credit and the reputed author of many historical treatises, \"Sivaji Maharaj\" is a most timely contribution to the series in these days of resurgent nationalism. Itis written in a clear simple and interesting style with particular stress on the outstanding episodes in Sivaji's life The book will command extensive popularity which it well deserves. (R2823).",
+   "ocr_score": 0.9727,
+   "slices": 1
+  },
+  {
+   "box": [
+    513.1,
+    1159.3,
+    740.2,
+    1196.7
+   ],
+   "conf": 0.8075,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [
+    "section-title:0.40",
+    "sub-section-title:0.38"
+   ],
+   "id": "r044",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      515,
+      1161,
+      736,
+      1174
+     ],
+     "text": "FRANCE: By Dorothy M. Pickles.",
+     "score": 0.988
+    },
+    {
+     "box": [
+      538,
+      1174,
+      736,
+      1184
+     ],
+     "text": "Oxford University Press. Price 6d.",
+     "score": 0.9916
+    },
+    {
+     "box": [
+      538,
+      1184,
+      562,
+      1195
+     ],
+     "text": "net.",
+     "score": 0.9892
+    }
+   ],
+   "text": "FRANCE: By Dorothy M. Pickles. Oxford University Press. Price 6d. net.",
+   "ocr_score": 0.9896,
+   "slices": 1
+  },
+  {
+   "box": [
+    512.1,
+    1194.8,
+    740.9,
+    1406.2
+   ],
+   "conf": 0.9523,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r045",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      538,
+      1188,
+      560,
+      1195
+     ],
+     "text": "net.",
+     "score": 0.9395
+    },
+    {
+     "box": [
+      524,
+      1193,
+      739,
+      1208
+     ],
+     "text": "France's contribution to European",
+     "score": 0.999
+    },
+    {
+     "box": [
+      513,
+      1205,
+      737,
+      1220
+     ],
+     "text": "culture and civilization has been great,",
+     "score": 0.9856
+    },
+    {
+     "box": [
+      514,
+      1218,
+      738,
+      1231
+     ],
+     "text": "but now she lles prostrate and in con-",
+     "score": 0.9958
+    },
+    {
+     "box": [
+      513,
+      1229,
+      739,
+      1242
+     ],
+     "text": "fusion. During the last seventy years",
+     "score": 0.9841
+    },
+    {
+     "box": [
+      514,
+      1242,
+      738,
+      1252
+     ],
+     "text": "she had three invasions. Thethird",
+     "score": 0.9926
+    },
+    {
+     "box": [
+      512,
+      1250,
+      739,
+      1265
+     ],
+     "text": "Franco-German war found France not",
+     "score": 0.999
+    },
+    {
+     "box": [
+      513,
+      1263,
+      689,
+      1276
+     ],
+     "text": "only weaker in her allies",
+     "score": 0.9943
+    },
+    {
+     "box": [
+      687,
+      1264,
+      738,
+      1275
+     ],
+     "text": "but also",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      514,
+      1274,
+      738,
+      1288
+     ],
+     "text": "weaker militarily, politically, economi-",
+     "score": 0.9889
+    },
+    {
+     "box": [
+      514,
+      1286,
+      739,
+      1299
+     ],
+     "text": "cally and psychologically in relation",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      513,
+      1296,
+      739,
+      1311
+     ],
+     "text": "to her enemy than she had been in",
+     "score": 0.9909
+    },
+    {
+     "box": [
+      513,
+      1309,
+      739,
+      1322
+     ],
+     "text": "1914. In this pamphlet Mrs. Pickles",
+     "score": 0.9821
+    },
+    {
+     "box": [
+      512,
+      1319,
+      739,
+      1334
+     ],
+     "text": "deals briefly with the scope and na-",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      513,
+      1330,
+      716,
+      1345
+     ],
+     "text": "ture of France's problems during",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      712,
+      1333,
+      738,
+      1344
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      514,
+      1343,
+      672,
+      1356
+     ],
+     "text": "Third Republic and points",
+     "score": 0.9836
+    },
+    {
+     "box": [
+      672,
+      1342,
+      740,
+      1358
+     ],
+     "text": "out to the",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      513,
+      1353,
+      670,
+      1368
+     ],
+     "text": "readers the factors which",
+     "score": 1.0
+    },
+    {
+     "box": [
+      673,
+      1355,
+      738,
+      1366
+     ],
+     "text": "have gone",
+     "score": 0.9906
+    },
+    {
+     "box": [
+      514,
+      1367,
+      587,
+      1379
+     ],
+     "text": "to build up",
+     "score": 0.9813
+    },
+    {
+     "box": [
+      586,
+      1366,
+      669,
+      1379
+     ],
+     "text": "her resillence",
+     "score": 0.9789
+    },
+    {
+     "box": [
+      672,
+      1367,
+      737,
+      1378
+     ],
+     "text": "and endur-",
+     "score": 0.9886
+    },
+    {
+     "box": [
+      513,
+      1376,
+      668,
+      1392
+     ],
+     "text": "ing unity. A valuable and",
+     "score": 0.9871
+    },
+    {
+     "box": [
+      664,
+      1379,
+      737,
+      1391
+     ],
+     "text": "timely pam-",
+     "score": 0.9959
+    },
+    {
+     "box": [
+      513,
+      1389,
+      547,
+      1403
+     ],
+     "text": "phlet.",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      665,
+      1390,
+      717,
+      1401
+     ],
+     "text": "(R 2649)",
+     "score": 0.9898
+    }
+   ],
+   "text": "net. France's contribution to European culture and civilization has been great, but now she lles prostrate and in confusion. During the last seventy years she had three invasions. Thethird Franco-German war found France not only weaker in her allies but also weaker militarily, politically, economically and psychologically in relation to her enemy than she had been in 1914. In this pamphlet Mrs. Pickles deals briefly with the scope and nature of France's problems during the Third Republic and points out to the readers the factors which have gone to build up her resillence and enduring unity. A valuable and timely pamphlet. (R 2649)",
+   "ocr_score": 0.9904,
+   "slices": 1
+  },
+  {
+   "box": [
+    910.6,
+    1322.6,
+    961.7,
+    1338.0
+   ],
+   "conf": 0.314,
+   "source_label": "author",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r046",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      913,
+      1323,
+      960,
+      1337
+     ],
+     "text": "(R2823),",
+     "score": 0.9746
+    }
+   ],
+   "text": "(R2823),",
+   "ocr_score": 0.9746,
+   "slices": 1
+  },
+  {
+   "box": [
+    984.2,
+    1322.5,
+    1197.8,
+    1343.1
+   ],
+   "conf": 0.5623,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r047",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      988,
+      1326,
+      1193,
+      1340
+     ],
+     "text": "B. SOUTHERN AVENUE. CALCUTTA",
+     "score": 0.9775
+    }
+   ],
+   "text": "B. SOUTHERN AVENUE. CALCUTTA",
+   "ocr_score": 0.9775,
+   "slices": 1
+  },
+  {
+   "box": [
+    45.5,
+    1352.0,
+    281.1,
+    1455.3
+   ],
+   "conf": 0.8828,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r048",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      54,
+      1363,
+      81,
+      1386
+     ],
+     "text": "W",
+     "score": 0.9971
+    },
+    {
+     "box": [
+      82,
+      1359,
+      276,
+      1376
+     ],
+     "text": "ANTED - A man expert in all",
+     "score": 0.9829
+    },
+    {
+     "box": [
+      84,
+      1373,
+      276,
+      1389
+     ],
+     "text": "perfumery works. Pay accord-",
+     "score": 0.9931
+    },
+    {
+     "box": [
+      51,
+      1386,
+      277,
+      1401
+     ],
+     "text": "ing to qualification. See or write to",
+     "score": 0.9918
+    },
+    {
+     "box": [
+      120,
+      1398,
+      209,
+      1410
+     ],
+     "text": "The Manager:",
+     "score": 0.9979
+    },
+    {
+     "box": [
+      70,
+      1412,
+      257,
+      1424
+     ],
+     "text": "LAL SOAP WORKS OF INDIA,",
+     "score": 0.9958
+    },
+    {
+     "box": [
+      108,
+      1424,
+      219,
+      1437
+     ],
+     "text": "Bettian, O. T. Rly.",
+     "score": 0.957
+    },
+    {
+     "box": [
+      232,
+      1432,
+      269,
+      1448
+     ],
+     "text": "T2818",
+     "score": 0.9985
+    }
+   ],
+   "text": "W ANTED - A man expert in all perfumery works. Pay according to qualification. See or write to The Manager: LAL SOAP WORKS OF INDIA, Bettian, O. T. Rly. T2818",
+   "ocr_score": 0.9893,
+   "slices": 1
+  },
+  {
+   "box": [
+    284.6,
+    1347.8,
+    504.3,
+    1455.2
+   ],
+   "conf": 0.8824,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r049",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      436,
+      1358,
+      491,
+      1368
+     ],
+     "text": "TELE!-",
+     "score": 0.921
+    },
+    {
+     "box": [
+      290,
+      1357,
+      426,
+      1387
+     ],
+     "text": "CARD-BOARD",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      423,
+      1365,
+      497,
+      1381
+     ],
+     "text": "\"CARTOON\"",
+     "score": 0.9784
+    },
+    {
+     "box": [
+      385,
+      1390,
+      405,
+      1401
+     ],
+     "text": "B.B",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      420,
+      1386,
+      487,
+      1402
+     ],
+     "text": "CONTR:TOTHE",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      382,
+      1397,
+      412,
+      1411
+     ],
+     "text": "1685",
+     "score": 0.996
+    },
+    {
+     "box": [
+      410,
+      1398,
+      498,
+      1414
+     ],
+     "text": "GOVT,OF INDIA.",
+     "score": 0.9717
+    },
+    {
+     "box": [
+      289,
+      1409,
+      397,
+      1428
+     ],
+     "text": "S.ANTOOL&CO.LTP",
+     "score": 0.9602
+    },
+    {
+     "box": [
+      291,
+      1426,
+      394,
+      1439
+     ],
+     "text": "91, UPPERCIR,ROAD",
+     "score": 0.9374
+    },
+    {
+     "box": [
+      312,
+      1437,
+      373,
+      1447
+     ],
+     "text": "CALCUTTA",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      402,
+      1415,
+      489,
+      1446
+     ],
+     "text": "BOX",
+     "score": 0.9756
+    }
+   ],
+   "text": "TELE!- CARD-BOARD \"CARTOON\" B.B CONTR:TOTHE 1685 GOVT,OF INDIA. S.ANTOOL&CO.LTP 91, UPPERCIR,ROAD CALCUTTA BOX",
+   "ocr_score": 0.9761,
+   "slices": 1
+  },
+  {
+   "box": [
+    748.5,
+    1352.4,
+    1666.4,
+    2264.2
+   ],
+   "conf": 0.9463,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r050",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1024,
+      1425,
+      1405,
+      1445
+     ],
+     "text": "This is not a prospectus but only an announcement.",
+     "score": 0.9957
+    },
+    {
+     "box": [
+      862,
+      1450,
+      1542,
+      1473
+     ],
+     "text": "A copy of the Prospeetus has been filed with the Registrar Joint Stock Companies, Bengal.",
+     "score": 0.9967
+    },
+    {
+     "box": [
+      789,
+      1468,
+      1605,
+      1582
+     ],
+     "text": "BENGAL DRUG HOUSE LTD",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      876,
+      1575,
+      1491,
+      1591
+     ],
+     "text": "SHARE APPLICATION WILL OPEN ON THE 7th APRIL 1946 AND CLOSE ON THE 15th MAY 1946.",
+     "score": 0.9907
+    },
+    {
+     "box": [
+      981,
+      1603,
+      1219,
+      1629
+     ],
+     "text": "AUTHORISED CAPITAL",
+     "score": 0.9975
+    },
+    {
+     "box": [
+      1290,
+      1602,
+      1426,
+      1629
+     ],
+     "text": "Rs. 25,00,000.",
+     "score": 0.9924
+    },
+    {
+     "box": [
+      1265,
+      1635,
+      1579,
+      1656
+     ],
+     "text": "45,000 Ordinary Shares of Rs. 10/- each.",
+     "score": 0.9794
+    },
+    {
+     "box": [
+      816,
+      1651,
+      933,
+      1668
+     ],
+     "text": "ISSUED CAPITAL",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1057,
+      1647,
+      1192,
+      1667
+     ],
+     "text": "DIVIDED INTO :\u2014",
+     "score": 0.9487
+    },
+    {
+     "box": [
+      1266,
+      1656,
+      1580,
+      1677
+     ],
+     "text": "50,000 Deferred Shares of Re. 1/- each.",
+     "score": 0.9869
+    },
+    {
+     "box": [
+      775,
+      1688,
+      1195,
+      1701
+     ],
+     "text": "PRESENT ISSUE:-43,927 Ordinary Shares: Rs. 5/-being payable with",
+     "score": 0.9911
+    },
+    {
+     "box": [
+      1395,
+      1686,
+      1468,
+      1697
+     ],
+     "text": "PROSPECTS:",
+     "score": 1.0
+    },
+    {
+     "box": [
+      893,
+      1702,
+      1195,
+      1715
+     ],
+     "text": "application (plus an admission fee of Re. 1/-) and",
+     "score": 0.993
+    },
+    {
+     "box": [
+      1235,
+      1702,
+      1636,
+      1717
+     ],
+     "text": "The future of the chemical and pharmaceutical industry is unquestion-",
+     "score": 0.9645
+    },
+    {
+     "box": [
+      895,
+      1719,
+      1017,
+      1732
+     ],
+     "text": "Rs. 5/- on allotment.",
+     "score": 0.9919
+    },
+    {
+     "box": [
+      1213,
+      1712,
+      1637,
+      1727
+     ],
+     "text": "able and the prospects of the Company are unmistakably bright. The recent",
+     "score": 0.9882
+    },
+    {
+     "box": [
+      1214,
+      1723,
+      1637,
+      1736
+     ],
+     "text": "declaration of the Government of India to give special protection to the",
+     "score": 0.9519
+    },
+    {
+     "box": [
+      893,
+      1738,
+      1168,
+      1752
+     ],
+     "text": "50,000 Deferred Shares of Re. 1/- each",
+     "score": 0.9788
+    },
+    {
+     "box": [
+      1213,
+      1732,
+      1636,
+      1746
+     ],
+     "text": "Indian drugs and medicines opens up very big possibilities for the develop-",
+     "score": 0.9579
+    },
+    {
+     "box": [
+      1213,
+      1743,
+      1636,
+      1756
+     ],
+     "text": "ment of this important industry. It is common knowledge that In order to",
+     "score": 0.9812
+    },
+    {
+     "box": [
+      799,
+      1757,
+      1195,
+      1772
+     ],
+     "text": "Of the above Issue the Directors, Managing Agents, and other",
+     "score": 0.9939
+    },
+    {
+     "box": [
+      1213,
+      1752,
+      1636,
+      1766
+     ],
+     "text": "make India self-suffcient during the post-war reconstruction there is ample",
+     "score": 0.9696
+    },
+    {
+     "box": [
+      1213,
+      1762,
+      1637,
+      1776
+     ],
+     "text": "scope for many more chemical companies. The present Managing Agenta",
+     "score": 0.972
+    },
+    {
+     "box": [
+      775,
+      1773,
+      1195,
+      1788
+     ],
+     "text": "friends and relatives have promised to take 10,000 Ordinary Shares and",
+     "score": 0.9944
+    },
+    {
+     "box": [
+      1212,
+      1772,
+      1636,
+      1786
+     ],
+     "text": "antleipate a bright future for this Industry and during the last 18 montha.",
+     "score": 0.9656
+    },
+    {
+     "box": [
+      775,
+      1788,
+      1195,
+      1804
+     ],
+     "text": "the entire issue of the Deferred Shares. The balance 33,927 Ordinary",
+     "score": 0.9926
+    },
+    {
+     "box": [
+      1213,
+      1782,
+      1636,
+      1796
+     ],
+     "text": "the company has been able to produce more than 20o medicines and injec-",
+     "score": 0.9563
+    },
+    {
+     "box": [
+      1213,
+      1792,
+      1636,
+      1806
+     ],
+     "text": "tules of high standard and purity, almost all of which are siready well-",
+     "score": 0.9538
+    },
+    {
+     "box": [
+      773,
+      1803,
+      1047,
+      1821
+     ],
+     "text": "Shares are offered for subscription by public",
+     "score": 0.999
+    },
+    {
+     "box": [
+      1213,
+      1801,
+      1636,
+      1816
+     ],
+     "text": "established in the market on their own merit. The company's star produet",
+     "score": 0.9859
+    },
+    {
+     "box": [
+      1215,
+      1814,
+      1635,
+      1824
+     ],
+     "text": "BDVINE' is a reputed tonic popular throughout India andcommands",
+     "score": 0.9657
+    },
+    {
+     "box": [
+      1214,
+      1824,
+      1271,
+      1834
+     ],
+     "text": "wide scale.",
+     "score": 0.9778
+    },
+    {
+     "box": [
+      841,
+      1829,
+      911,
+      1845
+     ],
+     "text": "DIRECTORS",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1039,
+      1832,
+      1152,
+      1842
+     ],
+     "text": "MANAGING AGENTS",
+     "score": 0.9953
+    },
+    {
+     "box": [
+      1235,
+      1840,
+      1634,
+      1853
+     ],
+     "text": "The Company has sst up a Bonded Laboratory In Its factory at 12, Bahir",
+     "score": 0.964
+    },
+    {
+     "box": [
+      773,
+      1848,
+      977,
+      1864
+     ],
+     "text": "1. Mr. Anandilall Poddar, M.L.A.",
+     "score": 0.9649
+    },
+    {
+     "box": [
+      995,
+      1849,
+      1196,
+      1862
+     ],
+     "text": "Mesars. N. C. Guha & Sons, 22, Strand",
+     "score": 0.9613
+    },
+    {
+     "box": [
+      1213,
+      1850,
+      1634,
+      1863
+     ],
+     "text": "Sura Road, Belliaghata, which under Govt. supervision and control, la pro-",
+     "score": 0.948
+    },
+    {
+     "box": [
+      790,
+      1860,
+      976,
+      1875
+     ],
+     "text": "115A, ChittaranJan Av\u00e8nue. Cal-",
+     "score": 0.9473
+    },
+    {
+     "box": [
+      1055,
+      1863,
+      1138,
+      1876
+     ],
+     "text": "Road, Calcutta.",
+     "score": 0.9714
+    },
+    {
+     "box": [
+      1212,
+      1860,
+      1566,
+      1873
+     ],
+     "text": "ducing in a large scale, spirituous preparations of the Company.",
+     "score": 0.9838
+    },
+    {
+     "box": [
+      789,
+      1873,
+      976,
+      1888
+     ],
+     "text": "cutta. Banker & Merchant, Ex-",
+     "score": 0.979
+    },
+    {
+     "box": [
+      1233,
+      1876,
+      1634,
+      1891
+     ],
+     "text": "Another important feature is an establishment of an well-equipped",
+     "score": 0.9703
+    },
+    {
+     "box": [
+      789,
+      1884,
+      976,
+      1901
+     ],
+     "text": "Mayor of Calcutta. Director, Ped-",
+     "score": 0.9703
+    },
+    {
+     "box": [
+      1213,
+      1888,
+      1634,
+      1901
+     ],
+     "text": "Research Laboratory attached to the factory. Under the able guidance of Dr.",
+     "score": 0.9859
+    },
+    {
+     "box": [
+      790,
+      1898,
+      976,
+      1912
+     ],
+     "text": "dai Land Development Trust Ltd.,",
+     "score": 0.9648
+    },
+    {
+     "box": [
+      1067,
+      1901,
+      1122,
+      1913
+     ],
+     "text": "BANKERS",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1213,
+      1899,
+      1633,
+      1910
+     ],
+     "text": "J. C. Das. M.Sc., Ph. D. (Edn.) a small body of young scientists and chemists",
+     "score": 0.9638
+    },
+    {
+     "box": [
+      789,
+      1908,
+      977,
+      1924
+     ],
+     "text": "Oriental Coal Co. Ltd., Anand",
+     "score": 0.9925
+    },
+    {
+     "box": [
+      1212,
+      1907,
+      1634,
+      1921
+     ],
+     "text": "are carrying on important research in the indigenous medieinal planta and",
+     "score": 0.9654
+    },
+    {
+     "box": [
+      790,
+      1922,
+      977,
+      1935
+     ],
+     "text": "Sugar Mills Ltd., The Savan Su-",
+     "score": 0.9824
+    },
+    {
+     "box": [
+      999,
+      1920,
+      1188,
+      1933
+     ],
+     "text": "Imperial Bank of India. Calcutta",
+     "score": 0.9695
+    },
+    {
+     "box": [
+      1213,
+      1920,
+      1633,
+      1930
+     ],
+     "text": "herhs. Satisfactory progress in experiments on an intra-muscular speciie",
+     "score": 0.9609
+    },
+    {
+     "box": [
+      1213,
+      1930,
+      1633,
+      1940
+     ],
+     "text": "which is expected to revolutionise the treatment of Kala-Azar. has miready",
+     "score": 0.9608
+    },
+    {
+     "box": [
+      789,
+      1933,
+      976,
+      1948
+     ],
+     "text": "gar & Gur Ref\u00fcning Co. Ltd.. Hin-",
+     "score": 0.9545
+    },
+    {
+     "box": [
+      1026,
+      1934,
+      1161,
+      1947
+     ],
+     "text": "Bengal Credit Bank Ltd.",
+     "score": 0.9681
+    },
+    {
+     "box": [
+      1211,
+      1938,
+      1634,
+      1951
+     ],
+     "text": "been made. There are other lines on which experiment is in progress, such as",
+     "score": 0.9786
+    },
+    {
+     "box": [
+      790,
+      1946,
+      976,
+      1959
+     ],
+     "text": "dusthan Ice & Cold Storage Ltd.,",
+     "score": 0.9677
+    },
+    {
+     "box": [
+      1036,
+      1948,
+      1151,
+      1961
+     ],
+     "text": "Suburban Bank Ltd.",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      1212,
+      1948,
+      1633,
+      1961
+     ],
+     "text": "Kurchi, Punarnava, Bridhadarak etc. and the company cherishes high hope in",
+     "score": 0.9845
+    },
+    {
+     "box": [
+      789,
+      1956,
+      975,
+      1971
+     ],
+     "text": "C. Lazarus & Co. Ltd., Poddar Bros",
+     "score": 0.9922
+    },
+    {
+     "box": [
+      1212,
+      1958,
+      1634,
+      1971
+     ],
+     "text": "future research on Alkalolds and other active principles from medicinal plants",
+     "score": 0.9794
+    },
+    {
+     "box": [
+      791,
+      1969,
+      839,
+      1980
+     ],
+     "text": "Ltd., etc.",
+     "score": 0.9565
+    },
+    {
+     "box": [
+      1213,
+      1969,
+      1417,
+      1979
+     ],
+     "text": "and herbs indigenous to this country.",
+     "score": 0.9932
+    },
+    {
+     "box": [
+      1069,
+      1989,
+      1121,
+      2000
+     ],
+     "text": "AUDITOR",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      1234,
+      1985,
+      1634,
+      1998
+     ],
+     "text": "The company has also launched on an ambitious programme for the",
+     "score": 0.9809
+    },
+    {
+     "box": [
+      773,
+      1994,
+      977,
+      2007
+     ],
+     "text": "2. Mr. N. C. Guha, 38. Ballygunge",
+     "score": 0.969
+    },
+    {
+     "box": [
+      1211,
+      1995,
+      1634,
+      2008
+     ],
+     "text": "manufacture of all varieties of Tinctures of B. P. standard, and has in view",
+     "score": 0.9785
+    },
+    {
+     "box": [
+      790,
+      2006,
+      977,
+      2019
+     ],
+     "text": "Place. Proprietor: National Che-",
+     "score": 0.9962
+    },
+    {
+     "box": [
+      994,
+      2005,
+      1194,
+      2018
+     ],
+     "text": "Mr. S. C. Dutt, B.A., B.Com. (Bom.),",
+     "score": 0.9828
+    },
+    {
+     "box": [
+      1211,
+      2005,
+      1634,
+      2018
+     ],
+     "text": "the setting up of a Distillery as soon as fnances can be arranged for, This",
+     "score": 0.9625
+    },
+    {
+     "box": [
+      792,
+      2019,
+      976,
+      2029
+     ],
+     "text": "mical Corporation. Calcutta Tim-",
+     "score": 0.9827
+    },
+    {
+     "box": [
+      994,
+      2020,
+      1193,
+      2033
+     ],
+     "text": "G.D.A., R.A., 98/4. Clive Street. Cal.",
+     "score": 0.9564
+    },
+    {
+     "box": [
+      1211,
+      2015,
+      1633,
+      2028
+     ],
+     "text": "will enable it to produce on economical llnes Ether, Alcohol, Chleroform ete.",
+     "score": 0.9713
+    },
+    {
+     "box": [
+      791,
+      2029,
+      977,
+      2042
+     ],
+     "text": "ber Trading Co., N. C. Guha &",
+     "score": 0.9659
+    },
+    {
+     "box": [
+      1211,
+      2025,
+      1423,
+      2038
+     ],
+     "text": "included in the company's programime.",
+     "score": 0.9727
+    },
+    {
+     "box": [
+      790,
+      2041,
+      976,
+      2054
+     ],
+     "text": "Sons, Hassain & Co., Director:",
+     "score": 0.9646
+    },
+    {
+     "box": [
+      1232,
+      2040,
+      1632,
+      2056
+     ],
+     "text": "Now that the initial atage of experimentation has been passed, the",
+     "score": 0.9722
+    },
+    {
+     "box": [
+      791,
+      2054,
+      974,
+      2064
+     ],
+     "text": "Earlosh Laboratory Ltd., Farmer",
+     "score": 0.9505
+    },
+    {
+     "box": [
+      1210,
+      2051,
+      1633,
+      2065
+     ],
+     "text": "company is well-justifled in asking the public to invest in the shares",
+     "score": 0.9789
+    },
+    {
+     "box": [
+      789,
+      2064,
+      974,
+      2077
+     ],
+     "text": "Bank Ltd., Guha Thakurta & Co.",
+     "score": 0.9671
+    },
+    {
+     "box": [
+      1036,
+      2063,
+      1154,
+      2073
+     ],
+     "text": "REGISTERED OFFICE",
+     "score": 0.9913
+    },
+    {
+     "box": [
+      1211,
+      2061,
+      1632,
+      2075
+     ],
+     "text": "Issued by them. A good amount of initial capital and miseallaneous ex-",
+     "score": 0.9351
+    },
+    {
+     "box": [
+      790,
+      2077,
+      833,
+      2088
+     ],
+     "text": "Ltd.",
+     "score": 0.9854
+    },
+    {
+     "box": [
+      1022,
+      2080,
+      1163,
+      2093
+     ],
+     "text": "22. Strand Road, Calcutta.",
+     "score": 0.9214
+    },
+    {
+     "box": [
+      1209,
+      2081,
+      1633,
+      2095
+     ],
+     "text": "the business of the company. No dividend could be declared for the last",
+     "score": 0.9739
+    },
+    {
+     "box": [
+      1211,
+      2072,
+      1632,
+      2085
+     ],
+     "text": "penditure had to be Incurred during the last 18 months In order to devalope",
+     "score": 0.9861
+    },
+    {
+     "box": [
+      1209,
+      2090,
+      1633,
+      2105
+     ],
+     "text": "year, but gradual increase in males, phenomenal growth of the company and",
+     "score": 0.967
+    },
+    {
+     "box": [
+      773,
+      2100,
+      977,
+      2113
+     ],
+     "text": "8. Dr. K. C. Chowdhury. 56/2. Creek",
+     "score": 0.9607
+    },
+    {
+     "box": [
+      1210,
+      2100,
+      1632,
+      2115
+     ],
+     "text": "Its long range prospects and development legisimately justify fair hope of",
+     "score": 0.9163
+    },
+    {
+     "box": [
+      790,
+      2111,
+      872,
+      2124
+     ],
+     "text": "Row, Calcutta.",
+     "score": 0.9798
+    },
+    {
+     "box": [
+      1211,
+      2111,
+      1516,
+      2124
+     ],
+     "text": "declaring & dividend on its working for the current year.",
+     "score": 0.9827
+    },
+    {
+     "box": [
+      1069,
+      2126,
+      1120,
+      2138
+     ],
+     "text": "OBJECTS",
+     "score": 0.9935
+    },
+    {
+     "box": [
+      775,
+      2136,
+      788,
+      2144
+     ],
+     "text": "4",
+     "score": 0.8486
+    },
+    {
+     "box": [
+      787,
+      2135,
+      979,
+      2148
+     ],
+     "text": "Mr. W. Roy, 93, Raja Rajendrs",
+     "score": 0.9242
+    },
+    {
+     "box": [
+      791,
+      2146,
+      977,
+      2161
+     ],
+     "text": "Mitra Road. Calcutta. Director:",
+     "score": 0.9914
+    },
+    {
+     "box": [
+      1004,
+      2145,
+      1193,
+      2158
+     ],
+     "text": "The Company has been formed",
+     "score": 0.9967
+    },
+    {
+     "box": [
+      1332,
+      2141,
+      1497,
+      2154
+     ],
+     "text": "APPLICATION FOR SHARES:",
+     "score": 0.9953
+    },
+    {
+     "box": [
+      790,
+      2158,
+      977,
+      2172
+     ],
+     "text": "Hindusthan Pharmaceutical Works",
+     "score": 0.9982
+    },
+    {
+     "box": [
+      993,
+      2158,
+      1193,
+      2172
+     ],
+     "text": "generally for the objecta set forth in",
+     "score": 0.9862
+    },
+    {
+     "box": [
+      1232,
+      2156,
+      1631,
+      2174
+     ],
+     "text": "Application for shares should be made in the prescribed forms accom-",
+     "score": 0.9664
+    },
+    {
+     "box": [
+      790,
+      2170,
+      813,
+      2182
+     ],
+     "text": "Ltd.",
+     "score": 0.99
+    },
+    {
+     "box": [
+      994,
+      2173,
+      1193,
+      2186
+     ],
+     "text": "the Memorandum of Association and",
+     "score": 0.9909
+    },
+    {
+     "box": [
+      1210,
+      2169,
+      1632,
+      2185
+     ],
+     "text": "panying the prospectus and sent to the company along with & remittanem",
+     "score": 0.9669
+    },
+    {
+     "box": [
+      992,
+      2187,
+      1193,
+      2200
+     ],
+     "text": "in particular for the purpose of es-",
+     "score": 0.9906
+    },
+    {
+     "box": [
+      1210,
+      2178,
+      1560,
+      2195
+     ],
+     "text": "covering the smount payable on application and admission fee.",
+     "score": 0.977
+    },
+    {
+     "box": [
+      773,
+      2192,
+      974,
+      2207
+     ],
+     "text": "8. Mr. Suvo Guha Thakurta, 38. Bal-",
+     "score": 0.9223
+    },
+    {
+     "box": [
+      994,
+      2201,
+      1191,
+      2213
+     ],
+     "text": "tablishing and carrying on the busi-",
+     "score": 0.9965
+    },
+    {
+     "box": [
+      1231,
+      2196,
+      1631,
+      2213
+     ],
+     "text": "Coples of the prospectus and forgis of applleation can be had at the",
+     "score": 0.9669
+    },
+    {
+     "box": [
+      790,
+      2204,
+      976,
+      2219
+     ],
+     "text": "lygunge Place, Caleutta. Director:",
+     "score": 0.9797
+    },
+    {
+     "box": [
+      790,
+      2214,
+      976,
+      2231
+     ],
+     "text": "Guha Thakurta & Co. Ltd., Ajanta",
+     "score": 0.9348
+    },
+    {
+     "box": [
+      994,
+      2215,
+      1192,
+      2226
+     ],
+     "text": "ness and manufacture of chemicals.",
+     "score": 0.9725
+    },
+    {
+     "box": [
+      1209,
+      2216,
+      1630,
+      2234
+     ],
+     "text": "Imperlal Bank of Indla which wlli acept share application movey on behaf",
+     "score": 0.8725
+    },
+    {
+     "box": [
+      1210,
+      2207,
+      1631,
+      2223
+     ],
+     "text": "Regtstered Omce of the Company or frum all prineipal Branches of the",
+     "score": 0.9283
+    },
+    {
+     "box": [
+      791,
+      2227,
+      881,
+      2240
+     ],
+     "text": "Pilm Corpn. Ltd",
+     "score": 0.961
+    },
+    {
+     "box": [
+      994,
+      2228,
+      1187,
+      2240
+     ],
+     "text": "drugs and medicines of all varieties",
+     "score": 0.9789
+    },
+    {
+     "box": [
+      1211,
+      2229,
+      1302,
+      2239
+     ],
+     "text": "of the Company.",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1586,
+      2240,
+      1619,
+      2252
+     ],
+     "text": "4185K",
+     "score": 0.7588
+    }
+   ],
+   "text": "This is not a prospectus but only an announcement. A copy of the Prospeetus has been filed with the Registrar Joint Stock Companies, Bengal. BENGAL DRUG HOUSE LTD SHARE APPLICATION WILL OPEN ON THE 7th APRIL 1946 AND CLOSE ON THE 15th MAY 1946. AUTHORISED CAPITAL Rs. 25,00,000. 45,000 Ordinary Shares of Rs. 10/- each. ISSUED CAPITAL DIVIDED INTO :\u2014 50,000 Deferred Shares of Re. 1/- each. PRESENT ISSUE:-43,927 Ordinary Shares: Rs. 5/-being payable with PROSPECTS: application (plus an admission fee of Re. 1/-) and The future of the chemical and pharmaceutical industry is unquestion- Rs. 5/- on allotment. able and the prospects of the Company are unmistakably bright. The recent declaration of the Government of India to give special protection to the 50,000 Deferred Shares of Re. 1/- each Indian drugs and medicines opens up very big possibilities for the development of this important industry. It is common knowledge that In order to Of the above Issue the Directors, Managing Agents, and other make India self-suffcient during the post-war reconstruction there is ample scope for many more chemical companies. The present Managing Agenta friends and relatives have promised to take 10,000 Ordinary Shares and antleipate a bright future for this Industry and during the last 18 montha. the entire issue of the Deferred Shares. The balance 33,927 Ordinary the company has been able to produce more than 20o medicines and injectules of high standard and purity, almost all of which are siready well- Shares are offered for subscription by public established in the market on their own merit. The company's star produet BDVINE' is a reputed tonic popular throughout India andcommands wide scale. DIRECTORS MANAGING AGENTS The Company has sst up a Bonded Laboratory In Its factory at 12, Bahir 1. Mr. Anandilall Poddar, M.L.A. Mesars. N. C. Guha & Sons, 22, Strand Sura Road, Belliaghata, which under Govt. supervision and control, la pro- 115A, ChittaranJan Av\u00e8nue. Cal- Road, Calcutta. ducing in a large scale, spirituous preparations of the Company. cutta. Banker & Merchant, Ex- Another important feature is an establishment of an well-equipped Mayor of Calcutta. Director, Ped- Research Laboratory attached to the factory. Under the able guidance of Dr. dai Land Development Trust Ltd., BANKERS J. C. Das. M.Sc., Ph. D. (Edn.) a small body of young scientists and chemists Oriental Coal Co. Ltd., Anand are carrying on important research in the indigenous medieinal planta and Sugar Mills Ltd., The Savan Su- Imperial Bank of India. Calcutta herhs. Satisfactory progress in experiments on an intra-muscular speciie which is expected to revolutionise the treatment of Kala-Azar. has miready gar & Gur Ref\u00fcning Co. Ltd.. Hin- Bengal Credit Bank Ltd. been made. There are other lines on which experiment is in progress, such as dusthan Ice & Cold Storage Ltd., Suburban Bank Ltd. Kurchi, Punarnava, Bridhadarak etc. and the company cherishes high hope in C. Lazarus & Co. Ltd., Poddar Bros future research on Alkalolds and other active principles from medicinal plants Ltd., etc. and herbs indigenous to this country. AUDITOR The company has also launched on an ambitious programme for the 2. Mr. N. C. Guha, 38. Ballygunge manufacture of all varieties of Tinctures of B. P. standard, and has in view Place. Proprietor: National Che- Mr. S. C. Dutt, B.A., B.Com. (Bom.), the setting up of a Distillery as soon as fnances can be arranged for, This mical Corporation. Calcutta Tim- G.D.A., R.A., 98/4. Clive Street. Cal. will enable it to produce on economical llnes Ether, Alcohol, Chleroform ete. ber Trading Co., N. C. Guha & included in the company's programime. Sons, Hassain & Co., Director: Now that the initial atage of experimentation has been passed, the Earlosh Laboratory Ltd., Farmer company is well-justifled in asking the public to invest in the shares Bank Ltd., Guha Thakurta & Co. REGISTERED OFFICE Issued by them. A good amount of initial capital and miseallaneous ex- Ltd. 22. Strand Road, Calcutta. the business of the company. No dividend could be declared for the last penditure had to be Incurred during the last 18 months In order to devalope year, but gradual increase in males, phenomenal growth of the company and 8. Dr. K. C. Chowdhury. 56/2. Creek Its long range prospects and development legisimately justify fair hope of Row, Calcutta. declaring & dividend on its working for the current year. OBJECTS 4 Mr. W. Roy, 93, Raja Rajendrs Mitra Road. Calcutta. Director: The Company has been formed APPLICATION FOR SHARES: Hindusthan Pharmaceutical Works generally for the objecta set forth in Application for shares should be made in the prescribed forms accom- Ltd. the Memorandum of Association and panying the prospectus and sent to the company along with & remittanem in particular for the purpose of escovering the smount payable on application and admission fee. 8. Mr. Suvo Guha Thakurta, 38. Baltablishing and carrying on the busi- Coples of the prospectus and forgis of applleation can be had at the lygunge Place, Caleutta. Director: Guha Thakurta & Co. Ltd., Ajanta ness and manufacture of chemicals. Imperlal Bank of Indla which wlli acept share application movey on behaf Regtstered Omce of the Company or frum all prineipal Branches of the Pilm Corpn. Ltd drugs and medicines of all varieties of the Company. 4185K",
+   "ocr_score": 0.9714,
+   "slices": 2
+  },
+  {
+   "box": [
+    534.2,
+    1418.4,
+    717.9,
+    1447.5
+   ],
+   "conf": 0.3737,
+   "source_label": "headline",
+   "group": "headline",
+   "alt_labels": [
+    "section-title:0.37"
+   ],
+   "id": "r051",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      537,
+      1418,
+      716,
+      1447
+     ],
+     "text": "BRIDGENOTES",
+     "score": 1.0
+    }
+   ],
+   "text": "BRIDGENOTES",
+   "ocr_score": 1.0,
+   "slices": 1
+  },
+  {
+   "box": [
+    556.1,
+    1449.2,
+    696.4,
+    1469.0
+   ],
+   "conf": 0.3158,
+   "source_label": "jumpline",
+   "group": "jumpline",
+   "alt_labels": [],
+   "id": "r052",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      561,
+      1451,
+      691,
+      1467
+     ],
+     "text": "By Ely Culbertson.",
+     "score": 0.9877
+    },
+    {
+     "box": [
+      556,
+      1469,
+      702,
+      1475
+     ],
+     "text": "(Fnealal Een f\"Petwile \")",
+     "score": 0.6044
+    }
+   ],
+   "text": "By Ely Culbertson. (Fnealal Een f\"Petwile \")",
+   "ocr_score": 0.7961,
+   "slices": 1
+  },
+  {
+   "box": [
+    73.2,
+    1463.4,
+    478.8,
+    2253.2
+   ],
+   "conf": 0.93,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r053",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      133,
+      1599,
+      201,
+      1681
+     ],
+     "text": "THE",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      239,
+      1624,
+      308,
+      1656
+     ],
+     "text": "MAZDA",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      225,
+      2027,
+      387,
+      2073
+     ],
+     "text": "LAMPS",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      102,
+      2084,
+      181,
+      2157
+     ],
+     "text": "B",
+     "score": 0.2435
+    },
+    {
+     "box": [
+      209,
+      2083,
+      416,
+      2136
+     ],
+     "text": "with the wonderful",
+     "score": 0.9929
+    },
+    {
+     "box": [
+      210,
+      2113,
+      418,
+      2174
+     ],
+     "text": "NON-SAG filament",
+     "score": 0.9936
+    },
+    {
+     "box": [
+      90,
+      2183,
+      465,
+      2208
+     ],
+     "text": "ASSOCIATED ELECTRICAL INDUSTRIES (INDIA) LIMITED",
+     "score": 0.9899
+    },
+    {
+     "box": [
+      92,
+      2210,
+      136,
+      2221
+     ],
+     "text": "GALCUTTA",
+     "score": 0.8992
+    },
+    {
+     "box": [
+      151,
+      2209,
+      187,
+      2220
+     ],
+     "text": "BOMBAY",
+     "score": 0.9952
+    },
+    {
+     "box": [
+      202,
+      2209,
+      241,
+      2219
+     ],
+     "text": "DELHI",
+     "score": 0.8106
+    },
+    {
+     "box": [
+      242,
+      2208,
+      281,
+      2218
+     ],
+     "text": "LAHORE",
+     "score": 0.9887
+    },
+    {
+     "box": [
+      293,
+      2205,
+      333,
+      2218
+     ],
+     "text": "MADRAS",
+     "score": 0.9974
+    },
+    {
+     "box": [
+      344,
+      2206,
+      411,
+      2216
+     ],
+     "text": "BANGALORE",
+     "score": 0.993
+    },
+    {
+     "box": [
+      410,
+      2206,
+      465,
+      2217
+     ],
+     "text": "COIMBATORE",
+     "score": 0.9833
+    },
+    {
+     "box": [
+      89,
+      2215,
+      467,
+      2238
+     ],
+     "text": "AMU for BRITISH THOMSON-HOUSTON CO, LTD. LONDON",
+     "score": 0.9163
+    }
+   ],
+   "text": "THE MAZDA LAMPS B with the wonderful NON-SAG filament ASSOCIATED ELECTRICAL INDUSTRIES (INDIA) LIMITED GALCUTTA BOMBAY DELHI LAHORE MADRAS BANGALORE COIMBATORE AMU for BRITISH THOMSON-HOUSTON CO, LTD. LONDON",
+   "ocr_score": 0.9202,
+   "slices": 1
+  },
+  {
+   "box": [
+    513.5,
+    1483.0,
+    741.5,
+    1600.5
+   ],
+   "conf": 0.918,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r054",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      525,
+      1484,
+      739,
+      1497
+     ],
+     "text": "N bridge, as in jurisprudence, there",
+     "score": 0.9919
+    },
+    {
+     "box": [
+      544,
+      1497,
+      618,
+      1510
+     ],
+     "text": "are varying",
+     "score": 0.9977
+    },
+    {
+     "box": [
+      625,
+      1498,
+      737,
+      1508
+     ],
+     "text": "degrees of crimes.",
+     "score": 0.9945
+    },
+    {
+     "box": [
+      515,
+      1507,
+      738,
+      1521
+     ],
+     "text": "For example, the player who has sim-",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      514,
+      1517,
+      739,
+      1533
+     ],
+     "text": "ply found it beyond him to remember",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      514,
+      1529,
+      739,
+      1545
+     ],
+     "text": "every card played, and who finally",
+     "score": 0.9957
+    },
+    {
+     "box": [
+      514,
+      1540,
+      740,
+      1556
+     ],
+     "text": "gives up a perfectly good four-spot, is",
+     "score": 0.9965
+    },
+    {
+     "box": [
+      515,
+      1554,
+      739,
+      1567
+     ],
+     "text": "not nearly so guilty as another player",
+     "score": 0.9776
+    },
+    {
+     "box": [
+      515,
+      1565,
+      739,
+      1578
+     ],
+     "text": "who (again for example) dellberately",
+     "score": 0.9759
+    },
+    {
+     "box": [
+      515,
+      1576,
+      740,
+      1589
+     ],
+     "text": "over-rules his partner's signals and",
+     "score": 0.9977
+    },
+    {
+     "box": [
+      515,
+      1587,
+      714,
+      1600
+     ],
+     "text": "refuses to lead to requested suit.",
+     "score": 0.9864
+    }
+   ],
+   "text": "N bridge, as in jurisprudence, there are varying degrees of crimes. For example, the player who has simply found it beyond him to remember every card played, and who finally gives up a perfectly good four-spot, is not nearly so guilty as another player who (again for example) dellberately over-rules his partner's signals and refuses to lead to requested suit.",
+   "ocr_score": 0.9921,
+   "slices": 1
+  },
+  {
+   "box": [
+    552.9,
+    1466.7,
+    699.1,
+    1484.0
+   ],
+   "conf": 0.2679,
+   "source_label": "jumpline",
+   "group": "jumpline",
+   "alt_labels": [],
+   "id": "r055",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      556,
+      1460,
+      696,
+      1469
+     ],
+     "text": "Dy Ery Culberteon.",
+     "score": 0.8185
+    },
+    {
+     "box": [
+      554,
+      1468,
+      703,
+      1482
+     ],
+     "text": "(Special For \"Patrika.\")",
+     "score": 0.9875
+    },
+    {
+     "box": [
+      546,
+      1483,
+      702,
+      1490
+     ],
+     "text": "heidee ne In uelenrudenes",
+     "score": 0.5231
+    }
+   ],
+   "text": "Dy Ery Culberteon. (Special For \"Patrika.\") heidee ne In uelenrudenes",
+   "ocr_score": 0.7764,
+   "slices": 1
+  },
+  {
+   "box": [
+    513.5,
+    1598.9,
+    740.7,
+    1655.9
+   ],
+   "conf": 0.7996,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r056",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      525,
+      1597,
+      741,
+      1611
+     ],
+     "text": "There are many other types of",
+     "score": 0.996
+    },
+    {
+     "box": [
+      514,
+      1609,
+      739,
+      1622
+     ],
+     "text": "bridge crimes that can be regarded",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      514,
+      1620,
+      739,
+      1634
+     ],
+     "text": "as really heinous. The following hand",
+     "score": 0.9907
+    },
+    {
+     "box": [
+      516,
+      1632,
+      720,
+      1646
+     ],
+     "text": "contains a truly beautiful example.",
+     "score": 0.9953
+    },
+    {
+     "box": [
+      522,
+      1645,
+      601,
+      1657
+     ],
+     "text": "South, dealer",
+     "score": 0.9783
+    }
+   ],
+   "text": "There are many other types of bridge crimes that can be regarded as really heinous. The following hand contains a truly beautiful example. South, dealer",
+   "ocr_score": 0.9919,
+   "slices": 1
+  },
+  {
+   "box": [
+    513.5,
+    1656.6,
+    743.3,
+    1898.0
+   ],
+   "conf": 0.8465,
+   "source_label": "table",
+   "group": "table",
+   "alt_labels": [],
+   "id": "r057",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      520,
+      1655,
+      648,
+      1668
+     ],
+     "text": "Both sides vulnerable",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      604,
+      1669,
+      651,
+      1680
+     ],
+     "text": "NORTH",
+     "score": 1.0
+    },
+    {
+     "box": [
+      599,
+      1679,
+      668,
+      1695
+     ],
+     "text": "K985",
+     "score": 0.9954
+    },
+    {
+     "box": [
+      604,
+      1692,
+      660,
+      1706
+     ],
+     "text": "K843",
+     "score": 1.0
+    },
+    {
+     "box": [
+      603,
+      1700,
+      652,
+      1717
+     ],
+     "text": "A52",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      587,
+      1713,
+      634,
+      1730
+     ],
+     "text": "A6",
+     "score": 0.9973
+    },
+    {
+     "box": [
+      516,
+      1725,
+      556,
+      1739
+     ],
+     "text": "WEST",
+     "score": 1.0
+    },
+    {
+     "box": [
+      648,
+      1724,
+      687,
+      1738
+     ],
+     "text": "EAST",
+     "score": 1.0
+    },
+    {
+     "box": [
+      514,
+      1733,
+      575,
+      1755
+     ],
+     "text": "J106",
+     "score": 0.9929
+    },
+    {
+     "box": [
+      648,
+      1734,
+      710,
+      1752
+     ],
+     "text": "AQ4",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      516,
+      1748,
+      559,
+      1763
+     ],
+     "text": "72",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      648,
+      1746,
+      694,
+      1762
+     ],
+     "text": "Q6",
+     "score": 0.8896
+    },
+    {
+     "box": [
+      516,
+      1760,
+      586,
+      1774
+     ],
+     "text": "J10 94",
+     "score": 0.9313
+    },
+    {
+     "box": [
+      648,
+      1758,
+      706,
+      1774
+     ],
+     "text": "Q86",
+     "score": 0.995
+    },
+    {
+     "box": [
+      516,
+      1772,
+      584,
+      1786
+     ],
+     "text": "Q873",
+     "score": 0.9966
+    },
+    {
+     "box": [
+      649,
+      1770,
+      734,
+      1785
+     ],
+     "text": "109542",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      603,
+      1780,
+      651,
+      1796
+     ],
+     "text": "SOUTH",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      590,
+      1797,
+      602,
+      1811
+     ],
+     "text": "A",
+     "score": 0.2392
+    },
+    {
+     "box": [
+      603,
+      1794,
+      644,
+      1809
+     ],
+     "text": "732",
+     "score": 1.0
+    },
+    {
+     "box": [
+      589,
+      1806,
+      603,
+      1831
+     ],
+     "text": "00",
+     "score": 0.5465
+    },
+    {
+     "box": [
+      603,
+      1803,
+      674,
+      1819
+     ],
+     "text": "AJ1095",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      604,
+      1816,
+      647,
+      1830
+     ],
+     "text": "K73",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      590,
+      1829,
+      604,
+      1841
+     ],
+     "text": "\u54c1",
+     "score": 0.9355
+    },
+    {
+     "box": [
+      605,
+      1829,
+      633,
+      1840
+     ],
+     "text": "KJ",
+     "score": 1.0
+    },
+    {
+     "box": [
+      515,
+      1837,
+      591,
+      1852
+     ],
+     "text": "The bidding:",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      518,
+      1851,
+      554,
+      1862
+     ],
+     "text": "South",
+     "score": 1.0
+    },
+    {
+     "box": [
+      575,
+      1851,
+      606,
+      1862
+     ],
+     "text": "West",
+     "score": 1.0
+    },
+    {
+     "box": [
+      652,
+      1851,
+      687,
+      1862
+     ],
+     "text": "North",
+     "score": 1.0
+    },
+    {
+     "box": [
+      710,
+      1850,
+      740,
+      1864
+     ],
+     "text": "East",
+     "score": 1.0
+    },
+    {
+     "box": [
+      516,
+      1863,
+      545,
+      1874
+     ],
+     "text": "Pass",
+     "score": 0.993
+    },
+    {
+     "box": [
+      578,
+      1863,
+      607,
+      1874
+     ],
+     "text": "Pass",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      636,
+      1860,
+      687,
+      1876
+     ],
+     "text": "1 spade",
+     "score": 0.9965
+    },
+    {
+     "box": [
+      709,
+      1861,
+      740,
+      1875
+     ],
+     "text": "Pass",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      516,
+      1874,
+      566,
+      1885
+     ],
+     "text": "3 hearts",
+     "score": 0.9958
+    },
+    {
+     "box": [
+      578,
+      1874,
+      607,
+      1885
+     ],
+     "text": "Pass",
+     "score": 1.0
+    },
+    {
+     "box": [
+      638,
+      1875,
+      688,
+      1885
+     ],
+     "text": "4 hearts",
+     "score": 0.999
+    },
+    {
+     "box": [
+      709,
+      1873,
+      740,
+      1887
+     ],
+     "text": "Pass",
+     "score": 0.9815
+    },
+    {
+     "box": [
+      514,
+      1883,
+      545,
+      1899
+     ],
+     "text": "Pass",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      577,
+      1883,
+      607,
+      1897
+     ],
+     "text": "Pass",
+     "score": 0.9977
+    }
+   ],
+   "text": "Both sides vulnerable NORTH K985 K843 A52 A6 WEST EAST J106 AQ4 72 Q6 J10 94 Q86 Q873 109542 SOUTH A 732 00 AJ1095 K73 \u54c1 KJ The bidding: South West North East Pass Pass 1 spade Pass 3 hearts Pass 4 hearts Pass Pass Pass",
+   "ocr_score": 0.9609,
+   "slices": 1
+  },
+  {
+   "box": [
+    515.4,
+    1896.4,
+    741.7,
+    1977.9
+   ],
+   "conf": 0.9094,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r058",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      517,
+      1890,
+      544,
+      1897
+     ],
+     "text": "P8SS",
+     "score": 0.681
+    },
+    {
+     "box": [
+      578,
+      1890,
+      607,
+      1897
+     ],
+     "text": "PaS8",
+     "score": 0.6848
+    },
+    {
+     "box": [
+      526,
+      1895,
+      739,
+      1909
+     ],
+     "text": "South, having passed originally.",
+     "score": 0.9858
+    },
+    {
+     "box": [
+      516,
+      1906,
+      740,
+      1921
+     ],
+     "text": "jumped his response to one spade to",
+     "score": 0.9935
+    },
+    {
+     "box": [
+      517,
+      1919,
+      739,
+      1932
+     ],
+     "text": "insure that North would keep the bid-",
+     "score": 0.9967
+    },
+    {
+     "box": [
+      516,
+      1931,
+      740,
+      1943
+     ],
+     "text": "ding open. As it happened North",
+     "score": 0.9845
+    },
+    {
+     "box": [
+      516,
+      1942,
+      741,
+      1955
+     ],
+     "text": "would have raised a more two-heart",
+     "score": 0.996
+    },
+    {
+     "box": [
+      516,
+      1954,
+      741,
+      1967
+     ],
+     "text": "take out, but he might have been a",
+     "score": 0.977
+    },
+    {
+     "box": [
+      515,
+      1965,
+      674,
+      1977
+     ],
+     "text": "shade weaker, third hand.",
+     "score": 0.9932
+    }
+   ],
+   "text": "P8SS PaS8 South, having passed originally. jumped his response to one spade to insure that North would keep the bidding open. As it happened North would have raised a more two-heart take out, but he might have been a shade weaker, third hand.",
+   "ocr_score": 0.9214,
+   "slices": 1
+  },
+  {
+   "box": [
+    514.9,
+    1976.0,
+    742.0,
+    2170.1
+   ],
+   "conf": 0.9465,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r059",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      529,
+      1975,
+      606,
+      1989
+     ],
+     "text": "West opened",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      612,
+      1975,
+      737,
+      1989
+     ],
+     "text": "the top of his three",
+     "score": 0.9791
+    },
+    {
+     "box": [
+      516,
+      1987,
+      740,
+      2001
+     ],
+     "text": "card diamond sequence-obviously the",
+     "score": 0.9959
+    },
+    {
+     "box": [
+      516,
+      2000,
+      717,
+      2011
+     ],
+     "text": "safest selection from his holding.",
+     "score": 0.9928
+    },
+    {
+     "box": [
+      716,
+      1999,
+      737,
+      2011
+     ],
+     "text": "De-",
+     "score": 0.9022
+    },
+    {
+     "box": [
+      516,
+      2010,
+      740,
+      2024
+     ],
+     "text": "clarer won with the king, led to the",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      516,
+      2021,
+      706,
+      2035
+     ],
+     "text": "trump king, then captured",
+     "score": 0.989
+    },
+    {
+     "box": [
+      701,
+      2023,
+      740,
+      2033
+     ],
+     "text": "East's",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      515,
+      2031,
+      740,
+      2047
+     ],
+     "text": "trump queen on the return lead. Now,",
+     "score": 0.9929
+    },
+    {
+     "box": [
+      516,
+      2044,
+      740,
+      2058
+     ],
+     "text": "since a diamond loser was inevitable,",
+     "score": 0.9978
+    },
+    {
+     "box": [
+      516,
+      2055,
+      739,
+      2068
+     ],
+     "text": "it appeared to South that his contract",
+     "score": 0.9917
+    },
+    {
+     "box": [
+      516,
+      2067,
+      740,
+      2081
+     ],
+     "text": "hung on the position of the spade ace",
+     "score": 0.9895
+    },
+    {
+     "box": [
+      526,
+      2077,
+      740,
+      2091
+     ],
+     "text": "whether it was in front of or back",
+     "score": 0.9905
+    },
+    {
+     "box": [
+      516,
+      2089,
+      740,
+      2103
+     ],
+     "text": "of dummy's king. Thus, he was about",
+     "score": 0.9893
+    },
+    {
+     "box": [
+      516,
+      2101,
+      739,
+      2115
+     ],
+     "text": "to lead a spade toward dummy, but",
+     "score": 0.9947
+    },
+    {
+     "box": [
+      516,
+      2111,
+      737,
+      2124
+     ],
+     "text": "the thought struck him that may be",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      516,
+      2123,
+      740,
+      2137
+     ],
+     "text": "just maybe, something might be done",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      517,
+      2136,
+      739,
+      2147
+     ],
+     "text": "about the matter even if the spade ace",
+     "score": 0.9947
+    },
+    {
+     "box": [
+      516,
+      2146,
+      605,
+      2160
+     ],
+     "text": "was offside.",
+     "score": 0.9519
+    },
+    {
+     "box": [
+      602,
+      2147,
+      652,
+      2158
+     ],
+     "text": "At least",
+     "score": 0.9724
+    },
+    {
+     "box": [
+      658,
+      2147,
+      739,
+      2158
+     ],
+     "text": "it would cost",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      516,
+      2158,
+      602,
+      2172
+     ],
+     "text": "nothing to try",
+     "score": 0.9994
+    }
+   ],
+   "text": "West opened the top of his three card diamond sequence-obviously the safest selection from his holding. Declarer won with the king, led to the trump king, then captured East's trump queen on the return lead. Now, since a diamond loser was inevitable, it appeared to South that his contract hung on the position of the spade ace whether it was in front of or back of dummy's king. Thus, he was about to lead a spade toward dummy, but the thought struck him that may be just maybe, something might be done about the matter even if the spade ace was offside. At least it would cost nothing to try",
+   "ocr_score": 0.9873,
+   "slices": 1
+  },
+  {
+   "box": [
+    516.0,
+    2168.6,
+    742.5,
+    2245.2
+   ],
+   "conf": 0.9004,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r060",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      514,
+      2162,
+      605,
+      2170
+     ],
+     "text": "nothing to try.",
+     "score": 0.975
+    },
+    {
+     "box": [
+      524,
+      2168,
+      740,
+      2181
+     ],
+     "text": "He cashed the ace and king of clubs.",
+     "score": 0.9868
+    },
+    {
+     "box": [
+      517,
+      2177,
+      741,
+      2189
+     ],
+     "text": "then led a diampnd to the ace. West. cen-",
+     "score": 0.9723
+    },
+    {
+     "box": [
+      518,
+      2187,
+      740,
+      2196
+     ],
+     "text": "sing disaster, tried to put East on guard",
+     "score": 0.9938
+    },
+    {
+     "box": [
+      518,
+      2194,
+      740,
+      2204
+     ],
+     "text": "by deliberately playing the diamond nine.",
+     "score": 0.9885
+    },
+    {
+     "box": [
+      518,
+      2203,
+      740,
+      2212
+     ],
+     "text": "but East kept hls eyes-or at any rate.",
+     "score": 0.9539
+    },
+    {
+     "box": [
+      518,
+      2211,
+      650,
+      2220
+     ],
+     "text": "his mind-tightly closed.",
+     "score": 0.9789
+    },
+    {
+     "box": [
+      661,
+      2211,
+      741,
+      2220
+     ],
+     "text": "He played the",
+     "score": 0.938
+    },
+    {
+     "box": [
+      517,
+      2219,
+      567,
+      2229
+     ],
+     "text": "diamond",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      569,
+      2218,
+      741,
+      2229
+     ],
+     "text": "eight onthe aceandwas",
+     "score": 0.9668
+    },
+    {
+     "box": [
+      520,
+      2229,
+      570,
+      2235
+     ],
+     "text": "uromptiy",
+     "score": 0.7494
+    },
+    {
+     "box": [
+      571,
+      2227,
+      740,
+      2236
+     ],
+     "text": "thrown in with a diamond!",
+     "score": 0.9563
+    }
+   ],
+   "text": "nothing to try. He cashed the ace and king of clubs. then led a diampnd to the ace. West. censing disaster, tried to put East on guard by deliberately playing the diamond nine. but East kept hls eyes-or at any rate. his mind-tightly closed. He played the diamond eight onthe aceandwas uromptiy thrown in with a diamond!",
+   "ocr_score": 0.955,
+   "slices": 1
+  },
+  {
+   "box": [
+    411.6,
+    2248.7,
+    462.6,
+    2265.0
+   ],
+   "conf": 0.3055,
+   "source_label": "page-number",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r061",
+   "ocr": false
+  },
+  {
+   "box": [
+    515.6,
+    2242.7,
+    737.4,
+    2264.3
+   ],
+   "conf": 0.7174,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r062",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      519,
+      2237,
+      602,
+      2244
+     ],
+     "text": "That wasthat!",
+     "score": 0.9481
+    },
+    {
+     "box": [
+      527,
+      2242,
+      740,
+      2254
+     ],
+     "text": "How easy. and how logical, it was for",
+     "score": 0.982
+    },
+    {
+     "box": [
+      519,
+      2252,
+      717,
+      2261
+     ],
+     "text": "East to unblock the diamond queen!",
+     "score": 0.9773
+    }
+   ],
+   "text": "That wasthat! How easy. and how logical, it was for East to unblock the diamond queen!",
+   "ocr_score": 0.9691,
+   "slices": 1
+  }
+ ]
+}

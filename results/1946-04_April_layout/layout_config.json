@@ -1,0 +1,17 @@
+{
+  "input": "data/raw/1946/04_April",
+  "weights_dir": "external/IndicDLP-Live-Layout-Studio/weights",
+  "models": [
+    "yolov10x",
+    "doclayout"
+  ],
+  "device": "cpu",
+  "imgsz": 1024,
+  "conf": 0.25,
+  "iou": 0.7,
+  "no_boost": false,
+  "skip_ads": false,
+  "run_name": null,
+  "results_dir": "results",
+  "force": false
+}

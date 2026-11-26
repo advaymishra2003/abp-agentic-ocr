@@ -1,0 +1,11 @@
+# Part 2 (metadata) -- conda env `abp-ocr`, Python 3.11, Apple silicon only (MLX)
+#   conda create -n abp-ocr python=3.11 -y && conda activate abp-ocr
+#   pip install -r envs/part2-metadata.txt
+mlx-vlm
+pillow
+# only needed for experiments/01_sam3_header_test (SAM3 is gated on Hugging Face: request access first)
+torch
+torchvision
+transformers
+accelerate
+huggingface_hub

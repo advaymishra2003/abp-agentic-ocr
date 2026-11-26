@@ -1,0 +1,17 @@
+{
+  "layout_run": "results/1946-04_April_layout",
+  "metadata": "results/1946-04_April_qwen3-vl-4b-instruct-4bit/metadata.csv",
+  "lang": "en",
+  "ocr_version": null,
+  "mode": "region",
+  "rec_batch": 16,
+  "det_model": null,
+  "rec_model": null,
+  "run_name": null,
+  "issues": null,
+  "limit_pages": null,
+  "force": false,
+  "pad": 6,
+  "slice_h": 900,
+  "overlap": 120
+}

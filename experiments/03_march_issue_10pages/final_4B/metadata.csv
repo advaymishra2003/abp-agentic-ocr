@@ -1,0 +1,91 @@
+file,date,day,page,is_front_page,volume,issue_no,edition,date_raw,page_raw,front_raw,weekday_ok,flags,seconds,raw
+00000001.jpg,1946-03-01,Friday,1,True,LXXVIII,60,TOWN EDITION,1946-03-01,1,True,True,,29.6,"{
+  ""date"": ""1946-03-01"",
+  ""day"": ""FRIDAY"",
+  ""page"": null,
+  ""is_front_page"": true,
+  ""volume"": ""LXXVIII"",
+  ""issue_no"": 60,
+  ""edition"": ""TOWN EDITION""
+}"
+00000002.jpg,1946-03-01,Friday,2,False,LXXVIII,60,TOWN EDITION,1946-03-01,2,False,True,,25.4,"{
+  ""date"": ""1946-03-01"",
+  ""day"": ""Friday"",
+  ""page"": 2,
+  ""is_front_page"": false,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null
+}"
+00000003.jpg,1946-03-01,Friday,3,False,LXXVIII,60,TOWN EDITION,1946-03-01,3,True,True,,26.2,"{
+  ""date"": ""1946-03-01"",
+  ""day"": ""Friday"",
+  ""page"": 3,
+  ""is_front_page"": true,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null
+}"
+00000004.jpg,1946-03-01,Friday,4,False,LXXVIII,60,TOWN EDITION,1940-03-01,4,True,True,date_corrected_from_issue,20.9,"{
+  ""date"": ""1940-03-01"",
+  ""day"": ""Friday"",
+  ""page"": 4,
+  ""is_front_page"": true,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null
+}"
+00000005.jpg,1946-03-01,Friday,5,False,LXXVIII,60,TOWN EDITION,1946-03-01,1,True,True,page_corrected_from_order,27.3,"{
+  ""date"": ""1946-03-01"",
+  ""day"": ""Friday"",
+  ""page"": 1,
+  ""is_front_page"": true,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null
+}"
+00000006.jpg,1946-03-01,Friday,6,False,LXXVIII,60,TOWN EDITION,1946-03-01,6,False,True,,26.3,"{
+  ""date"": ""1946-03-01"",
+  ""day"": ""Friday"",
+  ""page"": 6,
+  ""is_front_page"": false,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null
+}"
+00000007.jpg,1946-03-01,Friday,7,False,LXXVIII,60,TOWN EDITION,1946-03-01,7,False,True,,23.9,"{
+  ""date"": ""1946-03-01"",
+  ""day"": ""Friday"",
+  ""page"": 7,
+  ""is_front_page"": false,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null
+}"
+00000008.jpg,1946-03-01,Friday,8,False,LXXVIII,60,TOWN EDITION,,8,False,True,date_filled_from_issue,20.1,"{
+  ""date"": null,
+  ""day"": null,
+  ""page"": 8,
+  ""is_front_page"": false,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null
+}"
+00000009.jpg,1946-03-01,Friday,9,False,LXXVIII,60,TOWN EDITION,1946-03-01,9,True,True,,21.6,"{
+  ""date"": ""1946-03-01"",
+  ""day"": ""Friday"",
+  ""page"": 9,
+  ""is_front_page"": true,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null
+}"
+00000010.jpg,1946-03-01,Friday,10,False,LXXVIII,60,TOWN EDITION,1946-03-01,,True,True,page_filled_from_order,23.2,"{
+  ""date"": ""1946-03-01"",
+  ""day"": ""FRIDAY"",
+  ""page"": null,
+  ""is_front_page"": true,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null
+}"

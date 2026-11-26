@@ -1,0 +1,61 @@
+{
+  "issue": "1946__04_April__06",
+  "pages": [
+    {
+      "file": "ABP_1946-04-06_page01.jpg",
+      "position": 1,
+      "role": "front",
+      "seconds": 106.5,
+      "raw": "{\n  \"date\": \"1946-04-06\",\n  \"day\": \"SATURDAY\",\n  \"page\": null,\n  \"volume\": \"LXXVIII\",\n  \"issue_no\": 95,\n  \"edition\": \"TOWN EDITION\",\n  \"bengali_date\": \"CHAITRA 23, 1352 B.S.\"\n}"
+    },
+    {
+      "file": "ABP_1946-04-06_page02.jpg",
+      "position": 2,
+      "role": "inside",
+      "seconds": 63.7,
+      "raw": "{\n  \"date\": \"1946-04-06\",\n  \"day\": \"Saturday\",\n  \"page\": 2,\n  \"volume\": null,\n  \"issue_no\": null,\n  \"edition\": null,\n  \"bengali_date\": null\n}"
+    },
+    {
+      "file": "ABP_1946-04-06_page03.jpg",
+      "position": 3,
+      "role": "inside",
+      "seconds": 64.6,
+      "raw": "{\n  \"date\": \"1946-04-06\",\n  \"day\": \"Saturday\",\n  \"page\": 3,\n  \"volume\": null,\n  \"issue_no\": null,\n  \"edition\": null,\n  \"bengali_date\": null\n}"
+    },
+    {
+      "file": "ABP_1946-04-06_page04.jpg",
+      "position": 4,
+      "role": "inside",
+      "seconds": 63.8,
+      "raw": "{\n  \"date\": \"1946-04-06\",\n  \"day\": \"Saturday\",\n  \"page\": 4,\n  \"volume\": null,\n  \"issue_no\": null,\n  \"edition\": null,\n  \"bengali_date\": null\n}"
+    },
+    {
+      "file": "ABP_1946-04-06_page05.jpg",
+      "position": 5,
+      "role": "inside",
+      "seconds": 62.7,
+      "raw": "{\n  \"date\": \"1946-04-06\",\n  \"day\": \"Saturday\",\n  \"page\": 5,\n  \"volume\": null,\n  \"issue_no\": null,\n  \"edition\": null,\n  \"bengali_date\": null\n}"
+    },
+    {
+      "file": "ABP_1946-04-06_page06.jpg",
+      "position": 6,
+      "role": "inside",
+      "seconds": 63.2,
+      "raw": "{\n  \"date\": \"1946-04-06\",\n  \"day\": \"Saturday\",\n  \"page\": 6,\n  \"volume\": null,\n  \"issue_no\": null,\n  \"edition\": null,\n  \"bengali_date\": null\n}"
+    },
+    {
+      "file": "ABP_1946-04-06_page07.jpg",
+      "position": 7,
+      "role": "inside",
+      "seconds": 63.1,
+      "raw": "{\n  \"date\": \"1946-04-06\",\n  \"day\": \"Saturday\",\n  \"page\": 7,\n  \"volume\": null,\n  \"issue_no\": null,\n  \"edition\": null,\n  \"bengali_date\": null\n}"
+    },
+    {
+      "file": "ABP_1946-04-06_page08.jpg",
+      "position": 8,
+      "role": "back",
+      "seconds": 59.7,
+      "raw": "{\n  \"date\": \"1946-04-06\",\n  \"day\": \"SATURDAY\",\n  \"page\": null,\n  \"volume\": null,\n  \"issue_no\": null,\n  \"edition\": null,\n  \"bengali_date\": null\n}"
+    }
+  ]
+}

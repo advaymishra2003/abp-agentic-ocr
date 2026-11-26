@@ -1,0 +1,9053 @@
+{
+ "issue": "1946__04_April__11",
+ "file": "ABP_1946-04-11_page01.jpg",
+ "image": "data/raw/1946/04_April/11/ABP_1946-04-11_page01.jpg",
+ "mode": "region",
+ "metadata": {
+  "date": "1946-04-11",
+  "day": "Thursday",
+  "page": 1,
+  "issue_no": 100,
+  "volume": "LXXVIII",
+  "edition": "TOWN EDITION",
+  "bengali_date": "CHAITRA 28, 1352 B.S.",
+  "is_sunday_edition": false
+ },
+ "seconds": 490.8,
+ "regions": [
+  {
+   "box": [
+    65.4,
+    58.6,
+    680.3,
+    87.8
+   ],
+   "conf": 0.4111,
+   "source_label": "folio",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r001",
+   "ocr": false
+  },
+  {
+   "box": [
+    83.0,
+    99.9,
+    287.0,
+    257.2
+   ],
+   "conf": 0.8453,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r002",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      91,
+      98,
+      241,
+      133
+     ],
+     "text": "The better sh\u00f5e",
+     "score": 0.976
+    },
+    {
+     "box": [
+      102,
+      127,
+      166,
+      176
+     ],
+     "text": "SMART",
+     "score": 0.9901
+    },
+    {
+     "box": [
+      189,
+      143,
+      277,
+      211
+     ],
+     "text": "DEPENDABLE",
+     "score": 0.9918
+    },
+    {
+     "box": [
+      89,
+      182,
+      234,
+      243
+     ],
+     "text": "KAMALBE",
+     "score": 0.9432
+    },
+    {
+     "box": [
+      87,
+      232,
+      281,
+      255
+     ],
+     "text": "COLLEGE ST. MARKET. CALCUTTA",
+     "score": 0.9392
+    }
+   ],
+   "text": "The better sh\u00f5e SMART DEPENDABLE KAMALBE COLLEGE ST. MARKET. CALCUTTA",
+   "ocr_score": 0.9681,
+   "slices": 1
+  },
+  {
+   "box": [
+    383.5,
+    91.2,
+    1362.4,
+    214.3
+   ],
+   "conf": 0.9527,
+   "source_label": "flag",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r003",
+   "ocr": false
+  },
+  {
+   "box": [
+    1464.5,
+    94.5,
+    1669.9,
+    258.0
+   ],
+   "conf": 0.8275,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [
+    "figure:0.42"
+   ],
+   "id": "r004",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1477,
+      212,
+      1594,
+      234
+     ],
+     "text": "G.T.R.CO.L",
+     "score": 0.9543
+    },
+    {
+     "box": [
+      1479,
+      237,
+      1601,
+      253
+     ],
+     "text": ".ELVEST CALCU",
+     "score": 0.749
+    }
+   ],
+   "text": "G.T.R.CO.L .ELVEST CALCU",
+   "ocr_score": 0.8517,
+   "slices": 1
+  },
+  {
+   "box": [
+    351.9,
+    208.4,
+    476.7,
+    230.0
+   ],
+   "conf": 0.5113,
+   "source_label": "folio",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r005",
+   "ocr": false
+  },
+  {
+   "box": [
+    727.8,
+    208.2,
+    1016.6,
+    234.7
+   ],
+   "conf": 0.6225,
+   "source_label": "folio",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r006",
+   "ocr": false
+  },
+  {
+   "box": [
+    1226.9,
+    209.8,
+    1391.6,
+    232.2
+   ],
+   "conf": 0.5549,
+   "source_label": "folio",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r007",
+   "ocr": false
+  },
+  {
+   "box": [
+    332.3,
+    239.6,
+    644.3,
+    262.9
+   ],
+   "conf": 0.4501,
+   "source_label": "dateline",
+   "group": "furniture",
+   "alt_labels": [
+    "folio:0.41",
+    "contact-info:0.27"
+   ],
+   "id": "r008",
+   "ocr": false
+  },
+  {
+   "box": [
+    524.0,
+    241.1,
+    643.3,
+    261.2
+   ],
+   "conf": 0.4277,
+   "source_label": "dateline",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r009",
+   "ocr": false
+  },
+  {
+   "box": [
+    702.0,
+    238.0,
+    967.9,
+    263.3
+   ],
+   "conf": 0.4413,
+   "source_label": "folio",
+   "group": "furniture",
+   "alt_labels": [
+    "dateline:0.38"
+   ],
+   "id": "r010",
+   "ocr": false
+  },
+  {
+   "box": [
+    1001.8,
+    242.6,
+    1181.1,
+    263.8
+   ],
+   "conf": 0.54,
+   "source_label": "dateline",
+   "group": "furniture",
+   "alt_labels": [
+    "folio:0.35"
+   ],
+   "id": "r011",
+   "ocr": false
+  },
+  {
+   "box": [
+    1196.2,
+    241.4,
+    1410.8,
+    264.5
+   ],
+   "conf": 0.555,
+   "source_label": "folio",
+   "group": "furniture",
+   "alt_labels": [
+    "dateline:0.39"
+   ],
+   "id": "r012",
+   "ocr": false
+  },
+  {
+   "box": [
+    66.4,
+    267.1,
+    682.2,
+    396.5
+   ],
+   "conf": 0.6114,
+   "source_label": "headline",
+   "group": "headline",
+   "alt_labels": [],
+   "id": "r013",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      66,
+      262,
+      688,
+      324
+     ],
+     "text": "PRELUDETOPARTWIT",
+     "score": 0.9694
+    },
+    {
+     "box": [
+      174,
+      330,
+      409,
+      391
+     ],
+     "text": "POWER",
+     "score": 1.0
+    },
+    {
+     "box": [
+      527,
+      346,
+      688,
+      390
+     ],
+     "text": "Tragic End Of N",
+     "score": 0.9672
+    }
+   ],
+   "text": "PRELUDETOPARTWIT POWER Tragic End Of N",
+   "ocr_score": 0.9789,
+   "slices": 1
+  },
+  {
+   "box": [
+    758.9,
+    271.0,
+    984.0,
+    337.0
+   ],
+   "conf": 0.5159,
+   "source_label": "headline",
+   "group": "headline",
+   "alt_labels": [
+    "section-title:0.51"
+   ],
+   "id": "r014",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      762,
+      269,
+      983,
+      302
+     ],
+     "text": "Persia In U.N.O.",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      821,
+      302,
+      926,
+      337
+     ],
+     "text": "Council",
+     "score": 1.0
+    }
+   ],
+   "text": "Persia In U.N.O. Council",
+   "ocr_score": 1.0,
+   "slices": 1
+  },
+  {
+   "box": [
+    1002.9,
+    277.5,
+    1662.1,
+    681.0
+   ],
+   "conf": 0.9715,
+   "source_label": "figure",
+   "group": "image",
+   "alt_labels": [],
+   "id": "r015",
+   "ocr": false
+  },
+  {
+   "box": [
+    528.1,
+    351.2,
+    756.6,
+    422.4
+   ],
+   "conf": 0.4393,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-headline:0.30",
+    "headline:0.29"
+   ],
+   "id": "r016",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      530,
+      351,
+      755,
+      387
+     ],
+     "text": "Tragic End Of Nizam's",
+     "score": 0.9889
+    },
+    {
+     "box": [
+      555,
+      386,
+      726,
+      422
+     ],
+     "text": "Brother-In-Law",
+     "score": 0.9968
+    }
+   ],
+   "text": "Tragic End Of Nizam's Brother-In-Law",
+   "ocr_score": 0.9929,
+   "slices": 1
+  },
+  {
+   "box": [
+    780.1,
+    347.0,
+    964.4,
+    374.3
+   ],
+   "conf": 0.257,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r017",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      783,
+      348,
+      832,
+      370
+     ],
+     "text": "NEW",
+     "score": 1.0
+    },
+    {
+     "box": [
+      854,
+      350,
+      961,
+      370
+     ],
+     "text": "SITUATION",
+     "score": 0.9999
+    }
+   ],
+   "text": "NEW SITUATION",
+   "ocr_score": 1.0,
+   "slices": 1
+  },
+  {
+   "box": [
+    85.9,
+    416.4,
+    501.4,
+    504.0
+   ],
+   "conf": 0.6215,
+   "source_label": "sub-headline",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-section-title:0.45",
+    "section-title:0.39"
+   ],
+   "id": "r018",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      95,
+      416,
+      495,
+      461
+     ],
+     "text": "Gandhiji Wants 'Gesture\u2019",
+     "score": 0.9647
+    },
+    {
+     "box": [
+      165,
+      457,
+      421,
+      502
+     ],
+     "text": "From Mission",
+     "score": 0.9992
+    }
+   ],
+   "text": "Gandhiji Wants 'Gesture\u2019 From Mission",
+   "ocr_score": 0.9819,
+   "slices": 1
+  },
+  {
+   "box": [
+    759.3,
+    385.0,
+    988.4,
+    447.5
+   ],
+   "conf": 0.4003,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r019",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      761,
+      382,
+      985,
+      414
+     ],
+     "text": "Iran Urges Keeping",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      764,
+      417,
+      983,
+      445
+     ],
+     "text": "Question On Agenda",
+     "score": 0.9999
+    }
+   ],
+   "text": "Iran Urges Keeping Question On Agenda",
+   "ocr_score": 0.9998,
+   "slices": 1
+  },
+  {
+   "box": [
+    526.7,
+    432.9,
+    754.8,
+    484.4
+   ],
+   "conf": 0.5787,
+   "source_label": "sub-headline",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-section-title:0.45"
+   ],
+   "id": "r020",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      528,
+      432,
+      753,
+      459
+     ],
+     "text": "Reported Stabbing Outrage",
+     "score": 1.0
+    },
+    {
+     "box": [
+      582,
+      458,
+      698,
+      486
+     ],
+     "text": "By An Arab",
+     "score": 0.9998
+    }
+   ],
+   "text": "Reported Stabbing Outrage By An Arab",
+   "ocr_score": 0.9999,
+   "slices": 1
+  },
+  {
+   "box": [
+    844.6,
+    449.1,
+    978.7,
+    464.3
+   ],
+   "conf": 0.4885,
+   "source_label": "dateline",
+   "group": "dateline",
+   "alt_labels": [],
+   "id": "r021",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      848,
+      451,
+      972,
+      462
+     ],
+     "text": "NEW YORK, April 10.",
+     "score": 0.9348
+    },
+    {
+     "box": [
+      838,
+      462,
+      984,
+      470
+     ],
+     "text": "the Securlty Council have",
+     "score": 0.9448
+    }
+   ],
+   "text": "NEW YORK, April 10. the Securlty Council have",
+   "ocr_score": 0.9398,
+   "slices": 1
+  },
+  {
+   "box": [
+    527.5,
+    488.1,
+    755.3,
+    545.1
+   ],
+   "conf": 0.9037,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r022",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      546,
+      485,
+      740,
+      500
+     ],
+     "text": "HYDERABAD (Deccan), April 10.",
+     "score": 0.9528
+    },
+    {
+     "box": [
+      539,
+      497,
+      753,
+      512
+     ],
+     "text": "Mirza Mehdi Baig, brother-in-law of",
+     "score": 0.9953
+    },
+    {
+     "box": [
+      529,
+      509,
+      753,
+      523
+     ],
+     "text": "H.E.H. the Nizam, died on Tuesday as a",
+     "score": 0.9835
+    },
+    {
+     "box": [
+      529,
+      522,
+      752,
+      533
+     ],
+     "text": "result of a stab wound alleged to have",
+     "score": 0.9875
+    },
+    {
+     "box": [
+      528,
+      532,
+      723,
+      545
+     ],
+     "text": "been inflicted on him by an Arab.",
+     "score": 0.999
+    }
+   ],
+   "text": "HYDERABAD (Deccan), April 10. Mirza Mehdi Baig, brother-in-law of H.E.H. the Nizam, died on Tuesday as a result of a stab wound alleged to have been inflicted on him by an Arab.",
+   "ocr_score": 0.9836,
+   "slices": 1
+  },
+  {
+   "box": [
+    760.0,
+    461.9,
+    985.2,
+    532.2
+   ],
+   "conf": 0.9097,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r023",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      843,
+      456,
+      975,
+      462
+     ],
+     "text": "NEWYORK,APTI 10.",
+     "score": 0.7291
+    },
+    {
+     "box": [
+      770,
+      462,
+      985,
+      474
+     ],
+     "text": "Members of the Security Council have",
+     "score": 0.9944
+    },
+    {
+     "box": [
+      760,
+      474,
+      984,
+      486
+     ],
+     "text": "agreed to meet in a private session today",
+     "score": 0.9933
+    },
+    {
+     "box": [
+      761,
+      486,
+      984,
+      497
+     ],
+     "text": "In order to fix a date for reviewing the",
+     "score": 0.9776
+    },
+    {
+     "box": [
+      761,
+      497,
+      981,
+      509
+     ],
+     "text": "new position regarding the Soviet-",
+     "score": 0.9956
+    },
+    {
+     "box": [
+      761,
+      509,
+      983,
+      521
+     ],
+     "text": "Persian question, it is authoritatively",
+     "score": 0.9886
+    },
+    {
+     "box": [
+      761,
+      520,
+      825,
+      529
+     ],
+     "text": "stated here",
+     "score": 0.9755
+    }
+   ],
+   "text": "NEWYORK,APTI 10. Members of the Security Council have agreed to meet in a private session today In order to fix a date for reviewing the new position regarding the Soviet- Persian question, it is authoritatively stated here",
+   "ocr_score": 0.9506,
+   "slices": 1
+  },
+  {
+   "box": [
+    75.0,
+    515.7,
+    513.5,
+    586.6
+   ],
+   "conf": 0.4739,
+   "source_label": "sub-headline",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-section-title:0.36",
+    "section-title:0.33"
+   ],
+   "id": "r024",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      80,
+      518,
+      514,
+      550
+     ],
+     "text": "POLITICALS' RELEASE AND",
+     "score": 0.9773
+    },
+    {
+     "box": [
+      84,
+      554,
+      504,
+      581
+     ],
+     "text": "REPEAL OFSALTACTURGED",
+     "score": 0.9778
+    }
+   ],
+   "text": "POLITICALS' RELEASE AND REPEAL OFSALTACTURGED",
+   "ocr_score": 0.9775,
+   "slices": 1
+  },
+  {
+   "box": [
+    766.6,
+    531.7,
+    985.5,
+    602.9
+   ],
+   "conf": 0.8999,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r025",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      783,
+      531,
+      984,
+      543
+     ],
+     "text": "The position arlses from the Persian",
+     "score": 0.9852
+    },
+    {
+     "box": [
+      772,
+      543,
+      985,
+      555
+     ],
+     "text": "Ambassador Dr. Hussein Ala Pasha's",
+     "score": 0.9961
+    },
+    {
+     "box": [
+      771,
+      555,
+      984,
+      567
+     ],
+     "text": "request to the Councll yesterday to",
+     "score": 0.9811
+    },
+    {
+     "box": [
+      771,
+      567,
+      984,
+      579
+     ],
+     "text": "keep the Persian question on the",
+     "score": 0.9801
+    },
+    {
+     "box": [
+      771,
+      578,
+      981,
+      590
+     ],
+     "text": "agenda in opposition to the Soviet re-",
+     "score": 0.9918
+    },
+    {
+     "box": [
+      771,
+      590,
+      954,
+      601
+     ],
+     "text": "quest that it should be dropped.",
+     "score": 0.9846
+    },
+    {
+     "box": [
+      772,
+      601,
+      934,
+      607
+     ],
+     "text": "It le genorollx exrnated that",
+     "score": 0.7576
+    }
+   ],
+   "text": "The position arlses from the Persian Ambassador Dr. Hussein Ala Pasha's request to the Councll yesterday to keep the Persian question on the agenda in opposition to the Soviet request that it should be dropped. It le genorollx exrnated that",
+   "ocr_score": 0.9538,
+   "slices": 1
+  },
+  {
+   "box": [
+    527.8,
+    543.6,
+    754.7,
+    589.5
+   ],
+   "conf": 0.8558,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r026",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      530,
+      538,
+      723,
+      544
+     ],
+     "text": "beeln mlcted on n by an Arab.",
+     "score": 0.7672
+    },
+    {
+     "box": [
+      538,
+      542,
+      753,
+      556
+     ],
+     "text": "H.E.H. the Nizam on hearing the news",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      528,
+      554,
+      752,
+      566
+     ],
+     "text": "of the outrage called at the residence",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      527,
+      564,
+      753,
+      578
+     ],
+     "text": "of the deceased to offer his condolence",
+     "score": 0.9892
+    },
+    {
+     "box": [
+      521,
+      577,
+      739,
+      589
+     ],
+     "text": "to members of the bereaved family.",
+     "score": 0.9978
+    }
+   ],
+   "text": "beeln mlcted on n by an Arab. H.E.H. the Nizam on hearing the news of the outrage called at the residence of the deceased to offer his condolence to members of the bereaved family.",
+   "ocr_score": 0.9503,
+   "slices": 1
+  },
+  {
+   "box": [
+    84.7,
+    608.9,
+    509.6,
+    666.6
+   ],
+   "conf": 0.9146,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r027",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      112,
+      609,
+      504,
+      624
+     ],
+     "text": "It is learnt that Mahatma Gandhi has received a letter from",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      88,
+      622,
+      504,
+      639
+     ],
+     "text": "Sir Stafford Cripps at about 4-30 P.M. to-day. Mahatma Gandhi",
+     "score": 0.9973
+    },
+    {
+     "box": [
+      89,
+      638,
+      503,
+      653
+     ],
+     "text": "immediately wrote a reply and sent it through a special mes",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      88,
+      652,
+      136,
+      668
+     ],
+     "text": "senger.",
+     "score": 0.9029
+    }
+   ],
+   "text": "It is learnt that Mahatma Gandhi has received a letter from Sir Stafford Cripps at about 4-30 P.M. to-day. Mahatma Gandhi immediately wrote a reply and sent it through a special mes senger.",
+   "ocr_score": 0.9747,
+   "slices": 1
+  },
+  {
+   "box": [
+    527.5,
+    587.6,
+    754.8,
+    688.4
+   ],
+   "conf": 0.9472,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r028",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      537,
+      587,
+      724,
+      599
+     ],
+     "text": "It appears that an altercation",
+     "score": 0.9854
+    },
+    {
+     "box": [
+      719,
+      589,
+      753,
+      599
+     ],
+     "text": "arose",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      528,
+      599,
+      649,
+      611
+     ],
+     "text": "between Mehdi Baig",
+     "score": 0.992
+    },
+    {
+     "box": [
+      646,
+      599,
+      753,
+      610
+     ],
+     "text": "and two or three",
+     "score": 0.9719
+    },
+    {
+     "box": [
+      527,
+      607,
+      652,
+      622
+     ],
+     "text": "Arabs in a house at",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      650,
+      609,
+      753,
+      622
+     ],
+     "text": "Chiragali lane in",
+     "score": 0.9857
+    },
+    {
+     "box": [
+      527,
+      619,
+      685,
+      634
+     ],
+     "text": "the suburbs of Hyderabad",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      692,
+      620,
+      753,
+      632
+     ],
+     "text": "over some",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      526,
+      630,
+      651,
+      645
+     ],
+     "text": "monetary transaction.",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      655,
+      630,
+      699,
+      644
+     ],
+     "text": "In the",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      696,
+      631,
+      754,
+      644
+     ],
+     "text": "course of",
+     "score": 1.0
+    },
+    {
+     "box": [
+      527,
+      641,
+      614,
+      655
+     ],
+     "text": "the altercation",
+     "score": 0.9684
+    },
+    {
+     "box": [
+      621,
+      643,
+      646,
+      653
+     ],
+     "text": "one",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      652,
+      642,
+      696,
+      654
+     ],
+     "text": "of the",
+     "score": 0.9901
+    },
+    {
+     "box": [
+      702,
+      642,
+      753,
+      654
+     ],
+     "text": "Anbs is",
+     "score": 0.9634
+    },
+    {
+     "box": [
+      527,
+      652,
+      709,
+      667
+     ],
+     "text": "alleged to have whipped out his",
+     "score": 0.992
+    },
+    {
+     "box": [
+      703,
+      653,
+      724,
+      665
+     ],
+     "text": "'ja",
+     "score": 0.7701
+    },
+    {
+     "box": [
+      723,
+      653,
+      751,
+      666
+     ],
+     "text": "abia",
+     "score": 0.9708
+    },
+    {
+     "box": [
+      530,
+      665,
+      605,
+      677
+     ],
+     "text": "(short sharp",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      605,
+      663,
+      668,
+      678
+     ],
+     "text": "daggerlike",
+     "score": 0.993
+    },
+    {
+     "box": [
+      661,
+      663,
+      719,
+      678
+     ],
+     "text": "weapon)",
+     "score": 0.9913
+    },
+    {
+     "box": [
+      527,
+      675,
+      613,
+      688
+     ],
+     "text": "stabbed Mirza",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      606,
+      675,
+      654,
+      688
+     ],
+     "text": "Mehdi",
+     "score": 0.9957
+    },
+    {
+     "box": [
+      647,
+      674,
+      738,
+      689
+     ],
+     "text": "Baig in the n",
+     "score": 0.9969
+    }
+   ],
+   "text": "It appears that an altercation arose between Mehdi Baig and two or three Arabs in a house at Chiragali lane in the suburbs of Hyderabad over some monetary transaction. In the course of the altercation one of the Anbs is alleged to have whipped out his 'ja abia (short sharp daggerlike weapon) stabbed Mirza Mehdi Baig in the n",
+   "ocr_score": 0.9818,
+   "slices": 1
+  },
+  {
+   "box": [
+    762.0,
+    600.9,
+    984.2,
+    625.2
+   ],
+   "conf": 0.7095,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r029",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      771,
+      594,
+      958,
+      602
+     ],
+     "text": "quest' that it should be dropped.",
+     "score": 0.9326
+    },
+    {
+     "box": [
+      771,
+      600,
+      982,
+      613
+     ],
+     "text": "It is generally expected that Monday",
+     "score": 0.9964
+    },
+    {
+     "box": [
+      761,
+      611,
+      937,
+      624
+     ],
+     "text": "will be chosen for this session.",
+     "score": 0.9977
+    },
+    {
+     "box": [
+      770,
+      623,
+      983,
+      631
+     ],
+     "text": "In view of the categorical nature of",
+     "score": 0.9628
+    }
+   ],
+   "text": "quest' that it should be dropped. It is generally expected that Monday will be chosen for this session. In view of the categorical nature of",
+   "ocr_score": 0.9724,
+   "slices": 1
+  },
+  {
+   "box": [
+    759.5,
+    621.1,
+    983.9,
+    797.4
+   ],
+   "conf": 0.9381,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r030",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      762,
+      616,
+      934,
+      623
+     ],
+     "text": "will be chosen Ior this session",
+     "score": 0.9731
+    },
+    {
+     "box": [
+      766,
+      622,
+      983,
+      637
+     ],
+     "text": "In view of the categorical nature of",
+     "score": 0.9905
+    },
+    {
+     "box": [
+      760,
+      635,
+      980,
+      647
+     ],
+     "text": "the requests from the Chief Soviet De-",
+     "score": 0.9796
+    },
+    {
+     "box": [
+      761,
+      647,
+      817,
+      658
+     ],
+     "text": "legate, M.",
+     "score": 0.9656
+    },
+    {
+     "box": [
+      826,
+      647,
+      868,
+      658
+     ],
+     "text": "Andrei",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      867,
+      646,
+      982,
+      659
+     ],
+     "text": "Gromyko and Dr",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      759,
+      657,
+      859,
+      671
+     ],
+     "text": "Hussein Ala and",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      865,
+      657,
+      941,
+      671
+     ],
+     "text": "the strength",
+     "score": 0.9816
+    },
+    {
+     "box": [
+      939,
+      659,
+      981,
+      670
+     ],
+     "text": "of M",
+     "score": 0.9315
+    },
+    {
+     "box": [
+      760,
+      669,
+      869,
+      683
+     ],
+     "text": "Gromyko's charges",
+     "score": 0.9871
+    },
+    {
+     "box": [
+      873,
+      670,
+      904,
+      681
+     ],
+     "text": "that",
+     "score": 1.0
+    },
+    {
+     "box": [
+      909,
+      670,
+      934,
+      682
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      936,
+      667,
+      983,
+      683
+     ],
+     "text": "Council",
+     "score": 0.917
+    },
+    {
+     "box": [
+      759,
+      680,
+      982,
+      692
+     ],
+     "text": "acted illegally in its resolution of April",
+     "score": 0.9957
+    },
+    {
+     "box": [
+      759,
+      691,
+      875,
+      704
+     ],
+     "text": "4. observers predict",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      869,
+      692,
+      984,
+      705
+     ],
+     "text": "a sharp revival of",
+     "score": 0.994
+    },
+    {
+     "box": [
+      759,
+      702,
+      836,
+      718
+     ],
+     "text": "he struggle",
+     "score": 0.9649
+    },
+    {
+     "box": [
+      839,
+      702,
+      982,
+      716
+     ],
+     "text": "over the Soviet-Persian",
+     "score": 0.9947
+    },
+    {
+     "box": [
+      759,
+      715,
+      879,
+      728
+     ],
+     "text": "question \u2014 regarded",
+     "score": 0.9674
+    },
+    {
+     "box": [
+      878,
+      716,
+      983,
+      729
+     ],
+     "text": "as provisionally",
+     "score": 0.9801
+    },
+    {
+     "box": [
+      759,
+      727,
+      983,
+      739
+     ],
+     "text": "settled a few days ago. This will, how-",
+     "score": 0.9878
+    },
+    {
+     "box": [
+      759,
+      738,
+      983,
+      751
+     ],
+     "text": "ever, be at the procedural level, that is,",
+     "score": 0.9935
+    },
+    {
+     "box": [
+      758,
+      748,
+      984,
+      763
+     ],
+     "text": "whether the question should be dropped",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      759,
+      760,
+      985,
+      775
+     ],
+     "text": "from the agenda or taken up again on",
+     "score": 0.9973
+    },
+    {
+     "box": [
+      758,
+      772,
+      984,
+      786
+     ],
+     "text": "May 6 when Russian troops are due to",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      759,
+      784,
+      887,
+      797
+     ],
+     "text": "have evacuated Persia.",
+     "score": 0.9976
+    }
+   ],
+   "text": "will be chosen Ior this session In view of the categorical nature of the requests from the Chief Soviet Delegate, M. Andrei Gromyko and Dr Hussein Ala and the strength of M Gromyko's charges that the Council acted illegally in its resolution of April 4. observers predict a sharp revival of he struggle over the Soviet-Persian question \u2014 regarded as provisionally settled a few days ago. This will, however, be at the procedural level, that is, whether the question should be dropped from the agenda or taken up again on May 6 when Russian troops are due to have evacuated Persia.",
+   "ocr_score": 0.9845,
+   "slices": 1
+  },
+  {
+   "box": [
+    83.6,
+    666.0,
+    511.1,
+    781.5
+   ],
+   "conf": 0.9435,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r031",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      112,
+      666,
+      506,
+      680
+     ],
+     "text": "While \"exploratory conversations\" with representatives of",
+     "score": 0.9867
+    },
+    {
+     "box": [
+      88,
+      678,
+      505,
+      695
+     ],
+     "text": "various interests and informal discussions continue, Mahatma",
+     "score": 0.9972
+    },
+    {
+     "box": [
+      87,
+      693,
+      506,
+      710
+     ],
+     "text": "Gandhi is pressing for a \"gesture\" from the British authorities",
+     "score": 0.9789
+    },
+    {
+     "box": [
+      86,
+      707,
+      505,
+      725
+     ],
+     "text": "in India in vindication of \"their deelared intention to part with",
+     "score": 0.9933
+    },
+    {
+     "box": [
+      86,
+      721,
+      505,
+      738
+     ],
+     "text": "power\" by repealing the Salt Tax Act and releasing all politi-",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      88,
+      737,
+      505,
+      751
+     ],
+     "text": "cal prisoners. In pursuance of this policy, Mahatma Gandhi",
+     "score": 0.9847
+    },
+    {
+     "box": [
+      86,
+      750,
+      506,
+      767
+     ],
+     "text": "has been in correspondence with the Secretary of State, Lord",
+     "score": 0.9905
+    },
+    {
+     "box": [
+      86,
+      763,
+      210,
+      781
+     ],
+     "text": "Pethick Lawrence.",
+     "score": 0.9696
+    }
+   ],
+   "text": "While \"exploratory conversations\" with representatives of various interests and informal discussions continue, Mahatma Gandhi is pressing for a \"gesture\" from the British authorities in India in vindication of \"their deelared intention to part with power\" by repealing the Salt Tax Act and releasing all political prisoners. In pursuance of this policy, Mahatma Gandhi has been in correspondence with the Secretary of State, Lord Pethick Lawrence.",
+   "ocr_score": 0.9876,
+   "slices": 1
+  },
+  {
+   "box": [
+    527.4,
+    686.9,
+    754.2,
+    772.6
+   ],
+   "conf": 0.8892,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r032",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      539,
+      687,
+      597,
+      698
+     ],
+     "text": "According",
+     "score": 1.0
+    },
+    {
+     "box": [
+      594,
+      686,
+      742,
+      699
+     ],
+     "text": "to another report, Min",
+     "score": 0.9884
+    },
+    {
+     "box": [
+      527,
+      697,
+      754,
+      711
+     ],
+     "text": "Mehdi Baig is alleged to have struch",
+     "score": 0.9903
+    },
+    {
+     "box": [
+      528,
+      710,
+      570,
+      721
+     ],
+     "text": "one of",
+     "score": 0.9927
+    },
+    {
+     "box": [
+      569,
+      710,
+      630,
+      721
+     ],
+     "text": "the Arabs",
+     "score": 0.9855
+    },
+    {
+     "box": [
+      628,
+      709,
+      754,
+      722
+     ],
+     "text": "in the course of a",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      528,
+      721,
+      571,
+      731
+     ],
+     "text": "heated",
+     "score": 1.0
+    },
+    {
+     "box": [
+      567,
+      720,
+      750,
+      730
+     ],
+     "text": "argument upon which a second",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      530,
+      732,
+      633,
+      742
+     ],
+     "text": "Arab is alleged to",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      633,
+      732,
+      751,
+      742
+     ],
+     "text": "have stabbed Mehdi",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      527,
+      741,
+      631,
+      755
+     ],
+     "text": "Baig from behind.",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      637,
+      741,
+      750,
+      755
+     ],
+     "text": "Mehdi Baig was re-",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      527,
+      752,
+      747,
+      766
+     ],
+     "text": "moved to the hospital, where he died.",
+     "score": 0.9973
+    },
+    {
+     "box": [
+      537,
+      764,
+      750,
+      777
+     ],
+     "text": "The alleged assallant has been arrest-",
+     "score": 0.995
+    }
+   ],
+   "text": "According to another report, Min Mehdi Baig is alleged to have struch one of the Arabs in the course of a heated argument upon which a second Arab is alleged to have stabbed Mehdi Baig from behind. Mehdi Baig was removed to the hospital, where he died. The alleged assallant has been arrest-",
+   "ocr_score": 0.9961,
+   "slices": 1
+  },
+  {
+   "box": [
+    1005.9,
+    685.5,
+    1659.0,
+    761.3
+   ],
+   "conf": 0.8639,
+   "source_label": "figure-caption",
+   "group": "caption",
+   "alt_labels": [],
+   "id": "r033",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1009,
+      684,
+      1654,
+      702
+     ],
+     "text": "GROMYKO LEAVES U. N. O. MEETING : The dramatic soene at Hunyer College, New York, on March 27,",
+     "score": 0.9851
+    },
+    {
+     "box": [
+      1009,
+      696,
+      1653,
+      714
+     ],
+     "text": "as Mr, Andrel Gromyko, the chief Russlan delegate to the Security Conncil, leaves his seat at the Couneil Table",
+     "score": 0.9441
+    },
+    {
+     "box": [
+      1010,
+      706,
+      1652,
+      726
+     ],
+     "text": "(extreme left of table) and walks out of the room after the Councll had declined to postpone discusslon of",
+     "score": 0.9595
+    },
+    {
+     "box": [
+      1009,
+      719,
+      1652,
+      737
+     ],
+     "text": "the Iranian question until April 10. The delegates thenselves, from Sir Alexander Cadogan (Great Britain),",
+     "score": 0.9742
+    },
+    {
+     "box": [
+      1009,
+      730,
+      1652,
+      748
+     ],
+     "text": "nearest Mr. Gromyko, Mr. Edward B. Stettinlus (at table) onwards around the table, seem dellberately un-",
+     "score": 0.9309
+    },
+    {
+     "box": [
+      1009,
+      742,
+      1651,
+      759
+     ],
+     "text": "concerned, throngh Mr. Byrnes (next to Mr. Stettinius) looks round to watch the Soviet Delegate's departure.",
+     "score": 0.9419
+    }
+   ],
+   "text": "GROMYKO LEAVES U. N. O. MEETING : The dramatic soene at Hunyer College, New York, on March 27, as Mr, Andrel Gromyko, the chief Russlan delegate to the Security Conncil, leaves his seat at the Couneil Table (extreme left of table) and walks out of the room after the Councll had declined to postpone discusslon of the Iranian question until April 10. The delegates thenselves, from Sir Alexander Cadogan (Great Britain), nearest Mr. Gromyko, Mr. Edward B. Stettinlus (at table) onwards around the table, seem dellberately unconcerned, throngh Mr. Byrnes (next to Mr. Stettinius) looks round to watch the Soviet Delegate's departure.",
+   "ocr_score": 0.9559,
+   "slices": 1
+  },
+  {
+   "box": [
+    527.5,
+    764.7,
+    753.3,
+    798.5
+   ],
+   "conf": 0.807,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r034",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      529,
+      758,
+      746,
+      765
+     ],
+     "text": "moved to the hospital, where he died.",
+     "score": 0.9204
+    },
+    {
+     "box": [
+      540,
+      764,
+      750,
+      777
+     ],
+     "text": "The alleged assallant has been arrest-",
+     "score": 0.9942
+    },
+    {
+     "box": [
+      528,
+      775,
+      750,
+      787
+     ],
+     "text": "ed, but his companions have escaped.",
+     "score": 0.9856
+    },
+    {
+     "box": [
+      528,
+      785,
+      729,
+      799
+     ],
+     "text": "Police investigations are procecding",
+     "score": 0.9924
+    },
+    {
+     "box": [
+      565,
+      798,
+      668,
+      803
+     ],
+     "text": "toonolofrebat",
+     "score": 0.4956
+    }
+   ],
+   "text": "moved to the hospital, where he died. The alleged assallant has been arrested, but his companions have escaped. Police investigations are procecding toonolofrebat",
+   "ocr_score": 0.8776,
+   "slices": 1
+  },
+  {
+   "box": [
+    992.3,
+    779.3,
+    1680.2,
+    828.1
+   ],
+   "conf": 0.7081,
+   "source_label": "headline",
+   "group": "headline",
+   "alt_labels": [
+    "section-title:0.26"
+   ],
+   "id": "r035",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      988,
+      775,
+      1686,
+      826
+     ],
+     "text": "BURMA DEADLOCK DEEPENS",
+     "score": 1.0
+    }
+   ],
+   "text": "BURMA DEADLOCK DEEPENS",
+   "ocr_score": 1.0,
+   "slices": 1
+  },
+  {
+   "box": [
+    68.0,
+    785.4,
+    293.2,
+    904.9
+   ],
+   "conf": 0.9434,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r036",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      79,
+      787,
+      149,
+      798
+     ],
+     "text": "Following",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      143,
+      785,
+      293,
+      798
+     ],
+     "text": "this correspondence, Sir",
+     "score": 0.9862
+    },
+    {
+     "box": [
+      69,
+      796,
+      289,
+      810
+     ],
+     "text": "Archibald Rowlands, Finance Member",
+     "score": 0.9871
+    },
+    {
+     "box": [
+      68,
+      809,
+      292,
+      822
+     ],
+     "text": "to the Government of India saw Ma-",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      68,
+      821,
+      292,
+      834
+     ],
+     "text": "hatma Gandhi a few days ago and ex-",
+     "score": 0.9876
+    },
+    {
+     "box": [
+      67,
+      832,
+      292,
+      846
+     ],
+     "text": "plained to him the technical difficulties",
+     "score": 0.9882
+    },
+    {
+     "box": [
+      67,
+      843,
+      293,
+      857
+     ],
+     "text": "in immediately repealing the Salt Tax",
+     "score": 0.9978
+    },
+    {
+     "box": [
+      68,
+      856,
+      292,
+      869
+     ],
+     "text": "Act and is understood to have assured",
+     "score": 0.9947
+    },
+    {
+     "box": [
+      68,
+      867,
+      292,
+      880
+     ],
+     "text": "Mahatma Gandhi that the necessary",
+     "score": 0.993
+    },
+    {
+     "box": [
+      67,
+      879,
+      292,
+      893
+     ],
+     "text": "machinery has been set in motion to get",
+     "score": 0.9879
+    },
+    {
+     "box": [
+      67,
+      891,
+      274,
+      904
+     ],
+     "text": "this law repealed as soon as possible.",
+     "score": 0.99
+    }
+   ],
+   "text": "Following this correspondence, Sir Archibald Rowlands, Finance Member to the Government of India saw Mahatma Gandhi a few days ago and explained to him the technical difficulties in immediately repealing the Salt Tax Act and is understood to have assured Mahatma Gandhi that the necessary machinery has been set in motion to get this law repealed as soon as possible.",
+   "ocr_score": 0.9919,
+   "slices": 1
+  },
+  {
+   "box": [
+    315.2,
+    805.1,
+    504.4,
+    874.1
+   ],
+   "conf": 0.577,
+   "source_label": "headline",
+   "group": "headline",
+   "alt_labels": [
+    "section-title:0.50"
+   ],
+   "id": "r037",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      317,
+      802,
+      505,
+      844
+     ],
+     "text": "Bengal Ministry",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      351,
+      837,
+      467,
+      874
+     ],
+     "text": "Formation",
+     "score": 1.0
+    }
+   ],
+   "text": "Bengal Ministry Formation",
+   "ocr_score": 1.0,
+   "slices": 1
+  },
+  {
+   "box": [
+    527.8,
+    796.9,
+    753.7,
+    822.2
+   ],
+   "conf": 0.7496,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r038",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      528,
+      790,
+      730,
+      798
+     ],
+     "text": "Police investigations are proceeding.",
+     "score": 0.9867
+    },
+    {
+     "box": [
+      540,
+      797,
+      750,
+      809
+     ],
+     "text": "The funeral of Mehdi Baig was held",
+     "score": 0.9748
+    },
+    {
+     "box": [
+      529,
+      808,
+      646,
+      820
+     ],
+     "text": "last evening.-(A.P.).",
+     "score": 0.9891
+    }
+   ],
+   "text": "Police investigations are proceeding. The funeral of Mehdi Baig was held last evening.-(A.P.).",
+   "ocr_score": 0.9835,
+   "slices": 1
+  },
+  {
+   "box": [
+    759.9,
+    796.0,
+    984.9,
+    865.9
+   ],
+   "conf": 0.9489,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r039",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      770,
+      796,
+      983,
+      808
+     ],
+     "text": "It is accepted here that if the matter",
+     "score": 0.9787
+    },
+    {
+     "box": [
+      760,
+      808,
+      983,
+      820
+     ],
+     "text": "comes to a vote, the British and United",
+     "score": 0.9866
+    },
+    {
+     "box": [
+      760,
+      820,
+      984,
+      831
+     ],
+     "text": "States delegations who opposed the",
+     "score": 0.9802
+    },
+    {
+     "box": [
+      760,
+      831,
+      982,
+      842
+     ],
+     "text": "dropping of the subject, can obtain suff-",
+     "score": 0.9982
+    },
+    {
+     "box": [
+      760,
+      842,
+      983,
+      854
+     ],
+     "text": "cient support to outvote the Soviet and",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      760,
+      854,
+      863,
+      865
+     ],
+     "text": "Polish delegations.",
+     "score": 0.9797
+    }
+   ],
+   "text": "It is accepted here that if the matter comes to a vote, the British and United States delegations who opposed the dropping of the subject, can obtain suffcient support to outvote the Soviet and Polish delegations.",
+   "ocr_score": 0.9872,
+   "slices": 1
+  },
+  {
+   "box": [
+    527.4,
+    828.4,
+    753.0,
+    861.1
+   ],
+   "conf": 0.4844,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r040",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      528,
+      830,
+      752,
+      844
+     ],
+     "text": "FIVE ASHTI-CHIMUR CONVICTS",
+     "score": 0.9951
+    },
+    {
+     "box": [
+      601,
+      844,
+      679,
+      859
+     ],
+     "text": "RELEASED",
+     "score": 1.0
+    }
+   ],
+   "text": "FIVE ASHTI-CHIMUR CONVICTS RELEASED",
+   "ocr_score": 0.9975,
+   "slices": 1
+  },
+  {
+   "box": [
+    1002.2,
+    847.8,
+    1205.9,
+    903.4
+   ],
+   "conf": 0.4089,
+   "source_label": "headline",
+   "group": "headline",
+   "alt_labels": [
+    "section-title:0.36",
+    "sub-headline:0.30"
+   ],
+   "id": "r041",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1007,
+      849,
+      1051,
+      877
+     ],
+     "text": "OIL",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      1059,
+      849,
+      1135,
+      876
+     ],
+     "text": "DEAL",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1125,
+      852,
+      1199,
+      876
+     ],
+     "text": "WITH",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1060,
+      876,
+      1146,
+      903
+     ],
+     "text": "RUSSIA",
+     "score": 0.9996
+    }
+   ],
+   "text": "OIL DEAL WITH RUSSIA",
+   "ocr_score": 0.9998,
+   "slices": 1
+  },
+  {
+   "box": [
+    1221.2,
+    832.0,
+    1677.5,
+    900.8
+   ],
+   "conf": 0.5477,
+   "source_label": "sub-headline",
+   "group": "subtitle",
+   "alt_labels": [
+    "section-title:0.50"
+   ],
+   "id": "r042",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1217,
+      831,
+      1672,
+      862
+     ],
+     "text": "3 MEMBERS TO RESIGN FROM",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      1272,
+      867,
+      1622,
+      896
+     ],
+     "text": "GOVERNOR'S COUNCIL",
+     "score": 0.9994
+    }
+   ],
+   "text": "3 MEMBERS TO RESIGN FROM GOVERNOR'S COUNCIL",
+   "ocr_score": 0.9993,
+   "slices": 1
+  },
+  {
+   "box": [
+    309.7,
+    882.8,
+    510.4,
+    907.3
+   ],
+   "conf": 0.4538,
+   "source_label": "sub-headline",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-section-title:0.41"
+   ],
+   "id": "r043",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      312,
+      885,
+      508,
+      903
+     ],
+     "text": "SUHRAWARDY MEETS AZAD",
+     "score": 1.0
+    }
+   ],
+   "text": "SUHRAWARDY MEETS AZAD",
+   "ocr_score": 1.0,
+   "slices": 1
+  },
+  {
+   "box": [
+    536.9,
+    878.4,
+    745.6,
+    959.8
+   ],
+   "conf": 0.8844,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r044",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      586,
+      872,
+      733,
+      882
+     ],
+     "text": "JUBBULPORE, April 10.",
+     "score": 0.9791
+    },
+    {
+     "box": [
+      549,
+      879,
+      741,
+      893
+     ],
+     "text": "Five political prisoners convicted",
+     "score": 0.9809
+    },
+    {
+     "box": [
+      540,
+      893,
+      740,
+      903
+     ],
+     "text": "in connection with the Chimur and",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      539,
+      903,
+      741,
+      916
+     ],
+     "text": "Ashti cases undergoing rigorous im-",
+     "score": 0.9964
+    },
+    {
+     "box": [
+      540,
+      916,
+      741,
+      925
+     ],
+     "text": "prisonments ranging from five to",
+     "score": 0.99
+    },
+    {
+     "box": [
+      539,
+      925,
+      741,
+      938
+     ],
+     "text": "seven years were released to-day",
+     "score": 0.9629
+    },
+    {
+     "box": [
+      539,
+      936,
+      741,
+      949
+     ],
+     "text": "from the Central Jall in Jubbulpore",
+     "score": 0.9751
+    },
+    {
+     "box": [
+      538,
+      946,
+      741,
+      959
+     ],
+     "text": "before the expiry of their sentenees.",
+     "score": 0.9997
+    }
+   ],
+   "text": "JUBBULPORE, April 10. Five political prisoners convicted in connection with the Chimur and Ashti cases undergoing rigorous imprisonments ranging from five to seven years were released to-day from the Central Jall in Jubbulpore before the expiry of their sentenees.",
+   "ocr_score": 0.9854,
+   "slices": 1
+  },
+  {
+   "box": [
+    583.8,
+    868.3,
+    733.9,
+    883.2
+   ],
+   "conf": 0.2578,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r045",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      588,
+      870,
+      731,
+      882
+     ],
+     "text": "JUBBULPORE, April 10.",
+     "score": 0.9809
+    },
+    {
+     "box": [
+      581,
+      883,
+      738,
+      889
+     ],
+     "text": "nolitical prisoners convieted",
+     "score": 0.909
+    }
+   ],
+   "text": "JUBBULPORE, April 10. nolitical prisoners convieted",
+   "ocr_score": 0.9449,
+   "slices": 1
+  },
+  {
+   "box": [
+    767.6,
+    875.6,
+    985.3,
+    946.9
+   ],
+   "conf": 0.9208,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r046",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      803,
+      870,
+      938,
+      876
+     ],
+     "text": "GROMYKOATTENDS",
+     "score": 0.9525
+    },
+    {
+     "box": [
+      779,
+      874,
+      985,
+      890
+     ],
+     "text": "The Russian delegate, M. Andrel",
+     "score": 0.9758
+    },
+    {
+     "box": [
+      770,
+      887,
+      983,
+      901
+     ],
+     "text": "Gromyko, was present, but the Per-",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      769,
+      899,
+      984,
+      912
+     ],
+     "text": "sian delegate, Mr. Hussein Ala, was",
+     "score": 0.986
+    },
+    {
+     "box": [
+      770,
+      911,
+      984,
+      923
+     ],
+     "text": "absent when the Security Counell of",
+     "score": 0.9982
+    },
+    {
+     "box": [
+      770,
+      922,
+      984,
+      936
+     ],
+     "text": "the United Nations Organisation met",
+     "score": 0.9982
+    },
+    {
+     "box": [
+      769,
+      933,
+      857,
+      946
+     ],
+     "text": "here yesterday.",
+     "score": 0.999
+    }
+   ],
+   "text": "GROMYKOATTENDS The Russian delegate, M. Andrel Gromyko, was present, but the Persian delegate, Mr. Hussein Ala, was absent when the Security Counell of the United Nations Organisation met here yesterday.",
+   "ocr_score": 0.9869,
+   "slices": 1
+  },
+  {
+   "box": [
+    803.7,
+    864.7,
+    939.1,
+    878.2
+   ],
+   "conf": 0.3283,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "section-title:0.31"
+   ],
+   "id": "r047",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      798,
+      858,
+      862,
+      864
+     ],
+     "text": "celegataons.",
+     "score": 0.8334
+    },
+    {
+     "box": [
+      807,
+      865,
+      937,
+      877
+     ],
+     "text": "GROMYKO ATTENDS",
+     "score": 0.9676
+    },
+    {
+     "box": [
+      807,
+      878,
+      937,
+      884
+     ],
+     "text": "RussiandelegateM.",
+     "score": 0.8999
+    }
+   ],
+   "text": "celegataons. GROMYKO ATTENDS RussiandelegateM.",
+   "ocr_score": 0.9003,
+   "slices": 1
+  },
+  {
+   "box": [
+    66.2,
+    903.0,
+    291.9,
+    973.0
+   ],
+   "conf": 0.9306,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r048",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      78,
+      903,
+      291,
+      915
+     ],
+     "text": "Not satisfled with this assurance,",
+     "score": 0.9962
+    },
+    {
+     "box": [
+      67,
+      914,
+      289,
+      926
+     ],
+     "text": "Mahatma Gandhi met the Viceroy yes-",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      67,
+      926,
+      291,
+      938
+     ],
+     "text": "terday and discussed with him for an",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      66,
+      937,
+      292,
+      949
+     ],
+     "text": "hour the question of the repeal of the",
+     "score": 0.9962
+    },
+    {
+     "box": [
+      67,
+      948,
+      290,
+      960
+     ],
+     "text": "Salt Tax \u00c0ct and the release of poli-",
+     "score": 0.9642
+    },
+    {
+     "box": [
+      67,
+      960,
+      154,
+      972
+     ],
+     "text": "tical prisoners.",
+     "score": 0.9801
+    }
+   ],
+   "text": "Not satisfled with this assurance, Mahatma Gandhi met the Viceroy yesterday and discussed with him for an hour the question of the repeal of the Salt Tax \u00c0ct and the release of political prisoners.",
+   "ocr_score": 0.9892,
+   "slices": 1
+  },
+  {
+   "box": [
+    310.5,
+    913.7,
+    511.6,
+    952.7
+   ],
+   "conf": 0.3348,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-headline:0.33"
+   ],
+   "id": "r049",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      315,
+      915,
+      505,
+      931
+     ],
+     "text": "Talks On Possibilities Of",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      315,
+      933,
+      504,
+      949
+     ],
+     "text": "League-Congress Coalition",
+     "score": 0.9996
+    }
+   ],
+   "text": "Talks On Possibilities Of League-Congress Coalition",
+   "ocr_score": 0.9998,
+   "slices": 1
+  },
+  {
+   "box": [
+    995.3,
+    913.2,
+    1211.4,
+    950.0
+   ],
+   "conf": 0.6149,
+   "source_label": "sub-headline",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-section-title:0.42"
+   ],
+   "id": "r050",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      999,
+      914,
+      1207,
+      931
+     ],
+     "text": "Hungarian Cabinet Approves",
+     "score": 0.9817
+    },
+    {
+     "box": [
+      1062,
+      930,
+      1143,
+      951
+     ],
+     "text": "Agreement",
+     "score": 1.0
+    }
+   ],
+   "text": "Hungarian Cabinet Approves Agreement",
+   "ocr_score": 0.9909,
+   "slices": 1
+  },
+  {
+   "box": [
+    1240.1,
+    915.0,
+    1655.7,
+    984.1
+   ],
+   "conf": 0.6086,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-headline:0.49"
+   ],
+   "id": "r051",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1244,
+      914,
+      1652,
+      950
+     ],
+     "text": "U. Saw's Plan For All-Party",
+     "score": 0.9916
+    },
+    {
+     "box": [
+      1302,
+      950,
+      1592,
+      982
+     ],
+     "text": "Parallel Government",
+     "score": 0.9999
+    }
+   ],
+   "text": "U. Saw's Plan For All-Party Parallel Government",
+   "ocr_score": 0.9958,
+   "slices": 1
+  },
+  {
+   "box": [
+    66.6,
+    972.0,
+    292.7,
+    1042.2
+   ],
+   "conf": 0.9554,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r052",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      78,
+      971,
+      292,
+      983
+     ],
+     "text": "A Congress spokesman polnted out",
+     "score": 0.9919
+    },
+    {
+     "box": [
+      67,
+      983,
+      290,
+      995
+     ],
+     "text": "that Mahatma Gandhi wants this \"ges-",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      67,
+      995,
+      291,
+      1006
+     ],
+     "text": "ture\" from the British authorities before",
+     "score": 0.9894
+    },
+    {
+     "box": [
+      67,
+      1006,
+      291,
+      1018
+     ],
+     "text": "they relinquish power in order to de-",
+     "score": 0.999
+    },
+    {
+     "box": [
+      67,
+      1018,
+      291,
+      1029
+     ],
+     "text": "monstrate the immediate intentlon of the",
+     "score": 0.9979
+    },
+    {
+     "box": [
+      67,
+      1029,
+      218,
+      1041
+     ],
+     "text": "British to part with power.",
+     "score": 0.9723
+    }
+   ],
+   "text": "A Congress spokesman polnted out that Mahatma Gandhi wants this \"gesture\" from the British authorities before they relinquish power in order to demonstrate the immediate intentlon of the British to part with power.",
+   "ocr_score": 0.9916,
+   "slices": 1
+  },
+  {
+   "box": [
+    296.8,
+    967.3,
+    523.7,
+    1089.2
+   ],
+   "conf": 0.958,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r053",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      308,
+      969,
+      522,
+      983
+     ],
+     "text": "Mr. H. S. Suhrawardy, the prospec-",
+     "score": 0.9767
+    },
+    {
+     "box": [
+      297,
+      981,
+      522,
+      995
+     ],
+     "text": "tive Bengal Premier and Leader of the",
+     "score": 0.9912
+    },
+    {
+     "box": [
+      295,
+      991,
+      522,
+      1007
+     ],
+     "text": "League Parliamentary Party, Bengal,",
+     "score": 0.999
+    },
+    {
+     "box": [
+      295,
+      1003,
+      522,
+      1019
+     ],
+     "text": "called twice on the Congress President",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      296,
+      1016,
+      522,
+      1030
+     ],
+     "text": "Maulana Abul Kalam Azad yesterday",
+     "score": 0.9857
+    },
+    {
+     "box": [
+      295,
+      1028,
+      522,
+      1042
+     ],
+     "text": "evening. Mr. Suhrawardy again met",
+     "score": 0.9881
+    },
+    {
+     "box": [
+      296,
+      1037,
+      522,
+      1054
+     ],
+     "text": "the Congress President at 1 P.M. to-",
+     "score": 0.9787
+    },
+    {
+     "box": [
+      296,
+      1050,
+      520,
+      1066
+     ],
+     "text": "day when the possibilities of a League-",
+     "score": 0.9901
+    },
+    {
+     "box": [
+      296,
+      1061,
+      522,
+      1077
+     ],
+     "text": "Congress coalition in Bengal were ex-",
+     "score": 0.9873
+    },
+    {
+     "box": [
+      296,
+      1075,
+      338,
+      1090
+     ],
+     "text": "plored.",
+     "score": 0.9998
+    }
+   ],
+   "text": "Mr. H. S. Suhrawardy, the prospective Bengal Premier and Leader of the League Parliamentary Party, Bengal, called twice on the Congress President Maulana Abul Kalam Azad yesterday evening. Mr. Suhrawardy again met the Congress President at 1 P.M. today when the possibilities of a League- Congress coalition in Bengal were explored.",
+   "ocr_score": 0.9896,
+   "slices": 1
+  },
+  {
+   "box": [
+    367.2,
+    957.0,
+    514.3,
+    971.7
+   ],
+   "conf": 0.3317,
+   "source_label": "dateline",
+   "group": "dateline",
+   "alt_labels": [],
+   "id": "r054",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      370,
+      958,
+      508,
+      970
+     ],
+     "text": "NEW DELHI, April 10.",
+     "score": 0.9874
+    },
+    {
+     "box": [
+      361,
+      971,
+      519,
+      977
+     ],
+     "text": "Suhrawardy the prosnee",
+     "score": 0.8767
+    }
+   ],
+   "text": "NEW DELHI, April 10. Suhrawardy the prosnee",
+   "ocr_score": 0.9321,
+   "slices": 1
+  },
+  {
+   "box": [
+    537.4,
+    958.4,
+    745.9,
+    1005.9
+   ],
+   "conf": 0.8599,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r055",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      549,
+      957,
+      742,
+      970
+     ],
+     "text": "There will remain 37 more political",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      541,
+      968,
+      743,
+      982
+     ],
+     "text": "prisoners in Jubbulpore jail, who are",
+     "score": 0.9731
+    },
+    {
+     "box": [
+      541,
+      981,
+      743,
+      993
+     ],
+     "text": "expected to be released within a",
+     "score": 0.979
+    },
+    {
+     "box": [
+      540,
+      990,
+      640,
+      1004
+     ],
+     "text": "fortnight.-(A.P.).",
+     "score": 0.9603
+    }
+   ],
+   "text": "There will remain 37 more political prisoners in Jubbulpore jail, who are expected to be released within a fortnight.-(A.P.).",
+   "ocr_score": 0.9778,
+   "slices": 1
+  },
+  {
+   "box": [
+    760.1,
+    945.7,
+    984.5,
+    996.6
+   ],
+   "conf": 0.8686,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r056",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      770,
+      945,
+      982,
+      958
+     ],
+     "text": "The Council considered the Commit-",
+     "score": 0.9982
+    },
+    {
+     "box": [
+      759,
+      957,
+      982,
+      970
+     ],
+     "text": "tee Report on rules of procedure. M",
+     "score": 0.9894
+    },
+    {
+     "box": [
+      760,
+      967,
+      984,
+      981
+     ],
+     "text": "Andrel Gromyko recommended that",
+     "score": 0.9883
+    },
+    {
+     "box": [
+      759,
+      978,
+      984,
+      993
+     ],
+     "text": "Council's \"periodic\" meetings should be",
+     "score": 0.9645
+    },
+    {
+     "box": [
+      795,
+      991,
+      946,
+      1001
+     ],
+     "text": "(Continued on last page.)",
+     "score": 0.9715
+    }
+   ],
+   "text": "The Council considered the Committee Report on rules of procedure. M Andrel Gromyko recommended that Council's \"periodic\" meetings should be (Continued on last page.)",
+   "ocr_score": 0.9824,
+   "slices": 1
+  },
+  {
+   "box": [
+    989.5,
+    967.2,
+    1216.5,
+    1024.4
+   ],
+   "conf": 0.8739,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r057",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1002,
+      965,
+      1213,
+      980
+     ],
+     "text": "The Hungarlan Cabinet has approv-",
+     "score": 0.9886
+    },
+    {
+     "box": [
+      992,
+      979,
+      1213,
+      990
+     ],
+     "text": "ed the Russian-Hungarlan oil and ship-",
+     "score": 0.9856
+    },
+    {
+     "box": [
+      989,
+      988,
+      1216,
+      1003
+     ],
+     "text": "ping agreements within the framework",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      989,
+      999,
+      1215,
+      1014
+     ],
+     "text": "of the Russian-Hungarian Commercial",
+     "score": 0.9967
+    },
+    {
+     "box": [
+      992,
+      1013,
+      1181,
+      1024
+     ],
+     "text": "Treaty, it was announced to-day",
+     "score": 0.9986
+    }
+   ],
+   "text": "The Hungarlan Cabinet has approved the Russian-Hungarlan oil and shipping agreements within the framework of the Russian-Hungarian Commercial Treaty, it was announced to-day",
+   "ocr_score": 0.9936,
+   "slices": 1
+  },
+  {
+   "box": [
+    1076.4,
+    954.7,
+    1205.2,
+    968.7
+   ],
+   "conf": 0.4619,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r058",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1077,
+      956,
+      1203,
+      968
+     ],
+     "text": "BUDAPEST,April 8.",
+     "score": 0.9336
+    },
+    {
+     "box": [
+      1070,
+      968,
+      1211,
+      974
+     ],
+     "text": "dan Cahinet hae annror",
+     "score": 0.8234
+    }
+   ],
+   "text": "BUDAPEST,April 8. dan Cahinet hae annror",
+   "ocr_score": 0.8785,
+   "slices": 1
+  },
+  {
+   "box": [
+    794.5,
+    991.3,
+    942.8,
+    1007.1
+   ],
+   "conf": 0.4734,
+   "source_label": "jumpline",
+   "group": "jumpline",
+   "alt_labels": [
+    "paragraph:0.30"
+   ],
+   "id": "r059",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      788,
+      985,
+      947,
+      992
+     ],
+     "text": "cil's\"periodic\"heetings sno",
+     "score": 0.8231
+    },
+    {
+     "box": [
+      796,
+      992,
+      946,
+      1005
+     ],
+     "text": "(Continued on last page.)",
+     "score": 0.9992
+    }
+   ],
+   "text": "cil's\"periodic\"heetings sno (Continued on last page.)",
+   "ocr_score": 0.9112,
+   "slices": 1
+  },
+  {
+   "box": [
+    1238.0,
+    1005.0,
+    1666.0,
+    1106.4
+   ],
+   "conf": 0.9266,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r060",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1490,
+      1000,
+      1627,
+      1006
+     ],
+     "text": "IANGOON,ADrnS.",
+     "score": 0.6824
+    },
+    {
+     "box": [
+      1263,
+      1003,
+      1661,
+      1022
+     ],
+     "text": "U. Saw, ex-Premier of Burma, in an interview with a speclal",
+     "score": 0.9775
+    },
+    {
+     "box": [
+      1239,
+      1018,
+      1662,
+      1036
+     ],
+     "text": "correspondent of the Associated Press of India, said that he",
+     "score": 0.9905
+    },
+    {
+     "box": [
+      1239,
+      1032,
+      1661,
+      1050
+     ],
+     "text": "had exhausted all the means at his disposal to resolve the poli-",
+     "score": 0.9968
+    },
+    {
+     "box": [
+      1242,
+      1049,
+      1660,
+      1062
+     ],
+     "text": "tical deadlock between Britain and Burma and that he had no",
+     "score": 0.9955
+    },
+    {
+     "box": [
+      1241,
+      1062,
+      1661,
+      1077
+     ],
+     "text": "other alternative but to make a strong recommendation to his",
+     "score": 0.9913
+    },
+    {
+     "box": [
+      1240,
+      1075,
+      1661,
+      1092
+     ],
+     "text": "Myochit Party to call upon its three members to resign from the",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      1241,
+      1090,
+      1444,
+      1105
+     ],
+     "text": "Governor's Executive Council.",
+     "score": 0.9747
+    }
+   ],
+   "text": "IANGOON,ADrnS. U. Saw, ex-Premier of Burma, in an interview with a speclal correspondent of the Associated Press of India, said that he had exhausted all the means at his disposal to resolve the political deadlock between Britain and Burma and that he had no other alternative but to make a strong recommendation to his Myochit Party to call upon its three members to resign from the Governor's Executive Council.",
+   "ocr_score": 0.951,
+   "slices": 1
+  },
+  {
+   "box": [
+    1488.1,
+    989.8,
+    1630.0,
+    1007.8
+   ],
+   "conf": 0.6005,
+   "source_label": "dateline",
+   "group": "dateline",
+   "alt_labels": [],
+   "id": "r061",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1490,
+      990,
+      1628,
+      1006
+     ],
+     "text": "RANGOON, AprIl 9.",
+     "score": 0.9418
+    }
+   ],
+   "text": "RANGOON, AprIl 9.",
+   "ocr_score": 0.9418,
+   "slices": 1
+  },
+  {
+   "box": [
+    66.4,
+    1040.7,
+    292.6,
+    1088.2
+   ],
+   "conf": 0.9358,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r062",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      80,
+      1034,
+      221,
+      1041
+     ],
+     "text": "ritasn to part witn power.",
+     "score": 0.9242
+    },
+    {
+     "box": [
+      78,
+      1041,
+      288,
+      1053
+     ],
+     "text": "Mahatma Gandhi, according to in-",
+     "score": 0.9751
+    },
+    {
+     "box": [
+      68,
+      1052,
+      290,
+      1064
+     ],
+     "text": "formed Congress circles, proposes to",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      68,
+      1063,
+      290,
+      1075
+     ],
+     "text": "continue to pursue these two questions",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      67,
+      1075,
+      227,
+      1088
+     ],
+     "text": "until his efforts bear fruit.",
+     "score": 0.9945
+    }
+   ],
+   "text": "ritasn to part witn power. Mahatma Gandhi, according to informed Congress circles, proposes to continue to pursue these two questions until his efforts bear fruit.",
+   "ocr_score": 0.9782,
+   "slices": 1
+  },
+  {
+   "box": [
+    529.4,
+    1025.3,
+    982.5,
+    1063.9
+   ],
+   "conf": 0.5561,
+   "source_label": "headline",
+   "group": "headline",
+   "alt_labels": [
+    "section-title:0.44"
+   ],
+   "id": "r063",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      525,
+      1025,
+      985,
+      1060
+     ],
+     "text": "HOW FAR CONGRESS MAY GO",
+     "score": 0.986
+    }
+   ],
+   "text": "HOW FAR CONGRESS MAY GO",
+   "ocr_score": 0.986,
+   "slices": 1
+  },
+  {
+   "box": [
+    989.3,
+    1046.6,
+    1217.1,
+    1093.7
+   ],
+   "conf": 0.8489,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r064",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1003,
+      1046,
+      1083,
+      1058
+     ],
+     "text": "Afive-year",
+     "score": 0.9624
+    },
+    {
+     "box": [
+      1081,
+      1046,
+      1215,
+      1058
+     ],
+     "text": "commercial treaty be-",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      991,
+      1058,
+      1215,
+      1070
+     ],
+     "text": "tween both the countries was ratlfed",
+     "score": 0.9572
+    },
+    {
+     "box": [
+      990,
+      1067,
+      1216,
+      1081
+     ],
+     "text": "in Budapest in December and came into",
+     "score": 0.9904
+    },
+    {
+     "box": [
+      991,
+      1080,
+      1093,
+      1092
+     ],
+     "text": "effect in January.",
+     "score": 0.9988
+    }
+   ],
+   "text": "Afive-year commercial treaty between both the countries was ratlfed in Budapest in December and came into effect in January.",
+   "ocr_score": 0.9815,
+   "slices": 1
+  },
+  {
+   "box": [
+    989.9,
+    1023.3,
+    1215.9,
+    1047.7
+   ],
+   "conf": 0.7579,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r065",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      993,
+      1017,
+      1184,
+      1024
+     ],
+     "text": "Treaty, It was aninounced to-day.",
+     "score": 0.9268
+    },
+    {
+     "box": [
+      1004,
+      1023,
+      1214,
+      1036
+     ],
+     "text": "The news of this follows a Russlan-",
+     "score": 0.9906
+    },
+    {
+     "box": [
+      991,
+      1033,
+      1196,
+      1049
+     ],
+     "text": "Hungarian Reparations Agreement.",
+     "score": 0.9932
+    },
+    {
+     "box": [
+      1009,
+      1047,
+      1196,
+      1052
+     ],
+     "text": "Awo uonnaommenoiolteatu",
+     "score": 0.5454
+    }
+   ],
+   "text": "Treaty, It was aninounced to-day. The news of this follows a Russlan- Hungarian Reparations Agreement. Awo uonnaommenoiolteatu",
+   "ocr_score": 0.864,
+   "slices": 1
+  },
+  {
+   "box": [
+    65.4,
+    1086.8,
+    292.3,
+    1167.8
+   ],
+   "conf": 0.93,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r066",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      69,
+      1080,
+      227,
+      1087
+     ],
+     "text": "until nis eiforts bear fruit.",
+     "score": 0.8846
+    },
+    {
+     "box": [
+      76,
+      1085,
+      291,
+      1099
+     ],
+     "text": "Mr. C. P. Lawson, President of the",
+     "score": 0.982
+    },
+    {
+     "box": [
+      65,
+      1096,
+      291,
+      1111
+     ],
+     "text": "European Association of India had a",
+     "score": 0.9849
+    },
+    {
+     "box": [
+      65,
+      1108,
+      291,
+      1123
+     ],
+     "text": "30 minutes' talk with the Cabinet",
+     "score": 0.9856
+    },
+    {
+     "box": [
+      65,
+      1120,
+      292,
+      1134
+     ],
+     "text": "Mission this afternoon. Mr. Lawson",
+     "score": 0.9852
+    },
+    {
+     "box": [
+      65,
+      1131,
+      291,
+      1146
+     ],
+     "text": "told walting pressmen that he would",
+     "score": 0.9914
+    },
+    {
+     "box": [
+      65,
+      1143,
+      291,
+      1158
+     ],
+     "text": "prefer not to say anything for the",
+     "score": 0.999
+    },
+    {
+     "box": [
+      65,
+      1154,
+      117,
+      1170
+     ],
+     "text": "moment.",
+     "score": 0.9465
+    }
+   ],
+   "text": "until nis eiforts bear fruit. Mr. C. P. Lawson, President of the European Association of India had a 30 minutes' talk with the Cabinet Mission this afternoon. Mr. Lawson told walting pressmen that he would prefer not to say anything for the moment.",
+   "ocr_score": 0.9699,
+   "slices": 1
+  },
+  {
+   "box": [
+    297.2,
+    1088.4,
+    523.4,
+    1186.9
+   ],
+   "conf": 0.9574,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r067",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      308,
+      1088,
+      522,
+      1103
+     ],
+     "text": "The United Press understands that",
+     "score": 1.0
+    },
+    {
+     "box": [
+      296,
+      1098,
+      522,
+      1115
+     ],
+     "text": "discussions will be resumed to-morrow",
+     "score": 0.999
+    },
+    {
+     "box": [
+      296,
+      1108,
+      522,
+      1128
+     ],
+     "text": "morning between Maulana Azad, Mr.",
+     "score": 0.9982
+    },
+    {
+     "box": [
+      296,
+      1121,
+      521,
+      1139
+     ],
+     "text": "Kiran Sankar Roy and Mr. Suhra-",
+     "score": 0.9889
+    },
+    {
+     "box": [
+      295,
+      1134,
+      521,
+      1151
+     ],
+     "text": "wardy. It is further learnt that Mr.",
+     "score": 0.9871
+    },
+    {
+     "box": [
+      296,
+      1145,
+      522,
+      1162
+     ],
+     "text": "Suhrawardy had telephonie talks with",
+     "score": 0.9947
+    },
+    {
+     "box": [
+      296,
+      1155,
+      522,
+      1175
+     ],
+     "text": "Mr. Kiran Sankar Roy on Tuesday",
+     "score": 0.9974
+    },
+    {
+     "box": [
+      296,
+      1168,
+      517,
+      1186
+     ],
+     "text": "afternoon in this connection.-(U.P.)",
+     "score": 0.9914
+    }
+   ],
+   "text": "The United Press understands that discussions will be resumed to-morrow morning between Maulana Azad, Mr. Kiran Sankar Roy and Mr. Suhrawardy. It is further learnt that Mr. Suhrawardy had telephonie talks with Mr. Kiran Sankar Roy on Tuesday afternoon in this connection.-(U.P.)",
+   "ocr_score": 0.9946,
+   "slices": 1
+  },
+  {
+   "box": [
+    550.3,
+    1076.8,
+    960.1,
+    1144.2
+   ],
+   "conf": 0.5689,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-headline:0.50"
+   ],
+   "id": "r068",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      557,
+      1075,
+      955,
+      1113
+     ],
+     "text": "Patel On Rights Of Secession",
+     "score": 1.0
+    },
+    {
+     "box": [
+      612,
+      1111,
+      895,
+      1144
+     ],
+     "text": "& Self-Determination",
+     "score": 0.9998
+    }
+   ],
+   "text": "Patel On Rights Of Secession & Self-Determination",
+   "ocr_score": 0.9999,
+   "slices": 1
+  },
+  {
+   "box": [
+    989.5,
+    1094.0,
+    1217.2,
+    1174.4
+   ],
+   "conf": 0.9536,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r069",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1003,
+      1093,
+      1215,
+      1105
+     ],
+     "text": "Hungarian reports said that the",
+     "score": 0.99
+    },
+    {
+     "box": [
+      990,
+      1104,
+      1216,
+      1119
+     ],
+     "text": "treaty provided for a comprehensive",
+     "score": 0.9836
+    },
+    {
+     "box": [
+      991,
+      1116,
+      1215,
+      1128
+     ],
+     "text": "barter between both the countries in",
+     "score": 0.9909
+    },
+    {
+     "box": [
+      991,
+      1128,
+      1216,
+      1141
+     ],
+     "text": "addition to purchase by Russia of 50",
+     "score": 0.9954
+    },
+    {
+     "box": [
+      991,
+      1140,
+      1215,
+      1152
+     ],
+     "text": "p. c. share of all important Hungarian",
+     "score": 0.9876
+    },
+    {
+     "box": [
+      991,
+      1151,
+      1214,
+      1164
+     ],
+     "text": "industrial and commercial establish-",
+     "score": 0.9751
+    },
+    {
+     "box": [
+      988,
+      1161,
+      1030,
+      1176
+     ],
+     "text": "ments.",
+     "score": 0.9997
+    }
+   ],
+   "text": "Hungarian reports said that the treaty provided for a comprehensive barter between both the countries in addition to purchase by Russia of 50 p. c. share of all important Hungarian industrial and commercial establishments.",
+   "ocr_score": 0.9889,
+   "slices": 1
+  },
+  {
+   "box": [
+    1232.3,
+    1110.6,
+    1448.2,
+    1206.0
+   ],
+   "conf": 0.9525,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r070",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1245,
+      1112,
+      1446,
+      1123
+     ],
+     "text": "\"We may even form a parallel gov-",
+     "score": 0.9948
+    },
+    {
+     "box": [
+      1233,
+      1122,
+      1448,
+      1137
+     ],
+     "text": "ernment and a parallel parliament",
+     "score": 0.992
+    },
+    {
+     "box": [
+      1234,
+      1136,
+      1446,
+      1147
+     ],
+     "text": "consisting of all political parties in the",
+     "score": 0.9701
+    },
+    {
+     "box": [
+      1234,
+      1147,
+      1447,
+      1158
+     ],
+     "text": "same way as some European countries",
+     "score": 0.9814
+    },
+    {
+     "box": [
+      1235,
+      1158,
+      1446,
+      1169
+     ],
+     "text": "did effectively duriog the war, and",
+     "score": 0.9768
+    },
+    {
+     "box": [
+      1234,
+      1168,
+      1447,
+      1183
+     ],
+     "text": "whatever we have to do In conso-",
+     "score": 0.9658
+    },
+    {
+     "box": [
+      1234,
+      1179,
+      1447,
+      1194
+     ],
+     "text": "nance with our policy, we will do",
+     "score": 0.9615
+    },
+    {
+     "box": [
+      1235,
+      1193,
+      1443,
+      1204
+     ],
+     "text": "without hesitatlon,\" U Saw declared.",
+     "score": 0.9825
+    }
+   ],
+   "text": "\"We may even form a parallel government and a parallel parliament consisting of all political parties in the same way as some European countries did effectively duriog the war, and whatever we have to do In consonance with our policy, we will do without hesitatlon,\" U Saw declared.",
+   "ocr_score": 0.9781,
+   "slices": 1
+  },
+  {
+   "box": [
+    1452.4,
+    1110.1,
+    1679.7,
+    1320.5
+   ],
+   "conf": 0.9692,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r071",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1451,
+      1111,
+      1676,
+      1124
+     ],
+     "text": "nor of Burms in the work of recons-",
+     "score": 0.9625
+    },
+    {
+     "box": [
+      1452,
+      1123,
+      1676,
+      1136
+     ],
+     "text": "truction and rehabilitation of the coun-",
+     "score": 0.988
+    },
+    {
+     "box": [
+      1452,
+      1134,
+      1678,
+      1147
+     ],
+     "text": "try. When I came back to Burma after",
+     "score": 0.997
+    },
+    {
+     "box": [
+      1452,
+      1146,
+      1676,
+      1159
+     ],
+     "text": "4 years' exile I found some of my party",
+     "score": 0.9861
+    },
+    {
+     "box": [
+      1452,
+      1158,
+      1678,
+      1170
+     ],
+     "text": "members alveady serving on the Gover-",
+     "score": 0.9877
+    },
+    {
+     "box": [
+      1451,
+      1168,
+      1679,
+      1181
+     ],
+     "text": "nor's Executive Counell. Parsonally I",
+     "score": 0.9622
+    },
+    {
+     "box": [
+      1452,
+      1180,
+      1678,
+      1193
+     ],
+     "text": "had no objection to their doing so. In",
+     "score": 0.9557
+    },
+    {
+     "box": [
+      1451,
+      1190,
+      1678,
+      1205
+     ],
+     "text": "fact, I had to persuade many members",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      1453,
+      1203,
+      1678,
+      1216
+     ],
+     "text": "of the party to let them continue to co-",
+     "score": 0.9872
+    },
+    {
+     "box": [
+      1453,
+      1215,
+      1679,
+      1228
+     ],
+     "text": "operate with the Governor, I myself",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      1451,
+      1225,
+      1676,
+      1240
+     ],
+     "text": "have always been prepared and willing",
+     "score": 0.9922
+    },
+    {
+     "box": [
+      1453,
+      1238,
+      1675,
+      1251
+     ],
+     "text": "to co-operate with the Governor, espe-",
+     "score": 0.9848
+    },
+    {
+     "box": [
+      1453,
+      1249,
+      1678,
+      1262
+     ],
+     "text": "clally when I am convinced that Sir",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      1453,
+      1261,
+      1676,
+      1273
+     ],
+     "text": "Reginald Dorman-Smith is a nice man",
+     "score": 0.9959
+    },
+    {
+     "box": [
+      1453,
+      1271,
+      1678,
+      1285
+     ],
+     "text": "whe, is, as far as home policy allows",
+     "score": 0.9745
+    },
+    {
+     "box": [
+      1452,
+      1283,
+      1562,
+      1296
+     ],
+     "text": "him, sympathetic",
+     "score": 0.9592
+    },
+    {
+     "box": [
+      1561,
+      1282,
+      1678,
+      1295
+     ],
+     "text": "towards Burma's",
+     "score": 0.9803
+    },
+    {
+     "box": [
+      1453,
+      1295,
+      1678,
+      1308
+     ],
+     "text": "cause for freedom and her needs for",
+     "score": 0.9857
+    },
+    {
+     "box": [
+      1452,
+      1306,
+      1638,
+      1319
+     ],
+     "text": "reconstruction and rehabilitation",
+     "score": 0.9979
+    }
+   ],
+   "text": "nor of Burms in the work of reconstruction and rehabilitation of the country. When I came back to Burma after 4 years' exile I found some of my party members alveady serving on the Governor's Executive Counell. Parsonally I had no objection to their doing so. In fact, I had to persuade many members of the party to let them continue to cooperate with the Governor, I myself have always been prepared and willing to co-operate with the Governor, especlally when I am convinced that Sir Reginald Dorman-Smith is a nice man whe, is, as far as home policy allows him, sympathetic towards Burma's cause for freedom and her needs for reconstruction and rehabilitation",
+   "ocr_score": 0.9837,
+   "slices": 1
+  },
+  {
+   "box": [
+    65.8,
+    1174.3,
+    292.1,
+    1237.6
+   ],
+   "conf": 0.9047,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r072",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      80,
+      1169,
+      278,
+      1177
+     ],
+     "text": "INDIAN CHRISTIANS'DEMAND",
+     "score": 0.9916
+    },
+    {
+     "box": [
+      79,
+      1179,
+      287,
+      1190
+     ],
+     "text": "Indian Christian leaders, Sir Maha-",
+     "score": 0.9915
+    },
+    {
+     "box": [
+      68,
+      1190,
+      288,
+      1202
+     ],
+     "text": "raj Singh, Mr. M. Ratnaswami and Mr.",
+     "score": 0.995
+    },
+    {
+     "box": [
+      68,
+      1202,
+      287,
+      1214
+     ],
+     "text": "B. L Rallia Ram had a 35 minutes",
+     "score": 0.9832
+    },
+    {
+     "box": [
+      66,
+      1211,
+      289,
+      1225
+     ],
+     "text": "talk with the British Cabinet Mission",
+     "score": 0.998
+    },
+    {
+     "box": [
+      66,
+      1223,
+      142,
+      1237
+     ],
+     "text": "this evening.",
+     "score": 0.9793
+    }
+   ],
+   "text": "INDIAN CHRISTIANS'DEMAND Indian Christian leaders, Sir Maharaj Singh, Mr. M. Ratnaswami and Mr. B. L Rallia Ram had a 35 minutes talk with the British Cabinet Mission this evening.",
+   "ocr_score": 0.9898,
+   "slices": 1
+  },
+  {
+   "box": [
+    84.8,
+    1166.3,
+    285.8,
+    1180.4
+   ],
+   "conf": 0.4684,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r073",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      78,
+      1160,
+      116,
+      1167
+     ],
+     "text": "onment",
+     "score": 0.9062
+    },
+    {
+     "box": [
+      78,
+      1167,
+      278,
+      1178
+     ],
+     "text": "INDIAN CHRISTIANS'DEMAND",
+     "score": 0.9961
+    },
+    {
+     "box": [
+      78,
+      1180,
+      290,
+      1186
+     ],
+     "text": "Tndian Chrigtian leaders Sir Maha",
+     "score": 0.8961
+    }
+   ],
+   "text": "onment INDIAN CHRISTIANS'DEMAND Tndian Chrigtian leaders Sir Maha",
+   "ocr_score": 0.9328,
+   "slices": 1
+  },
+  {
+   "box": [
+    543.3,
+    1159.4,
+    973.1,
+    1290.3
+   ],
+   "conf": 0.9305,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r074",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      569,
+      1156,
+      968,
+      1176
+     ],
+     "text": "In an interview to Mr. RajaniPalme Dutt of the \u201cDaily",
+     "score": 0.9913
+    },
+    {
+     "box": [
+      547,
+      1170,
+      882,
+      1191
+     ],
+     "text": "Worker\" of London, Sardar Vallabhai Patel said:",
+     "score": 0.9925
+    },
+    {
+     "box": [
+      876,
+      1174,
+      967,
+      1190
+     ],
+     "text": "The Con-",
+     "score": 0.9794
+    },
+    {
+     "box": [
+      548,
+      1188,
+      967,
+      1203
+     ],
+     "text": "gress position is that if the League feels that the Muslim Com-",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      547,
+      1202,
+      967,
+      1218
+     ],
+     "text": "munity is hampered in its growth in the manner it likes, the",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      548,
+      1217,
+      967,
+      1232
+     ],
+     "text": "Congress is prepared to agree to the redistribution of provinces",
+     "score": 0.9946
+    },
+    {
+     "box": [
+      547,
+      1228,
+      967,
+      1248
+     ],
+     "text": "in such a manner as to allow them the fullest possible auto-",
+     "score": 0.9967
+    },
+    {
+     "box": [
+      548,
+      1245,
+      967,
+      1260
+     ],
+     "text": "nomy in areas in which-they are predominantly in majority,",
+     "score": 0.9833
+    },
+    {
+     "box": [
+      548,
+      1258,
+      966,
+      1274
+     ],
+     "text": "subject to their agreeing to a common policy in regard to sub-",
+     "score": 0.9938
+    },
+    {
+     "box": [
+      548,
+      1273,
+      879,
+      1288
+     ],
+     "text": "ject of common interests as may be agreed upon.\"",
+     "score": 0.9697
+    }
+   ],
+   "text": "In an interview to Mr. RajaniPalme Dutt of the \u201cDaily Worker\" of London, Sardar Vallabhai Patel said: The Congress position is that if the League feels that the Muslim Community is hampered in its growth in the manner it likes, the Congress is prepared to agree to the redistribution of provinces in such a manner as to allow them the fullest possible autonomy in areas in which-they are predominantly in majority, subject to their agreeing to a common policy in regard to subject of common interests as may be agreed upon.\"",
+   "ocr_score": 0.9901,
+   "slices": 1
+  },
+  {
+   "box": [
+    786.2,
+    1145.0,
+    956.1,
+    1162.5
+   ],
+   "conf": 0.4895,
+   "source_label": "dateline",
+   "group": "dateline",
+   "alt_labels": [],
+   "id": "r075",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      780,
+      1145,
+      952,
+      1162
+     ],
+     "text": "NEW DELHI, April 10.",
+     "score": 0.9988
+    }
+   ],
+   "text": "NEW DELHI, April 10.",
+   "ocr_score": 0.9988,
+   "slices": 1
+  },
+  {
+   "box": [
+    990.0,
+    1173.3,
+    1217.1,
+    1266.4
+   ],
+   "conf": 0.9456,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r076",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1001,
+      1171,
+      1214,
+      1188
+     ],
+     "text": "Britain and the United States pro-",
+     "score": 0.9888
+    },
+    {
+     "box": [
+      990,
+      1185,
+      1214,
+      1199
+     ],
+     "text": "tested against Russia signing a com-",
+     "score": 0.9951
+    },
+    {
+     "box": [
+      990,
+      1194,
+      1216,
+      1210
+     ],
+     "text": "merclal treaty with a country with",
+     "score": 0.9907
+    },
+    {
+     "box": [
+      991,
+      1205,
+      1212,
+      1219
+     ],
+     "text": "which the Allles \u2014 pending the sign-",
+     "score": 0.9761
+    },
+    {
+     "box": [
+      993,
+      1219,
+      1213,
+      1230
+     ],
+     "text": "ing of the Peace Treaty were techni-",
+     "score": 0.996
+    },
+    {
+     "box": [
+      990,
+      1229,
+      1216,
+      1244
+     ],
+     "text": "cally at war. This protest was made",
+     "score": 0.9882
+    },
+    {
+     "box": [
+      990,
+      1240,
+      1126,
+      1255
+     ],
+     "text": "in October before",
+     "score": 0.9414
+    },
+    {
+     "box": [
+      1122,
+      1240,
+      1215,
+      1253
+     ],
+     "text": "the commerical",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      990,
+      1251,
+      1105,
+      1265
+     ],
+     "text": "treaty was ratified.",
+     "score": 0.9988
+    }
+   ],
+   "text": "Britain and the United States protested against Russia signing a commerclal treaty with a country with which the Allles \u2014 pending the signing of the Peace Treaty were technically at war. This protest was made in October before the commerical treaty was ratified.",
+   "ocr_score": 0.986,
+   "slices": 1
+  },
+  {
+   "box": [
+    326.1,
+    1207.2,
+    493.9,
+    1230.0
+   ],
+   "conf": 0.4917,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "headline:0.36"
+   ],
+   "id": "r077",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      328,
+      1209,
+      491,
+      1227
+     ],
+     "text": "TWO CREW KILLED",
+     "score": 0.9986
+    }
+   ],
+   "text": "TWO CREW KILLED",
+   "ocr_score": 0.9986,
+   "slices": 1
+  },
+  {
+   "box": [
+    1223.4,
+    1203.8,
+    1448.9,
+    1369.1
+   ],
+   "conf": 0.9538,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r078",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1234,
+      1204,
+      1447,
+      1216
+     ],
+     "text": "\"But I still think it is not too late for",
+     "score": 0.9933
+    },
+    {
+     "box": [
+      1224,
+      1217,
+      1297,
+      1228
+     ],
+     "text": "the British",
+     "score": 0.9755
+    },
+    {
+     "box": [
+      1295,
+      1216,
+      1386,
+      1229
+     ],
+     "text": "Government to",
+     "score": 0.9961
+    },
+    {
+     "box": [
+      1391,
+      1217,
+      1447,
+      1228
+     ],
+     "text": "easethe",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1222,
+      1228,
+      1394,
+      1240
+     ],
+     "text": "situatlon. No doubt, Burma",
+     "score": 0.9894
+    },
+    {
+     "box": [
+      1388,
+      1228,
+      1446,
+      1238
+     ],
+     "text": "beinga",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      1222,
+      1238,
+      1448,
+      1252
+     ],
+     "text": "war-torn country, the effect of the",
+     "score": 0.9716
+    },
+    {
+     "box": [
+      1222,
+      1250,
+      1447,
+      1263
+     ],
+     "text": "ravages of the war is so strong that the",
+     "score": 0.9954
+    },
+    {
+     "box": [
+      1221,
+      1261,
+      1447,
+      1275
+     ],
+     "text": "people are tired, but the British Gov-",
+     "score": 0.9845
+    },
+    {
+     "box": [
+      1221,
+      1273,
+      1447,
+      1286
+     ],
+     "text": "ernment or the British Governor know",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      1222,
+      1285,
+      1447,
+      1297
+     ],
+     "text": "how unhappy and discontented they are",
+     "score": 0.9977
+    },
+    {
+     "box": [
+      1223,
+      1296,
+      1447,
+      1309
+     ],
+     "text": "with regard to the political treatment",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      1224,
+      1309,
+      1253,
+      1319
+     ],
+     "text": "they",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1249,
+      1308,
+      1446,
+      1320
+     ],
+     "text": "are at present receiving from Bri-",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      1222,
+      1319,
+      1446,
+      1332
+     ],
+     "text": "tain. It is very unwise that the states-",
+     "score": 0.9936
+    },
+    {
+     "box": [
+      1222,
+      1331,
+      1351,
+      1343
+     ],
+     "text": "men and leaders of",
+     "score": 0.9948
+    },
+    {
+     "box": [
+      1346,
+      1331,
+      1447,
+      1343
+     ],
+     "text": "Britain and the",
+     "score": 0.9927
+    },
+    {
+     "box": [
+      1222,
+      1343,
+      1447,
+      1355
+     ],
+     "text": "British people should wait until Burmese",
+     "score": 0.9939
+    },
+    {
+     "box": [
+      1221,
+      1353,
+      1446,
+      1367
+     ],
+     "text": "feeling explodes in an undesirable way.\"",
+     "score": 0.999
+    }
+   ],
+   "text": "\"But I still think it is not too late for the British Government to easethe situatlon. No doubt, Burma beinga war-torn country, the effect of the ravages of the war is so strong that the people are tired, but the British Government or the British Governor know how unhappy and discontented they are with regard to the political treatment they are at present receiving from Britain. It is very unwise that the statesmen and leaders of Britain and the British people should wait until Burmese feeling explodes in an undesirable way.\"",
+   "ocr_score": 0.9933,
+   "slices": 1
+  },
+  {
+   "box": [
+    65.9,
+    1236.4,
+    292.4,
+    1283.0
+   ],
+   "conf": 0.9335,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r079",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      78,
+      1235,
+      291,
+      1248
+     ],
+     "text": "They submitted a memorandum to",
+     "score": 0.9775
+    },
+    {
+     "box": [
+      68,
+      1248,
+      291,
+      1259
+     ],
+     "text": "the Mission stating the attitude of the",
+     "score": 0.9906
+    },
+    {
+     "box": [
+      66,
+      1258,
+      291,
+      1272
+     ],
+     "text": "Indian Christians towards the future",
+     "score": 0.999
+    },
+    {
+     "box": [
+      66,
+      1269,
+      234,
+      1284
+     ],
+     "text": "political settiement in India.",
+     "score": 0.9913
+    }
+   ],
+   "text": "They submitted a memorandum to the Mission stating the attitude of the Indian Christians towards the future political settiement in India.",
+   "ocr_score": 0.9896,
+   "slices": 1
+  },
+  {
+   "box": [
+    321.4,
+    1238.1,
+    502.3,
+    1273.6
+   ],
+   "conf": 0.5001,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-headline:0.47"
+   ],
+   "id": "r080",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      324,
+      1239,
+      495,
+      1255
+     ],
+     "text": "National Airways Plane",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      378,
+      1256,
+      444,
+      1272
+     ],
+     "text": "Accident",
+     "score": 1.0
+    }
+   ],
+   "text": "National Airways Plane Accident",
+   "ocr_score": 1.0,
+   "slices": 1
+  },
+  {
+   "box": [
+    66.3,
+    1281.9,
+    292.7,
+    1351.2
+   ],
+   "conf": 0.9211,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r081",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      66,
+      1275,
+      232,
+      1284
+     ],
+     "text": "political settiement in Inula.",
+     "score": 0.896
+    },
+    {
+     "box": [
+      79,
+      1282,
+      291,
+      1294
+     ],
+     "text": "Sir Maharaja Singh told pressmen",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      66,
+      1294,
+      291,
+      1306
+     ],
+     "text": "that the main point that he urged on",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      67,
+      1305,
+      290,
+      1317
+     ],
+     "text": "the Mission was the need for statutory",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      64,
+      1314,
+      292,
+      1330
+     ],
+     "text": "rights of protection for their religious",
+     "score": 0.999
+    },
+    {
+     "box": [
+      65,
+      1326,
+      292,
+      1342
+     ],
+     "text": "bellefs including the rights to practice",
+     "score": 0.9926
+    },
+    {
+     "box": [
+      64,
+      1337,
+      156,
+      1354
+     ],
+     "text": "and propagate,",
+     "score": 0.9854
+    },
+    {
+     "box": [
+      160,
+      1348,
+      259,
+      1356
+     ],
+     "text": "DLANSL CLADL",
+     "score": 0.6957
+    }
+   ],
+   "text": "political settiement in Inula. Sir Maharaja Singh told pressmen that the main point that he urged on the Mission was the need for statutory rights of protection for their religious bellefs including the rights to practice and propagate, DLANSL CLADL",
+   "ocr_score": 0.946,
+   "slices": 1
+  },
+  {
+   "box": [
+    308.4,
+    1289.9,
+    514.1,
+    1444.0
+   ],
+   "conf": 0.9524,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r082",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      370,
+      1283,
+      499,
+      1291
+     ],
+     "text": "NEW DELHI, ApriI 10.",
+     "score": 0.9339
+    },
+    {
+     "box": [
+      320,
+      1290,
+      510,
+      1304
+     ],
+     "text": "The Indian Natlonal Airways an-",
+     "score": 0.993
+    },
+    {
+     "box": [
+      308,
+      1300,
+      510,
+      1316
+     ],
+     "text": "nounce that a six seater aircraft",
+     "score": 0.9879
+    },
+    {
+     "box": [
+      309,
+      1312,
+      510,
+      1328
+     ],
+     "text": "which was operating a non-passen-",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      309,
+      1323,
+      511,
+      1340
+     ],
+     "text": "ger carrying ferry flight to Allahabad",
+     "score": 0.9792
+    },
+    {
+     "box": [
+      308,
+      1334,
+      510,
+      1352
+     ],
+     "text": "was involved in an accident near",
+     "score": 0.9923
+    },
+    {
+     "box": [
+      308,
+      1346,
+      510,
+      1362
+     ],
+     "text": "Partapgarh, approximately 35 miles",
+     "score": 0.9921
+    },
+    {
+     "box": [
+      308,
+      1358,
+      510,
+      1374
+     ],
+     "text": "N. N. W, of Allahabad, in the even-",
+     "score": 0.9869
+    },
+    {
+     "box": [
+      308,
+      1370,
+      510,
+      1385
+     ],
+     "text": "ing of Monday, April 8. As a result",
+     "score": 0.9902
+    },
+    {
+     "box": [
+      309,
+      1381,
+      511,
+      1397
+     ],
+     "text": "the two crew Captain B. Rama-",
+     "score": 0.9935
+    },
+    {
+     "box": [
+      309,
+      1391,
+      510,
+      1408
+     ],
+     "text": "Chandra Rao, and Captain H. O'Neil,",
+     "score": 0.9788
+    },
+    {
+     "box": [
+      309,
+      1404,
+      511,
+      1420
+     ],
+     "text": "the only occupants were killed. The",
+     "score": 0.9818
+    },
+    {
+     "box": [
+      310,
+      1416,
+      511,
+      1431
+     ],
+     "text": "cause of the accident is at present",
+     "score": 0.9953
+    },
+    {
+     "box": [
+      310,
+      1429,
+      406,
+      1443
+     ],
+     "text": "unknown.-(A.P.)",
+     "score": 0.9922
+    }
+   ],
+   "text": "NEW DELHI, ApriI 10. The Indian Natlonal Airways announce that a six seater aircraft which was operating a non-passenger carrying ferry flight to Allahabad was involved in an accident near Partapgarh, approximately 35 miles N. N. W, of Allahabad, in the evening of Monday, April 8. As a result the two crew Captain B. Rama- Chandra Rao, and Captain H. O'Neil, the only occupants were killed. The cause of the accident is at present unknown.-(A.P.)",
+   "ocr_score": 0.9854,
+   "slices": 1
+  },
+  {
+   "box": [
+    369.5,
+    1277.8,
+    503.9,
+    1292.6
+   ],
+   "conf": 0.2689,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r083",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      368,
+      1279,
+      499,
+      1291
+     ],
+     "text": "NEW DELHI, April 10.",
+     "score": 0.9538
+    },
+    {
+     "box": [
+      363,
+      1292,
+      509,
+      1298
+     ],
+     "text": "aan National Airwavs an-",
+     "score": 0.7934
+    }
+   ],
+   "text": "NEW DELHI, April 10. aan National Airwavs an-",
+   "ocr_score": 0.8736,
+   "slices": 1
+  },
+  {
+   "box": [
+    528.5,
+    1292.7,
+    755.0,
+    1373.2
+   ],
+   "conf": 0.9591,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r084",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      540,
+      1293,
+      750,
+      1305
+     ],
+     "text": "In this interview he clarified the po-",
+     "score": 0.985
+    },
+    {
+     "box": [
+      529,
+      1304,
+      752,
+      1317
+     ],
+     "text": "sition of the Congress regarding the",
+     "score": 0.9919
+    },
+    {
+     "box": [
+      529,
+      1315,
+      751,
+      1328
+     ],
+     "text": "right of self-determination of any",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      529,
+      1327,
+      752,
+      1339
+     ],
+     "text": "territorial unit in India including the",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      528,
+      1338,
+      751,
+      1351
+     ],
+     "text": "right of secession if there is a clearly",
+     "score": 0.9911
+    },
+    {
+     "box": [
+      528,
+      1350,
+      750,
+      1363
+     ],
+     "text": "proved democratic wish for such seces-",
+     "score": 0.9927
+    },
+    {
+     "box": [
+      528,
+      1362,
+      556,
+      1372
+     ],
+     "text": "sion.",
+     "score": 0.9912
+    }
+   ],
+   "text": "In this interview he clarified the position of the Congress regarding the right of self-determination of any territorial unit in India including the right of secession if there is a clearly proved democratic wish for such secession.",
+   "ocr_score": 0.993,
+   "slices": 1
+  },
+  {
+   "box": [
+    763.7,
+    1299.2,
+    982.0,
+    1643.8
+   ],
+   "conf": 0.9614,
+   "source_label": "figure",
+   "group": "image",
+   "alt_labels": [],
+   "id": "r085",
+   "ocr": false
+  },
+  {
+   "box": [
+    990.1,
+    1266.1,
+    1216.6,
+    1305.8
+   ],
+   "conf": 0.8921,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r086",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1002,
+      1267,
+      1213,
+      1279
+     ],
+     "text": "Russia stated that she did not con-",
+     "score": 0.9901
+    },
+    {
+     "box": [
+      991,
+      1278,
+      1215,
+      1290
+     ],
+     "text": "sider any legitimate British interests",
+     "score": 0.9862
+    },
+    {
+     "box": [
+      991,
+      1290,
+      1213,
+      1302
+     ],
+     "text": "were affected by this treaty.-Reuter",
+     "score": 0.9985
+    }
+   ],
+   "text": "Russia stated that she did not consider any legitimate British interests were affected by this treaty.-Reuter",
+   "ocr_score": 0.9916,
+   "slices": 1
+  },
+  {
+   "box": [
+    1012.4,
+    1325.5,
+    1196.4,
+    1360.3
+   ],
+   "conf": 0.4857,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r087",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1014,
+      1327,
+      1191,
+      1344
+     ],
+     "text": "PROPOSED U. S. LOAN",
+     "score": 0.9971
+    },
+    {
+     "box": [
+      1055,
+      1342,
+      1149,
+      1358
+     ],
+     "text": "TO BRITAIN",
+     "score": 0.9988
+    }
+   ],
+   "text": "PROPOSED U. S. LOAN TO BRITAIN",
+   "ocr_score": 0.998,
+   "slices": 1
+  },
+  {
+   "box": [
+    1452.3,
+    1333.8,
+    1678.9,
+    1417.5
+   ],
+   "conf": 0.8972,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r088",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1474,
+      1328,
+      1655,
+      1335
+     ],
+     "text": "LEIER-TOSECI.OFSTATZ",
+     "score": 0.7824
+    },
+    {
+     "box": [
+      1464,
+      1334,
+      1677,
+      1347
+     ],
+     "text": "\"I, therefore, wrote a long letter to the",
+     "score": 0.9938
+    },
+    {
+     "box": [
+      1453,
+      1346,
+      1677,
+      1359
+     ],
+     "text": "Secretary of State for Burma urging the",
+     "score": 0.9895
+    },
+    {
+     "box": [
+      1452,
+      1357,
+      1677,
+      1370
+     ],
+     "text": "need for transference of real executive",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      1452,
+      1367,
+      1677,
+      1382
+     ],
+     "text": "power to the Executive Council, at least",
+     "score": 0.9802
+    },
+    {
+     "box": [
+      1453,
+      1380,
+      1676,
+      1393
+     ],
+     "text": "the ministerial powers under the 1935",
+     "score": 0.9768
+    },
+    {
+     "box": [
+      1452,
+      1392,
+      1677,
+      1405
+     ],
+     "text": "Act. I asked the Secretary of State to",
+     "score": 0.989
+    },
+    {
+     "box": [
+      1446,
+      1403,
+      1677,
+      1416
+     ],
+     "text": "do this simply because it has always",
+     "score": 0.9851
+    }
+   ],
+   "text": "LEIER-TOSECI.OFSTATZ \"I, therefore, wrote a long letter to the Secretary of State for Burma urging the need for transference of real executive power to the Executive Council, at least the ministerial powers under the 1935 Act. I asked the Secretary of State to do this simply because it has always",
+   "ocr_score": 0.962,
+   "slices": 1
+  },
+  {
+   "box": [
+    1471.1,
+    1321.0,
+    1656.1,
+    1336.2
+   ],
+   "conf": 0.3129,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r089",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1476,
+      1324,
+      1654,
+      1334
+     ],
+     "text": "LETTER TO SECY.OF STATE",
+     "score": 0.9848
+    },
+    {
+     "box": [
+      1465,
+      1336,
+      1662,
+      1342
+     ],
+     "text": "\"T therefore wrote e lonr lettar fo ",
+     "score": 0.7532
+    }
+   ],
+   "text": "LETTER TO SECY.OF STATE \"T therefore wrote e lonr lettar fo",
+   "ocr_score": 0.869,
+   "slices": 1
+  },
+  {
+   "box": [
+    66.9,
+    1361.3,
+    293.0,
+    1409.1
+   ],
+   "conf": 0.8538,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r090",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      78,
+      1361,
+      291,
+      1375
+     ],
+     "text": "Mr. Frank Anthony, President of the",
+     "score": 0.9854
+    },
+    {
+     "box": [
+      68,
+      1372,
+      291,
+      1387
+     ],
+     "text": "Anglo-Indian and Domiciled European",
+     "score": 0.9929
+    },
+    {
+     "box": [
+      68,
+      1383,
+      292,
+      1398
+     ],
+     "text": "Association, had a 45 minutes' talks",
+     "score": 0.9823
+    },
+    {
+     "box": [
+      67,
+      1394,
+      221,
+      1409
+     ],
+     "text": "with the Cabinet Mission.",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      231,
+      1407,
+      287,
+      1413
+     ],
+     "text": "",
+     "score": 0.0
+    }
+   ],
+   "text": "Mr. Frank Anthony, President of the Anglo-Indian and Domiciled European Association, had a 45 minutes' talks with the Cabinet Mission.",
+   "ocr_score": 0.7917,
+   "slices": 1
+  },
+  {
+   "box": [
+    528.3,
+    1372.1,
+    754.6,
+    1508.0
+   ],
+   "conf": 0.9628,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r091",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      529,
+      1366,
+      556,
+      1372
+     ],
+     "text": "S101.",
+     "score": 0.5936
+    },
+    {
+     "box": [
+      539,
+      1371,
+      753,
+      1385
+     ],
+     "text": "Mr. Palme Dutt at the outset asked",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      529,
+      1384,
+      750,
+      1396
+     ],
+     "text": "Sardar Patel if he could give any mes-",
+     "score": 0.9888
+    },
+    {
+     "box": [
+      527,
+      1393,
+      752,
+      1408
+     ],
+     "text": "sage to friends in England and to sup-",
+     "score": 0.9972
+    },
+    {
+     "box": [
+      527,
+      1403,
+      754,
+      1420
+     ],
+     "text": "porters of Indian freedom and indicate",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      528,
+      1416,
+      753,
+      1430
+     ],
+     "text": "how they could best help India to-day.",
+     "score": 0.9896
+    },
+    {
+     "box": [
+      528,
+      1427,
+      752,
+      1441
+     ],
+     "text": "Mr. Dutt reported to Sardar Patel how",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      528,
+      1439,
+      753,
+      1452
+     ],
+     "text": "there was some difference of opinion",
+     "score": 0.9888
+    },
+    {
+     "box": [
+      527,
+      1449,
+      753,
+      1463
+     ],
+     "text": "as to whether the matter should now",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      527,
+      1460,
+      753,
+      1474
+     ],
+     "text": "be left to the Cabinet Mission or",
+     "score": 0.9952
+    },
+    {
+     "box": [
+      529,
+      1473,
+      753,
+      1485
+     ],
+     "text": "whether the campaign in England for",
+     "score": 0.9842
+    },
+    {
+     "box": [
+      528,
+      1483,
+      755,
+      1497
+     ],
+     "text": "Indian independence should still he",
+     "score": 0.9732
+    },
+    {
+     "box": [
+      527,
+      1494,
+      587,
+      1510
+     ],
+     "text": "continued.",
+     "score": 0.9962
+    }
+   ],
+   "text": "S101. Mr. Palme Dutt at the outset asked Sardar Patel if he could give any message to friends in England and to supporters of Indian freedom and indicate how they could best help India to-day. Mr. Dutt reported to Sardar Patel how there was some difference of opinion as to whether the matter should now be left to the Cabinet Mission or whether the campaign in England for Indian independence should still he continued.",
+   "ocr_score": 0.9617,
+   "slices": 1
+  },
+  {
+   "box": [
+    1002.8,
+    1366.9,
+    1205.4,
+    1398.0
+   ],
+   "conf": 0.4226,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-headline:0.36"
+   ],
+   "id": "r092",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1004,
+      1366,
+      1202,
+      1384
+     ],
+     "text": "Approved By Senate Banking",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1066,
+      1381,
+      1140,
+      1397
+     ],
+     "text": "Committee",
+     "score": 0.9494
+    }
+   ],
+   "text": "Approved By Senate Banking Committee",
+   "ocr_score": 0.9747,
+   "slices": 1
+  },
+  {
+   "box": [
+    1225.2,
+    1367.4,
+    1445.4,
+    1383.0
+   ],
+   "conf": 0.3295,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r093",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1229,
+      1371,
+      1440,
+      1381
+     ],
+     "text": "EFFORT TO RESOLVE DEADLOCK",
+     "score": 0.9789
+    },
+    {
+     "box": [
+      1235,
+      1383,
+      1443,
+      1389
+     ],
+     "text": "Tatailinr hie efforte to resolve fhe noe",
+     "score": 0.8662
+    }
+   ],
+   "text": "EFFORT TO RESOLVE DEADLOCK Tatailinr hie efforte to resolve fhe noe",
+   "ocr_score": 0.9225,
+   "slices": 1
+  },
+  {
+   "box": [
+    66.8,
+    1407.3,
+    293.7,
+    1445.8
+   ],
+   "conf": 0.813,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r094",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      70,
+      1401,
+      217,
+      1409
+     ],
+     "text": "with the Cabinet Mission",
+     "score": 0.9805
+    },
+    {
+     "box": [
+      79,
+      1406,
+      291,
+      1421
+     ],
+     "text": "Mr. Anthony told the Associated",
+     "score": 0.9811
+    },
+    {
+     "box": [
+      67,
+      1417,
+      291,
+      1433
+     ],
+     "text": "Press of India that he made it clear",
+     "score": 0.9847
+    },
+    {
+     "box": [
+      108,
+      1431,
+      252,
+      1444
+     ],
+     "text": "(Continued On Last Page)",
+     "score": 0.9996
+    }
+   ],
+   "text": "with the Cabinet Mission Mr. Anthony told the Associated Press of India that he made it clear (Continued On Last Page)",
+   "ocr_score": 0.9865,
+   "slices": 1
+  },
+  {
+   "box": [
+    998.7,
+    1412.1,
+    1217.9,
+    1473.9
+   ],
+   "conf": 0.9017,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r095",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1052,
+      1406,
+      1200,
+      1416
+     ],
+     "text": "WASHINGTON. April 10",
+     "score": 0.9528
+    },
+    {
+     "box": [
+      1015,
+      1413,
+      1216,
+      1430
+     ],
+     "text": "The United States Senate Banking",
+     "score": 0.9956
+    },
+    {
+     "box": [
+      1003,
+      1426,
+      1215,
+      1440
+     ],
+     "text": "and Currency Conmittee to-day ap-",
+     "score": 0.9738
+    },
+    {
+     "box": [
+      1002,
+      1436,
+      1217,
+      1453
+     ],
+     "text": "proved the proposed loan to Britain",
+     "score": 0.9866
+    },
+    {
+     "box": [
+      1002,
+      1447,
+      1217,
+      1465
+     ],
+     "text": "of about \u00a3 1100,000,000. The voting",
+     "score": 0.965
+    },
+    {
+     "box": [
+      1002,
+      1460,
+      1079,
+      1473
+     ],
+     "text": "was 14 to 5.",
+     "score": 0.9873
+    }
+   ],
+   "text": "WASHINGTON. April 10 The United States Senate Banking and Currency Conmittee to-day approved the proposed loan to Britain of about \u00a3 1100,000,000. The voting was 14 to 5.",
+   "ocr_score": 0.9769,
+   "slices": 1
+  },
+  {
+   "box": [
+    1049.8,
+    1403.6,
+    1206.2,
+    1418.6
+   ],
+   "conf": 0.3306,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r096",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1052,
+      1404,
+      1202,
+      1418
+     ],
+     "text": "WASHINGTON, April 10.",
+     "score": 0.9567
+    },
+    {
+     "box": [
+      1043,
+      1416,
+      1212,
+      1424
+     ],
+     "text": "United States Senate Bankina",
+     "score": 0.8749
+    }
+   ],
+   "text": "WASHINGTON, April 10. United States Senate Bankina",
+   "ocr_score": 0.9158,
+   "slices": 1
+  },
+  {
+   "box": [
+    1222.1,
+    1381.4,
+    1447.8,
+    1431.2
+   ],
+   "conf": 0.8602,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r097",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1232,
+      1380,
+      1445,
+      1394
+     ],
+     "text": "Detailing his efforts to resolve the po-",
+     "score": 0.9926
+    },
+    {
+     "box": [
+      1222,
+      1392,
+      1445,
+      1405
+     ],
+     "text": "litical deadlock, U Saw said: \"The Bri-",
+     "score": 0.9837
+    },
+    {
+     "box": [
+      1223,
+      1403,
+      1445,
+      1417
+     ],
+     "text": "tish Government has asked the people",
+     "score": 0.9812
+    },
+    {
+     "box": [
+      1222,
+      1416,
+      1444,
+      1428
+     ],
+     "text": "of Burma to co-operate with the Gover-",
+     "score": 0.9965
+    }
+   ],
+   "text": "Detailing his efforts to resolve the political deadlock, U Saw said: \"The British Government has asked the people of Burma to co-operate with the Gover-",
+   "ocr_score": 0.9885,
+   "slices": 1
+  },
+  {
+   "box": [
+    1487.5,
+    1414.1,
+    1640.3,
+    1430.1
+   ],
+   "conf": 0.3826,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [
+    "jumpline:0.30"
+   ],
+   "id": "r098",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1481,
+      1408,
+      1645,
+      1416
+     ],
+     "text": "ais simpiy bccause It nas",
+     "score": 0.8246
+    },
+    {
+     "box": [
+      1489,
+      1415,
+      1646,
+      1429
+     ],
+     "text": "(Continued on last page.)",
+     "score": 0.9837
+    }
+   ],
+   "text": "ais simpiy bccause It nas (Continued on last page.)",
+   "ocr_score": 0.9042,
+   "slices": 1
+  },
+  {
+   "box": [
+    1217.6,
+    1443.0,
+    1701.9,
+    2263.4
+   ],
+   "conf": 0.9405,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r099",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1314,
+      1524,
+      1557,
+      1557
+     ],
+     "text": "WHAT A BANK",
+     "score": 0.9784
+    },
+    {
+     "box": [
+      1407,
+      1567,
+      1500,
+      1585
+     ],
+     "text": "SHOULD B",
+     "score": 0.998
+    },
+    {
+     "box": [
+      1355,
+      1632,
+      1564,
+      1646
+     ],
+     "text": "A Bank should be the teustod eem-",
+     "score": 0.824
+    },
+    {
+     "box": [
+      1361,
+      1648,
+      1564,
+      1662
+     ],
+     "text": "multant of publle money s well as",
+     "score": 0.962
+    },
+    {
+     "box": [
+      1361,
+      1664,
+      1489,
+      1678
+     ],
+     "text": "money-market money.",
+     "score": 0.9088
+    },
+    {
+     "box": [
+      1354,
+      1683,
+      1566,
+      1701
+     ],
+     "text": "A Bank should be fully gualh\u00dfed te",
+     "score": 0.8561
+    },
+    {
+     "box": [
+      1361,
+      1701,
+      1566,
+      1715
+     ],
+     "text": "wodertake the Important work ef",
+     "score": 0.9024
+    },
+    {
+     "box": [
+      1359,
+      1714,
+      1565,
+      1732
+     ],
+     "text": "managing the investnent of i\u00e9m",
+     "score": 0.8185
+    },
+    {
+     "box": [
+      1362,
+      1734,
+      1402,
+      1745
+     ],
+     "text": "allents.",
+     "score": 0.9176
+    },
+    {
+     "box": [
+      1356,
+      1754,
+      1565,
+      1768
+     ],
+     "text": "A Bank should fulll Is obligatlons",
+     "score": 0.8059
+    },
+    {
+     "box": [
+      1358,
+      1767,
+      1566,
+      1785
+     ],
+     "text": "to the depositors In a way which",
+     "score": 0.9716
+    },
+    {
+     "box": [
+      1361,
+      1785,
+      1527,
+      1799
+     ],
+     "text": "ensures complete condenos.",
+     "score": 0.9282
+    },
+    {
+     "box": [
+      1357,
+      1804,
+      1565,
+      1821
+     ],
+     "text": "A. Bank should keep abreast of",
+     "score": 0.9441
+    },
+    {
+     "box": [
+      1358,
+      1819,
+      1566,
+      1838
+     ],
+     "text": "changing business, political and",
+     "score": 0.9387
+    },
+    {
+     "box": [
+      1361,
+      1838,
+      1468,
+      1851
+     ],
+     "text": "moarket conditions.",
+     "score": 0.8956
+    },
+    {
+     "box": [
+      1295,
+      1895,
+      1607,
+      1914
+     ],
+     "text": "\u201cBHARATI CENTRAL\" IS SUCH A BANK",
+     "score": 0.9744
+    },
+    {
+     "box": [
+      1360,
+      1920,
+      1543,
+      1937
+     ],
+     "text": "YOU CAN COUNT UPON.",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      1257,
+      1974,
+      1397,
+      1990
+     ],
+     "text": "N. C. DATTA, M.A.B.L.",
+     "score": 0.9773
+    },
+    {
+     "box": [
+      1548,
+      1975,
+      1644,
+      1989
+     ],
+     "text": "THLEPHOMES 1",
+     "score": 0.8398
+    },
+    {
+     "box": [
+      1298,
+      1996,
+      1358,
+      2013
+     ],
+     "text": "Managing",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      1567,
+      1995,
+      1622,
+      2009
+     ],
+     "text": "Cal. 3409",
+     "score": 0.8453
+    },
+    {
+     "box": [
+      1300,
+      2016,
+      1351,
+      2030
+     ],
+     "text": "Director.",
+     "score": 0.9974
+    },
+    {
+     "box": [
+      1568,
+      2014,
+      1625,
+      2031
+     ],
+     "text": "Cal. 2546",
+     "score": 0.8925
+    },
+    {
+     "box": [
+      1252,
+      2072,
+      1655,
+      2106
+     ],
+     "text": "BHARATI CENTRAL BANK",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      1399,
+      2113,
+      1504,
+      2137
+     ],
+     "text": "LIMITED",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1281,
+      2148,
+      1413,
+      2168
+     ],
+     "text": "15, CLIVE STREET,",
+     "score": 0.9968
+    },
+    {
+     "box": [
+      1446,
+      2150,
+      1506,
+      2167
+     ],
+     "text": "111",
+     "score": 0.5002
+    },
+    {
+     "box": [
+      1535,
+      2148,
+      1623,
+      2166
+     ],
+     "text": "CALCUTTA",
+     "score": 0.9998
+    }
+   ],
+   "text": "WHAT A BANK SHOULD B A Bank should be the teustod eemmultant of publle money s well as money-market money. A Bank should be fully gualh\u00dfed te wodertake the Important work ef managing the investnent of i\u00e9m allents. A Bank should fulll Is obligatlons to the depositors In a way which ensures complete condenos. A. Bank should keep abreast of changing business, political and moarket conditions. \u201cBHARATI CENTRAL\" IS SUCH A BANK YOU CAN COUNT UPON. N. C. DATTA, M.A.B.L. THLEPHOMES 1 Managing Cal. 3409 Director. Cal. 2546 BHARATI CENTRAL BANK LIMITED 15, CLIVE STREET, 111 CALCUTTA",
+   "ocr_score": 0.9168,
+   "slices": 1
+  },
+  {
+   "box": [
+    67.2,
+    1472.5,
+    518.2,
+    2271.3
+   ],
+   "conf": 0.9502,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r100",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      134,
+      1508,
+      435,
+      1544
+     ],
+     "text": "ANNOUNCEMENT--",
+     "score": 0.996
+    },
+    {
+     "box": [
+      119,
+      1595,
+      289,
+      1648
+     ],
+     "text": "ARYA-",
+     "score": 0.9244
+    },
+    {
+     "box": [
+      249,
+      1629,
+      421,
+      1667
+     ],
+     "text": "Insurance",
+     "score": 0.9941
+    },
+    {
+     "box": [
+      426,
+      1628,
+      470,
+      1661
+     ],
+     "text": "lo.",
+     "score": 0.9587
+    },
+    {
+     "box": [
+      283,
+      1670,
+      407,
+      1691
+     ],
+     "text": "LIMITED",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      264,
+      1713,
+      331,
+      1731
+     ],
+     "text": "Estd. 1910.",
+     "score": 0.9936
+    },
+    {
+     "box": [
+      99,
+      1752,
+      344,
+      1774
+     ],
+     "text": "Head Office :\u201415, CLIVE STREET",
+     "score": 0.9786
+    },
+    {
+     "box": [
+      350,
+      1750,
+      488,
+      1773
+     ],
+     "text": ":: CALCUTTA.",
+     "score": 0.9524
+    },
+    {
+     "box": [
+      153,
+      1801,
+      427,
+      1828
+     ],
+     "text": "RECORD BUSINESS FOR",
+     "score": 0.9953
+    },
+    {
+     "box": [
+      272,
+      1831,
+      321,
+      1858
+     ],
+     "text": "1945",
+     "score": 1.0
+    },
+    {
+     "box": [
+      92,
+      1862,
+      495,
+      1893
+     ],
+     "text": "New Business Exceeds Rs. Half a Crore",
+     "score": 0.9929
+    },
+    {
+     "box": [
+      93,
+      1899,
+      259,
+      1926
+     ],
+     "text": "Annual Premium",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      358,
+      1898,
+      438,
+      1923
+     ],
+     "text": "5 Lakhs",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      93,
+      1931,
+      198,
+      1960
+     ],
+     "text": "Life Fund",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      352,
+      1932,
+      382,
+      1959
+     ],
+     "text": "15",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      93,
+      1967,
+      240,
+      1994
+     ],
+     "text": "Total Business",
+     "score": 1.0
+    },
+    {
+     "box": [
+      358,
+      1965,
+      448,
+      1993
+     ],
+     "text": "1 Crore",
+     "score": 0.8893
+    },
+    {
+     "box": [
+      161,
+      2029,
+      423,
+      2051
+     ],
+     "text": "Branches & Agencies all over India:",
+     "score": 0.9885
+    },
+    {
+     "box": [
+      101,
+      2062,
+      488,
+      2089
+     ],
+     "text": "THE MOST SOUND & PROGRESSIVE LIFE OFFICE.",
+     "score": 0.999
+    },
+    {
+     "box": [
+      126,
+      2095,
+      463,
+      2123
+     ],
+     "text": "AGENCY TERMS VERY LUCRATIVE. POLICY",
+     "score": 0.9947
+    },
+    {
+     "box": [
+      182,
+      2123,
+      413,
+      2150
+     ],
+     "text": "CONDITIONS MOST LIBERAL.",
+     "score": 0.9924
+    },
+    {
+     "box": [
+      102,
+      2179,
+      192,
+      2207
+     ],
+     "text": "A. C. SEN,",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      318,
+      2179,
+      487,
+      2202
+     ],
+     "text": "G. C. PAL, B.L., M.L.A.,",
+     "score": 0.98
+    },
+    {
+     "box": [
+      119,
+      2211,
+      243,
+      2235
+     ],
+     "text": "Agency Manager.",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      340,
+      2209,
+      464,
+      2229
+     ],
+     "text": "General Manager.",
+     "score": 0.9999
+    }
+   ],
+   "text": "ANNOUNCEMENT-- ARYA- Insurance lo. LIMITED Estd. 1910. Head Office :\u201415, CLIVE STREET :: CALCUTTA. RECORD BUSINESS FOR 1945 New Business Exceeds Rs. Half a Crore Annual Premium 5 Lakhs Life Fund 15 Total Business 1 Crore Branches & Agencies all over India: THE MOST SOUND & PROGRESSIVE LIFE OFFICE. AGENCY TERMS VERY LUCRATIVE. POLICY CONDITIONS MOST LIBERAL. A. C. SEN, G. C. PAL, B.L., M.L.A., Agency Manager. General Manager.",
+   "ocr_score": 0.9851,
+   "slices": 1
+  },
+  {
+   "box": [
+    989.4,
+    1473.1,
+    1217.1,
+    1532.5
+   ],
+   "conf": 0.9123,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r101",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1002,
+      1470,
+      1215,
+      1486
+     ],
+     "text": "The measure can now be placed on",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      991,
+      1482,
+      1215,
+      1497
+     ],
+     "text": "the Senate agenda opening the way for",
+     "score": 0.9952
+    },
+    {
+     "box": [
+      992,
+      1496,
+      1214,
+      1507
+     ],
+     "text": "an early debate in the Senate itself",
+     "score": 0.9877
+    },
+    {
+     "box": [
+      991,
+      1505,
+      1215,
+      1519
+     ],
+     "text": "where advocates predict a comfortable",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      990,
+      1515,
+      1171,
+      1531
+     ],
+     "text": "majority in favour.-(Reuter).",
+     "score": 0.993
+    }
+   ],
+   "text": "The measure can now be placed on the Senate agenda opening the way for an early debate in the Senate itself where advocates predict a comfortable majority in favour.-(Reuter).",
+   "ocr_score": 0.9951,
+   "slices": 1
+  },
+  {
+   "box": [
+    528.6,
+    1506.4,
+    755.0,
+    1678.3
+   ],
+   "conf": 0.9694,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r102",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      540,
+      1505,
+      756,
+      1519
+     ],
+     "text": "Sardar Patel said: All frlends of",
+     "score": 0.9702
+    },
+    {
+     "box": [
+      528,
+      1516,
+      754,
+      1531
+     ],
+     "text": "India in England should continue to",
+     "score": 0.991
+    },
+    {
+     "box": [
+      528,
+      1528,
+      752,
+      1542
+     ],
+     "text": "emphasise the importance and urgeney",
+     "score": 0.993
+    },
+    {
+     "box": [
+      528,
+      1538,
+      754,
+      1554
+     ],
+     "text": "of recognition of independence of India",
+     "score": 0.9895
+    },
+    {
+     "box": [
+      529,
+      1552,
+      624,
+      1564
+     ],
+     "text": "and immediate",
+     "score": 0.9974
+    },
+    {
+     "box": [
+      619,
+      1552,
+      754,
+      1564
+     ],
+     "text": "transfer of power to",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      528,
+      1561,
+      613,
+      1576
+     ],
+     "text": "Indlan hands.",
+     "score": 0.9763
+    },
+    {
+     "box": [
+      622,
+      1562,
+      754,
+      1575
+     ],
+     "text": "Although the Cabinet",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      529,
+      1574,
+      752,
+      1586
+     ],
+     "text": "Mission made a declaration that they",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      529,
+      1585,
+      752,
+      1598
+     ],
+     "text": "don't want to go back without solving",
+     "score": 1.0
+    },
+    {
+     "box": [
+      528,
+      1595,
+      752,
+      1609
+     ],
+     "text": "the Indian problem, there is consider-",
+     "score": 0.999
+    },
+    {
+     "box": [
+      529,
+      1607,
+      752,
+      1621
+     ],
+     "text": "able hesitation in putting falth in",
+     "score": 0.991
+    },
+    {
+     "box": [
+      528,
+      1618,
+      751,
+      1632
+     ],
+     "text": "these professions, because of past ex-",
+     "score": 0.9859
+    },
+    {
+     "box": [
+      528,
+      1629,
+      654,
+      1644
+     ],
+     "text": "perience; and until",
+     "score": 0.976
+    },
+    {
+     "box": [
+      652,
+      1630,
+      752,
+      1643
+     ],
+     "text": "power is finally",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      529,
+      1642,
+      754,
+      1654
+     ],
+     "text": "transferred, it will be wise to continue",
+     "score": 0.9703
+    },
+    {
+     "box": [
+      529,
+      1653,
+      652,
+      1666
+     ],
+     "text": "to put the greatest",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      646,
+      1653,
+      754,
+      1666
+     ],
+     "text": "possible pressure",
+     "score": 0.9975
+    },
+    {
+     "box": [
+      526,
+      1662,
+      616,
+      1679
+     ],
+     "text": "on this issue.\"",
+     "score": 0.9982
+    }
+   ],
+   "text": "Sardar Patel said: All frlends of India in England should continue to emphasise the importance and urgeney of recognition of independence of India and immediate transfer of power to Indlan hands. Although the Cabinet Mission made a declaration that they don't want to go back without solving the Indian problem, there is considerable hesitation in putting falth in these professions, because of past experience; and until power is finally transferred, it will be wise to continue to put the greatest possible pressure on this issue.\"",
+   "ocr_score": 0.9912,
+   "slices": 1
+  },
+  {
+   "box": [
+    989.0,
+    1545.1,
+    1215.8,
+    1565.8
+   ],
+   "conf": 0.5922,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r103",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      989,
+      1545,
+      1214,
+      1564
+     ],
+     "text": "CONGRESS CABINET MEETING",
+     "score": 0.9999
+    }
+   ],
+   "text": "CONGRESS CABINET MEETING",
+   "ocr_score": 0.9999,
+   "slices": 1
+  },
+  {
+   "box": [
+    988.4,
+    1580.3,
+    1216.1,
+    1688.2
+   ],
+   "conf": 0.94,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r104",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1071,
+      1574,
+      1108,
+      1583
+     ],
+     "text": "NEW",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      1103,
+      1574,
+      1203,
+      1586
+     ],
+     "text": "DELHI, April 10.",
+     "score": 0.9584
+    },
+    {
+     "box": [
+      1001,
+      1580,
+      1070,
+      1596
+     ],
+     "text": "The United",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      1068,
+      1582,
+      1103,
+      1596
+     ],
+     "text": "Press",
+     "score": 0.9982
+    },
+    {
+     "box": [
+      1110,
+      1584,
+      1214,
+      1597
+     ],
+     "text": "understands that",
+     "score": 0.9953
+    },
+    {
+     "box": [
+      989,
+      1593,
+      1075,
+      1607
+     ],
+     "text": "the Congress",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      1068,
+      1594,
+      1215,
+      1608
+     ],
+     "text": "Working Committee will",
+     "score": 0.9826
+    },
+    {
+     "box": [
+      989,
+      1604,
+      1215,
+      1619
+     ],
+     "text": "be adjourned for about a week after the",
+     "score": 0.9963
+    },
+    {
+     "box": [
+      989,
+      1615,
+      1215,
+      1630
+     ],
+     "text": "first sitting on April 12. Maulana Azad",
+     "score": 0.9831
+    },
+    {
+     "box": [
+      989,
+      1626,
+      1105,
+      1641
+     ],
+     "text": "will proceed to the",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1106,
+      1627,
+      1215,
+      1642
+     ],
+     "text": "hills on the same",
+     "score": 0.9979
+    },
+    {
+     "box": [
+      988,
+      1638,
+      1104,
+      1652
+     ],
+     "text": "day.The members",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1134,
+      1641,
+      1168,
+      1651
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1162,
+      1638,
+      1214,
+      1654
+     ],
+     "text": "Working",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      989,
+      1648,
+      1214,
+      1664
+     ],
+     "text": "Committee will however be requested to",
+     "score": 0.9929
+    },
+    {
+     "box": [
+      990,
+      1662,
+      1054,
+      1672
+     ],
+     "text": "stay on in",
+     "score": 0.99
+    },
+    {
+     "box": [
+      1053,
+      1660,
+      1213,
+      1674
+     ],
+     "text": "Delhi as consultation with",
+     "score": 0.9673
+    },
+    {
+     "box": [
+      989,
+      1671,
+      1213,
+      1686
+     ],
+     "text": "them might be required at any moment.",
+     "score": 0.9998
+    }
+   ],
+   "text": "NEW DELHI, April 10. The United Press understands that the Congress Working Committee will be adjourned for about a week after the first sitting on April 12. Maulana Azad will proceed to the hills on the same day.The members the Working Committee will however be requested to stay on in Delhi as consultation with them might be required at any moment.",
+   "ocr_score": 0.9921,
+   "slices": 1
+  },
+  {
+   "box": [
+    773.5,
+    1646.2,
+    978.8,
+    1684.9
+   ],
+   "conf": 0.8865,
+   "source_label": "figure-caption",
+   "group": "caption",
+   "alt_labels": [],
+   "id": "r105",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      776,
+      1647,
+      975,
+      1661
+     ],
+     "text": "Sardar Patel and Acharya Kripa-",
+     "score": 0.9945
+    },
+    {
+     "box": [
+      777,
+      1660,
+      975,
+      1671
+     ],
+     "text": "lant snapped at Birla House, New",
+     "score": 0.9794
+    },
+    {
+     "box": [
+      822,
+      1670,
+      928,
+      1684
+     ],
+     "text": "Delhi on Monday.",
+     "score": 0.9878
+    }
+   ],
+   "text": "Sardar Patel and Acharya Kripalant snapped at Birla House, New Delhi on Monday.",
+   "ocr_score": 0.9872,
+   "slices": 1
+  },
+  {
+   "box": [
+    528.9,
+    1677.5,
+    755.3,
+    1758.1
+   ],
+   "conf": 0.9587,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r106",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      542,
+      1678,
+      755,
+      1690
+     ],
+     "text": "Dutt: Would you clarify further the",
+     "score": 0.9864
+    },
+    {
+     "box": [
+      528,
+      1687,
+      754,
+      1702
+     ],
+     "text": "position of the Congress in regard to",
+     "score": 0.9878
+    },
+    {
+     "box": [
+      531,
+      1699,
+      752,
+      1712
+     ],
+     "text": "the right of self-determination includ-",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      529,
+      1712,
+      752,
+      1724
+     ],
+     "text": "ing the right of secession of any terri-",
+     "score": 0.9869
+    },
+    {
+     "box": [
+      529,
+      1722,
+      752,
+      1735
+     ],
+     "text": "torial unit in India if there is a clearly",
+     "score": 0.981
+    },
+    {
+     "box": [
+      528,
+      1733,
+      752,
+      1747
+     ],
+     "text": "proved democratie wish for such seces-",
+     "score": 0.9706
+    },
+    {
+     "box": [
+      527,
+      1745,
+      567,
+      1758
+     ],
+     "text": "sion?",
+     "score": 0.9891
+    }
+   ],
+   "text": "Dutt: Would you clarify further the position of the Congress in regard to the right of self-determination including the right of secession of any territorial unit in India if there is a clearly proved democratie wish for such secession?",
+   "ocr_score": 0.9859,
+   "slices": 1
+  },
+  {
+   "box": [
+    816.4,
+    1706.8,
+    1160.8,
+    1743.8
+   ],
+   "conf": 0.4539,
+   "source_label": "headline",
+   "group": "headline",
+   "alt_labels": [
+    "section-title:0.35"
+   ],
+   "id": "r107",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      818,
+      1708,
+      1157,
+      1738
+     ],
+     "text": "STARVATION DEATHS",
+     "score": 0.9998
+    }
+   ],
+   "text": "STARVATION DEATHS",
+   "ocr_score": 0.9998,
+   "slices": 1
+  },
+  {
+   "box": [
+    529.7,
+    1757.3,
+    755.2,
+    1896.2
+   ],
+   "conf": 0.9696,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r108",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      539,
+      1755,
+      755,
+      1772
+     ],
+     "text": "Patel: The Congress position is that",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      529,
+      1767,
+      754,
+      1782
+     ],
+     "text": "if the League feels that the Muslim",
+     "score": 0.9973
+    },
+    {
+     "box": [
+      528,
+      1777,
+      755,
+      1794
+     ],
+     "text": "community is hampered in its growth",
+     "score": 0.9864
+    },
+    {
+     "box": [
+      530,
+      1790,
+      755,
+      1805
+     ],
+     "text": "in the manner it likes, the Congress",
+     "score": 0.9895
+    },
+    {
+     "box": [
+      529,
+      1801,
+      754,
+      1816
+     ],
+     "text": "is prepared to agree to the redistri-",
+     "score": 0.9905
+    },
+    {
+     "box": [
+      530,
+      1813,
+      754,
+      1827
+     ],
+     "text": "bution of provinces in such a manner",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      529,
+      1824,
+      754,
+      1838
+     ],
+     "text": "as to allow them the fullest possible",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      530,
+      1836,
+      755,
+      1849
+     ],
+     "text": "autonomy in areas in which they are",
+     "score": 0.9885
+    },
+    {
+     "box": [
+      531,
+      1847,
+      755,
+      1860
+     ],
+     "text": "predominantly in majority, subject to",
+     "score": 0.9935
+    },
+    {
+     "box": [
+      531,
+      1859,
+      754,
+      1872
+     ],
+     "text": "their agreeing to a common policy in",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      530,
+      1869,
+      754,
+      1883
+     ],
+     "text": "regard to subjects of common interest",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      530,
+      1880,
+      669,
+      1894
+     ],
+     "text": "as may be agreed upon.",
+     "score": 0.9997
+    }
+   ],
+   "text": "Patel: The Congress position is that if the League feels that the Muslim community is hampered in its growth in the manner it likes, the Congress is prepared to agree to the redistribution of provinces in such a manner as to allow them the fullest possible autonomy in areas in which they are predominantly in majority, subject to their agreeing to a common policy in regard to subjects of common interest as may be agreed upon.",
+   "ocr_score": 0.9951,
+   "slices": 1
+  },
+  {
+   "box": [
+    764.1,
+    1757.4,
+    1212.6,
+    1823.4
+   ],
+   "conf": 0.552,
+   "source_label": "sub-headline",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-section-title:0.46"
+   ],
+   "id": "r109",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      766,
+      1756,
+      1212,
+      1791
+     ],
+     "text": "Adjournment Motion Withdrawn",
+     "score": 1.0
+    },
+    {
+     "box": [
+      848,
+      1789,
+      1123,
+      1827
+     ],
+     "text": "On Govt. Assurance",
+     "score": 0.9997
+    }
+   ],
+   "text": "Adjournment Motion Withdrawn On Govt. Assurance",
+   "ocr_score": 0.9999,
+   "slices": 1
+  },
+  {
+   "box": [
+    775.1,
+    1838.0,
+    1204.8,
+    1883.2
+   ],
+   "conf": 0.8286,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r110",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1032,
+      1832,
+      1181,
+      1840
+     ],
+     "text": "NEW DELHI, ApriI 9.",
+     "score": 0.8709
+    },
+    {
+     "box": [
+      801,
+      1836,
+      1199,
+      1857
+     ],
+     "text": "Mr. Sasanka Sekhar Sanyal (Congress) withdrew his ad-",
+     "score": 0.9802
+    },
+    {
+     "box": [
+      778,
+      1851,
+      1199,
+      1871
+     ],
+     "text": "journment motion in the Assembly to discuss \"recent starvation",
+     "score": 0.9907
+    },
+    {
+     "box": [
+      777,
+      1866,
+      1004,
+      1883
+     ],
+     "text": "deaths\" in the streets of Caleutta.",
+     "score": 0.9871
+    }
+   ],
+   "text": "NEW DELHI, ApriI 9. Mr. Sasanka Sekhar Sanyal (Congress) withdrew his adjournment motion in the Assembly to discuss \"recent starvation deaths\" in the streets of Caleutta.",
+   "ocr_score": 0.9572,
+   "slices": 1
+  },
+  {
+   "box": [
+    1029.5,
+    1824.6,
+    1184.3,
+    1843.2
+   ],
+   "conf": 0.4477,
+   "source_label": "dateline",
+   "group": "dateline",
+   "alt_labels": [],
+   "id": "r111",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1033,
+      1824,
+      1182,
+      1843
+     ],
+     "text": "NEW DELHI, AprIl 9.",
+     "score": 0.9296
+    },
+    {
+     "box": [
+      1024,
+      1842,
+      1162,
+      1849
+     ],
+     "text": "gress)withdrow his",
+     "score": 0.8606
+    }
+   ],
+   "text": "NEW DELHI, AprIl 9. gress)withdrow his",
+   "ocr_score": 0.8951,
+   "slices": 1
+  },
+  {
+   "box": [
+    593.7,
+    1897.5,
+    693.2,
+    1913.5
+   ],
+   "conf": 0.3368,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "section-title:0.29"
+   ],
+   "id": "r112",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      596,
+      1900,
+      690,
+      1912
+     ],
+     "text": "NO COERCION",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      587,
+      1912,
+      699,
+      1919
+     ],
+     "text": "ngregz cannot under",
+     "score": 0.8585
+    }
+   ],
+   "text": "NO COERCION ngregz cannot under",
+   "ocr_score": 0.9285,
+   "slices": 1
+  },
+  {
+   "box": [
+    773.0,
+    1872.0,
+    1206.6,
+    1939.8
+   ],
+   "conf": 0.7727,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r113",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      778,
+      1866,
+      1004,
+      1883
+     ],
+     "text": "deaths\" in the streets of Caleutta.",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      802,
+      1878,
+      1198,
+      1898
+     ],
+     "text": "During the course of discussion on the niotion the Food",
+     "score": 0.996
+    },
+    {
+     "box": [
+      779,
+      1892,
+      1198,
+      1913
+     ],
+     "text": "Member Sir Jwala Prasad Srivastava said that he hoped to",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      779,
+      1907,
+      1198,
+      1927
+     ],
+     "text": "call a Food Conference of the Provincial Premiers as soon as the",
+     "score": 0.9872
+    },
+    {
+     "box": [
+      779,
+      1923,
+      962,
+      1939
+     ],
+     "text": "ministries were constituted.",
+     "score": 0.987
+    }
+   ],
+   "text": "deaths\" in the streets of Caleutta. During the course of discussion on the niotion the Food Member Sir Jwala Prasad Srivastava said that he hoped to call a Food Conference of the Provincial Premiers as soon as the ministries were constituted.",
+   "ocr_score": 0.9935,
+   "slices": 1
+  },
+  {
+   "box": [
+    530.2,
+    1911.9,
+    756.1,
+    2149.7
+   ],
+   "conf": 0.965,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r114",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      542,
+      1912,
+      752,
+      1925
+     ],
+     "text": "The Congress cannot under any cir-",
+     "score": 0.9838
+    },
+    {
+     "box": [
+      529,
+      1922,
+      754,
+      1936
+     ],
+     "text": "cumstances think of partition of India",
+     "score": 0.9878
+    },
+    {
+     "box": [
+      530,
+      1933,
+      755,
+      1948
+     ],
+     "text": "in any shape or form for the simple",
+     "score": 0.9894
+    },
+    {
+     "box": [
+      530,
+      1944,
+      755,
+      1959
+     ],
+     "text": "reason that this would endanger the",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      530,
+      1957,
+      754,
+      1969
+     ],
+     "text": "interests of both constituent bodies.",
+     "score": 0.9958
+    },
+    {
+     "box": [
+      529,
+      1966,
+      755,
+      1981
+     ],
+     "text": "It would be dangerous both inside as",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      530,
+      1977,
+      755,
+      1993
+     ],
+     "text": "well as outside India to allow such",
+     "score": 0.9778
+    },
+    {
+     "box": [
+      529,
+      1989,
+      754,
+      2004
+     ],
+     "text": "division to take place. The bigger",
+     "score": 0.999
+    },
+    {
+     "box": [
+      530,
+      2000,
+      754,
+      2015
+     ],
+     "text": "powers to-day think in terms of secur-",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      530,
+      2011,
+      755,
+      2027
+     ],
+     "text": "ing safety zones around their borders.",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      529,
+      2020,
+      756,
+      2040
+     ],
+     "text": "Young India at a moment when it",
+     "score": 0.9759
+    },
+    {
+     "box": [
+      530,
+      2034,
+      754,
+      2050
+     ],
+     "text": "enters on its freedom, cannot possibly",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      530,
+      2045,
+      755,
+      2060
+     ],
+     "text": "succeed, if it was to allow the creation",
+     "score": 0.9878
+    },
+    {
+     "box": [
+      530,
+      2055,
+      752,
+      2071
+     ],
+     "text": "of danger zones within its own border.",
+     "score": 0.9904
+    },
+    {
+     "box": [
+      530,
+      2067,
+      756,
+      2083
+     ],
+     "text": "The Congress does not thing in terma",
+     "score": 0.9863
+    },
+    {
+     "box": [
+      530,
+      2078,
+      756,
+      2095
+     ],
+     "text": "of coercing any area to remain in the",
+     "score": 0.9893
+    },
+    {
+     "box": [
+      530,
+      2090,
+      756,
+      2105
+     ],
+     "text": "union against the declared wish of its",
+     "score": 0.9958
+    },
+    {
+     "box": [
+      531,
+      2103,
+      597,
+      2117
+     ],
+     "text": "population.",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      591,
+      2100,
+      756,
+      2116
+     ],
+     "text": "As the same time the",
+     "score": 0.978
+    },
+    {
+     "box": [
+      530,
+      2112,
+      756,
+      2129
+     ],
+     "text": "Congress will not agree in any way to",
+     "score": 0.9718
+    },
+    {
+     "box": [
+      530,
+      2123,
+      755,
+      2139
+     ],
+     "text": "give its voluntary consent to such",
+     "score": 0.9824
+    },
+    {
+     "box": [
+      530,
+      2136,
+      595,
+      2150
+     ],
+     "text": "separation.",
+     "score": 0.9998
+    }
+   ],
+   "text": "The Congress cannot under any circumstances think of partition of India in any shape or form for the simple reason that this would endanger the interests of both constituent bodies. It would be dangerous both inside as well as outside India to allow such division to take place. The bigger powers to-day think in terms of securing safety zones around their borders. Young India at a moment when it enters on its freedom, cannot possibly succeed, if it was to allow the creation of danger zones within its own border. The Congress does not thing in terma of coercing any area to remain in the union against the declared wish of its population. As the same time the Congress will not agree in any way to give its voluntary consent to such separation.",
+   "ocr_score": 0.9903,
+   "slices": 1
+  },
+  {
+   "box": [
+    760.2,
+    1943.5,
+    985.8,
+    2001.6
+   ],
+   "conf": 0.9421,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r115",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      771,
+      1944,
+      985,
+      1958
+     ],
+     "text": "Speaking on his adjournment motion",
+     "score": 0.9872
+    },
+    {
+     "box": [
+      761,
+      1955,
+      985,
+      1969
+     ],
+     "text": "Sanyal said that the situation today was",
+     "score": 0.9847
+    },
+    {
+     "box": [
+      760,
+      1965,
+      984,
+      1980
+     ],
+     "text": "even worse than during the 1943 famine,",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      760,
+      1976,
+      981,
+      1991
+     ],
+     "text": "because the people were already exhaus-",
+     "score": 0.9941
+    },
+    {
+     "box": [
+      760,
+      1987,
+      784,
+      1999
+     ],
+     "text": "ted.",
+     "score": 1.0
+    }
+   ],
+   "text": "Speaking on his adjournment motion Sanyal said that the situation today was even worse than during the 1943 famine, because the people were already exhausted.",
+   "ocr_score": 0.9931,
+   "slices": 1
+  },
+  {
+   "box": [
+    992.7,
+    1951.9,
+    1216.3,
+    2268.7
+   ],
+   "conf": 0.6642,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r116",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1006,
+      1957,
+      1200,
+      1984
+     ],
+     "text": "JAI PRAKASH &",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      1063,
+      1985,
+      1142,
+      2008
+     ],
+     "text": "LOHIA",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1014,
+      2020,
+      1191,
+      2040
+     ],
+     "text": "Release Order By Central",
+     "score": 0.9951
+    },
+    {
+     "box": [
+      1060,
+      2039,
+      1148,
+      2056
+     ],
+     "text": "Government",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1050,
+      2055,
+      1188,
+      2068
+     ],
+     "text": "NEW DELHI, April 10.",
+     "score": 0.9336
+    },
+    {
+     "box": [
+      1014,
+      2066,
+      1203,
+      2080
+     ],
+     "text": "It is authoritatively learnt that",
+     "score": 0.9843
+    },
+    {
+     "box": [
+      1004,
+      2078,
+      1203,
+      2091
+     ],
+     "text": "orders have been passed by the",
+     "score": 0.9769
+    },
+    {
+     "box": [
+      1003,
+      2088,
+      1202,
+      2103
+     ],
+     "text": "Central Government for the re-",
+     "score": 0.9949
+    },
+    {
+     "box": [
+      1003,
+      2099,
+      1203,
+      2115
+     ],
+     "text": "lease of Mr. Jalprakash Naraka",
+     "score": 0.8764
+    },
+    {
+     "box": [
+      1003,
+      2109,
+      1203,
+      2126
+     ],
+     "text": "and Dr. Ram Manohar Lohla",
+     "score": 0.8878
+    },
+    {
+     "box": [
+      1005,
+      2123,
+      1050,
+      2137
+     ],
+     "text": "(A. P.)",
+     "score": 0.9453
+    },
+    {
+     "box": [
+      1014,
+      2143,
+      1193,
+      2159
+     ],
+     "text": "GREEK ELECTION RESULTS",
+     "score": 0.9902
+    },
+    {
+     "box": [
+      1090,
+      2158,
+      1191,
+      2168
+     ],
+     "text": "ATHENS. April 10.",
+     "score": 0.9281
+    },
+    {
+     "box": [
+      1012,
+      2168,
+      1204,
+      2181
+     ],
+     "text": "Latest returns from the Greek",
+     "score": 0.9833
+    },
+    {
+     "box": [
+      1004,
+      2180,
+      1204,
+      2194
+     ],
+     "text": "General Elections give the parties",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      1004,
+      2192,
+      1131,
+      2205
+     ],
+     "text": "the following seats:-",
+     "score": 0.9947
+    },
+    {
+     "box": [
+      1010,
+      2201,
+      1203,
+      2218
+     ],
+     "text": "Popullsts 191, Natlonal Bloe 56,",
+     "score": 0.9344
+    },
+    {
+     "box": [
+      1004,
+      2214,
+      1204,
+      2228
+     ],
+     "text": "Liberals 42 Zervas (Right Wing) 17",
+     "score": 0.9535
+    },
+    {
+     "box": [
+      1003,
+      2226,
+      1118,
+      2239
+     ],
+     "text": "and other partles 11.",
+     "score": 0.9683
+    },
+    {
+     "box": [
+      1013,
+      2236,
+      1203,
+      2251
+     ],
+     "text": "There are 37 seats yet se be deter-",
+     "score": 0.9451
+    },
+    {
+     "box": [
+      1003,
+      2249,
+      1095,
+      2263
+     ],
+     "text": "mine-(A.P.A.)",
+     "score": 0.8415
+    }
+   ],
+   "text": "JAI PRAKASH & LOHIA Release Order By Central Government NEW DELHI, April 10. It is authoritatively learnt that orders have been passed by the Central Government for the release of Mr. Jalprakash Naraka and Dr. Ram Manohar Lohla (A. P.) GREEK ELECTION RESULTS ATHENS. April 10. Latest returns from the Greek General Elections give the parties the following seats:- Popullsts 191, Natlonal Bloe 56, Liberals 42 Zervas (Right Wing) 17 and other partles 11. There are 37 seats yet se be determine-(A.P.A.)",
+   "ocr_score": 0.9585,
+   "slices": 1
+  },
+  {
+   "box": [
+    760.3,
+    2001.6,
+    986.9,
+    2081.8
+   ],
+   "conf": 0.9456,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r117",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      770,
+      2001,
+      984,
+      2015
+     ],
+     "text": "He hoped that considerations of pres-",
+     "score": 0.9925
+    },
+    {
+     "box": [
+      760,
+      2011,
+      985,
+      2026
+     ],
+     "text": "tige would not deter the Govt. of India",
+     "score": 0.9861
+    },
+    {
+     "box": [
+      761,
+      2024,
+      985,
+      2036
+     ],
+     "text": "from accepting the reported Indonesian",
+     "score": 0.9912
+    },
+    {
+     "box": [
+      760,
+      2033,
+      986,
+      2048
+     ],
+     "text": "offer of 500,000 tons of food grains to",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      760,
+      2046,
+      985,
+      2058
+     ],
+     "text": "India, as they did when the Azad Hind",
+     "score": 0.9858
+    },
+    {
+     "box": [
+      761,
+      2056,
+      985,
+      2069
+     ],
+     "text": "Govt. made & similar offer during the",
+     "score": 0.9844
+    },
+    {
+     "box": [
+      759,
+      2066,
+      869,
+      2080
+     ],
+     "text": "last Bengal famine.",
+     "score": 0.9989
+    }
+   ],
+   "text": "He hoped that considerations of prestige would not deter the Govt. of India from accepting the reported Indonesian offer of 500,000 tons of food grains to India, as they did when the Azad Hind Govt. made & similar offer during the last Bengal famine.",
+   "ocr_score": 0.9911,
+   "slices": 1
+  },
+  {
+   "box": [
+    760.9,
+    2084.8,
+    987.2,
+    2178.2
+   ],
+   "conf": 0.9451,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r118",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      770,
+      2083,
+      986,
+      2100
+     ],
+     "text": "Mr. Sanyal, Pandit Govind Malaviya",
+     "score": 0.9218
+    },
+    {
+     "box": [
+      761,
+      2097,
+      984,
+      2110
+     ],
+     "text": "and Mr. Venkatasubba Reddiar made a",
+     "score": 0.9828
+    },
+    {
+     "box": [
+      760,
+      2107,
+      984,
+      2122
+     ],
+     "text": "number of suggestions, including the",
+     "score": 0.9892
+    },
+    {
+     "box": [
+      760,
+      2117,
+      986,
+      2134
+     ],
+     "text": "opening of cheap kitchens, extenston of",
+     "score": 0.9823
+    },
+    {
+     "box": [
+      761,
+      2129,
+      984,
+      2144
+     ],
+     "text": "rationing to rural areas, bringing down",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      760,
+      2139,
+      986,
+      2155
+     ],
+     "text": "the market prices by means of subsidy",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      760,
+      2150,
+      986,
+      2166
+     ],
+     "text": "and payment of remunerative prices to",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      763,
+      2163,
+      835,
+      2175
+     ],
+     "text": "the producer.",
+     "score": 0.9996
+    }
+   ],
+   "text": "Mr. Sanyal, Pandit Govind Malaviya and Mr. Venkatasubba Reddiar made a number of suggestions, including the opening of cheap kitchens, extenston of rationing to rural areas, bringing down the market prices by means of subsidy and payment of remunerative prices to the producer.",
+   "ocr_score": 0.9842,
+   "slices": 1
+  },
+  {
+   "box": [
+    542.5,
+    2148.7,
+    758.0,
+    2266.9
+   ],
+   "conf": 0.9542,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r119",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      555,
+      2146,
+      756,
+      2162
+     ],
+     "text": "It would reserve its own right to",
+     "score": 0.9958
+    },
+    {
+     "box": [
+      544,
+      2157,
+      756,
+      2175
+     ],
+     "text": "continue to persuade by non-violent",
+     "score": 0.98
+    },
+    {
+     "box": [
+      544,
+      2169,
+      756,
+      2186
+     ],
+     "text": "means the people of that area to",
+     "score": 0.9974
+    },
+    {
+     "box": [
+      544,
+      2181,
+      756,
+      2197
+     ],
+     "text": "remain in the Indlan unlon. It would",
+     "score": 0.9573
+    },
+    {
+     "box": [
+      544,
+      2192,
+      757,
+      2208
+     ],
+     "text": "under no eircumstances use violence",
+     "score": 0.9557
+    },
+    {
+     "box": [
+      544,
+      2203,
+      757,
+      2219
+     ],
+     "text": "and like two brothers of a famlly,",
+     "score": 0.9655
+    },
+    {
+     "box": [
+      544,
+      2215,
+      757,
+      2230
+     ],
+     "text": "would use all persuasive power and",
+     "score": 0.9979
+    },
+    {
+     "box": [
+      545,
+      2226,
+      756,
+      2243
+     ],
+     "text": "non-vlolent pressure to keep both",
+     "score": 0.9884
+    },
+    {
+     "box": [
+      546,
+      2237,
+      757,
+      2254
+     ],
+     "text": "together in one union In the interest",
+     "score": 0.9657
+    },
+    {
+     "box": [
+      545,
+      2249,
+      714,
+      2265
+     ],
+     "text": "of India as a whole.-(U.P.)",
+     "score": 0.9304
+    }
+   ],
+   "text": "It would reserve its own right to continue to persuade by non-violent means the people of that area to remain in the Indlan unlon. It would under no eircumstances use violence and like two brothers of a famlly, would use all persuasive power and non-vlolent pressure to keep both together in one union In the interest of India as a whole.-(U.P.)",
+   "ocr_score": 0.9734,
+   "slices": 1
+  },
+  {
+   "box": [
+    761.5,
+    2180.4,
+    987.0,
+    2251.0
+   ],
+   "conf": 0.9069,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r120",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      772,
+      2179,
+      984,
+      2197
+     ],
+     "text": "Mr. A. R. Siddigui (Muslim League)",
+     "score": 0.962
+    },
+    {
+     "box": [
+      760,
+      2190,
+      987,
+      2208
+     ],
+     "text": "said that the Congress members were",
+     "score": 0.9944
+    },
+    {
+     "box": [
+      761,
+      2202,
+      987,
+      2219
+     ],
+     "text": "trying to make political capital out of",
+     "score": 0.9932
+    },
+    {
+     "box": [
+      762,
+      2214,
+      985,
+      2229
+     ],
+     "text": "the death of two old women, who died",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      761,
+      2226,
+      983,
+      2240
+     ],
+     "text": "perhaps in hospitals. Conditions in Ben-",
+     "score": 0.9861
+    },
+    {
+     "box": [
+      760,
+      2236,
+      986,
+      2252
+     ],
+     "text": "gal were not so bad as-they were perhaps",
+     "score": 0.9842
+    }
+   ],
+   "text": "Mr. A. R. Siddigui (Muslim League) said that the Congress members were trying to make political capital out of the death of two old women, who died perhaps in hospitals. Conditions in Bengal were not so bad as-they were perhaps",
+   "ocr_score": 0.9866,
+   "slices": 1
+  },
+  {
+   "box": [
+    796.9,
+    2248.5,
+    949.5,
+    2264.1
+   ],
+   "conf": 0.4824,
+   "source_label": "jumpline",
+   "group": "jumpline",
+   "alt_labels": [
+    "paragraph:0.34"
+   ],
+   "id": "r121",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      790,
+      2242,
+      954,
+      2251
+     ],
+     "text": "vere hot so bad as-they were be",
+     "score": 0.9571
+    },
+    {
+     "box": [
+      798,
+      2248,
+      954,
+      2264
+     ],
+     "text": "(Continued on last page.)",
+     "score": 0.9904
+    }
+   ],
+   "text": "vere hot so bad as-they were be (Continued on last page.)",
+   "ocr_score": 0.9737,
+   "slices": 1
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+  "input": "data/raw/1946/04_April",
+  "model": "mlx-community/Qwen3-VL-4B-Instruct-4bit",
+  "crop": {
+    "front": 0.18,
+    "back": 0.15,
+    "inside": 0.08
+  },
+  "prompt": "This is the top strip of a page from the Amrita Bazar Patrika newspaper. It contains the page header and may also contain the start of article headlines.\nExtract the header metadata and reply with ONLY a JSON object with exactly these keys:\n{\"date\": \"YYYY-MM-DD\" or null, \"day\": string or null, \"page\": integer or null, \"volume\": string or null, \"issue_no\": integer or null, \"edition\": string or null, \"bengali_date\": string or null}\nRules:\n- Read the date only from the header/dateline. Ignore numbers inside article headlines (e.g. \"1946-47\" in a headline is NOT the date).\n- \"No.\" after \"Vol.\" is the ISSUE number, NOT the page number.\n- Page numbers are often written in words, e.g. \"Page Four\" -> 4. Only fill \"page\" if the word \"Page\" appears in the header.\n- volume is the Roman numeral after \"Vol.\", e.g. \"LXXVIII\".\n- edition is text like \"TOWN EDITION\" or \"DAK EDITION\".\n- bengali_date is the Bengali calendar date if printed, e.g. \"CHAITRA 18, 1352 B.S.\"\n- If a field is not printed in the header, use null. Do not guess.",
+  "started": "2026-11-23T05:27:52"
+}

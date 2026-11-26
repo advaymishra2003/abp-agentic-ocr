@@ -1,0 +1,11862 @@
+{
+ "issue": "1946__04_April__07",
+ "file": "ABP_1946-04-07_page08.jpg",
+ "image": "data/raw/1946/04_April/07/ABP_1946-04-07_page08.jpg",
+ "mode": "region",
+ "metadata": {
+  "date": "1946-04-07",
+  "day": "Sunday",
+  "page": 8,
+  "issue_no": 96,
+  "volume": "LXXVIII",
+  "edition": "TOWN EDITION",
+  "bengali_date": "CHAITRA 24, 1352 B.S.",
+  "is_sunday_edition": true
+ },
+ "seconds": 485.9,
+ "regions": [
+  {
+   "box": [
+    69.3,
+    64.1,
+    158.7,
+    88.9
+   ],
+   "conf": 0.6363,
+   "source_label": "page-number",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r001",
+   "ocr": false
+  },
+  {
+   "box": [
+    517.3,
+    99.7,
+    1190.4,
+    146.0
+   ],
+   "conf": 0.7688,
+   "source_label": "headline",
+   "group": "headline",
+   "alt_labels": [
+    "section-title:0.37"
+   ],
+   "id": "r002",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      511,
+      93,
+      1195,
+      150
+     ],
+     "text": "BRITAIN'S ECONOMIC POSITION",
+     "score": 0.9994
+    }
+   ],
+   "text": "BRITAIN'S ECONOMIC POSITION",
+   "ocr_score": 0.9994,
+   "slices": 1
+  },
+  {
+   "box": [
+    688.2,
+    61.2,
+    1019.1,
+    89.1
+   ],
+   "conf": 0.6198,
+   "source_label": "folio",
+   "group": "furniture",
+   "alt_labels": [
+    "contact-info:0.38"
+   ],
+   "id": "r003",
+   "ocr": false
+  },
+  {
+   "box": [
+    1201.2,
+    95.9,
+    1674.2,
+    814.4
+   ],
+   "conf": 0.8753,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r004",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1246,
+      142,
+      1323,
+      197
+     ],
+     "text": "B.P",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1306,
+      264,
+      1392,
+      316
+     ],
+     "text": "VITA",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1237,
+      331,
+      1270,
+      355
+     ],
+     "text": "BP",
+     "score": 0.9932
+    },
+    {
+     "box": [
+      1275,
+      312,
+      1395,
+      365
+     ],
+     "text": "OPPBUCUITS",
+     "score": 0.6561
+    },
+    {
+     "box": [
+      1365,
+      387,
+      1397,
+      416
+     ],
+     "text": "\u4eca",
+     "score": 0.6098
+    },
+    {
+     "box": [
+      1286,
+      398,
+      1377,
+      465
+     ],
+     "text": "B.P.BISCUITFACTORY",
+     "score": 0.9881
+    },
+    {
+     "box": [
+      1244,
+      433,
+      1274,
+      455
+     ],
+     "text": "BP",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      1311,
+      461,
+      1376,
+      508
+     ],
+     "text": "Saltesh",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      1245,
+      524,
+      1259,
+      539
+     ],
+     "text": "B",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      1277,
+      510,
+      1312,
+      536
+     ],
+     "text": "\u54c10",
+     "score": 0.342
+    },
+    {
+     "box": [
+      1248,
+      579,
+      1301,
+      600
+     ],
+     "text": "nice",
+     "score": 0.9929
+    },
+    {
+     "box": [
+      1241,
+      590,
+      1290,
+      608
+     ],
+     "text": "BISCUITS",
+     "score": 0.9797
+    },
+    {
+     "box": [
+      1303,
+      660,
+      1353,
+      683
+     ],
+     "text": "CREAM",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1314,
+      654,
+      1330,
+      666
+     ],
+     "text": "BP",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1307,
+      670,
+      1372,
+      697
+     ],
+     "text": "CRACKERS",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1247,
+      708,
+      1365,
+      744
+     ],
+     "text": "B.P.BISCUIT",
+     "score": 0.9923
+    },
+    {
+     "box": [
+      1302,
+      730,
+      1377,
+      758
+     ],
+     "text": "FACTORY",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1266,
+      761,
+      1367,
+      795
+     ],
+     "text": "KARACHI",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1432,
+      262,
+      1644,
+      333
+     ],
+     "text": "Fury of the Sun",
+     "score": 0.961
+    },
+    {
+     "box": [
+      1448,
+      359,
+      1621,
+      379
+     ],
+     "text": "he a d and scintillating",
+     "score": 0.9468
+    },
+    {
+     "box": [
+      1449,
+      377,
+      1621,
+      398
+     ],
+     "text": "rays in his eyes appears",
+     "score": 0.9876
+    },
+    {
+     "box": [
+      1450,
+      394,
+      1622,
+      416
+     ],
+     "text": "the Sun God In the arena",
+     "score": 0.9714
+    },
+    {
+     "box": [
+      1450,
+      412,
+      1622,
+      434
+     ],
+     "text": "of Summer. Nature looks",
+     "score": 0.9868
+    },
+    {
+     "box": [
+      1451,
+      429,
+      1623,
+      452
+     ],
+     "text": "with awe and wonder",
+     "score": 0.9919
+    },
+    {
+     "box": [
+      1451,
+      447,
+      1623,
+      470
+     ],
+     "text": "and men languish under",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      1451,
+      465,
+      1623,
+      487
+     ],
+     "text": "pain. The world of beauty",
+     "score": 0.9957
+    },
+    {
+     "box": [
+      1451,
+      484,
+      1616,
+      505
+     ],
+     "text": "and softliness is dried",
+     "score": 0.9662
+    },
+    {
+     "box": [
+      1454,
+      502,
+      1624,
+      523
+     ],
+     "text": "up In the fury of the",
+     "score": 0.9476
+    },
+    {
+     "box": [
+      1454,
+      524,
+      1560,
+      540
+     ],
+     "text": "summer-sun.",
+     "score": 0.9972
+    },
+    {
+     "box": [
+      1554,
+      521,
+      1622,
+      538
+     ],
+     "text": "But men",
+     "score": 0.9875
+    },
+    {
+     "box": [
+      1454,
+      538,
+      1624,
+      559
+     ],
+     "text": "always feel secure under",
+     "score": 0.968
+    },
+    {
+     "box": [
+      1455,
+      556,
+      1625,
+      577
+     ],
+     "text": "an ELECTRIC FAN and",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      1454,
+      574,
+      1625,
+      594
+     ],
+     "text": "If it an A S I A so much",
+     "score": 0.9692
+    },
+    {
+     "box": [
+      1457,
+      597,
+      1529,
+      610
+     ],
+     "text": "the better.",
+     "score": 0.9979
+    },
+    {
+     "box": [
+      1439,
+      615,
+      1643,
+      708
+     ],
+     "text": "asia",
+     "score": 0.8877
+    },
+    {
+     "box": [
+      1464,
+      709,
+      1619,
+      728
+     ],
+     "text": "THE SOOTHING FAN",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1498,
+      737,
+      1581,
+      755
+     ],
+     "text": "DISTRIBUTORS",
+     "score": 0.9968
+    },
+    {
+     "box": [
+      1448,
+      750,
+      1636,
+      769
+     ],
+     "text": "THE G. S. EMPORIUM LTD.",
+     "score": 0.9516
+    },
+    {
+     "box": [
+      1445,
+      778,
+      1639,
+      796
+     ],
+     "text": "Menufaclared By ASIA ELECTRIC WORKS.",
+     "score": 0.9206
+    },
+    {
+     "box": [
+      1450,
+      767,
+      1635,
+      782
+     ],
+     "text": "47-A CHITTARANJAN AVENUE. CALCUTTA",
+     "score": 0.9621
+    }
+   ],
+   "text": "B.P VITA BP OPPBUCUITS \u4eca B.P.BISCUITFACTORY BP Saltesh B \u54c10 nice BISCUITS CREAM BP CRACKERS B.P.BISCUIT FACTORY KARACHI Fury of the Sun he a d and scintillating rays in his eyes appears the Sun God In the arena of Summer. Nature looks with awe and wonder and men languish under pain. The world of beauty and softliness is dried up In the fury of the summer-sun. But men always feel secure under an ELECTRIC FAN and If it an A S I A so much the better. asia THE SOOTHING FAN DISTRIBUTORS THE G. S. EMPORIUM LTD. Menufaclared By ASIA ELECTRIC WORKS. 47-A CHITTARANJAN AVENUE. CALCUTTA",
+   "ocr_score": 0.9486,
+   "slices": 1,
+   "text_rowwise": "B.P VITA Fury of the Sun BP OPPBUCUITS he a d and scintillating rays in his eyes appears \u4eca the Sun God In the arena B.P.BISCUITFACTORY of Summer. Nature looks with awe and wonder BP and men languish under Saltesh pain. The world of beauty and softliness is dried B \u54c10 up In the fury of the summer-sun. But men always feel secure under an ELECTRIC FAN and nice If it an A S I A so much BISCUITS the better. CREAM BP asia CRACKERS B.P.BISCUIT THE SOOTHING FAN FACTORY DISTRIBUTORS THE G. S. EMPORIUM LTD. KARACHI Menufaclared By ASIA ELECTRIC WORKS. 47-A CHITTARANJAN AVENUE. CALCUTTA",
+   "column_ordered": true
+  },
+  {
+   "box": [
+    1517.9,
+    60.8,
+    1628.9,
+    84.3
+   ],
+   "conf": 0.5838,
+   "source_label": "page-number",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r005",
+   "ocr": false
+  },
+  {
+   "box": [
+    57.2,
+    105.9,
+    499.4,
+    719.4
+   ],
+   "conf": 0.9416,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r006",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      201,
+      100,
+      476,
+      182
+     ],
+     "text": "Different from",
+     "score": 0.987
+    },
+    {
+     "box": [
+      213,
+      147,
+      481,
+      224
+     ],
+     "text": "allotherBristles",
+     "score": 0.9968
+    },
+    {
+     "box": [
+      231,
+      263,
+      441,
+      290
+     ],
+     "text": "9. Cleans your teeth",
+     "score": 0.9542
+    },
+    {
+     "box": [
+      258,
+      291,
+      377,
+      315
+     ],
+     "text": "60%Better!",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      248,
+      324,
+      432,
+      347
+     ],
+     "text": "2.Sealed in sterile",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      267,
+      343,
+      328,
+      377
+     ],
+     "text": "glass",
+     "score": 1.0
+    },
+    {
+     "box": [
+      258,
+      377,
+      435,
+      404
+     ],
+     "text": "3.Waterproofed-",
+     "score": 0.9949
+    },
+    {
+     "box": [
+      65,
+      390,
+      165,
+      450
+     ],
+     "text": "Now at",
+     "score": 0.996
+    },
+    {
+     "box": [
+      282,
+      402,
+      398,
+      430
+     ],
+     "text": "non soggy",
+     "score": 0.999
+    },
+    {
+     "box": [
+      64,
+      421,
+      170,
+      493
+     ],
+     "text": "Stores",
+     "score": 0.9829
+    },
+    {
+     "box": [
+      273,
+      432,
+      414,
+      459
+     ],
+     "text": "4.Guaranteed",
+     "score": 0.9958
+    },
+    {
+     "box": [
+      295,
+      456,
+      408,
+      483
+     ],
+     "text": "for a year",
+     "score": 0.9982
+    },
+    {
+     "box": [
+      161,
+      460,
+      275,
+      523
+     ],
+     "text": "Dr.Wests",
+     "score": 0.9227
+    },
+    {
+     "box": [
+      57,
+      542,
+      122,
+      589
+     ],
+     "text": "-No",
+     "score": 0.8742
+    },
+    {
+     "box": [
+      194,
+      529,
+      262,
+      560
+     ],
+     "text": "MEDIUM",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      359,
+      507,
+      469,
+      585
+     ],
+     "text": "Dr.Wests",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      59,
+      566,
+      148,
+      617
+     ],
+     "text": "Animal",
+     "score": 1.0
+    },
+    {
+     "box": [
+      192,
+      594,
+      218,
+      610
+     ],
+     "text": "",
+     "score": 0.0
+    },
+    {
+     "box": [
+      338,
+      586,
+      446,
+      648
+     ],
+     "text": "PASTF",
+     "score": 0.8999
+    },
+    {
+     "box": [
+      349,
+      552,
+      455,
+      618
+     ],
+     "text": "TOOTH",
+     "score": 0.9656
+    },
+    {
+     "box": [
+      250,
+      642,
+      296,
+      657
+     ],
+     "text": "Stockist",
+     "score": 0.9857
+    },
+    {
+     "box": [
+      183,
+      658,
+      367,
+      671
+     ],
+     "text": "MOHD. UMAR MOHD. SHAFFI,",
+     "score": 0.9739
+    },
+    {
+     "box": [
+      168,
+      671,
+      379,
+      689
+     ],
+     "text": "1. Chandney Chowk Street, Calcutta.",
+     "score": 0.9833
+    },
+    {
+     "box": [
+      67,
+      699,
+      114,
+      712
+     ],
+     "text": "Copyrights",
+     "score": 0.8506
+    },
+    {
+     "box": [
+      426,
+      696,
+      479,
+      712
+     ],
+     "text": "JWT(ELTD",
+     "score": 0.5109
+    }
+   ],
+   "text": "Different from allotherBristles 9. Cleans your teeth 60%Better! 2.Sealed in sterile glass 3.Waterproofed- Now at non soggy Stores 4.Guaranteed for a year Dr.Wests -No MEDIUM Dr.Wests Animal PASTF TOOTH Stockist MOHD. UMAR MOHD. SHAFFI, 1. Chandney Chowk Street, Calcutta. Copyrights JWT(ELTD",
+   "ocr_score": 0.9148,
+   "slices": 1
+  },
+  {
+   "box": [
+    511.3,
+    145.0,
+    736.5,
+    406.9
+   ],
+   "conf": 0.9667,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r007",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      539,
+      157,
+      735,
+      172
+     ],
+     "text": "given to the general discussion of",
+     "score": 0.9933
+    },
+    {
+     "box": [
+      510,
+      168,
+      736,
+      184
+     ],
+     "text": "the nation's economic position. It was",
+     "score": 0.9953
+    },
+    {
+     "box": [
+      510,
+      180,
+      735,
+      194
+     ],
+     "text": "a useful discussion in which excessive",
+     "score": 0.9898
+    },
+    {
+     "box": [
+      511,
+      190,
+      736,
+      206
+     ],
+     "text": "party zeal was mostly subordinated to",
+     "score": 0.9852
+    },
+    {
+     "box": [
+      510,
+      201,
+      736,
+      218
+     ],
+     "text": "the common-need. The spirit of the",
+     "score": 0.9853
+    },
+    {
+     "box": [
+      510,
+      213,
+      735,
+      229
+     ],
+     "text": "speeches was grave: But the situation",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      509,
+      223,
+      736,
+      241
+     ],
+     "text": "was also grave. Though Sir Stafford",
+     "score": 0.9821
+    },
+    {
+     "box": [
+      510,
+      235,
+      736,
+      252
+     ],
+     "text": "Cripps was abie to show that there is",
+     "score": 0.9968
+    },
+    {
+     "box": [
+      510,
+      247,
+      735,
+      262
+     ],
+     "text": "in the circumstances satisfactory reco-",
+     "score": 0.9896
+    },
+    {
+     "box": [
+      510,
+      257,
+      735,
+      274
+     ],
+     "text": "very in export trades and though the",
+     "score": 0.988
+    },
+    {
+     "box": [
+      511,
+      269,
+      735,
+      285
+     ],
+     "text": "Prime Minister was able to offer some",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      511,
+      279,
+      735,
+      296
+     ],
+     "text": "real hope that \"austerity\" may be re-",
+     "score": 0.9877
+    },
+    {
+     "box": [
+      511,
+      291,
+      735,
+      307
+     ],
+     "text": "laxed as 1946 draws to its close, the",
+     "score": 0.9956
+    },
+    {
+     "box": [
+      512,
+      305,
+      597,
+      317
+     ],
+     "text": "central theme",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      591,
+      302,
+      735,
+      316
+     ],
+     "text": "on both sides of the",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      511,
+      313,
+      736,
+      329
+     ],
+     "text": "House was at once the profound fati-",
+     "score": 0.9941
+    },
+    {
+     "box": [
+      511,
+      325,
+      735,
+      341
+     ],
+     "text": "gue of our people and the urgent need",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      512,
+      336,
+      735,
+      351
+     ],
+     "text": "\u0159or them to work as hard as they work.",
+     "score": 0.9825
+    },
+    {
+     "box": [
+      511,
+      347,
+      735,
+      363
+     ],
+     "text": "ed in the Dunkirk period; if we are",
+     "score": 0.9926
+    },
+    {
+     "box": [
+      511,
+      359,
+      734,
+      373
+     ],
+     "text": "to enter the next year with the pros-",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      511,
+      370,
+      735,
+      385
+     ],
+     "text": "pect that our major economic problem",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      512,
+      381,
+      735,
+      396
+     ],
+     "text": "la solved. That problem is a compex",
+     "score": 0.9676
+    },
+    {
+     "box": [
+      511,
+      393,
+      679,
+      407
+     ],
+     "text": "one, multiform in its shape.",
+     "score": 0.9964
+    }
+   ],
+   "text": "given to the general discussion of the nation's economic position. It was a useful discussion in which excessive party zeal was mostly subordinated to the common-need. The spirit of the speeches was grave: But the situation was also grave. Though Sir Stafford Cripps was abie to show that there is in the circumstances satisfactory recovery in export trades and though the Prime Minister was able to offer some real hope that \"austerity\" may be relaxed as 1946 draws to its close, the central theme on both sides of the House was at once the profound fatigue of our people and the urgent need \u0159or them to work as hard as they work. ed in the Dunkirk period; if we are to enter the next year with the prospect that our major economic problem la solved. That problem is a compex one, multiform in its shape.",
+   "ocr_score": 0.992,
+   "slices": 1
+  },
+  {
+   "box": [
+    751.4,
+    149.7,
+    1185.9,
+    349.9
+   ],
+   "conf": 0.4131,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [
+    "sidebar:0.36"
+   ],
+   "id": "r008",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      819,
+      151,
+      1113,
+      179
+     ],
+     "text": "By PROFHAROLD LASKI",
+     "score": 0.9977
+    },
+    {
+     "box": [
+      830,
+      182,
+      1110,
+      209
+     ],
+     "text": "Exclusive To The\"Patrika\"",
+     "score": 0.9868
+    },
+    {
+     "box": [
+      775,
+      214,
+      1159,
+      235
+     ],
+     "text": "What is the spirit underlying the present relation be-",
+     "score": 0.999
+    },
+    {
+     "box": [
+      775,
+      232,
+      1160,
+      252
+     ],
+     "text": "tween labour and capital, employees and employed, big",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      775,
+      249,
+      1161,
+      269
+     ],
+     "text": "business and workers in Great Britain has been clearly",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      775,
+      265,
+      1161,
+      286
+     ],
+     "text": "brought out in this article written exclusively for the",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      776,
+      282,
+      1162,
+      302
+     ],
+     "text": "\"PATRIKA\" by Prof. Harold Laski who has based his",
+     "score": 0.9911
+    },
+    {
+     "box": [
+      775,
+      299,
+      1167,
+      320
+     ],
+     "text": "discourse on the last Parliamentary debates on the nation's",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      777,
+      318,
+      905,
+      337
+     ],
+     "text": "economic position.",
+     "score": 0.9995
+    }
+   ],
+   "text": "By PROFHAROLD LASKI Exclusive To The\"Patrika\" What is the spirit underlying the present relation between labour and capital, employees and employed, big business and workers in Great Britain has been clearly brought out in this article written exclusively for the \"PATRIKA\" by Prof. Harold Laski who has based his discourse on the last Parliamentary debates on the nation's economic position.",
+   "ocr_score": 0.997,
+   "slices": 1
+  },
+  {
+   "box": [
+    741.6,
+    354.5,
+    966.8,
+    582.2
+   ],
+   "conf": 0.9485,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r009",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      741,
+      354,
+      968,
+      369
+     ],
+     "text": "have lacked interest in the wants of",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      742,
+      368,
+      838,
+      380
+     ],
+     "text": "their customers",
+     "score": 0.9909
+    },
+    {
+     "box": [
+      849,
+      368,
+      884,
+      378
+     ],
+     "text": "which",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      889,
+      364,
+      966,
+      379
+     ],
+     "text": "la so often",
+     "score": 0.9828
+    },
+    {
+     "box": [
+      741,
+      376,
+      966,
+      391
+     ],
+     "text": "characteristic of men who feel sure of",
+     "score": 0.9884
+    },
+    {
+     "box": [
+      742,
+      389,
+      840,
+      402
+     ],
+     "text": "their supremacy.",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      844,
+      387,
+      964,
+      402
+     ],
+     "text": "They refused to ad-",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      743,
+      402,
+      813,
+      413
+     ],
+     "text": "mit Trade",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      810,
+      399,
+      965,
+      413
+     ],
+     "text": "Unions into that charmed",
+     "score": 0.9814
+    },
+    {
+     "box": [
+      741,
+      411,
+      877,
+      425
+     ],
+     "text": "area of management",
+     "score": 0.981
+    },
+    {
+     "box": [
+      881,
+      411,
+      965,
+      424
+     ],
+     "text": "\"riglits\", the",
+     "score": 0.9292
+    },
+    {
+     "box": [
+      741,
+      421,
+      965,
+      436
+     ],
+     "text": "boundaries of which they themselves",
+     "score": 0.9829
+    },
+    {
+     "box": [
+      741,
+      432,
+      966,
+      447
+     ],
+     "text": "defend. I hope Mr, \"Lyttleton heard, and",
+     "score": 0.9611
+    },
+    {
+     "box": [
+      740,
+      443,
+      967,
+      460
+     ],
+     "text": "at-least I hope that men like him will",
+     "score": 0.9796
+    },
+    {
+     "box": [
+      740,
+      454,
+      965,
+      471
+     ],
+     "text": "consider, what was implied in the ad-",
+     "score": 0.9819
+    },
+    {
+     "box": [
+      742,
+      468,
+      964,
+      481
+     ],
+     "text": "mirable speech of Mr, David Kirkwood,",
+     "score": 0.9836
+    },
+    {
+     "box": [
+      742,
+      478,
+      964,
+      491
+     ],
+     "text": "engineer by profession and member of",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      742,
+      490,
+      836,
+      504
+     ],
+     "text": "the House ever",
+     "score": 1.0
+    },
+    {
+     "box": [
+      843,
+      490,
+      902,
+      504
+     ],
+     "text": "since: the",
+     "score": 0.9107
+    },
+    {
+     "box": [
+      898,
+      488,
+      965,
+      504
+     ],
+     "text": "Clydeside",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      742,
+      501,
+      882,
+      514
+     ],
+     "text": "swing to labour in 1922.",
+     "score": 0.99
+    },
+    {
+     "box": [
+      896,
+      503,
+      962,
+      513
+     ],
+     "text": "\"His experi-",
+     "score": 0.9949
+    },
+    {
+     "box": [
+      741,
+      510,
+      965,
+      527
+     ],
+     "text": "ence,\" said Mr. Kirkwood, \"has taught",
+     "score": 0.9243
+    },
+    {
+     "box": [
+      740,
+      521,
+      965,
+      538
+     ],
+     "text": "a worker to see that these so-called",
+     "score": 0.984
+    },
+    {
+     "box": [
+      743,
+      537,
+      808,
+      548
+     ],
+     "text": "heavenborn",
+     "score": 1.0
+    },
+    {
+     "box": [
+      819,
+      537,
+      856,
+      548
+     ],
+     "text": "ruiers",
+     "score": 0.9336
+    },
+    {
+     "box": [
+      852,
+      537,
+      886,
+      548
+     ],
+     "text": "are",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      892,
+      536,
+      934,
+      549
+     ],
+     "text": "only",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      929,
+      536,
+      965,
+      549
+     ],
+     "text": "great",
+     "score": 1.0
+    },
+    {
+     "box": [
+      741,
+      546,
+      963,
+      561
+     ],
+     "text": "as long as workers are on their makes;",
+     "score": 0.9953
+    },
+    {
+     "box": [
+      743,
+      560,
+      806,
+      570
+     ],
+     "text": "but to-day",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      803,
+      558,
+      965,
+      571
+     ],
+     "text": "workers have risen and are",
+     "score": 0.989
+    },
+    {
+     "box": [
+      742,
+      571,
+      807,
+      581
+     ],
+     "text": "demanding",
+     "score": 1.0
+    },
+    {
+     "box": [
+      801,
+      567,
+      945,
+      582
+     ],
+     "text": "much better conditions\"",
+     "score": 0.9885
+    }
+   ],
+   "text": "have lacked interest in the wants of their customers which la so often characteristic of men who feel sure of their supremacy. They refused to admit Trade Unions into that charmed area of management \"riglits\", the boundaries of which they themselves defend. I hope Mr, \"Lyttleton heard, and at-least I hope that men like him will consider, what was implied in the admirable speech of Mr, David Kirkwood, engineer by profession and member of the House ever since: the Clydeside swing to labour in 1922. \"His experience,\" said Mr. Kirkwood, \"has taught a worker to see that these so-called heavenborn ruiers are only great as long as workers are on their makes; but to-day workers have risen and are demanding much better conditions\"",
+   "ocr_score": 0.9837,
+   "slices": 1
+  },
+  {
+   "box": [
+    970.5,
+    353.5,
+    1195.2,
+    426.4
+   ],
+   "conf": 0.9162,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r010",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      966,
+      351,
+      1195,
+      368
+     ],
+     "text": "during the war. He was emphatic",
+     "score": 0.9684
+    },
+    {
+     "box": [
+      971,
+      366,
+      1194,
+      378
+     ],
+     "text": "that co-operation for which the Prime",
+     "score": 0.9947
+    },
+    {
+     "box": [
+      969,
+      375,
+      1194,
+      390
+     ],
+     "text": "Minister asked depended on an assur-",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      968,
+      387,
+      1194,
+      401
+     ],
+     "text": "ance from the employing class that",
+     "score": 0.9873
+    },
+    {
+     "box": [
+      970,
+      398,
+      1194,
+      413
+     ],
+     "text": "there would be no more unemployment",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      971,
+      411,
+      1176,
+      423
+     ],
+     "text": "and no more depression of wages.",
+     "score": 0.9996
+    }
+   ],
+   "text": "during the war. He was emphatic that co-operation for which the Prime Minister asked depended on an assurance from the employing class that there would be no more unemployment and no more depression of wages.",
+   "ocr_score": 0.9913,
+   "slices": 1
+  },
+  {
+   "box": [
+    511.6,
+    405.2,
+    737.5,
+    609.5
+   ],
+   "conf": 0.9499,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r011",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      523,
+      403,
+      736,
+      417
+     ],
+     "text": "There is no doubt that the need of",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      511,
+      415,
+      603,
+      430
+     ],
+     "text": "greater output",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      595,
+      413,
+      736,
+      429
+     ],
+     "text": "per man in some of the",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      511,
+      426,
+      735,
+      440
+     ],
+     "text": "vital industries of the country like coal",
+     "score": 0.9974
+    },
+    {
+     "box": [
+      511,
+      437,
+      736,
+      451
+     ],
+     "text": "and cotton; extra seventy-five million",
+     "score": 0.9726
+    },
+    {
+     "box": [
+      511,
+      448,
+      735,
+      464
+     ],
+     "text": "tons of coal hewn would make an over-",
+     "score": 0.9971
+    },
+    {
+     "box": [
+      512,
+      461,
+      665,
+      474
+     ],
+     "text": "whelming difference to",
+     "score": 0.9736
+    },
+    {
+     "box": [
+      661,
+      462,
+      686,
+      472
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      689,
+      460,
+      736,
+      473
+     ],
+     "text": "life of",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      513,
+      473,
+      538,
+      485
+     ],
+     "text": "this",
+     "score": 1.0
+    },
+    {
+     "box": [
+      544,
+      472,
+      594,
+      486
+     ],
+     "text": "country",
+     "score": 1.0
+    },
+    {
+     "box": [
+      613,
+      472,
+      638,
+      484
+     ],
+     "text": "But",
+     "score": 1.0
+    },
+    {
+     "box": [
+      645,
+      471,
+      685,
+      485
+     ],
+     "text": "mines",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      692,
+      471,
+      736,
+      485
+     ],
+     "text": "remain",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      513,
+      485,
+      586,
+      495
+     ],
+     "text": "unattractive",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      612,
+      485,
+      633,
+      495
+     ],
+     "text": "an",
+     "score": 0.9954
+    },
+    {
+     "box": [
+      634,
+      483,
+      691,
+      496
+     ],
+     "text": "industry.",
+     "score": 0.9846
+    },
+    {
+     "box": [
+      701,
+      482,
+      736,
+      495
+     ],
+     "text": "Work",
+     "score": 1.0
+    },
+    {
+     "box": [
+      512,
+      494,
+      546,
+      508
+     ],
+     "text": "itself",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      558,
+      496,
+      569,
+      506
+     ],
+     "text": "is",
+     "score": 0.7588
+    },
+    {
+     "box": [
+      583,
+      493,
+      627,
+      508
+     ],
+     "text": "dismal;",
+     "score": 0.9911
+    },
+    {
+     "box": [
+      640,
+      494,
+      658,
+      507
+     ],
+     "text": "its",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      666,
+      491,
+      703,
+      508
+     ],
+     "text": "risks",
+     "score": 0.964
+    },
+    {
+     "box": [
+      708,
+      494,
+      736,
+      506
+     ],
+     "text": "are",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      512,
+      506,
+      552,
+      520
+     ],
+     "text": "great;",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      559,
+      507,
+      604,
+      518
+     ],
+     "text": "owners",
+     "score": 1.0
+    },
+    {
+     "box": [
+      608,
+      505,
+      642,
+      519
+     ],
+     "text": "have",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      646,
+      505,
+      707,
+      519
+     ],
+     "text": "for years",
+     "score": 0.9893
+    },
+    {
+     "box": [
+      705,
+      506,
+      735,
+      517
+     ],
+     "text": "bred",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      513,
+      520,
+      527,
+      528
+     ],
+     "text": "in",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      536,
+      518,
+      557,
+      529
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      565,
+      517,
+      643,
+      530
+     ],
+     "text": "mineworkers",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      649,
+      518,
+      671,
+      529
+     ],
+     "text": "a",
+     "score": 1.0
+    },
+    {
+     "box": [
+      666,
+      514,
+      714,
+      530
+     ],
+     "text": "feeling",
+     "score": 0.9826
+    },
+    {
+     "box": [
+      711,
+      517,
+      736,
+      528
+     ],
+     "text": "of",
+     "score": 0.9966
+    },
+    {
+     "box": [
+      512,
+      528,
+      562,
+      542
+     ],
+     "text": "hostility",
+     "score": 0.9501
+    },
+    {
+     "box": [
+      578,
+      529,
+      603,
+      540
+     ],
+     "text": "and",
+     "score": 1.0
+    },
+    {
+     "box": [
+      619,
+      529,
+      686,
+      540
+     ],
+     "text": "frustration;",
+     "score": 1.0
+    },
+    {
+     "box": [
+      703,
+      527,
+      736,
+      541
+     ],
+     "text": "food-",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      512,
+      540,
+      568,
+      553
+     ],
+     "text": "phortage,",
+     "score": 0.9434
+    },
+    {
+     "box": [
+      569,
+      540,
+      634,
+      553
+     ],
+     "text": "esnecially",
+     "score": 0.9965
+    },
+    {
+     "box": [
+      628,
+      539,
+      736,
+      552
+     ],
+     "text": "of fats, hits the",
+     "score": 0.996
+    },
+    {
+     "box": [
+      512,
+      550,
+      622,
+      564
+     ],
+     "text": "miner hawhen",
+     "score": 0.9802
+    },
+    {
+     "box": [
+      631,
+      550,
+      711,
+      564
+     ],
+     "text": "he needs all",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      712,
+      550,
+      735,
+      562
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      512,
+      562,
+      692,
+      575
+     ],
+     "text": "energy that nutrition can give;",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      688,
+      563,
+      735,
+      574
+     ],
+     "text": "and the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      513,
+      575,
+      557,
+      585
+     ],
+     "text": "impact",
+     "score": 1.0
+    },
+    {
+     "box": [
+      557,
+      575,
+      576,
+      585
+     ],
+     "text": "of",
+     "score": 1.0
+    },
+    {
+     "box": [
+      574,
+      575,
+      645,
+      585
+     ],
+     "text": "taxation on",
+     "score": 0.9597
+    },
+    {
+     "box": [
+      646,
+      574,
+      736,
+      586
+     ],
+     "text": "extra earnings",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      512,
+      585,
+      601,
+      598
+     ],
+     "text": "seem to many",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      599,
+      584,
+      644,
+      598
+     ],
+     "text": "to call",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      643,
+      584,
+      736,
+      597
+     ],
+     "text": "for effort quite",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      511,
+      596,
+      608,
+      608
+     ],
+     "text": "diaproportionate",
+     "score": 0.9501
+    },
+    {
+     "box": [
+      604,
+      595,
+      686,
+      608
+     ],
+     "text": "to the result.",
+     "score": 0.9995
+    }
+   ],
+   "text": "There is no doubt that the need of greater output per man in some of the vital industries of the country like coal and cotton; extra seventy-five million tons of coal hewn would make an overwhelming difference to the life of this country But mines remain unattractive an industry. Work itself is dismal; its risks are great; owners have for years bred in the mineworkers a feeling of hostility and frustration; foodphortage, esnecially of fats, hits the miner hawhen he needs all the energy that nutrition can give; and the impact of taxation on extra earnings seem to many to call for effort quite diaproportionate to the result.",
+   "ocr_score": 0.9887,
+   "slices": 1
+  },
+  {
+   "box": [
+    970.0,
+    456.1,
+    1195.5,
+    663.9
+   ],
+   "conf": 0.4195,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r012",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      983,
+      457,
+      1086,
+      470
+     ],
+     "text": "If anyone thinks",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      1082,
+      456,
+      1193,
+      469
+     ],
+     "text": "that these speech-",
+     "score": 0.9912
+    },
+    {
+     "box": [
+      971,
+      466,
+      1193,
+      481
+     ],
+     "text": "es from the labour benches exaggerat-",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      971,
+      479,
+      1195,
+      492
+     ],
+     "text": "ed the inadequacy of the employer's",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      971,
+      490,
+      1195,
+      504
+     ],
+     "text": "attitude, they ought to read the debate",
+     "score": 0.9924
+    },
+    {
+     "box": [
+      970,
+      500,
+      1194,
+      516
+     ],
+     "text": "also of the committee stage of the",
+     "score": 0.9921
+    },
+    {
+     "box": [
+      970,
+      512,
+      1092,
+      526
+     ],
+     "text": "Bill to Repeal the",
+     "score": 0.999
+    },
+    {
+     "box": [
+      1087,
+      513,
+      1194,
+      526
+     ],
+     "text": "Trade Union Law",
+     "score": 0.9964
+    },
+    {
+     "box": [
+      970,
+      522,
+      1124,
+      538
+     ],
+     "text": "Ame\u00f1dment Act of 1927.",
+     "score": 0.9772
+    },
+    {
+     "box": [
+      1133,
+      523,
+      1194,
+      537
+     ],
+     "text": "The Tory",
+     "score": 1.0
+    },
+    {
+     "box": [
+      970,
+      534,
+      1194,
+      550
+     ],
+     "text": "speeches in those debates are notable",
+     "score": 0.987
+    },
+    {
+     "box": [
+      971,
+      547,
+      1194,
+      560
+     ],
+     "text": "as an index/to the Tory mind. First",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      972,
+      560,
+      1009,
+      570
+     ],
+     "text": "they",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1008,
+      560,
+      1051,
+      570
+     ],
+     "text": "display",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1051,
+      560,
+      1091,
+      570
+     ],
+     "text": "their",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1105,
+      558,
+      1194,
+      571
+     ],
+     "text": "concealed dis-",
+     "score": 0.9966
+    },
+    {
+     "box": [
+      970,
+      568,
+      1056,
+      583
+     ],
+     "text": "like of Trade",
+     "score": 0.9761
+    },
+    {
+     "box": [
+      1055,
+      570,
+      1099,
+      581
+     ],
+     "text": "Unions",
+     "score": 0.9982
+    },
+    {
+     "box": [
+      1105,
+      569,
+      1194,
+      582
+     ],
+     "text": "in themselves,",
+     "score": 0.9975
+    },
+    {
+     "box": [
+      970,
+      580,
+      1158,
+      595
+     ],
+     "text": "which reveals what really. is",
+     "score": 0.9829
+    },
+    {
+     "box": [
+      1152,
+      581,
+      1194,
+      592
+     ],
+     "text": "behind",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      970,
+      590,
+      1194,
+      605
+     ],
+     "text": "the fair and kindly words they offered",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      971,
+      603,
+      1068,
+      617
+     ],
+     "text": "during the war.",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      1076,
+      603,
+      1193,
+      616
+     ],
+     "text": "Secondly, they sug-",
+     "score": 0.9907
+    },
+    {
+     "box": [
+      970,
+      614,
+      1040,
+      630
+     ],
+     "text": "gest that,",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      1036,
+      615,
+      1054,
+      627
+     ],
+     "text": "if",
+     "score": 0.8605
+    },
+    {
+     "box": [
+      1052,
+      615,
+      1195,
+      628
+     ],
+     "text": "they are really to be",
+     "score": 0.9734
+    },
+    {
+     "box": [
+      971,
+      627,
+      1011,
+      641
+     ],
+     "text": "Trag",
+     "score": 0.9071
+    },
+    {
+     "box": [
+      1006,
+      628,
+      1054,
+      639
+     ],
+     "text": "Uniona,",
+     "score": 0.9219
+    },
+    {
+     "box": [
+      1055,
+      627,
+      1195,
+      640
+     ],
+     "text": "they ought only to act",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      971,
+      639,
+      986,
+      650
+     ],
+     "text": "in",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1005,
+      638,
+      1038,
+      651
+     ],
+     "text": "\"nice\"",
+     "score": 0.9602
+    },
+    {
+     "box": [
+      1041,
+      637,
+      1194,
+      651
+     ],
+     "text": "way which does not em-",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      968,
+      646,
+      988,
+      665
+     ],
+     "text": "ba",
+     "score": 0.8484
+    },
+    {
+     "box": [
+      989,
+      647,
+      1195,
+      662
+     ],
+     "text": "ass employers or scabs and their",
+     "score": 0.9823
+    }
+   ],
+   "text": "If anyone thinks that these speeches from the labour benches exaggerated the inadequacy of the employer's attitude, they ought to read the debate also of the committee stage of the Bill to Repeal the Trade Union Law Ame\u00f1dment Act of 1927. The Tory speeches in those debates are notable as an index/to the Tory mind. First they display their concealed dislike of Trade Unions in themselves, which reveals what really. is behind the fair and kindly words they offered during the war. Secondly, they suggest that, if they are really to be Trag Uniona, they ought only to act in \"nice\" way which does not emba ass employers or scabs and their",
+   "ocr_score": 0.9807,
+   "slices": 1
+  },
+  {
+   "box": [
+    971.1,
+    430.7,
+    1103.1,
+    451.9
+   ],
+   "conf": 0.3402,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "section-title:0.32"
+   ],
+   "id": "r013",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      971,
+      430,
+      1100,
+      449
+     ],
+     "text": "The Tory Attitude",
+     "score": 0.9999
+    }
+   ],
+   "text": "The Tory Attitude",
+   "ocr_score": 0.9999,
+   "slices": 1
+  },
+  {
+   "box": [
+    970.7,
+    509.2,
+    1197.4,
+    967.4
+   ],
+   "conf": 0.9258,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r014",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      971,
+      503,
+      997,
+      514
+     ],
+     "text": "also",
+     "score": 0.9966
+    },
+    {
+     "box": [
+      1001,
+      504,
+      1016,
+      512
+     ],
+     "text": "of",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1019,
+      503,
+      1193,
+      514
+     ],
+     "text": "the committee stage of the",
+     "score": 0.9864
+    },
+    {
+     "box": [
+      973,
+      514,
+      996,
+      526
+     ],
+     "text": "Bill",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      994,
+      513,
+      1081,
+      527
+     ],
+     "text": "to Repeal the",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1087,
+      513,
+      1126,
+      527
+     ],
+     "text": "Trade",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1123,
+      514,
+      1193,
+      525
+     ],
+     "text": "Union Law",
+     "score": 0.9967
+    },
+    {
+     "box": [
+      970,
+      523,
+      1076,
+      538
+     ],
+     "text": "Ame\u00f1dment Act",
+     "score": 0.9241
+    },
+    {
+     "box": [
+      1072,
+      525,
+      1091,
+      536
+     ],
+     "text": "of",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1089,
+      523,
+      1123,
+      537
+     ],
+     "text": "1927.",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      1135,
+      525,
+      1191,
+      535
+     ],
+     "text": "The Tory",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      970,
+      532,
+      1126,
+      549
+     ],
+     "text": "speeches in those debates",
+     "score": 0.9878
+    },
+    {
+     "box": [
+      1122,
+      534,
+      1193,
+      548
+     ],
+     "text": "are notable",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      968,
+      544,
+      1066,
+      563
+     ],
+     "text": "as an index/to",
+     "score": 0.9952
+    },
+    {
+     "box": [
+      1064,
+      547,
+      1090,
+      559
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1087,
+      544,
+      1194,
+      561
+     ],
+     "text": "Tory mind. First",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      971,
+      558,
+      1008,
+      572
+     ],
+     "text": "they",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1008,
+      558,
+      1053,
+      573
+     ],
+     "text": "display",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1060,
+      558,
+      1091,
+      573
+     ],
+     "text": "their",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1104,
+      554,
+      1194,
+      573
+     ],
+     "text": "concealed dis-",
+     "score": 0.9829
+    },
+    {
+     "box": [
+      971,
+      570,
+      1056,
+      583
+     ],
+     "text": "like of Trade",
+     "score": 0.9956
+    },
+    {
+     "box": [
+      1056,
+      569,
+      1100,
+      583
+     ],
+     "text": "Unions",
+     "score": 0.9927
+    },
+    {
+     "box": [
+      1100,
+      569,
+      1193,
+      582
+     ],
+     "text": "in themselves,",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      973,
+      582,
+      1045,
+      593
+     ],
+     "text": "which revea",
+     "score": 0.9977
+    },
+    {
+     "box": [
+      1043,
+      582,
+      1054,
+      592
+     ],
+     "text": "ls",
+     "score": 0.9752
+    },
+    {
+     "box": [
+      1054,
+      580,
+      1091,
+      594
+     ],
+     "text": "what",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1087,
+      580,
+      1146,
+      594
+     ],
+     "text": "really. is",
+     "score": 0.9585
+    },
+    {
+     "box": [
+      1153,
+      579,
+      1194,
+      593
+     ],
+     "text": "behind",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      970,
+      590,
+      1046,
+      607
+     ],
+     "text": "the fair and",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1041,
+      591,
+      1087,
+      606
+     ],
+     "text": "kindly",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1082,
+      590,
+      1194,
+      604
+     ],
+     "text": "words they offered",
+     "score": 1.0
+    },
+    {
+     "box": [
+      971,
+      603,
+      1014,
+      618
+     ],
+     "text": "during",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      1012,
+      603,
+      1038,
+      618
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1037,
+      603,
+      1065,
+      618
+     ],
+     "text": "war",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1075,
+      601,
+      1193,
+      618
+     ],
+     "text": "Secondly, they sug-",
+     "score": 0.9913
+    },
+    {
+     "box": [
+      971,
+      613,
+      1001,
+      630
+     ],
+     "text": "gest",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      996,
+      615,
+      1033,
+      629
+     ],
+     "text": "that,",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      1037,
+      615,
+      1051,
+      628
+     ],
+     "text": "if",
+     "score": 0.8331
+    },
+    {
+     "box": [
+      1051,
+      612,
+      1086,
+      631
+     ],
+     "text": "they",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1084,
+      615,
+      1194,
+      628
+     ],
+     "text": "are really to be",
+     "score": 0.9842
+    },
+    {
+     "box": [
+      970,
+      626,
+      1009,
+      640
+     ],
+     "text": "Trag",
+     "score": 0.9172
+    },
+    {
+     "box": [
+      1007,
+      626,
+      1055,
+      640
+     ],
+     "text": "Unions,",
+     "score": 0.9058
+    },
+    {
+     "box": [
+      1056,
+      625,
+      1088,
+      640
+     ],
+     "text": "they",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1084,
+      626,
+      1194,
+      640
+     ],
+     "text": "ought only to act",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      971,
+      638,
+      986,
+      652
+     ],
+     "text": "in",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1003,
+      636,
+      1196,
+      653
+     ],
+     "text": "\"nice\" way which does not em-",
+     "score": 0.9959
+    },
+    {
+     "box": [
+      970,
+      649,
+      989,
+      662
+     ],
+     "text": "ba",
+     "score": 0.873
+    },
+    {
+     "box": [
+      993,
+      651,
+      1019,
+      662
+     ],
+     "text": ".ass",
+     "score": 0.8766
+    },
+    {
+     "box": [
+      1016,
+      649,
+      1194,
+      663
+     ],
+     "text": "employers or scabs and their",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      986,
+      661,
+      1021,
+      674
+     ],
+     "text": "nilles.",
+     "score": 0.9273
+    },
+    {
+     "box": [
+      1027,
+      659,
+      1094,
+      675
+     ],
+     "text": "Above all,",
+     "score": 0.9913
+    },
+    {
+     "box": [
+      978,
+      671,
+      1023,
+      685
+     ],
+     "text": "selation",
+     "score": 0.8799
+    },
+    {
+     "box": [
+      1022,
+      670,
+      1053,
+      685
+     ],
+     "text": "of",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1048,
+      670,
+      1087,
+      685
+     ],
+     "text": "Trade",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1133,
+      671,
+      1167,
+      685
+     ],
+     "text": "with",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1171,
+      672,
+      1193,
+      684
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      973,
+      683,
+      1016,
+      697
+     ],
+     "text": "Labour",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1016,
+      679,
+      1056,
+      699
+     ],
+     "text": "Party",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1065,
+      677,
+      1131,
+      700
+     ],
+     "text": "They are",
+     "score": 0.9713
+    },
+    {
+     "box": [
+      1135,
+      682,
+      1168,
+      697
+     ],
+     "text": "sure",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1166,
+      683,
+      1193,
+      695
+     ],
+     "text": "that",
+     "score": 1.0
+    },
+    {
+     "box": [
+      973,
+      695,
+      997,
+      707
+     ],
+     "text": "this",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      996,
+      695,
+      1016,
+      707
+     ],
+     "text": "1s",
+     "score": 0.9439
+    },
+    {
+     "box": [
+      1013,
+      695,
+      1029,
+      707
+     ],
+     "text": "a",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1085,
+      692,
+      1166,
+      710
+     ],
+     "text": "association.",
+     "score": 0.9971
+    },
+    {
+     "box": [
+      1159,
+      694,
+      1194,
+      709
+     ],
+     "text": "They",
+     "score": 1.0
+    },
+    {
+     "box": [
+      973,
+      707,
+      996,
+      718
+     ],
+     "text": "feel",
+     "score": 1.0
+    },
+    {
+     "box": [
+      993,
+      704,
+      1056,
+      720
+     ],
+     "text": "condent",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      1051,
+      705,
+      1085,
+      719
+     ],
+     "text": "that",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1082,
+      704,
+      1157,
+      720
+     ],
+     "text": "somehow it",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      1153,
+      702,
+      1194,
+      720
+     ],
+     "text": "is un-",
+     "score": 0.9947
+    },
+    {
+     "box": [
+      971,
+      716,
+      1054,
+      730
+     ],
+     "text": "natural; they",
+     "score": 0.9927
+    },
+    {
+     "box": [
+      1049,
+      715,
+      1109,
+      731
+     ],
+     "text": "speak as",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      1105,
+      715,
+      1151,
+      730
+     ],
+     "text": "though",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1151,
+      717,
+      1193,
+      728
+     ],
+     "text": "the ob-",
+     "score": 0.9945
+    },
+    {
+     "box": [
+      971,
+      726,
+      1017,
+      742
+     ],
+     "text": "vious",
+     "score": 0.9968
+    },
+    {
+     "box": [
+      1014,
+      727,
+      1065,
+      741
+     ],
+     "text": "spiritual",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      1107,
+      727,
+      1124,
+      741
+     ],
+     "text": "of",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1124,
+      728,
+      1149,
+      740
+     ],
+     "text": "Mr.",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      1154,
+      727,
+      1196,
+      741
+     ],
+     "text": "Sidney",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      973,
+      739,
+      1061,
+      753
+     ],
+     "text": "Hillman ought",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      1062,
+      738,
+      1091,
+      753
+     ],
+     "text": "to",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1103,
+      738,
+      1150,
+      753
+     ],
+     "text": "in the",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      1156,
+      738,
+      1196,
+      753
+     ],
+     "text": "Union",
+     "score": 1.0
+    },
+    {
+     "box": [
+      971,
+      751,
+      1019,
+      764
+     ],
+     "text": "League",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1017,
+      751,
+      1051,
+      764
+     ],
+     "text": "Club.",
+     "score": 0.9972
+    },
+    {
+     "box": [
+      1060,
+      750,
+      1100,
+      764
+     ],
+     "text": "They",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1093,
+      749,
+      1196,
+      765
+     ],
+     "text": "cannot even un-",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      973,
+      763,
+      1026,
+      774
+     ],
+     "text": "derstand",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1020,
+      759,
+      1056,
+      777
+     ],
+     "text": "why",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1051,
+      761,
+      1114,
+      778
+     ],
+     "text": "after the",
+     "score": 0.9979
+    },
+    {
+     "box": [
+      1107,
+      759,
+      1197,
+      778
+     ],
+     "text": "general strike",
+     "score": 0.9982
+    },
+    {
+     "box": [
+      970,
+      773,
+      1023,
+      787
+     ],
+     "text": "of 1926,",
+     "score": 0.9761
+    },
+    {
+     "box": [
+      1022,
+      773,
+      1075,
+      787
+     ],
+     "text": "millions",
+     "score": 0.9979
+    },
+    {
+     "box": [
+      1081,
+      769,
+      1139,
+      791
+     ],
+     "text": "of trade",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      1139,
+      772,
+      1197,
+      789
+     ],
+     "text": "unionists",
+     "score": 1.0
+    },
+    {
+     "box": [
+      971,
+      785,
+      1051,
+      799
+     ],
+     "text": "felt outraged",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1050,
+      786,
+      1074,
+      798
+     ],
+     "text": "by",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1071,
+      784,
+      1095,
+      799
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1122,
+      785,
+      1139,
+      798
+     ],
+     "text": "of",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1138,
+      783,
+      1197,
+      800
+     ],
+     "text": "1927 and",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      970,
+      795,
+      1048,
+      811
+     ],
+     "text": "regarded its",
+     "score": 0.9747
+    },
+    {
+     "box": [
+      1053,
+      791,
+      1096,
+      812
+     ],
+     "text": "repeal",
+     "score": 0.8611
+    },
+    {
+     "box": [
+      1137,
+      795,
+      1197,
+      811
+     ],
+     "text": "necessary",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      973,
+      809,
+      1023,
+      820
+     ],
+     "text": "measure",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      1024,
+      809,
+      1042,
+      821
+     ],
+     "text": "of",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1038,
+      805,
+      1085,
+      823
+     ],
+     "text": "justice.",
+     "score": 0.9978
+    },
+    {
+     "box": [
+      1140,
+      806,
+      1197,
+      822
+     ],
+     "text": "least in-",
+     "score": 0.9926
+    },
+    {
+     "box": [
+      973,
+      819,
+      1026,
+      833
+     ],
+     "text": "teresting",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      1024,
+      818,
+      1054,
+      834
+     ],
+     "text": "has",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      1050,
+      816,
+      1087,
+      835
+     ],
+     "text": "been",
+     "score": 0.9555
+    },
+    {
+     "box": [
+      1137,
+      815,
+      1196,
+      832
+     ],
+     "text": "that few",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      971,
+      830,
+      1026,
+      844
+     ],
+     "text": "business",
+     "score": 0.9573
+    },
+    {
+     "box": [
+      1024,
+      831,
+      1051,
+      843
+     ],
+     "text": "men",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1050,
+      829,
+      1075,
+      844
+     ],
+     "text": "on",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1126,
+      829,
+      1174,
+      844
+     ],
+     "text": "side of",
+     "score": 0.9944
+    },
+    {
+     "box": [
+      1170,
+      831,
+      1196,
+      843
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      970,
+      839,
+      1048,
+      858
+     ],
+     "text": "House could",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1042,
+      841,
+      1078,
+      855
+     ],
+     "text": "even",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1071,
+      839,
+      1126,
+      856
+     ],
+     "text": "attempt",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      1124,
+      841,
+      1142,
+      855
+     ],
+     "text": "to",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1139,
+      841,
+      1197,
+      855
+     ],
+     "text": "state the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      973,
+      855,
+      1015,
+      865
+     ],
+     "text": "issues;",
+     "score": 0.9005
+    },
+    {
+     "box": [
+      1013,
+      853,
+      1046,
+      866
+     ],
+     "text": "they",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1042,
+      853,
+      1124,
+      866
+     ],
+     "text": "had to leave",
+     "score": 0.9756
+    },
+    {
+     "box": [
+      1120,
+      852,
+      1170,
+      866
+     ],
+     "text": "that to",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1164,
+      853,
+      1196,
+      866
+     ],
+     "text": "law-",
+     "score": 0.9663
+    },
+    {
+     "box": [
+      973,
+      864,
+      1037,
+      878
+     ],
+     "text": "yers who,",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      1031,
+      863,
+      1106,
+      880
+     ],
+     "text": "as always,",
+     "score": 0.9936
+    },
+    {
+     "box": [
+      1100,
+      862,
+      1197,
+      880
+     ],
+     "text": "were willing to",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      971,
+      876,
+      1027,
+      890
+     ],
+     "text": "speak to",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1020,
+      874,
+      1061,
+      891
+     ],
+     "text": "their",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1063,
+      875,
+      1103,
+      890
+     ],
+     "text": "briefs",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      1100,
+      874,
+      1197,
+      891
+     ],
+     "text": "and prove how",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      971,
+      886,
+      1037,
+      903
+     ],
+     "text": "rare it is",
+     "score": 0.9635
+    },
+    {
+     "box": [
+      1030,
+      887,
+      1059,
+      903
+     ],
+     "text": "for",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1074,
+      886,
+      1123,
+      903
+     ],
+     "text": "lawyer",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1117,
+      887,
+      1196,
+      901
+     ],
+     "text": "to take his",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1135,
+      899,
+      1162,
+      910
+     ],
+     "text": "side.",
+     "score": 0.9365
+    },
+    {
+     "box": [
+      1175,
+      900,
+      1194,
+      910
+     ],
+     "text": "On",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      973,
+      909,
+      1024,
+      924
+     ],
+     "text": "nothing",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1117,
+      906,
+      1197,
+      924
+     ],
+     "text": "Party speak",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      1035,
+      919,
+      1061,
+      936
+     ],
+     "text": "for",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1060,
+      918,
+      1116,
+      936
+     ],
+     "text": "business",
+     "score": 0.9956
+    },
+    {
+     "box": [
+      1118,
+      920,
+      1197,
+      934
+     ],
+     "text": "men of this",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      970,
+      930,
+      1021,
+      949
+     ],
+     "text": "country",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1019,
+      932,
+      1037,
+      945
+     ],
+     "text": "as",
+     "score": 0.5831
+    },
+    {
+     "box": [
+      1035,
+      931,
+      1074,
+      946
+     ],
+     "text": "in its",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1069,
+      929,
+      1113,
+      946
+     ],
+     "text": "desire",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      1110,
+      933,
+      1128,
+      944
+     ],
+     "text": "to",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1125,
+      933,
+      1194,
+      944
+     ],
+     "text": "keep Trade",
+     "score": 0.9975
+    },
+    {
+     "box": [
+      973,
+      942,
+      1016,
+      956
+     ],
+     "text": "Unions",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1018,
+      943,
+      1034,
+      955
+     ],
+     "text": "in",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1048,
+      943,
+      1076,
+      957
+     ],
+     "text": "posi",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      1070,
+      943,
+      1104,
+      956
+     ],
+     "text": "ition",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      1098,
+      943,
+      1143,
+      956
+     ],
+     "text": "where",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1139,
+      945,
+      1194,
+      955
+     ],
+     "text": "they can",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      969,
+      951,
+      1048,
+      970
+     ],
+     "text": "be regarded",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      1047,
+      954,
+      1064,
+      967
+     ],
+     "text": "as",
+     "score": 0.991
+    },
+    {
+     "box": [
+      1063,
+      954,
+      1075,
+      966
+     ],
+     "text": "c",
+     "score": 0.1417
+    },
+    {
+     "box": [
+      1071,
+      954,
+      1101,
+      967
+     ],
+     "text": "'safe'",
+     "score": 0.9975
+    }
+   ],
+   "text": "also of the committee stage of the Bill to Repeal the Trade Union Law Ame\u00f1dment Act of 1927. The Tory speeches in those debates are notable as an index/to the Tory mind. First they display their concealed dislike of Trade Unions in themselves, which revea ls what really. is behind the fair and kindly words they offered during the war Secondly, they suggest that, if they are really to be Trag Unions, they ought only to act in \"nice\" way which does not emba .ass employers or scabs and their nilles. Above all, selation of Trade with the Labour Party They are sure that this 1s a association. They feel condent that somehow it is unnatural; they speak as though the obvious spiritual of Mr. Sidney Hillman ought to in the Union League Club. They cannot even understand why after the general strike of 1926, millions of trade unionists felt outraged by the of 1927 and regarded its repeal necessary measure of justice. least interesting has been that few business men on side of the House could even attempt to state the issues; they had to leave that to lawyers who, as always, were willing to speak to their briefs and prove how rare it is for lawyer to take his side. On nothing Party speak for business men of this country as in its desire to keep Trade Unions in posi ition where they can be regarded as c 'safe'",
+   "ocr_score": 0.9812,
+   "slices": 1
+  },
+  {
+   "box": [
+    741.5,
+    579.6,
+    968.6,
+    1094.2
+   ],
+   "conf": 0.9514,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r015",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      741,
+      573,
+      938,
+      582
+     ],
+     "text": "demanding miuch better conditions",
+     "score": 0.9611
+    },
+    {
+     "box": [
+      754,
+      579,
+      964,
+      593
+     ],
+     "text": "But Mr. Lyttleton and his like ought",
+     "score": 0.986
+    },
+    {
+     "box": [
+      742,
+      592,
+      964,
+      605
+     ],
+     "text": "to go further. They ought to ask them-",
+     "score": 0.9978
+    },
+    {
+     "box": [
+      740,
+      602,
+      965,
+      616
+     ],
+     "text": "selves what it is that makes members",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      741,
+      614,
+      964,
+      628
+     ],
+     "text": "like Mr, Lee of Manchester who speak of",
+     "score": 0.9979
+    },
+    {
+     "box": [
+      741,
+      625,
+      963,
+      639
+     ],
+     "text": "employers as a class whose main con-",
+     "score": 0.9973
+    },
+    {
+     "box": [
+      741,
+      637,
+      963,
+      650
+     ],
+     "text": "cern about the introduction of machi-",
+     "score": 0.9806
+    },
+    {
+     "box": [
+      741,
+      647,
+      962,
+      660
+     ],
+     "text": "nery is the chance it gives them to re-",
+     "score": 0.9778
+    },
+    {
+     "box": [
+      741,
+      659,
+      965,
+      673
+     ],
+     "text": "duce the status of workers' order and",
+     "score": 0.9838
+    },
+    {
+     "box": [
+      742,
+      671,
+      965,
+      684
+     ],
+     "text": "pay them a lower wage. Mr. Lee righ-",
+     "score": 0.9968
+    },
+    {
+     "box": [
+      742,
+      682,
+      965,
+      695
+     ],
+     "text": "tly insisted that great incentive pro",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      741,
+      693,
+      941,
+      707
+     ],
+     "text": "duces great response; that was the",
+     "score": 0.989
+    },
+    {
+     "box": [
+      740,
+      703,
+      937,
+      718
+     ],
+     "text": "rit of the historic Dinkirk effort.",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      942,
+      707,
+      964,
+      715
+     ],
+     "text": "but",
+     "score": 0.9468
+    },
+    {
+     "box": [
+      742,
+      716,
+      965,
+      729
+     ],
+     "text": "there is not going to be that response,",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      741,
+      727,
+      965,
+      741
+     ],
+     "text": "if its main result is as now large scale",
+     "score": 0.988
+    },
+    {
+     "box": [
+      742,
+      740,
+      845,
+      750
+     ],
+     "text": "determination on",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      841,
+      740,
+      963,
+      750
+     ],
+     "text": "the part of the com-",
+     "score": 0.9904
+    },
+    {
+     "box": [
+      742,
+      750,
+      963,
+      763
+     ],
+     "text": "pany directors to put up dividend ins-",
+     "score": 0.9974
+    },
+    {
+     "box": [
+      742,
+      761,
+      851,
+      775
+     ],
+     "text": "tead of thinking",
+     "score": 0.9962
+    },
+    {
+     "box": [
+      846,
+      762,
+      922,
+      773
+     ],
+     "text": "howtheir",
+     "score": 1.0
+    },
+    {
+     "box": [
+      924,
+      762,
+      965,
+      773
+     ],
+     "text": "capital",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      744,
+      774,
+      965,
+      784
+     ],
+     "text": "which thus eats away can be used to",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      742,
+      785,
+      965,
+      795
+     ],
+     "text": "improve the equipment of a plant and",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      742,
+      794,
+      965,
+      808
+     ],
+     "text": "endow research. And I should ilke to",
+     "score": 0.9865
+    },
+    {
+     "box": [
+      742,
+      806,
+      965,
+      819
+     ],
+     "text": "hear the argument between Mr. Lyt-",
+     "score": 0.9952
+    },
+    {
+     "box": [
+      742,
+      817,
+      964,
+      830
+     ],
+     "text": "tleton and the Trade Union official Mr.",
+     "score": 0.9967
+    },
+    {
+     "box": [
+      742,
+      828,
+      967,
+      842
+     ],
+     "text": "Edward Porter of Warrington who in",
+     "score": 1.0
+    },
+    {
+     "box": [
+      741,
+      839,
+      965,
+      854
+     ],
+     "text": "his maiden speech said forthrightly",
+     "score": 0.9973
+    },
+    {
+     "box": [
+      742,
+      851,
+      836,
+      864
+     ],
+     "text": "that \"he had",
+     "score": 0.9593
+    },
+    {
+     "box": [
+      837,
+      850,
+      967,
+      865
+     ],
+     "text": "yet to find a group",
+     "score": 0.9975
+    },
+    {
+     "box": [
+      745,
+      864,
+      758,
+      874
+     ],
+     "text": "of",
+     "score": 1.0
+    },
+    {
+     "box": [
+      770,
+      864,
+      832,
+      875
+     ],
+     "text": "employers",
+     "score": 1.0
+    },
+    {
+     "box": [
+      842,
+      863,
+      873,
+      875
+     ],
+     "text": "who",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      887,
+      864,
+      910,
+      876
+     ],
+     "text": "are",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      923,
+      864,
+      965,
+      875
+     ],
+     "text": "sincere",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      742,
+      874,
+      965,
+      887
+     ],
+     "text": "for the welfare of their work people.\"",
+     "score": 0.9957
+    },
+    {
+     "box": [
+      742,
+      885,
+      862,
+      898
+     ],
+     "text": "He told with great",
+     "score": 0.979
+    },
+    {
+     "box": [
+      868,
+      886,
+      965,
+      899
+     ],
+     "text": "vigour and em-",
+     "score": 0.9979
+    },
+    {
+     "box": [
+      742,
+      896,
+      859,
+      910
+     ],
+     "text": "phasis how in the",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      860,
+      897,
+      908,
+      909
+     ],
+     "text": "growth",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      907,
+      898,
+      964,
+      909
+     ],
+     "text": "of indus-",
+     "score": 0.9767
+    },
+    {
+     "box": [
+      742,
+      908,
+      859,
+      921
+     ],
+     "text": "trial amalgamation",
+     "score": 0.9807
+    },
+    {
+     "box": [
+      868,
+      909,
+      905,
+      920
+     ],
+     "text": "there",
+     "score": 1.0
+    },
+    {
+     "box": [
+      906,
+      910,
+      965,
+      921
+     ],
+     "text": "is always",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      741,
+      919,
+      967,
+      932
+     ],
+     "text": "compensation for displaced directors",
+     "score": 0.9919
+    },
+    {
+     "box": [
+      741,
+      930,
+      967,
+      944
+     ],
+     "text": "but never compensation for displaced",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      742,
+      943,
+      794,
+      954
+     ],
+     "text": "workers.",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      804,
+      943,
+      864,
+      954
+     ],
+     "text": "He spoke",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      874,
+      943,
+      893,
+      954
+     ],
+     "text": "of",
+     "score": 1.0
+    },
+    {
+     "box": [
+      886,
+      940,
+      965,
+      956
+     ],
+     "text": "the building",
+     "score": 0.9633
+    },
+    {
+     "box": [
+      742,
+      954,
+      793,
+      965
+     ],
+     "text": "industry",
+     "score": 0.9909
+    },
+    {
+     "box": [
+      795,
+      953,
+      967,
+      966
+     ],
+     "text": "where provision of amenities",
+     "score": 0.9894
+    },
+    {
+     "box": [
+      744,
+      965,
+      793,
+      976
+     ],
+     "text": "is never",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      795,
+      963,
+      917,
+      976
+     ],
+     "text": "even thought of by",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      917,
+      966,
+      964,
+      976
+     ],
+     "text": "employ-",
+     "score": 0.9628
+    },
+    {
+     "box": [
+      744,
+      976,
+      794,
+      988
+     ],
+     "text": "ers and",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      788,
+      974,
+      967,
+      990
+     ],
+     "text": "is: unlikely to be considered",
+     "score": 0.9815
+    },
+    {
+     "box": [
+      741,
+      986,
+      967,
+      1001
+     ],
+     "text": "except under compulsion from govern-",
+     "score": 0.9967
+    },
+    {
+     "box": [
+      744,
+      999,
+      785,
+      1010
+     ],
+     "text": "ment.",
+     "score": 0.9955
+    },
+    {
+     "box": [
+      784,
+      997,
+      967,
+      1013
+     ],
+     "text": "He said with bitter convietion",
+     "score": 0.9674
+    },
+    {
+     "box": [
+      742,
+      1010,
+      967,
+      1024
+     ],
+     "text": "born of long years of experience that",
+     "score": 0.98
+    },
+    {
+     "box": [
+      742,
+      1022,
+      965,
+      1035
+     ],
+     "text": "everything trade untons have obtained",
+     "score": 0.9848
+    },
+    {
+     "box": [
+      740,
+      1031,
+      915,
+      1047
+     ],
+     "text": "for workers from employers",
+     "score": 0.9963
+    },
+    {
+     "box": [
+      910,
+      1034,
+      965,
+      1044
+     ],
+     "text": "has been",
+     "score": 0.9964
+    },
+    {
+     "box": [
+      744,
+      1045,
+      815,
+      1057
+     ],
+     "text": "forced from",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      813,
+      1045,
+      836,
+      1057
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      833,
+      1045,
+      873,
+      1057
+     ],
+     "text": "latter.",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      881,
+      1045,
+      911,
+      1057
+     ],
+     "text": "That",
+     "score": 1.0
+    },
+    {
+     "box": [
+      910,
+      1045,
+      964,
+      1057
+     ],
+     "text": "was why,",
+     "score": 0.9714
+    },
+    {
+     "box": [
+      744,
+      1057,
+      782,
+      1068
+     ],
+     "text": "as he",
+     "score": 0.9951
+    },
+    {
+     "box": [
+      779,
+      1057,
+      828,
+      1068
+     ],
+     "text": "rightly",
+     "score": 1.0
+    },
+    {
+     "box": [
+      834,
+      1057,
+      881,
+      1068
+     ],
+     "text": "insisted,",
+     "score": 0.979
+    },
+    {
+     "box": [
+      887,
+      1057,
+      910,
+      1068
+     ],
+     "text": "the",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      914,
+      1057,
+      964,
+      1068
+     ],
+     "text": "essential",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      744,
+      1068,
+      776,
+      1079
+     ],
+     "text": "work",
+     "score": 1.0
+    },
+    {
+     "box": [
+      777,
+      1068,
+      802,
+      1079
+     ],
+     "text": "and",
+     "score": 1.0
+    },
+    {
+     "box": [
+      802,
+      1067,
+      878,
+      1081
+     ],
+     "text": "order which",
+     "score": 1.0
+    },
+    {
+     "box": [
+      878,
+      1068,
+      904,
+      1079
+     ],
+     "text": "tied",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      906,
+      1067,
+      965,
+      1081
+     ],
+     "text": "the work-",
+     "score": 0.9938
+    },
+    {
+     "box": [
+      742,
+      1079,
+      780,
+      1091
+     ],
+     "text": "er to",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      779,
+      1078,
+      802,
+      1091
+     ],
+     "text": "his",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      804,
+      1078,
+      855,
+      1093
+     ],
+     "text": "or her",
+     "score": 0.9922
+    },
+    {
+     "box": [
+      849,
+      1079,
+      877,
+      1092
+     ],
+     "text": "job",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      874,
+      1078,
+      906,
+      1093
+     ],
+     "text": "was",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      907,
+      1078,
+      967,
+      1093
+     ],
+     "text": "necessary",
+     "score": 0.9988
+    }
+   ],
+   "text": "demanding miuch better conditions But Mr. Lyttleton and his like ought to go further. They ought to ask themselves what it is that makes members like Mr, Lee of Manchester who speak of employers as a class whose main concern about the introduction of machinery is the chance it gives them to reduce the status of workers' order and pay them a lower wage. Mr. Lee rightly insisted that great incentive pro duces great response; that was the rit of the historic Dinkirk effort. but there is not going to be that response, if its main result is as now large scale determination on the part of the company directors to put up dividend instead of thinking howtheir capital which thus eats away can be used to improve the equipment of a plant and endow research. And I should ilke to hear the argument between Mr. Lyttleton and the Trade Union official Mr. Edward Porter of Warrington who in his maiden speech said forthrightly that \"he had yet to find a group of employers who are sincere for the welfare of their work people.\" He told with great vigour and emphasis how in the growth of industrial amalgamation there is always compensation for displaced directors but never compensation for displaced workers. He spoke of the building industry where provision of amenities is never even thought of by employers and is: unlikely to be considered except under compulsion from government. He said with bitter convietion born of long years of experience that everything trade untons have obtained for workers from employers has been forced from the latter. That was why, as he rightly insisted, the essential work and order which tied the worker to his or her job was necessary",
+   "ocr_score": 0.9925,
+   "slices": 1
+  },
+  {
+   "box": [
+    512.1,
+    608.1,
+    737.7,
+    960.2
+   ],
+   "conf": 0.9546,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r016",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      526,
+      609,
+      568,
+      621
+     ],
+     "text": "Mining",
+     "score": 1.0
+    },
+    {
+     "box": [
+      575,
+      609,
+      594,
+      621
+     ],
+     "text": "1s,",
+     "score": 0.7473
+    },
+    {
+     "box": [
+      620,
+      609,
+      654,
+      621
+     ],
+     "text": "think,",
+     "score": 0.9805
+    },
+    {
+     "box": [
+      665,
+      610,
+      676,
+      620
+     ],
+     "text": "a",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      685,
+      609,
+      735,
+      621
+     ],
+     "text": "supreme",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      513,
+      620,
+      736,
+      633
+     ],
+     "text": "illustration of what has gone wrong",
+     "score": 0.9947
+    },
+    {
+     "box": [
+      514,
+      633,
+      527,
+      642
+     ],
+     "text": "in",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      540,
+      632,
+      561,
+      643
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      574,
+      630,
+      616,
+      644
+     ],
+     "text": "British",
+     "score": 1.0
+    },
+    {
+     "box": [
+      629,
+      632,
+      684,
+      643
+     ],
+     "text": "industrial",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      696,
+      632,
+      732,
+      643
+     ],
+     "text": "scene.",
+     "score": 0.9975
+    },
+    {
+     "box": [
+      514,
+      643,
+      565,
+      655
+     ],
+     "text": "Business",
+     "score": 0.9932
+    },
+    {
+     "box": [
+      572,
+      643,
+      600,
+      655
+     ],
+     "text": "men",
+     "score": 1.0
+    },
+    {
+     "box": [
+      609,
+      643,
+      640,
+      655
+     ],
+     "text": "have",
+     "score": 1.0
+    },
+    {
+     "box": [
+      645,
+      643,
+      684,
+      654
+     ],
+     "text": "been",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      682,
+      643,
+      708,
+      655
+     ],
+     "text": "so",
+     "score": 0.8021
+    },
+    {
+     "box": [
+      705,
+      643,
+      735,
+      655
+     ],
+     "text": "long",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      513,
+      655,
+      580,
+      666
+     ],
+     "text": "accustomed",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      600,
+      654,
+      709,
+      667
+     ],
+     "text": "of course there",
+     "score": 0.9937
+    },
+    {
+     "box": [
+      706,
+      655,
+      735,
+      665
+     ],
+     "text": "are",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      513,
+      665,
+      620,
+      679
+     ],
+     "text": "notable exceptions",
+     "score": 0.99
+    },
+    {
+     "box": [
+      637,
+      664,
+      735,
+      677
+     ],
+     "text": "to think of wor-",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      513,
+      677,
+      567,
+      689
+     ],
+     "text": "kers as",
+     "score": 0.966
+    },
+    {
+     "box": [
+      575,
+      679,
+      598,
+      687
+     ],
+     "text": "no",
+     "score": 1.0
+    },
+    {
+     "box": [
+      597,
+      677,
+      633,
+      689
+     ],
+     "text": "more",
+     "score": 1.0
+    },
+    {
+     "box": [
+      633,
+      675,
+      736,
+      689
+     ],
+     "text": "than adjuncta to",
+     "score": 0.9801
+    },
+    {
+     "box": [
+      513,
+      687,
+      735,
+      700
+     ],
+     "text": "the actual machinery of a mine or fae-",
+     "score": 0.9929
+    },
+    {
+     "box": [
+      513,
+      698,
+      735,
+      712
+     ],
+     "text": "tory, that it comes to them as a sur-",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      513,
+      710,
+      736,
+      723
+     ],
+     "text": "prise when they do not automatically",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      513,
+      722,
+      595,
+      734
+     ],
+     "text": "receive loyal",
+     "score": 0.9945
+    },
+    {
+     "box": [
+      591,
+      721,
+      736,
+      734
+     ],
+     "text": "devotion of those whom",
+     "score": 0.9813
+    },
+    {
+     "box": [
+      513,
+      732,
+      736,
+      746
+     ],
+     "text": "they have for long exploited. No one",
+     "score": 0.9953
+    },
+    {
+     "box": [
+      513,
+      745,
+      584,
+      755
+     ],
+     "text": "couldread",
+     "score": 1.0
+    },
+    {
+     "box": [
+      593,
+      744,
+      617,
+      755
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      620,
+      742,
+      735,
+      757
+     ],
+     "text": "speech of Mr. Oli-",
+     "score": 0.9878
+    },
+    {
+     "box": [
+      514,
+      755,
+      594,
+      766
+     ],
+     "text": "ver Lyttleton,",
+     "score": 0.9661
+    },
+    {
+     "box": [
+      591,
+      754,
+      735,
+      767
+     ],
+     "text": "late Minister of Produc-",
+     "score": 0.9869
+    },
+    {
+     "box": [
+      514,
+      765,
+      580,
+      777
+     ],
+     "text": "tion in Mr",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      592,
+      765,
+      735,
+      779
+     ],
+     "text": "Churchill's government,",
+     "score": 0.994
+    },
+    {
+     "box": [
+      513,
+      777,
+      736,
+      790
+     ],
+     "text": "without seeing how helplessly unable",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      513,
+      787,
+      735,
+      801
+     ],
+     "text": "he is to understand the psychology of",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      514,
+      801,
+      592,
+      812
+     ],
+     "text": "the worker.",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      593,
+      801,
+      735,
+      811
+     ],
+     "text": "He really seemed to be-",
+     "score": 0.9922
+    },
+    {
+     "box": [
+      512,
+      811,
+      736,
+      824
+     ],
+     "text": "lieve that if only controls were taken",
+     "score": 0.993
+    },
+    {
+     "box": [
+      513,
+      822,
+      736,
+      836
+     ],
+     "text": "off and nationalisation postponed, it",
+     "score": 0.9896
+    },
+    {
+     "box": [
+      514,
+      835,
+      629,
+      845
+     ],
+     "text": "would be possible.",
+     "score": 0.9718
+    },
+    {
+     "box": [
+      623,
+      834,
+      736,
+      847
+     ],
+     "text": "granted the aboli-",
+     "score": 0.9787
+    },
+    {
+     "box": [
+      513,
+      844,
+      623,
+      857
+     ],
+     "text": "tion of the excess",
+     "score": 0.9818
+    },
+    {
+     "box": [
+      624,
+      846,
+      736,
+      856
+     ],
+     "text": "profits tax, to get",
+     "score": 0.9557
+    },
+    {
+     "box": [
+      513,
+      855,
+      619,
+      869
+     ],
+     "text": "back speedily to",
+     "score": 0.9826
+    },
+    {
+     "box": [
+      624,
+      857,
+      735,
+      868
+     ],
+     "text": "the good old days.",
+     "score": 0.9772
+    },
+    {
+     "box": [
+      512,
+      866,
+      737,
+      881
+     ],
+     "text": "That we are living in a new world in",
+     "score": 0.9884
+    },
+    {
+     "box": [
+      513,
+      878,
+      736,
+      892
+     ],
+     "text": "which most of Mr. Lyttleton's assupm-",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      513,
+      889,
+      692,
+      903
+     ],
+     "text": "tions are devoid of meaning,",
+     "score": 0.9758
+    },
+    {
+     "box": [
+      701,
+      891,
+      736,
+      902
+     ],
+     "text": "never",
+     "score": 1.0
+    },
+    {
+     "box": [
+      512,
+      901,
+      737,
+      914
+     ],
+     "text": "seemed to cross his mind. He evident-",
+     "score": 0.999
+    },
+    {
+     "box": [
+      512,
+      910,
+      736,
+      926
+     ],
+     "text": "ly thought of business men as a group",
+     "score": 0.9948
+    },
+    {
+     "box": [
+      514,
+      924,
+      583,
+      935
+     ],
+     "text": "of vigorous",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      589,
+      924,
+      659,
+      935
+     ],
+     "text": "Elizabethan",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      667,
+      925,
+      736,
+      935
+     ],
+     "text": "adventurers",
+     "score": 0.985
+    },
+    {
+     "box": [
+      514,
+      935,
+      582,
+      946
+     ],
+     "text": "yearning to",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      581,
+      936,
+      669,
+      946
+     ],
+     "text": "set out on an",
+     "score": 0.999
+    },
+    {
+     "box": [
+      668,
+      936,
+      736,
+      946
+     ],
+     "text": "adventurous",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      514,
+      946,
+      577,
+      958
+     ],
+     "text": "voyage to",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      573,
+      945,
+      667,
+      959
+     ],
+     "text": "unknown lands.",
+     "score": 0.9999
+    }
+   ],
+   "text": "Mining 1s, think, a supreme illustration of what has gone wrong in the British industrial scene. Business men have been so long accustomed of course there are notable exceptions to think of workers as no more than adjuncta to the actual machinery of a mine or faetory, that it comes to them as a surprise when they do not automatically receive loyal devotion of those whom they have for long exploited. No one couldread the speech of Mr. Oliver Lyttleton, late Minister of Production in Mr Churchill's government, without seeing how helplessly unable he is to understand the psychology of the worker. He really seemed to believe that if only controls were taken off and nationalisation postponed, it would be possible. granted the abolition of the excess profits tax, to get back speedily to the good old days. That we are living in a new world in which most of Mr. Lyttleton's assupmtions are devoid of meaning, never seemed to cross his mind. He evidently thought of business men as a group of vigorous Elizabethan adventurers yearning to set out on an adventurous voyage to unknown lands.",
+   "ocr_score": 0.9861,
+   "slices": 1
+  },
+  {
+   "box": [
+    60.7,
+    732.3,
+    502.5,
+    1320.1
+   ],
+   "conf": 0.9341,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r017",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      309,
+      848,
+      473,
+      862
+     ],
+     "text": "When speaking about \"Oatine\"",
+     "score": 0.9924
+    },
+    {
+     "box": [
+      353,
+      863,
+      432,
+      877
+     ],
+     "text": "KANAN DEBI,",
+     "score": 0.9843
+    },
+    {
+     "box": [
+      308,
+      881,
+      475,
+      895
+     ],
+     "text": "the beautiful and talented film",
+     "score": 0.9598
+    },
+    {
+     "box": [
+      308,
+      894,
+      475,
+      908
+     ],
+     "text": "Star of India, rightly remarked-",
+     "score": 0.9812
+    },
+    {
+     "box": [
+      323,
+      907,
+      464,
+      919
+     ],
+     "text": "\"pleasantest and most satis-",
+     "score": 0.9965
+    },
+    {
+     "box": [
+      318,
+      915,
+      465,
+      933
+     ],
+     "text": "factory for Improving the",
+     "score": 0.9934
+    },
+    {
+     "box": [
+      320,
+      929,
+      386,
+      943
+     ],
+     "text": "complexion\"",
+     "score": 0.9924
+    },
+    {
+     "box": [
+      308,
+      947,
+      430,
+      961
+     ],
+     "text": "Read what she writes",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      205,
+      1093,
+      476,
+      1112
+     ],
+     "text": "Of all the coilet creams that I have used, I unhesi-",
+     "score": 0.9266
+    },
+    {
+     "box": [
+      205,
+      1112,
+      477,
+      1131
+     ],
+     "text": "tatingly prafer Oatine Cream as being the",
+     "score": 0.994
+    },
+    {
+     "box": [
+      205,
+      1132,
+      476,
+      1148
+     ],
+     "text": "pleasantest and most satisfactory for Improving the",
+     "score": 0.9819
+    },
+    {
+     "box": [
+      207,
+      1150,
+      270,
+      1164
+     ],
+     "text": "complexion.",
+     "score": 0.9743
+    },
+    {
+     "box": [
+      317,
+      1153,
+      458,
+      1191
+     ],
+     "text": "Kanan Dri",
+     "score": 0.8237
+    },
+    {
+     "box": [
+      188,
+      1189,
+      494,
+      1268
+     ],
+     "text": "Oatine",
+     "score": 1.0
+    },
+    {
+     "box": [
+      188,
+      1263,
+      490,
+      1299
+     ],
+     "text": "SNOWor DAY. CREAMr NIGHT",
+     "score": 0.8883
+    }
+   ],
+   "text": "When speaking about \"Oatine\" KANAN DEBI, the beautiful and talented film Star of India, rightly remarked- \"pleasantest and most satisfactory for Improving the complexion\" Read what she writes Of all the coilet creams that I have used, I unhesitatingly prafer Oatine Cream as being the pleasantest and most satisfactory for Improving the complexion. Kanan Dri Oatine SNOWor DAY. CREAMr NIGHT",
+   "ocr_score": 0.9659,
+   "slices": 1
+  },
+  {
+   "box": [
+    1204.0,
+    835.3,
+    1650.0,
+    1432.0
+   ],
+   "conf": 0.9365,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r018",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1250,
+      1129,
+      1292,
+      1149
+     ],
+     "text": "",
+     "score": 0.0
+    },
+    {
+     "box": [
+      1356,
+      1099,
+      1553,
+      1170
+     ],
+     "text": "consult",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      1401,
+      1161,
+      1441,
+      1176
+     ],
+     "text": "FOR",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1407,
+      1217,
+      1528,
+      1234
+     ],
+     "text": "RegardingConstruc-",
+     "score": 0.9655
+    },
+    {
+     "box": [
+      1406,
+      1238,
+      1527,
+      1255
+     ],
+     "text": "Hon works Loading and",
+     "score": 0.9789
+    },
+    {
+     "box": [
+      1405,
+      1259,
+      1527,
+      1279
+     ],
+     "text": "Unloading of Wagons",
+     "score": 0.9614
+    },
+    {
+     "box": [
+      1408,
+      1284,
+      1526,
+      1298
+     ],
+     "text": "Lorries Ships Factorles",
+     "score": 0.9651
+    },
+    {
+     "box": [
+      1431,
+      1305,
+      1507,
+      1322
+     ],
+     "text": "and Mills etc",
+     "score": 0.9173
+    },
+    {
+     "box": [
+      1249,
+      1317,
+      1620,
+      1375
+     ],
+     "text": "Dalip Singh Bumbra",
+     "score": 0.973
+    },
+    {
+     "box": [
+      1361,
+      1367,
+      1505,
+      1382
+     ],
+     "text": "LABOUR DEPARTMENT",
+     "score": 0.9962
+    },
+    {
+     "box": [
+      1259,
+      1379,
+      1357,
+      1393
+     ],
+     "text": "\u00b7NORTON",
+     "score": 0.9082
+    },
+    {
+     "box": [
+      1363,
+      1377,
+      1600,
+      1396
+     ],
+     "text": "BUILDING, CALCUTTA",
+     "score": 0.962
+    },
+    {
+     "box": [
+      1361,
+      1392,
+      1505,
+      1405
+     ],
+     "text": "PHONE CAL. 6584",
+     "score": 0.9579
+    }
+   ],
+   "text": "consult FOR RegardingConstruc- Hon works Loading and Unloading of Wagons Lorries Ships Factorles and Mills etc Dalip Singh Bumbra LABOUR DEPARTMENT \u00b7NORTON BUILDING, CALCUTTA PHONE CAL. 6584",
+   "ocr_score": 0.891,
+   "slices": 1
+  },
+  {
+   "box": [
+    512.8,
+    960.6,
+    651.3,
+    981.0
+   ],
+   "conf": 0.3132,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "section-title:0.29"
+   ],
+   "id": "r019",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      514,
+      962,
+      647,
+      978
+     ],
+     "text": "Heaven-Born Rulers",
+     "score": 0.9999
+    }
+   ],
+   "text": "Heaven-Born Rulers",
+   "ocr_score": 0.9999,
+   "slices": 1
+  },
+  {
+   "box": [
+    972.4,
+    965.9,
+    1197.2,
+    1094.4
+   ],
+   "conf": 0.9529,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r020",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      976,
+      959,
+      1044,
+      967
+     ],
+     "text": "oe regarded",
+     "score": 0.9898
+    },
+    {
+     "box": [
+      1049,
+      959,
+      1063,
+      967
+     ],
+     "text": "as",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1074,
+      959,
+      1098,
+      967
+     ],
+     "text": "sare",
+     "score": 0.9223
+    },
+    {
+     "box": [
+      983,
+      966,
+      1195,
+      980
+     ],
+     "text": "It is vain to hope; and the sooner",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      972,
+      977,
+      1196,
+      991
+     ],
+     "text": "Mr. Lyttleton and his colleagues re-",
+     "score": 0.9887
+    },
+    {
+     "box": [
+      973,
+      989,
+      1055,
+      1002
+     ],
+     "text": "cognise that,",
+     "score": 0.9948
+    },
+    {
+     "box": [
+      1054,
+      989,
+      1080,
+      1001
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1076,
+      990,
+      1195,
+      1001
+     ],
+     "text": "sooner we can get",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      973,
+      1001,
+      1078,
+      1012
+     ],
+     "text": "on with the real",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      1078,
+      1001,
+      1195,
+      1012
+     ],
+     "text": "task of reconstrue-",
+     "score": 0.9904
+    },
+    {
+     "box": [
+      973,
+      1012,
+      1015,
+      1024
+     ],
+     "text": "tion.",
+     "score": 0.9974
+    },
+    {
+     "box": [
+      1018,
+      1012,
+      1063,
+      1023
+     ],
+     "text": "Before",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1067,
+      1012,
+      1195,
+      1023
+     ],
+     "text": "it is over, the labour",
+     "score": 0.9944
+    },
+    {
+     "box": [
+      972,
+      1022,
+      1196,
+      1036
+     ],
+     "text": "Government will have found it neces-",
+     "score": 0.9886
+    },
+    {
+     "box": [
+      972,
+      1033,
+      1195,
+      1047
+     ],
+     "text": "sary to transform the economic foun-",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      973,
+      1046,
+      1037,
+      1057
+     ],
+     "text": "dations of",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      1038,
+      1047,
+      1064,
+      1057
+     ],
+     "text": "this",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1074,
+      1046,
+      1138,
+      1057
+     ],
+     "text": "community",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1154,
+      1047,
+      1164,
+      1056
+     ],
+     "text": "A",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1168,
+      1046,
+      1195,
+      1058
+     ],
+     "text": "new",
+     "score": 1.0
+    },
+    {
+     "box": [
+      971,
+      1054,
+      1038,
+      1072
+     ],
+     "text": "psychology",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1041,
+      1058,
+      1056,
+      1067
+     ],
+     "text": "is",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      1055,
+      1056,
+      1141,
+      1070
+     ],
+     "text": "necessary for",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      1145,
+      1057,
+      1166,
+      1069
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1169,
+      1057,
+      1196,
+      1069
+     ],
+     "text": "new",
+     "score": 1.0
+    },
+    {
+     "box": [
+      973,
+      1069,
+      1024,
+      1080
+     ],
+     "text": "world.\u2014",
+     "score": 0.9392
+    },
+    {
+     "box": [
+      1027,
+      1068,
+      1049,
+      1080
+     ],
+     "text": "(By",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1058,
+      1069,
+      1133,
+      1080
+     ],
+     "text": "arrangement",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1137,
+      1068,
+      1167,
+      1080
+     ],
+     "text": "with",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1172,
+      1068,
+      1195,
+      1080
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      972,
+      1080,
+      1026,
+      1091
+     ],
+     "text": "Overseas",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      1023,
+      1079,
+      1119,
+      1093
+     ],
+     "text": "News Ageney).",
+     "score": 0.9975
+    }
+   ],
+   "text": "oe regarded as sare It is vain to hope; and the sooner Mr. Lyttleton and his colleagues recognise that, the sooner we can get on with the real task of reconstruetion. Before it is over, the labour Government will have found it necessary to transform the economic foundations of this community A new psychology is necessary for the new world.\u2014 (By arrangement with the Overseas News Ageney).",
+   "ocr_score": 0.9935,
+   "slices": 1
+  },
+  {
+   "box": [
+    513.0,
+    986.5,
+    739.1,
+    1094.3
+   ],
+   "conf": 0.9574,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r021",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      526,
+      988,
+      733,
+      1000
+     ],
+     "text": "The facts I fear are all against him.",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      513,
+      1000,
+      735,
+      1012
+     ],
+     "text": "It is just that experimental temper",
+     "score": 0.987
+    },
+    {
+     "box": [
+      515,
+      1012,
+      587,
+      1021
+     ],
+     "text": "whichour",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      581,
+      1010,
+      735,
+      1022
+     ],
+     "text": "business men taken as a",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      513,
+      1022,
+      737,
+      1034
+     ],
+     "text": "class require. They have done far too",
+     "score": 0.9948
+    },
+    {
+     "box": [
+      513,
+      1033,
+      735,
+      1046
+     ],
+     "text": "little in the way of technological adop-",
+     "score": 0.993
+    },
+    {
+     "box": [
+      514,
+      1045,
+      737,
+      1057
+     ],
+     "text": "tation. They have never put enough",
+     "score": 0.9851
+    },
+    {
+     "box": [
+      514,
+      1056,
+      735,
+      1068
+     ],
+     "text": "of their profts back into their indus-",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      514,
+      1068,
+      552,
+      1078
+     ],
+     "text": "tries.",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      551,
+      1066,
+      737,
+      1080
+     ],
+     "text": "They have rarely thought about",
+     "score": 0.986
+    },
+    {
+     "box": [
+      514,
+      1079,
+      737,
+      1092
+     ],
+     "text": "the paychology of their workers. They",
+     "score": 0.9837
+    }
+   ],
+   "text": "The facts I fear are all against him. It is just that experimental temper whichour business men taken as a class require. They have done far too little in the way of technological adoptation. They have never put enough of their profts back into their industries. They have rarely thought about the paychology of their workers. They",
+   "ocr_score": 0.9931,
+   "slices": 1
+  },
+  {
+   "box": [
+    513.5,
+    1101.5,
+    967.0,
+    1139.9
+   ],
+   "conf": 0.4188,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "headline:0.40"
+   ],
+   "id": "r022",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      513,
+      1104,
+      971,
+      1135
+     ],
+     "text": "NEWAWAKENINGINVILLAGES",
+     "score": 0.9999
+    }
+   ],
+   "text": "NEWAWAKENINGINVILLAGES",
+   "ocr_score": 0.9999,
+   "slices": 1
+  },
+  {
+   "box": [
+    989.4,
+    1103.4,
+    1175.9,
+    1168.8
+   ],
+   "conf": 0.6078,
+   "source_label": "headline",
+   "group": "headline",
+   "alt_labels": [
+    "section-title:0.53"
+   ],
+   "id": "r023",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      996,
+      1103,
+      1171,
+      1132
+     ],
+     "text": "Cruisers For",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      1040,
+      1134,
+      1128,
+      1168
+     ],
+     "text": "R.I.N.",
+     "score": 0.9994
+    }
+   ],
+   "text": "Cruisers For R.I.N.",
+   "ocr_score": 0.9995,
+   "slices": 1
+  },
+  {
+   "box": [
+    512.9,
+    1153.5,
+    965.3,
+    1220.2
+   ],
+   "conf": 0.4833,
+   "source_label": "sub-headline",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r024",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      520,
+      1156,
+      959,
+      1184
+     ],
+     "text": "What Jai Hind' Means To A Lot",
+     "score": 0.9955
+    },
+    {
+     "box": [
+      667,
+      1185,
+      812,
+      1221
+     ],
+     "text": "Of People",
+     "score": 0.9957
+    }
+   ],
+   "text": "What Jai Hind' Means To A Lot Of People",
+   "ocr_score": 0.9956,
+   "slices": 1
+  },
+  {
+   "box": [
+    981.1,
+    1179.8,
+    1185.2,
+    1232.0
+   ],
+   "conf": 0.6172,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-headline:0.61"
+   ],
+   "id": "r025",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      984,
+      1181,
+      1179,
+      1205
+     ],
+     "text": "Britain Ready To",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      1036,
+      1204,
+      1129,
+      1232
+     ],
+     "text": "Transfer",
+     "score": 1.0
+    }
+   ],
+   "text": "Britain Ready To Transfer",
+   "ocr_score": 0.9998,
+   "slices": 1
+  },
+  {
+   "box": [
+    513.7,
+    1237.9,
+    739.2,
+    1535.2
+   ],
+   "conf": 0.9518,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r026",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      524,
+      1237,
+      739,
+      1249
+     ],
+     "text": "I recently accompanied a small de-",
+     "score": 0.9905
+    },
+    {
+     "box": [
+      514,
+      1249,
+      738,
+      1262
+     ],
+     "text": "tachment of volunteers of the  Indian",
+     "score": 0.9851
+    },
+    {
+     "box": [
+      514,
+      1260,
+      737,
+      1273
+     ],
+     "text": "National Ambulance Corps to a village",
+     "score": 0.9974
+    },
+    {
+     "box": [
+      513,
+      1271,
+      738,
+      1285
+     ],
+     "text": "area which had been threatened by a",
+     "score": 0.9957
+    },
+    {
+     "box": [
+      514,
+      1283,
+      738,
+      1296
+     ],
+     "text": "scare of Cholera. The Friends' Service",
+     "score": 0.985
+    },
+    {
+     "box": [
+      513,
+      1293,
+      735,
+      1308
+     ],
+     "text": "Unit had asked the IN.A.C. if they",
+     "score": 0.9975
+    },
+    {
+     "box": [
+      514,
+      1307,
+      737,
+      1319
+     ],
+     "text": "could supply personnel to give inocula-",
+     "score": 0.9909
+    },
+    {
+     "box": [
+      513,
+      1316,
+      738,
+      1331
+     ],
+     "text": "tions. The invitation was typical of the",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      513,
+      1328,
+      738,
+      1342
+     ],
+     "text": "attitude that has made the F. S. U. so",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      514,
+      1340,
+      737,
+      1353
+     ],
+     "text": "tremendously popular all over Bengal.",
+     "score": 0.9859
+    },
+    {
+     "box": [
+      514,
+      1352,
+      737,
+      1365
+     ],
+     "text": "Wherever I have gone in this Province,",
+     "score": 0.9891
+    },
+    {
+     "box": [
+      513,
+      1363,
+      738,
+      1377
+     ],
+     "text": "I have heard enthusiastic appreciation",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      514,
+      1375,
+      737,
+      1388
+     ],
+     "text": "of the Friends' policy of utilizing indi-",
+     "score": 0.9832
+    },
+    {
+     "box": [
+      513,
+      1385,
+      738,
+      1400
+     ],
+     "text": "ginous upliftment organizations. This",
+     "score": 0.9971
+    },
+    {
+     "box": [
+      515,
+      1400,
+      569,
+      1410
+     ],
+     "text": "impartial",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      579,
+      1398,
+      738,
+      1410
+     ],
+     "text": "encouragement of,native",
+     "score": 0.9607
+    },
+    {
+     "box": [
+      514,
+      1410,
+      738,
+      1423
+     ],
+     "text": "projects galns them a popular co-opera-",
+     "score": 0.9757
+    },
+    {
+     "box": [
+      514,
+      1421,
+      737,
+      1433
+     ],
+     "text": "tion that no other such agency has ever",
+     "score": 0.9951
+    },
+    {
+     "box": [
+      514,
+      1433,
+      738,
+      1445
+     ],
+     "text": "been able to achieve. The people feel",
+     "score": 0.9945
+    },
+    {
+     "box": [
+      513,
+      1442,
+      737,
+      1457
+     ],
+     "text": "they are not being dictated or talked",
+     "score": 0.9971
+    },
+    {
+     "box": [
+      514,
+      1456,
+      735,
+      1468
+     ],
+     "text": "down to. Hence a unique spirit of mutu-",
+     "score": 0.9977
+    },
+    {
+     "box": [
+      514,
+      1466,
+      735,
+      1479
+     ],
+     "text": "al confidence and respect is established.",
+     "score": 0.9943
+    },
+    {
+     "box": [
+      526,
+      1478,
+      737,
+      1491
+     ],
+     "text": "The I. N. A. C. is one of the many",
+     "score": 0.9855
+    },
+    {
+     "box": [
+      514,
+      1488,
+      738,
+      1502
+     ],
+     "text": "patriotic organizations that is not wait-",
+     "score": 0.9979
+    },
+    {
+     "box": [
+      514,
+      1499,
+      738,
+      1514
+     ],
+     "text": "ing for political independence in order",
+     "score": 0.9979
+    },
+    {
+     "box": [
+      515,
+      1512,
+      738,
+      1525
+     ],
+     "text": "to put into action popular realization of",
+     "score": 0.991
+    },
+    {
+     "box": [
+      514,
+      1524,
+      738,
+      1536
+     ],
+     "text": "responsibility to the nation. So it was",
+     "score": 0.9864
+    }
+   ],
+   "text": "I recently accompanied a small detachment of volunteers of the Indian National Ambulance Corps to a village area which had been threatened by a scare of Cholera. The Friends' Service Unit had asked the IN.A.C. if they could supply personnel to give inoculations. The invitation was typical of the attitude that has made the F. S. U. so tremendously popular all over Bengal. Wherever I have gone in this Province, I have heard enthusiastic appreciation of the Friends' policy of utilizing indiginous upliftment organizations. This impartial encouragement of,native projects galns them a popular co-operation that no other such agency has ever been able to achieve. The people feel they are not being dictated or talked down to. Hence a unique spirit of mutual confidence and respect is established. The I. N. A. C. is one of the many patriotic organizations that is not waiting for political independence in order to put into action popular realization of responsibility to the nation. So it was",
+   "ocr_score": 0.9914,
+   "slices": 1
+  },
+  {
+   "box": [
+    743.1,
+    1238.3,
+    968.0,
+    1352.3
+   ],
+   "conf": 0.9655,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r027",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      742,
+      1238,
+      967,
+      1251
+     ],
+     "text": "may be, are helpless to do anything in",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      744,
+      1251,
+      966,
+      1261
+     ],
+     "text": "the face of it. No, Feudalism is not",
+     "score": 0.9767
+    },
+    {
+     "box": [
+      744,
+      1263,
+      964,
+      1272
+     ],
+     "text": "dead. I have often thought myself in",
+     "score": 0.9734
+    },
+    {
+     "box": [
+      743,
+      1272,
+      967,
+      1285
+     ],
+     "text": "another world watching strange, medie-",
+     "score": 0.9935
+    },
+    {
+     "box": [
+      743,
+      1284,
+      966,
+      1297
+     ],
+     "text": "val pageants and religious ceremonies in",
+     "score": 0.9812
+    },
+    {
+     "box": [
+      744,
+      1295,
+      967,
+      1308
+     ],
+     "text": "India, but I've never been so carried",
+     "score": 0.9841
+    },
+    {
+     "box": [
+      743,
+      1307,
+      967,
+      1320
+     ],
+     "text": "away from modern civilization as when",
+     "score": 0.9907
+    },
+    {
+     "box": [
+      742,
+      1319,
+      855,
+      1331
+     ],
+     "text": "getting this glimpse",
+     "score": 0.9961
+    },
+    {
+     "box": [
+      853,
+      1320,
+      966,
+      1329
+     ],
+     "text": "of feudal conditions",
+     "score": 0.9959
+    },
+    {
+     "box": [
+      743,
+      1330,
+      811,
+      1340
+     ],
+     "text": "allowed to",
+     "score": 0.9587
+    },
+    {
+     "box": [
+      806,
+      1329,
+      967,
+      1342
+     ],
+     "text": "exist in this \"Centuryof",
+     "score": 0.9808
+    },
+    {
+     "box": [
+      742,
+      1339,
+      799,
+      1353
+     ],
+     "text": "Progress.\"",
+     "score": 0.9996
+    }
+   ],
+   "text": "may be, are helpless to do anything in the face of it. No, Feudalism is not dead. I have often thought myself in another world watching strange, medieval pageants and religious ceremonies in India, but I've never been so carried away from modern civilization as when getting this glimpse of feudal conditions allowed to exist in this \"Centuryof Progress.\"",
+   "ocr_score": 0.9858,
+   "slices": 1
+  },
+  {
+   "box": [
+    972.0,
+    1248.4,
+    1196.4,
+    1351.7
+   ],
+   "conf": 0.9265,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r028",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1080,
+      1242,
+      1184,
+      1251
+     ],
+     "text": "LONDON, April 3.",
+     "score": 0.9536
+    },
+    {
+     "box": [
+      982,
+      1248,
+      1195,
+      1262
+     ],
+     "text": "The British Government are prepared",
+     "score": 0.9963
+    },
+    {
+     "box": [
+      972,
+      1261,
+      1195,
+      1273
+     ],
+     "text": "to transfer three Leander class cruisers",
+     "score": 0.991
+    },
+    {
+     "box": [
+      972,
+      1273,
+      1195,
+      1284
+     ],
+     "text": "to the Royal Indlan Navy subject to a",
+     "score": 0.9936
+    },
+    {
+     "box": [
+      972,
+      1283,
+      1119,
+      1295
+     ],
+     "text": "satisfactory settlement on",
+     "score": 0.9911
+    },
+    {
+     "box": [
+      1127,
+      1284,
+      1150,
+      1294
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1160,
+      1284,
+      1193,
+      1294
+     ],
+     "text": "price.",
+     "score": 0.9966
+    },
+    {
+     "box": [
+      972,
+      1294,
+      1033,
+      1307
+     ],
+     "text": "said the",
+     "score": 0.9888
+    },
+    {
+     "box": [
+      1030,
+      1294,
+      1195,
+      1307
+     ],
+     "text": "Prime Minister, Mr. Clement",
+     "score": 0.999
+    },
+    {
+     "box": [
+      971,
+      1305,
+      1091,
+      1318
+     ],
+     "text": "Attlee, in reply to a",
+     "score": 0.9847
+    },
+    {
+     "box": [
+      1101,
+      1306,
+      1195,
+      1317
+     ],
+     "text": "question in the",
+     "score": 0.9749
+    },
+    {
+     "box": [
+      972,
+      1317,
+      1129,
+      1329
+     ],
+     "text": "House of Commons to-day.",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      1125,
+      1317,
+      1190,
+      1326
+     ],
+     "text": "It is hoped",
+     "score": 0.9778
+    },
+    {
+     "box": [
+      971,
+      1328,
+      1083,
+      1340
+     ],
+     "text": "he added, that the",
+     "score": 0.991
+    },
+    {
+     "box": [
+      1093,
+      1328,
+      1194,
+      1340
+     ],
+     "text": "first transfer will",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      971,
+      1338,
+      1133,
+      1352
+     ],
+     "text": "take place about next March",
+     "score": 0.9999
+    }
+   ],
+   "text": "LONDON, April 3. The British Government are prepared to transfer three Leander class cruisers to the Royal Indlan Navy subject to a satisfactory settlement on the price. said the Prime Minister, Mr. Clement Attlee, in reply to a question in the House of Commons to-day. It is hoped he added, that the first transfer will take place about next March",
+   "ocr_score": 0.9897,
+   "slices": 1
+  },
+  {
+   "box": [
+    54.0,
+    1330.4,
+    502.2,
+    1941.1
+   ],
+   "conf": 0.9245,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r029",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      262,
+      1561,
+      442,
+      1628
+     ],
+     "text": "Time for.",
+     "score": 0.9844
+    },
+    {
+     "box": [
+      309,
+      1617,
+      476,
+      1663
+     ],
+     "text": "moring",
+     "score": 0.9204
+    },
+    {
+     "box": [
+      377,
+      1657,
+      465,
+      1702
+     ],
+     "text": "TEA",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      124,
+      1763,
+      255,
+      1798
+     ],
+     "text": "NO TEA",
+     "score": 0.9952
+    },
+    {
+     "box": [
+      108,
+      1812,
+      273,
+      1848
+     ],
+     "text": "WITHOUT",
+     "score": 1.0
+    },
+    {
+     "box": [
+      304,
+      1768,
+      482,
+      1847
+     ],
+     "text": "SANTOSH",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      102,
+      1864,
+      279,
+      1899
+     ],
+     "text": "'SANTOSH'",
+     "score": 0.9956
+    },
+    {
+     "box": [
+      309,
+      1849,
+      476,
+      1888
+     ],
+     "text": "BISCUIT CO",
+     "score": 0.9624
+    },
+    {
+     "box": [
+      334,
+      1906,
+      438,
+      1919
+     ],
+     "text": "Phone: B.B. 4576",
+     "score": 0.9925
+    },
+    {
+     "box": [
+      332,
+      1915,
+      439,
+      1931
+     ],
+     "text": "CALCUTTA",
+     "score": 0.9771
+    }
+   ],
+   "text": "Time for. moring TEA NO TEA WITHOUT SANTOSH 'SANTOSH' BISCUIT CO Phone: B.B. 4576 CALCUTTA",
+   "ocr_score": 0.9827,
+   "slices": 1
+  },
+  {
+   "box": [
+    742.7,
+    1351.0,
+    968.1,
+    1798.9
+   ],
+   "conf": 0.9563,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r030",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      752,
+      1350,
+      967,
+      1364
+     ],
+     "text": "One of the projects of the F. S. U.,",
+     "score": 0.9947
+    },
+    {
+     "box": [
+      743,
+      1363,
+      966,
+      1374
+     ],
+     "text": "aided by financial help from Provincial",
+     "score": 0.984
+    },
+    {
+     "box": [
+      742,
+      1373,
+      967,
+      1386
+     ],
+     "text": "Government, is the setting up of a fund",
+     "score": 0.9814
+    },
+    {
+     "box": [
+      743,
+      1385,
+      966,
+      1395
+     ],
+     "text": "whereby the fisherman can rebuy their",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      742,
+      1394,
+      966,
+      1407
+     ],
+     "text": "land and fish it to their common advan-",
+     "score": 0.993
+    },
+    {
+     "box": [
+      743,
+      1406,
+      781,
+      1418
+     ],
+     "text": "tage.",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      777,
+      1405,
+      964,
+      1419
+     ],
+     "text": "So far, over seven hundred fami-",
+     "score": 0.9902
+    },
+    {
+     "box": [
+      743,
+      1418,
+      963,
+      1428
+     ],
+     "text": "lies in this area have been so rehabili-",
+     "score": 0.996
+    },
+    {
+     "box": [
+      743,
+      1427,
+      966,
+      1440
+     ],
+     "text": "tated. A co-operative farm has lso been",
+     "score": 0.9747
+    },
+    {
+     "box": [
+      742,
+      1438,
+      966,
+      1452
+     ],
+     "text": "started, made effective by practical in-",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      742,
+      1450,
+      967,
+      1463
+     ],
+     "text": "struction in how to grow a variety of",
+     "score": 0.9918
+    },
+    {
+     "box": [
+      743,
+      1461,
+      809,
+      1472
+     ],
+     "text": "vegetables.",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      809,
+      1461,
+      839,
+      1472
+     ],
+     "text": "This",
+     "score": 1.0
+    },
+    {
+     "box": [
+      836,
+      1459,
+      967,
+      1474
+     ],
+     "text": "is the first attempt to",
+     "score": 0.9771
+    },
+    {
+     "box": [
+      742,
+      1471,
+      838,
+      1484
+     ],
+     "text": "give meaning to",
+     "score": 0.9881
+    },
+    {
+     "box": [
+      838,
+      1471,
+      933,
+      1484
+     ],
+     "text": "Govt. literature",
+     "score": 0.9898
+    },
+    {
+     "box": [
+      951,
+      1473,
+      967,
+      1483
+     ],
+     "text": "on",
+     "score": 1.0
+    },
+    {
+     "box": [
+      743,
+      1483,
+      835,
+      1494
+     ],
+     "text": "varied vegetable",
+     "score": 0.9718
+    },
+    {
+     "box": [
+      848,
+      1482,
+      935,
+      1496
+     ],
+     "text": "growing which,",
+     "score": 0.9667
+    },
+    {
+     "box": [
+      949,
+      1481,
+      967,
+      1496
+     ],
+     "text": "of",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      742,
+      1493,
+      968,
+      1506
+     ],
+     "text": "course, the majority of peasants can't",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      742,
+      1504,
+      967,
+      1517
+     ],
+     "text": "read. No one before had ever taken the",
+     "score": 0.9946
+    },
+    {
+     "box": [
+      743,
+      1516,
+      858,
+      1526
+     ],
+     "text": "trouble to explain to",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      854,
+      1514,
+      963,
+      1528
+     ],
+     "text": "the people any con-",
+     "score": 0.9971
+    },
+    {
+     "box": [
+      742,
+      1525,
+      860,
+      1539
+     ],
+     "text": "nection between the",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      853,
+      1524,
+      967,
+      1540
+     ],
+     "text": "displays of strange",
+     "score": 0.999
+    },
+    {
+     "box": [
+      742,
+      1537,
+      966,
+      1550
+     ],
+     "text": "vegetables at Sub Divisional Melas and",
+     "score": 0.9858
+    },
+    {
+     "box": [
+      742,
+      1549,
+      963,
+      1559
+     ],
+     "text": "a possible source of income to themselves.",
+     "score": 0.9925
+    },
+    {
+     "box": [
+      750,
+      1558,
+      966,
+      1571
+     ],
+     "text": "I also saw another of the industrial",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      743,
+      1570,
+      819,
+      1582
+     ],
+     "text": "centers such",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      816,
+      1568,
+      880,
+      1583
+     ],
+     "text": "as I have",
+     "score": 0.9674
+    },
+    {
+     "box": [
+      880,
+      1569,
+      966,
+      1583
+     ],
+     "text": "seen springing",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      743,
+      1581,
+      820,
+      1592
+     ],
+     "text": "up elsewhere",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      817,
+      1581,
+      879,
+      1592
+     ],
+     "text": "in Bengal.",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      883,
+      1582,
+      963,
+      1592
+     ],
+     "text": "Here impover-",
+     "score": 0.9894
+    },
+    {
+     "box": [
+      742,
+      1591,
+      962,
+      1604
+     ],
+     "text": "ished people are regsining their self-",
+     "score": 0.9653
+    },
+    {
+     "box": [
+      742,
+      1601,
+      855,
+      1614
+     ],
+     "text": "respect by learning",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      856,
+      1600,
+      967,
+      1616
+     ],
+     "text": "diversified cottage",
+     "score": 0.9768
+    },
+    {
+     "box": [
+      742,
+      1612,
+      966,
+      1626
+     ],
+     "text": "trades. Often young children are earn-",
+     "score": 0.994
+    },
+    {
+     "box": [
+      741,
+      1624,
+      867,
+      1637
+     ],
+     "text": "ing enough to support",
+     "score": 0.996
+    },
+    {
+     "box": [
+      864,
+      1624,
+      967,
+      1637
+     ],
+     "text": "their parents, now",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      741,
+      1634,
+      909,
+      1647
+     ],
+     "text": "landless and without other",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      909,
+      1636,
+      965,
+      1646
+     ],
+     "text": "means of",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      742,
+      1645,
+      966,
+      1659
+     ],
+     "text": "liveliliood, due to the heavy pressure on",
+     "score": 0.9888
+    },
+    {
+     "box": [
+      743,
+      1656,
+      803,
+      1668
+     ],
+     "text": "the land.",
+     "score": 0.999
+    },
+    {
+     "box": [
+      801,
+      1654,
+      966,
+      1670
+     ],
+     "text": "They are gradually tecoming",
+     "score": 0.9762
+    },
+    {
+     "box": [
+      742,
+      1667,
+      966,
+      1680
+     ],
+     "text": "free of the fear of a life of begging. I",
+     "score": 0.9972
+    },
+    {
+     "box": [
+      743,
+      1678,
+      808,
+      1688
+     ],
+     "text": "have heard",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      808,
+      1679,
+      845,
+      1690
+     ],
+     "text": "many",
+     "score": 1.0
+    },
+    {
+     "box": [
+      845,
+      1678,
+      964,
+      1691
+     ],
+     "text": "Americans in India.,",
+     "score": 0.9811
+    },
+    {
+     "box": [
+      742,
+      1688,
+      966,
+      1702
+     ],
+     "text": "fed up with being nagged in city streets",
+     "score": 0.9868
+    },
+    {
+     "box": [
+      742,
+      1699,
+      966,
+      1713
+     ],
+     "text": "with insistent, shameless cries of \"Bak-",
+     "score": 0.9889
+    },
+    {
+     "box": [
+      742,
+      1710,
+      966,
+      1723
+     ],
+     "text": "sheesh. Sahib,\" express the opinion that",
+     "score": 0.9831
+    },
+    {
+     "box": [
+      743,
+      1722,
+      825,
+      1734
+     ],
+     "text": "there must be",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      819,
+      1721,
+      967,
+      1734
+     ],
+     "text": "something in the Indian's",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      742,
+      1732,
+      967,
+      1746
+     ],
+     "text": "nature that is prone to such lack of",
+     "score": 0.9963
+    },
+    {
+     "box": [
+      742,
+      1743,
+      966,
+      1756
+     ],
+     "text": "self-reliance. I am convinced (it seems",
+     "score": 0.9801
+    },
+    {
+     "box": [
+      742,
+      1754,
+      836,
+      1767
+     ],
+     "text": "apalling to have",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      835,
+      1755,
+      855,
+      1766
+     ],
+     "text": "to",
+     "score": 1.0
+    },
+    {
+     "box": [
+      849,
+      1754,
+      967,
+      1767
+     ],
+     "text": "point it out) that a",
+     "score": 0.9952
+    },
+    {
+     "box": [
+      743,
+      1766,
+      966,
+      1776
+     ],
+     "text": "chance, such as described above, to earn",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      742,
+      1775,
+      966,
+      1789
+     ],
+     "text": "their own living is all these people, like",
+     "score": 0.9974
+    },
+    {
+     "box": [
+      743,
+      1787,
+      808,
+      1798
+     ],
+     "text": "any others.",
+     "score": 0.9748
+    },
+    {
+     "box": [
+      807,
+      1787,
+      837,
+      1798
+     ],
+     "text": "need",
+     "score": 1.0
+    }
+   ],
+   "text": "One of the projects of the F. S. U., aided by financial help from Provincial Government, is the setting up of a fund whereby the fisherman can rebuy their land and fish it to their common advantage. So far, over seven hundred families in this area have been so rehabilitated. A co-operative farm has lso been started, made effective by practical instruction in how to grow a variety of vegetables. This is the first attempt to give meaning to Govt. literature on varied vegetable growing which, of course, the majority of peasants can't read. No one before had ever taken the trouble to explain to the people any connection between the displays of strange vegetables at Sub Divisional Melas and a possible source of income to themselves. I also saw another of the industrial centers such as I have seen springing up elsewhere in Bengal. Here impoverished people are regsining their selfrespect by learning diversified cottage trades. Often young children are earning enough to support their parents, now landless and without other means of liveliliood, due to the heavy pressure on the land. They are gradually tecoming free of the fear of a life of begging. I have heard many Americans in India., fed up with being nagged in city streets with insistent, shameless cries of \"Baksheesh. Sahib,\" express the opinion that there must be something in the Indian's nature that is prone to such lack of self-reliance. I am convinced (it seems apalling to have to point it out) that a chance, such as described above, to earn their own living is all these people, like any others. need",
+   "ocr_score": 0.992,
+   "slices": 1
+  },
+  {
+   "box": [
+    971.7,
+    1372.2,
+    1196.3,
+    1463.0
+   ],
+   "conf": 0.9447,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r031",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      982,
+      1371,
+      1052,
+      1384
+     ],
+     "text": "Colour Bar:",
+     "score": 0.981
+    },
+    {
+     "box": [
+      1061,
+      1372,
+      1081,
+      1384
+     ],
+     "text": "Mr",
+     "score": 0.999
+    },
+    {
+     "box": [
+      1096,
+      1372,
+      1127,
+      1384
+     ],
+     "text": "John",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1142,
+      1372,
+      1194,
+      1383
+     ],
+     "text": "Strachey.",
+     "score": 0.9769
+    },
+    {
+     "box": [
+      972,
+      1382,
+      1195,
+      1396
+     ],
+     "text": "Under-Secretary for, Air said all British",
+     "score": 0.9855
+    },
+    {
+     "box": [
+      972,
+      1395,
+      1195,
+      1406
+     ],
+     "text": "subjects without distinction of colour or",
+     "score": 0.9978
+    },
+    {
+     "box": [
+      972,
+      1405,
+      1196,
+      1419
+     ],
+     "text": "descent are now equally eligible for the",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      972,
+      1415,
+      1195,
+      1429
+     ],
+     "text": "Royal Air Force. King's regulations and",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      973,
+      1428,
+      1192,
+      1439
+     ],
+     "text": "Air Council instructions will be appro-",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      973,
+      1440,
+      1192,
+      1451
+     ],
+     "text": "ximately amended. The rule will be ap-",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      973,
+      1451,
+      1132,
+      1461
+     ],
+     "text": "plied to men already serving",
+     "score": 0.9996
+    }
+   ],
+   "text": "Colour Bar: Mr John Strachey. Under-Secretary for, Air said all British subjects without distinction of colour or descent are now equally eligible for the Royal Air Force. King's regulations and Air Council instructions will be approximately amended. The rule will be applied to men already serving",
+   "ocr_score": 0.9942,
+   "slices": 1
+  },
+  {
+   "box": [
+    972.3,
+    1350.5,
+    1195.4,
+    1373.4
+   ],
+   "conf": 0.8118,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r032",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      973,
+      1344,
+      1137,
+      1351
+     ],
+     "text": "take piace about next Mnrcn.",
+     "score": 0.888
+    },
+    {
+     "box": [
+      982,
+      1350,
+      1193,
+      1363
+     ],
+     "text": "Points from the replies to other ques-",
+     "score": 0.9977
+    },
+    {
+     "box": [
+      974,
+      1362,
+      1046,
+      1373
+     ],
+     "text": "Lions were:-",
+     "score": 0.9292
+    },
+    {
+     "box": [
+      984,
+      1371,
+      1192,
+      1379
+     ],
+     "text": "Colour Rar: Mr John Sirachey",
+     "score": 0.7794
+    }
+   ],
+   "text": "take piace about next Mnrcn. Points from the replies to other ques- Lions were:- Colour Rar: Mr John Sirachey",
+   "ocr_score": 0.8986,
+   "slices": 1
+  },
+  {
+   "box": [
+    1199.5,
+    1448.0,
+    1673.4,
+    2256.8
+   ],
+   "conf": 0.9277,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r033",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1259,
+      1748,
+      1380,
+      1790
+     ],
+     "text": "EGGS!",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1287,
+      1832,
+      1598,
+      1855
+     ],
+     "text": "Egg rates very high nutritionally' and contains a",
+     "score": 0.9852
+    },
+    {
+     "box": [
+      1261,
+      1851,
+      1598,
+      1874
+     ],
+     "text": "good proportion of vitamin B-complex with phosphorus",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      1260,
+      1869,
+      1597,
+      1891
+     ],
+     "text": "and iron, which are essenfiat for keener vitality",
+     "score": 0.9889
+    },
+    {
+     "box": [
+      1259,
+      1886,
+      1597,
+      1909
+     ],
+     "text": "and better health. Where nutritional substances",
+     "score": 0.9814
+    },
+    {
+     "box": [
+      1259,
+      1904,
+      1597,
+      1927
+     ],
+     "text": "like egg do not form the part of our diet, Elixir V. P.",
+     "score": 0.992
+    },
+    {
+     "box": [
+      1260,
+      1921,
+      1596,
+      1946
+     ],
+     "text": "will be found of special value. It is a highly concen-",
+     "score": 0.9968
+    },
+    {
+     "box": [
+      1259,
+      1940,
+      1597,
+      1962
+     ],
+     "text": "trated body-building and restorative tonic and contains",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1258,
+      1956,
+      1596,
+      1980
+     ],
+     "text": "Calcium, Sodium, Potassium, Magnesium besides the",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      1258,
+      1975,
+      1594,
+      1999
+     ],
+     "text": "nutritive elements which make egg so valuable a food.",
+     "score": 0.9887
+    },
+    {
+     "box": [
+      1284,
+      1996,
+      1596,
+      2022
+     ],
+     "text": "Elixir V. P. improves digestion, nourishes nerves",
+     "score": 0.982
+    },
+    {
+     "box": [
+      1259,
+      2015,
+      1480,
+      2035
+     ],
+     "text": "and builds and repairs body-tissues,",
+     "score": 0.9902
+    },
+    {
+     "box": [
+      1298,
+      2069,
+      1607,
+      2156
+     ],
+     "text": "Elixir V.P.",
+     "score": 0.9458
+    },
+    {
+     "box": [
+      1308,
+      2144,
+      1592,
+      2171
+     ],
+     "text": "NOURISHING\u00b7ENERGISING",
+     "score": 0.9972
+    },
+    {
+     "box": [
+      1222,
+      2194,
+      1622,
+      2225
+     ],
+     "text": "HINDUSTHAN LABORATORIES LTD",
+     "score": 0.9914
+    },
+    {
+     "box": [
+      1222,
+      2217,
+      1622,
+      2239
+     ],
+     "text": "12.CHOWRINGHEESQUARE,CALCUTTA",
+     "score": 0.9894
+    }
+   ],
+   "text": "EGGS! Egg rates very high nutritionally' and contains a good proportion of vitamin B-complex with phosphorus and iron, which are essenfiat for keener vitality and better health. Where nutritional substances like egg do not form the part of our diet, Elixir V. P. will be found of special value. It is a highly concentrated body-building and restorative tonic and contains Calcium, Sodium, Potassium, Magnesium besides the nutritive elements which make egg so valuable a food. Elixir V. P. improves digestion, nourishes nerves and builds and repairs body-tissues, Elixir V.P. NOURISHING\u00b7ENERGISING HINDUSTHAN LABORATORIES LTD 12.CHOWRINGHEESQUARE,CALCUTTA",
+   "ocr_score": 0.9892,
+   "slices": 1
+  },
+  {
+   "box": [
+    514.6,
+    1478.6,
+    739.3,
+    1570.2
+   ],
+   "conf": 0.8088,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r034",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      527,
+      1477,
+      734,
+      1488
+     ],
+     "text": "The I. N. A. C. is one of the many",
+     "score": 0.9924
+    },
+    {
+     "box": [
+      515,
+      1488,
+      735,
+      1501
+     ],
+     "text": "patriotic organizations that is not wait-",
+     "score": 0.9967
+    },
+    {
+     "box": [
+      514,
+      1499,
+      738,
+      1514
+     ],
+     "text": "ing for political independence in order",
+     "score": 0.9964
+    },
+    {
+     "box": [
+      515,
+      1511,
+      737,
+      1524
+     ],
+     "text": "to put into action popular realization of",
+     "score": 0.9926
+    },
+    {
+     "box": [
+      514,
+      1523,
+      737,
+      1536
+     ],
+     "text": "responsibility to the nation. So it was",
+     "score": 0.9955
+    },
+    {
+     "box": [
+      514,
+      1533,
+      737,
+      1548
+     ],
+     "text": "only natural that it responded eagerly",
+     "score": 0.9817
+    },
+    {
+     "box": [
+      514,
+      1545,
+      737,
+      1560
+     ],
+     "text": "to this opportunity for usefulness pro-",
+     "score": 0.993
+    },
+    {
+     "box": [
+      515,
+      1559,
+      634,
+      1570
+     ],
+     "text": "vided by'the Friends",
+     "score": 0.9979
+    }
+   ],
+   "text": "The I. N. A. C. is one of the many patriotic organizations that is not waiting for political independence in order to put into action popular realization of responsibility to the nation. So it was only natural that it responded eagerly to this opportunity for usefulness provided by'the Friends",
+   "ocr_score": 0.9933,
+   "slices": 1
+  },
+  {
+   "box": [
+    971.6,
+    1461.4,
+    1196.5,
+    1561.9
+   ],
+   "conf": 0.9408,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r035",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      983,
+      1459,
+      1194,
+      1472
+     ],
+     "text": "China: Mr. Ernest Bevin, Foreign Sec-",
+     "score": 0.9679
+    },
+    {
+     "box": [
+      973,
+      1472,
+      1194,
+      1484
+     ],
+     "text": "retary said that British policy regard-",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      973,
+      1483,
+      1133,
+      1495
+     ],
+     "text": "ing the return to China of",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1140,
+      1484,
+      1194,
+      1493
+     ],
+     "text": "territory",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      972,
+      1493,
+      1195,
+      1506
+     ],
+     "text": "taken by the Japanese was that \"all",
+     "score": 0.9864
+    },
+    {
+     "box": [
+      972,
+      1505,
+      1195,
+      1517
+     ],
+     "text": "territory stolen by the Japanese from",
+     "score": 0.9905
+    },
+    {
+     "box": [
+      973,
+      1516,
+      1154,
+      1529
+     ],
+     "text": "China should be returned to",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1150,
+      1516,
+      1195,
+      1529
+     ],
+     "text": "China.\"",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      973,
+      1527,
+      1195,
+      1539
+     ],
+     "text": "This had been stated in the Cairo de-",
+     "score": 0.9977
+    },
+    {
+     "box": [
+      970,
+      1535,
+      1197,
+      1551
+     ],
+     "text": "claration of 1943 and reaffirmed in the",
+     "score": 0.9729
+    },
+    {
+     "box": [
+      971,
+      1549,
+      1132,
+      1561
+     ],
+     "text": "Potsdam Declaration of 1945",
+     "score": 0.9995
+    }
+   ],
+   "text": "China: Mr. Ernest Bevin, Foreign Secretary said that British policy regarding the return to China of territory taken by the Japanese was that \"all territory stolen by the Japanese from China should be returned to China.\" This had been stated in the Cairo declaration of 1943 and reaffirmed in the Potsdam Declaration of 1945",
+   "ocr_score": 0.9919,
+   "slices": 1
+  },
+  {
+   "box": [
+    514.3,
+    1568.7,
+    739.0,
+    1729.2
+   ],
+   "conf": 0.9685,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r036",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      527,
+      1568,
+      666,
+      1579
+     ],
+     "text": "Starting out on bicicles",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      665,
+      1568,
+      734,
+      1580
+     ],
+     "text": "from the F",
+     "score": 0.9802
+    },
+    {
+     "box": [
+      516,
+      1581,
+      667,
+      1592
+     ],
+     "text": "8. U. village headquarters,",
+     "score": 0.979
+    },
+    {
+     "box": [
+      669,
+      1580,
+      735,
+      1592
+     ],
+     "text": "we stopped",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      514,
+      1591,
+      668,
+      1605
+     ],
+     "text": "at several smaller villages,",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      669,
+      1592,
+      737,
+      1603
+     ],
+     "text": "where most",
+     "score": 0.99
+    },
+    {
+     "box": [
+      515,
+      1604,
+      604,
+      1615
+     ],
+     "text": "of the people,",
+     "score": 0.9712
+    },
+    {
+     "box": [
+      602,
+      1602,
+      696,
+      1616
+     ],
+     "text": "recognizing the",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      691,
+      1604,
+      737,
+      1615
+     ],
+     "text": "young",
+     "score": 1.0
+    },
+    {
+     "box": [
+      515,
+      1614,
+      698,
+      1628
+     ],
+     "text": "Indian F. S. U. werker as their",
+     "score": 0.9849
+    },
+    {
+     "box": [
+      696,
+      1615,
+      735,
+      1626
+     ],
+     "text": "friend,",
+     "score": 0.9109
+    },
+    {
+     "box": [
+      514,
+      1625,
+      738,
+      1639
+     ],
+     "text": "readily sumbitted to inoculation by the",
+     "score": 0.995
+    },
+    {
+     "box": [
+      514,
+      1637,
+      738,
+      1651
+     ],
+     "text": "I. N. A. C. doctor and medical student",
+     "score": 0.9959
+    },
+    {
+     "box": [
+      515,
+      1650,
+      582,
+      1660
+     ],
+     "text": "assistants.",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      579,
+      1647,
+      738,
+      1661
+     ],
+     "text": "Within three hours over",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      514,
+      1658,
+      737,
+      1673
+     ],
+     "text": "three hundred people had been innocu-",
+     "score": 0.9917
+    },
+    {
+     "box": [
+      515,
+      1670,
+      738,
+      1684
+     ],
+     "text": "lated. By contacting the I. N. A. C.,",
+     "score": 0.9786
+    },
+    {
+     "box": [
+      518,
+      1683,
+      737,
+      1694
+     ],
+     "text": "the Friends had accomplished valuable",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      515,
+      1692,
+      738,
+      1708
+     ],
+     "text": "service that was seriously needed due to",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      515,
+      1705,
+      736,
+      1718
+     ],
+     "text": "lack of trained personnel from any other",
+     "score": 0.9858
+    },
+    {
+     "box": [
+      515,
+      1718,
+      552,
+      1730
+     ],
+     "text": "source",
+     "score": 0.9995
+    }
+   ],
+   "text": "Starting out on bicicles from the F 8. U. village headquarters, we stopped at several smaller villages, where most of the people, recognizing the young Indian F. S. U. werker as their friend, readily sumbitted to inoculation by the I. N. A. C. doctor and medical student assistants. Within three hours over three hundred people had been innoculated. By contacting the I. N. A. C., the Friends had accomplished valuable service that was seriously needed due to lack of trained personnel from any other source",
+   "ocr_score": 0.9884,
+   "slices": 1
+  },
+  {
+   "box": [
+    971.7,
+    1560.5,
+    1196.7,
+    1606.3
+   ],
+   "conf": 0.8968,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r037",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      983,
+      1558,
+      1195,
+      1573
+     ],
+     "text": "He was answering a question by the",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      972,
+      1570,
+      1195,
+      1584
+     ],
+     "text": "Labour Member, Mr. B. Janner. whe-",
+     "score": 0.9642
+    },
+    {
+     "box": [
+      972,
+      1580,
+      1196,
+      1595
+     ],
+     "text": "ther the British Government was giv-",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      971,
+      1592,
+      1165,
+      1606
+     ],
+     "text": "ing full support to China's claims",
+     "score": 0.9879
+    }
+   ],
+   "text": "He was answering a question by the Labour Member, Mr. B. Janner. whether the British Government was giving full support to China's claims",
+   "ocr_score": 0.9878,
+   "slices": 1
+  },
+  {
+   "box": [
+    971.1,
+    1604.6,
+    1197.1,
+    1693.4
+   ],
+   "conf": 0.929,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r038",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      980,
+      1602,
+      1196,
+      1618
+     ],
+     "text": "Greece: Mr. Bevin reiterated in reply",
+     "score": 0.9831
+    },
+    {
+     "box": [
+      971,
+      1615,
+      1196,
+      1629
+     ],
+     "text": "to a question by Mr. Symour Cocks",
+     "score": 0.9808
+    },
+    {
+     "box": [
+      971,
+      1624,
+      1196,
+      1640
+     ],
+     "text": "(Labour) that he was most anxious that",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      971,
+      1635,
+      1196,
+      1651
+     ],
+     "text": "British troops should be withdrawn as",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      971,
+      1647,
+      1195,
+      1660
+     ],
+     "text": "soon as possible from Greece, but until",
+     "score": 0.9871
+    },
+    {
+     "box": [
+      970,
+      1657,
+      1196,
+      1673
+     ],
+     "text": "the situation in Greece was clear he",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      971,
+      1670,
+      1195,
+      1683
+     ],
+     "text": "was not prepared to make a further",
+     "score": 0.9975
+    },
+    {
+     "box": [
+      971,
+      1680,
+      1118,
+      1693
+     ],
+     "text": "statement on this subject.",
+     "score": 0.9829
+    }
+   ],
+   "text": "Greece: Mr. Bevin reiterated in reply to a question by Mr. Symour Cocks (Labour) that he was most anxious that British troops should be withdrawn as soon as possible from Greece, but until the situation in Greece was clear he was not prepared to make a further statement on this subject.",
+   "ocr_score": 0.991,
+   "slices": 1
+  },
+  {
+   "box": [
+    970.3,
+    1691.7,
+    1196.2,
+    1824.5
+   ],
+   "conf": 0.9329,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r039",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1051,
+      1686,
+      1076,
+      1692
+     ],
+     "text": "this",
+     "score": 0.8071
+    },
+    {
+     "box": [
+      1076,
+      1686,
+      1120,
+      1692
+     ],
+     "text": "subjeet.",
+     "score": 0.986
+    },
+    {
+     "box": [
+      981,
+      1688,
+      1048,
+      1703
+     ],
+     "text": "When Mr.",
+     "score": 0.9928
+    },
+    {
+     "box": [
+      1040,
+      1690,
+      1132,
+      1704
+     ],
+     "text": "Cocks-a critic",
+     "score": 0.9714
+    },
+    {
+     "box": [
+      1138,
+      1693,
+      1160,
+      1703
+     ],
+     "text": "of",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1171,
+      1693,
+      1192,
+      1704
+     ],
+     "text": "Mr",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      970,
+      1699,
+      1070,
+      1715
+     ],
+     "text": "Bevin's policy in",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      1078,
+      1701,
+      1195,
+      1716
+     ],
+     "text": "Greece-asked if he",
+     "score": 0.9836
+    },
+    {
+     "box": [
+      969,
+      1710,
+      1142,
+      1728
+     ],
+     "text": "was to understand from that",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1153,
+      1714,
+      1196,
+      1727
+     ],
+     "text": "answer",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      969,
+      1720,
+      1058,
+      1738
+     ],
+     "text": "that when the",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      1069,
+      1723,
+      1158,
+      1738
+     ],
+     "text": "Royalists were",
+     "score": 0.9922
+    },
+    {
+     "box": [
+      1153,
+      1724,
+      1195,
+      1739
+     ],
+     "text": "strong",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      969,
+      1733,
+      1154,
+      1749
+     ],
+     "text": "enough to suppress the workers,",
+     "score": 0.9842
+    },
+    {
+     "box": [
+      1153,
+      1736,
+      1195,
+      1748
+     ],
+     "text": "British",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      971,
+      1746,
+      1066,
+      1758
+     ],
+     "text": "troops would be",
+     "score": 0.9688
+    },
+    {
+     "box": [
+      1064,
+      1747,
+      1157,
+      1759
+     ],
+     "text": "withdrawn. Mr.",
+     "score": 0.9527
+    },
+    {
+     "box": [
+      1152,
+      1747,
+      1195,
+      1759
+     ],
+     "text": "Bevin",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      969,
+      1755,
+      1042,
+      1769
+     ],
+     "text": "replied \"no,",
+     "score": 0.9599
+    },
+    {
+     "box": [
+      1038,
+      1757,
+      1066,
+      1768
+     ],
+     "text": "you",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1065,
+      1757,
+      1114,
+      1770
+     ],
+     "text": "are not",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      1126,
+      1758,
+      1140,
+      1769
+     ],
+     "text": "to",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1154,
+      1757,
+      1194,
+      1770
+     ],
+     "text": "under-",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      969,
+      1766,
+      1097,
+      1781
+     ],
+     "text": "stand that. I cannot",
+     "score": 0.9954
+    },
+    {
+     "box": [
+      1088,
+      1766,
+      1194,
+      1783
+     ],
+     "text": "help what deduc-",
+     "score": 0.997
+    },
+    {
+     "box": [
+      970,
+      1777,
+      1029,
+      1790
+     ],
+     "text": "tions Mr.",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      1022,
+      1778,
+      1063,
+      1791
+     ],
+     "text": "Cocks",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1058,
+      1778,
+      1098,
+      1791
+     ],
+     "text": "draws",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      1094,
+      1777,
+      1130,
+      1793
+     ],
+     "text": "from",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1124,
+      1779,
+      1194,
+      1792
+     ],
+     "text": "the answer,",
+     "score": 0.9976
+    },
+    {
+     "box": [
+      969,
+      1787,
+      1046,
+      1803
+     ],
+     "text": "but it is not",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      1058,
+      1789,
+      1085,
+      1803
+     ],
+     "text": "only",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1096,
+      1787,
+      1195,
+      1805
+     ],
+     "text": "British troops in",
+     "score": 0.996
+    },
+    {
+     "box": [
+      970,
+      1799,
+      1015,
+      1812
+     ],
+     "text": "Greece",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1010,
+      1800,
+      1044,
+      1813
+     ],
+     "text": "that",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1040,
+      1800,
+      1073,
+      1813
+     ],
+     "text": "have",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1073,
+      1803,
+      1089,
+      1812
+     ],
+     "text": "to",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1089,
+      1800,
+      1195,
+      1813
+     ],
+     "text": "be withdrawn but",
+     "score": 0.969
+    },
+    {
+     "box": [
+      968,
+      1808,
+      1078,
+      1826
+     ],
+     "text": "Allied forces from",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1070,
+      1810,
+      1165,
+      1825
+     ],
+     "text": "all over Europe.",
+     "score": 0.9993
+    }
+   ],
+   "text": "this subjeet. When Mr. Cocks-a critic of Mr Bevin's policy in Greece-asked if he was to understand from that answer that when the Royalists were strong enough to suppress the workers, British troops would be withdrawn. Mr. Bevin replied \"no, you are not to understand that. I cannot help what deductions Mr. Cocks draws from the answer, but it is not only British troops in Greece that have to be withdrawn but Allied forces from all over Europe.",
+   "ocr_score": 0.9886,
+   "slices": 1
+  },
+  {
+   "box": [
+    513.9,
+    1727.7,
+    738.9,
+    1948.5
+   ],
+   "conf": 0.9705,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r040",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      515,
+      1721,
+      552,
+      1728
+     ],
+     "text": "souree",
+     "score": 0.9222
+    },
+    {
+     "box": [
+      525,
+      1727,
+      738,
+      1741
+     ],
+     "text": "The area was inhabited mostly by",
+     "score": 0.9912
+    },
+    {
+     "box": [
+      514,
+      1739,
+      738,
+      1752
+     ],
+     "text": "fishermen. These people are among the",
+     "score": 0.9846
+    },
+    {
+     "box": [
+      513,
+      1748,
+      737,
+      1764
+     ],
+     "text": "worst sufferers from the last famine,",
+     "score": 0.9792
+    },
+    {
+     "box": [
+      514,
+      1759,
+      737,
+      1774
+     ],
+     "text": "because they were forced to sell thelr",
+     "score": 0.9827
+    },
+    {
+     "box": [
+      513,
+      1771,
+      737,
+      1787
+     ],
+     "text": "property at extremely low prices in order",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      515,
+      1785,
+      604,
+      1796
+     ],
+     "text": "to keep alive.",
+     "score": 0.9951
+    },
+    {
+     "box": [
+      601,
+      1783,
+      738,
+      1797
+     ],
+     "text": "Now, when they try to",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      514,
+      1795,
+      738,
+      1808
+     ],
+     "text": "buy it back, they find that they have",
+     "score": 0.9888
+    },
+    {
+     "box": [
+      514,
+      1805,
+      737,
+      1819
+     ],
+     "text": "signed their thumb-prints to deeds on",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      514,
+      1818,
+      737,
+      1831
+     ],
+     "text": "which the money-lenders have raised",
+     "score": 0.9968
+    },
+    {
+     "box": [
+      514,
+      1829,
+      737,
+      1843
+     ],
+     "text": "the verbally agreed-upon price by hund-",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      514,
+      1841,
+      738,
+      1854
+     ],
+     "text": "reds of rupees. The Land Alienation Act",
+     "score": 0.9955
+    },
+    {
+     "box": [
+      515,
+      1853,
+      736,
+      1864
+     ],
+     "text": "of 1945 provides that they can reclaim",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      514,
+      1864,
+      738,
+      1877
+     ],
+     "text": "land below a certain value and sold",
+     "score": 0.9745
+    },
+    {
+     "box": [
+      514,
+      1875,
+      737,
+      1888
+     ],
+     "text": "during a certain period-but then only",
+     "score": 0.9963
+    },
+    {
+     "box": [
+      515,
+      1887,
+      678,
+      1898
+     ],
+     "text": "if the deed was temporary.",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      675,
+      1887,
+      737,
+      1898
+     ],
+     "text": "This helps",
+     "score": 0.997
+    },
+    {
+     "box": [
+      514,
+      1898,
+      737,
+      1911
+     ],
+     "text": "only a small percentage of the people,",
+     "score": 0.9805
+    },
+    {
+     "box": [
+      515,
+      1910,
+      736,
+      1921
+     ],
+     "text": "most of whom are still helpless, since no",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      514,
+      1921,
+      736,
+      1934
+     ],
+     "text": "law exists to protect them against for-",
+     "score": 0.9938
+    },
+    {
+     "box": [
+      513,
+      1932,
+      658,
+      1946
+     ],
+     "text": "gery on p\u00e9rmanent deeds.",
+     "score": 0.9824
+    }
+   ],
+   "text": "souree The area was inhabited mostly by fishermen. These people are among the worst sufferers from the last famine, because they were forced to sell thelr property at extremely low prices in order to keep alive. Now, when they try to buy it back, they find that they have signed their thumb-prints to deeds on which the money-lenders have raised the verbally agreed-upon price by hundreds of rupees. The Land Alienation Act of 1945 provides that they can reclaim land below a certain value and sold during a certain period-but then only if the deed was temporary. This helps only a small percentage of the people, most of whom are still helpless, since no law exists to protect them against forgery on p\u00e9rmanent deeds.",
+   "ocr_score": 0.9889,
+   "slices": 1
+  },
+  {
+   "box": [
+    741.8,
+    1809.5,
+    966.7,
+    2042.7
+   ],
+   "conf": 0.9601,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r041",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      793,
+      1803,
+      914,
+      1810
+     ],
+     "text": "COMMONWELFARE",
+     "score": 0.998
+    },
+    {
+     "box": [
+      753,
+      1810,
+      967,
+      1822
+     ],
+     "text": "The realization that they have a voice",
+     "score": 0.9813
+    },
+    {
+     "box": [
+      742,
+      1820,
+      966,
+      1833
+     ],
+     "text": "in matters of their common welfare is",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      742,
+      1832,
+      966,
+      1844
+     ],
+     "text": "dawing on these simple fishermen and",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      742,
+      1842,
+      966,
+      1855
+     ],
+     "text": "peasants. You can see it in their faces",
+     "score": 0.9727
+    },
+    {
+     "box": [
+      742,
+      1854,
+      795,
+      1864
+     ],
+     "text": "andin",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      795,
+      1852,
+      965,
+      1866
+     ],
+     "text": "the friendly but self-assertive",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      742,
+      1864,
+      965,
+      1877
+     ],
+     "text": "way in which they tell you their troubles.",
+     "score": 0.986
+    },
+    {
+     "box": [
+      742,
+      1874,
+      964,
+      1887
+     ],
+     "text": "They don't beg anymore. They explain.",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      741,
+      1884,
+      965,
+      1899
+     ],
+     "text": "With their heads up, they ask for the",
+     "score": 0.9881
+    },
+    {
+     "box": [
+      742,
+      1897,
+      965,
+      1910
+     ],
+     "text": "rights of which they are only now be-",
+     "score": 0.9873
+    },
+    {
+     "box": [
+      742,
+      1908,
+      966,
+      1921
+     ],
+     "text": "coming conscious. They know it is not",
+     "score": 0.9937
+    },
+    {
+     "box": [
+      740,
+      1918,
+      966,
+      1932
+     ],
+     "text": "right for the price of fish to increase",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      741,
+      1930,
+      965,
+      1943
+     ],
+     "text": "five times while they get less than be-",
+     "score": 0.9895
+    },
+    {
+     "box": [
+      742,
+      1942,
+      770,
+      1952
+     ],
+     "text": "fore.",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      773,
+      1940,
+      965,
+      1954
+     ],
+     "text": "They know there are many differ-",
+     "score": 0.9929
+    },
+    {
+     "box": [
+      741,
+      1952,
+      965,
+      1965
+     ],
+     "text": "ent socially minded elements who will",
+     "score": 0.9846
+    },
+    {
+     "box": [
+      741,
+      1962,
+      965,
+      1976
+     ],
+     "text": "take their side and petition for them,",
+     "score": 0.9805
+    },
+    {
+     "box": [
+      742,
+      1973,
+      964,
+      1986
+     ],
+     "text": "serve as a llason between them and an",
+     "score": 0.9883
+    },
+    {
+     "box": [
+      743,
+      1986,
+      804,
+      1996
+     ],
+     "text": "officialdom",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      799,
+      1984,
+      963,
+      1998
+     ],
+     "text": "which they have never be-",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      740,
+      1994,
+      887,
+      2009
+     ],
+     "text": "fore dared to approach.",
+     "score": 0.9965
+    },
+    {
+     "box": [
+      884,
+      1997,
+      964,
+      2008
+     ],
+     "text": "It is wonder-",
+     "score": 0.9905
+    },
+    {
+     "box": [
+      743,
+      2007,
+      965,
+      2019
+     ],
+     "text": "ful to see this awakening of people who",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      740,
+      2016,
+      851,
+      2031
+     ],
+     "text": "have been allowed",
+     "score": 0.9692
+    },
+    {
+     "box": [
+      857,
+      2018,
+      966,
+      2031
+     ],
+     "text": "for generations to",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      741,
+      2028,
+      887,
+      2041
+     ],
+     "text": "live at a sub-human level.",
+     "score": 0.9892
+    }
+   ],
+   "text": "COMMONWELFARE The realization that they have a voice in matters of their common welfare is dawing on these simple fishermen and peasants. You can see it in their faces andin the friendly but self-assertive way in which they tell you their troubles. They don't beg anymore. They explain. With their heads up, they ask for the rights of which they are only now becoming conscious. They know it is not right for the price of fish to increase five times while they get less than before. They know there are many different socially minded elements who will take their side and petition for them, serve as a llason between them and an officialdom which they have never before dared to approach. It is wonderful to see this awakening of people who have been allowed for generations to live at a sub-human level.",
+   "ocr_score": 0.9919,
+   "slices": 1
+  },
+  {
+   "box": [
+    789.9,
+    1798.3,
+    917.3,
+    1812.0
+   ],
+   "conf": 0.2822,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "section-title:0.27"
+   ],
+   "id": "r042",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      783,
+      1792,
+      839,
+      1796
+     ],
+     "text": "14",
+     "score": 0.4311
+    },
+    {
+     "box": [
+      793,
+      1800,
+      915,
+      1810
+     ],
+     "text": "COMMON WELFARE",
+     "score": 0.9847
+    },
+    {
+     "box": [
+      783,
+      1812,
+      923,
+      1818
+     ],
+     "text": "realization that they have",
+     "score": 0.8753
+    }
+   ],
+   "text": "14 COMMON WELFARE realization that they have",
+   "ocr_score": 0.7637,
+   "slices": 1
+  },
+  {
+   "box": [
+    969.7,
+    1784.7,
+    1195.4,
+    2021.1
+   ],
+   "conf": 0.9432,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r043",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      971,
+      1778,
+      1026,
+      1789
+     ],
+     "text": "tions Mr.",
+     "score": 0.9934
+    },
+    {
+     "box": [
+      1021,
+      1779,
+      1063,
+      1790
+     ],
+     "text": "Cocks",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1059,
+      1779,
+      1097,
+      1790
+     ],
+     "text": "draws",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1096,
+      1779,
+      1194,
+      1792
+     ],
+     "text": "from the answer,",
+     "score": 0.9467
+    },
+    {
+     "box": [
+      971,
+      1790,
+      1044,
+      1800
+     ],
+     "text": "but it is not",
+     "score": 0.9885
+    },
+    {
+     "box": [
+      1059,
+      1790,
+      1083,
+      1801
+     ],
+     "text": "only",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1097,
+      1788,
+      1194,
+      1803
+     ],
+     "text": "British troops in",
+     "score": 0.9959
+    },
+    {
+     "box": [
+      973,
+      1800,
+      1044,
+      1811
+     ],
+     "text": "Greece that",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1039,
+      1799,
+      1091,
+      1813
+     ],
+     "text": "have to",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1087,
+      1799,
+      1195,
+      1814
+     ],
+     "text": "be withdrawn but",
+     "score": 0.9706
+    },
+    {
+     "box": [
+      970,
+      1809,
+      1166,
+      1825
+     ],
+     "text": "Allied forces from all over Europe.",
+     "score": 0.999
+    },
+    {
+     "box": [
+      980,
+      1820,
+      1031,
+      1836
+     ],
+     "text": "France:",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      1030,
+      1823,
+      1059,
+      1833
+     ],
+     "text": "Mr.",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      1055,
+      1823,
+      1095,
+      1833
+     ],
+     "text": "Bevin",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1092,
+      1824,
+      1123,
+      1834
+     ],
+     "text": "sald",
+     "score": 0.8764
+    },
+    {
+     "box": [
+      1121,
+      1824,
+      1146,
+      1834
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1158,
+      1822,
+      1193,
+      1837
+     ],
+     "text": "state-",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      969,
+      1831,
+      1194,
+      1847
+     ],
+     "text": "ment of the French Prime Minister M.",
+     "score": 0.9936
+    },
+    {
+     "box": [
+      971,
+      1844,
+      1001,
+      1855
+     ],
+     "text": "Felix",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1012,
+      1842,
+      1194,
+      1858
+     ],
+     "text": "Gouin on an Anglo-French al-",
+     "score": 0.9925
+    },
+    {
+     "box": [
+      969,
+      1853,
+      1085,
+      1868
+     ],
+     "text": "liance provided an",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      1078,
+      1855,
+      1195,
+      1869
+     ],
+     "text": "opportunity for the",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      969,
+      1864,
+      1087,
+      1879
+     ],
+     "text": "British Government",
+     "score": 0.9948
+    },
+    {
+     "box": [
+      1083,
+      1864,
+      1133,
+      1880
+     ],
+     "text": "to give",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      1144,
+      1865,
+      1195,
+      1881
+     ],
+     "text": "renewed",
+     "score": 1.0
+    },
+    {
+     "box": [
+      969,
+      1875,
+      1085,
+      1890
+     ],
+     "text": "consideration to the",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1099,
+      1877,
+      1134,
+      1891
+     ],
+     "text": "whole",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1145,
+      1878,
+      1195,
+      1892
+     ],
+     "text": "question",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      970,
+      1888,
+      1084,
+      1902
+     ],
+     "text": "and this they were",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1091,
+      1890,
+      1127,
+      1901
+     ],
+     "text": "now",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1123,
+      1889,
+      1194,
+      1902
+     ],
+     "text": "doing. The",
+     "score": 0.9895
+    },
+    {
+     "box": [
+      969,
+      1897,
+      1085,
+      1912
+     ],
+     "text": "British Government",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1082,
+      1899,
+      1194,
+      1914
+     ],
+     "text": "had aiways wished",
+     "score": 0.9762
+    },
+    {
+     "box": [
+      969,
+      1908,
+      1094,
+      1923
+     ],
+     "text": "to maintain relations",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      1087,
+      1910,
+      1194,
+      1924
+     ],
+     "text": "of closest possible",
+     "score": 0.9982
+    },
+    {
+     "box": [
+      969,
+      1919,
+      1131,
+      1935
+     ],
+     "text": "friendship with France and",
+     "score": 0.9837
+    },
+    {
+     "box": [
+      1135,
+      1923,
+      1161,
+      1935
+     ],
+     "text": "had",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1172,
+      1924,
+      1193,
+      1935
+     ],
+     "text": "for",
+     "score": 1.0
+    },
+    {
+     "box": [
+      971,
+      1933,
+      1044,
+      1943
+     ],
+     "text": "long been of",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1054,
+      1934,
+      1077,
+      1944
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1089,
+      1933,
+      1135,
+      1946
+     ],
+     "text": "opinion",
+     "score": 0.9966
+    },
+    {
+     "box": [
+      1129,
+      1932,
+      1194,
+      1947
+     ],
+     "text": "that these",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      969,
+      1941,
+      1079,
+      1956
+     ],
+     "text": "relations ought at",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      1092,
+      1944,
+      1113,
+      1956
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1129,
+      1944,
+      1194,
+      1958
+     ],
+     "text": "appropriate",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      969,
+      1952,
+      1095,
+      1968
+     ],
+     "text": "moment be cemented",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1091,
+      1956,
+      1137,
+      1967
+     ],
+     "text": "by the",
+     "score": 0.9955
+    },
+    {
+     "box": [
+      1132,
+      1954,
+      1193,
+      1969
+     ],
+     "text": "conclusion",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      970,
+      1965,
+      999,
+      1975
+     ],
+     "text": "of a",
+     "score": 0.9698
+    },
+    {
+     "box": [
+      1010,
+      1965,
+      1067,
+      1978
+     ],
+     "text": "treaty of",
+     "score": 0.9979
+    },
+    {
+     "box": [
+      1064,
+      1967,
+      1089,
+      1977
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1085,
+      1966,
+      1195,
+      1979
+     ],
+     "text": "same character as",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      968,
+      1973,
+      1066,
+      1990
+     ],
+     "text": "the Anglo-Soviet",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      1080,
+      1976,
+      1120,
+      1990
+     ],
+     "text": "treaty",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1114,
+      1974,
+      1194,
+      1991
+     ],
+     "text": "of friendship",
+     "score": 0.972
+    },
+    {
+     "box": [
+      969,
+      1985,
+      1006,
+      2000
+     ],
+     "text": "which",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1019,
+      1986,
+      1054,
+      2000
+     ],
+     "text": "would",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1067,
+      1985,
+      1147,
+      2002
+     ],
+     "text": "be a further",
+     "score": 0.9924
+    },
+    {
+     "box": [
+      1147,
+      1988,
+      1194,
+      2002
+     ],
+     "text": "security",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      969,
+      1997,
+      1014,
+      2010
+     ],
+     "text": "against",
+     "score": 0.9843
+    },
+    {
+     "box": [
+      1025,
+      1999,
+      1048,
+      2009
+     ],
+     "text": "any",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1061,
+      1998,
+      1106,
+      2011
+     ],
+     "text": "renewal",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1119,
+      1999,
+      1134,
+      2010
+     ],
+     "text": "of",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1147,
+      1999,
+      1194,
+      2012
+     ],
+     "text": "German",
+     "score": 1.0
+    },
+    {
+     "box": [
+      967,
+      2006,
+      1029,
+      2022
+     ],
+     "text": "aggression",
+     "score": 0.9994
+    }
+   ],
+   "text": "tions Mr. Cocks draws from the answer, but it is not only British troops in Greece that have to be withdrawn but Allied forces from all over Europe. France: Mr. Bevin sald the statement of the French Prime Minister M. Felix Gouin on an Anglo-French alliance provided an opportunity for the British Government to give renewed consideration to the whole question and this they were now doing. The British Government had aiways wished to maintain relations of closest possible friendship with France and had for long been of the opinion that these relations ought at the appropriate moment be cemented by the conclusion of a treaty of the same character as the Anglo-Soviet treaty of friendship which would be a further security against any renewal of German aggression",
+   "ocr_score": 0.9938,
+   "slices": 1
+  },
+  {
+   "box": [
+    60.9,
+    1951.9,
+    498.0,
+    2255.2
+   ],
+   "conf": 0.9207,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r044",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      178,
+      1990,
+      370,
+      2023
+     ],
+     "text": "EAST BENGAL",
+     "score": 0.9954
+    },
+    {
+     "box": [
+      105,
+      2028,
+      447,
+      2059
+     ],
+     "text": "COMMERCIAL BANK LTD.",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      108,
+      2078,
+      262,
+      2091
+     ],
+     "text": "Head OMee: MYMENSINGH.",
+     "score": 0.9471
+    },
+    {
+     "box": [
+      282,
+      2078,
+      448,
+      2091
+     ],
+     "text": "Calcutta OMce: 15, CLIVE ST",
+     "score": 0.9464
+    },
+    {
+     "box": [
+      147,
+      2102,
+      410,
+      2117
+     ],
+     "text": "Other Branches: DACCA, BHAIRAR, SHERPUR,",
+     "score": 0.9613
+    },
+    {
+     "box": [
+      148,
+      2122,
+      226,
+      2134
+     ],
+     "text": "DEWANGANJ.",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      219,
+      2119,
+      410,
+      2132
+     ],
+     "text": "GOPALPUR & NARAYANGANJ",
+     "score": 0.9891
+    },
+    {
+     "box": [
+      125,
+      2154,
+      429,
+      2167
+     ],
+     "text": "The bank's service is founded on twenty-five years",
+     "score": 0.9769
+    },
+    {
+     "box": [
+      124,
+      2167,
+      430,
+      2181
+     ],
+     "text": "experience in all the ramifications of modern banking",
+     "score": 0.9869
+    },
+    {
+     "box": [
+      124,
+      2181,
+      431,
+      2194
+     ],
+     "text": "and its expert band of executives is always at your",
+     "score": 0.9883
+    },
+    {
+     "box": [
+      123,
+      2192,
+      432,
+      2207
+     ],
+     "text": "service in matters of credit, collection, drafts, letters",
+     "score": 0.9887
+    },
+    {
+     "box": [
+      123,
+      2205,
+      393,
+      2220
+     ],
+     "text": "of credit and all varieties of banking business.",
+     "score": 0.9756
+    }
+   ],
+   "text": "EAST BENGAL COMMERCIAL BANK LTD. Head OMee: MYMENSINGH. Calcutta OMce: 15, CLIVE ST Other Branches: DACCA, BHAIRAR, SHERPUR, DEWANGANJ. GOPALPUR & NARAYANGANJ The bank's service is founded on twenty-five years experience in all the ramifications of modern banking and its expert band of executives is always at your service in matters of credit, collection, drafts, letters of credit and all varieties of banking business.",
+   "ocr_score": 0.9795,
+   "slices": 1
+  },
+  {
+   "box": [
+    513.8,
+    1951.1,
+    738.9,
+    2136.7
+   ],
+   "conf": 0.9645,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r045",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      528,
+      1953,
+      737,
+      1963
+     ],
+     "text": "Large areas that used to  produce",
+     "score": 0.9738
+    },
+    {
+     "box": [
+      514,
+      1962,
+      738,
+      1976
+     ],
+     "text": "paddy have been allowed by their Zemin-",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      515,
+      1976,
+      737,
+      1986
+     ],
+     "text": "dars to become inundated with saline",
+     "score": 0.9686
+    },
+    {
+     "box": [
+      515,
+      1987,
+      736,
+      1997
+     ],
+     "text": "water, rendering them unfit for farm-",
+     "score": 0.9964
+    },
+    {
+     "box": [
+      513,
+      1997,
+      737,
+      2011
+     ],
+     "text": "ing. Why should the Zemindars help to",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      515,
+      2010,
+      737,
+      2020
+     ],
+     "text": "reclaim them-or strengthen the water-",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      513,
+      2020,
+      738,
+      2033
+     ],
+     "text": "walls to prevent inundation in future?",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      514,
+      2031,
+      737,
+      2045
+     ],
+     "text": "After all, fish brings more money than",
+     "score": 0.9942
+    },
+    {
+     "box": [
+      514,
+      2042,
+      737,
+      2056
+     ],
+     "text": "paddy. The mere fact that their ten-",
+     "score": 0.9906
+    },
+    {
+     "box": [
+      514,
+      2054,
+      736,
+      2067
+     ],
+     "text": "ants need paddy for food is of no in-",
+     "score": 0.98
+    },
+    {
+     "box": [
+      514,
+      2065,
+      737,
+      2078
+     ],
+     "text": "terest to the Zemindars. Besides, land",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      514,
+      2076,
+      676,
+      2090
+     ],
+     "text": "that becomes fishable water",
+     "score": 0.994
+    },
+    {
+     "box": [
+      676,
+      2077,
+      736,
+      2089
+     ],
+     "text": "hasan-",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      514,
+      2089,
+      676,
+      2102
+     ],
+     "text": "other attractive aspect-the",
+     "score": 0.9929
+    },
+    {
+     "box": [
+      672,
+      2089,
+      736,
+      2100
+     ],
+     "text": "fishermen",
+     "score": 0.9966
+    },
+    {
+     "box": [
+      514,
+      2100,
+      736,
+      2113
+     ],
+     "text": "have to pay the Zemindars for the privi-",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      514,
+      2111,
+      738,
+      2125
+     ],
+     "text": "lege of fishing in the water that was",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      514,
+      2121,
+      666,
+      2135
+     ],
+     "text": "once their own leased land.",
+     "score": 0.9949
+    }
+   ],
+   "text": "Large areas that used to produce paddy have been allowed by their Zemindars to become inundated with saline water, rendering them unfit for farming. Why should the Zemindars help to reclaim them-or strengthen the waterwalls to prevent inundation in future? After all, fish brings more money than paddy. The mere fact that their tenants need paddy for food is of no interest to the Zemindars. Besides, land that becomes fishable water hasanother attractive aspect-the fishermen have to pay the Zemindars for the privilege of fishing in the water that was once their own leased land.",
+   "ocr_score": 0.9932,
+   "slices": 1
+  },
+  {
+   "box": [
+    969.8,
+    2019.7,
+    1195.0,
+    2133.4
+   ],
+   "conf": 0.9321,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r046",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      979,
+      2018,
+      1191,
+      2034
+     ],
+     "text": "London: Internatilonal Trade Exhibi-",
+     "score": 0.9657
+    },
+    {
+     "box": [
+      969,
+      2029,
+      1193,
+      2046
+     ],
+     "text": "tion: It was announced that an Inter-",
+     "score": 0.9933
+    },
+    {
+     "box": [
+      969,
+      2040,
+      1058,
+      2054
+     ],
+     "text": "national Trade",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      1070,
+      2039,
+      1131,
+      2056
+     ],
+     "text": "Exhibition",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      1137,
+      2044,
+      1193,
+      2054
+     ],
+     "text": "would be",
+     "score": 0.9784
+    },
+    {
+     "box": [
+      969,
+      2050,
+      1193,
+      2067
+     ],
+     "text": "held in London in 1951 or as soon there-",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      968,
+      2061,
+      1193,
+      2078
+     ],
+     "text": "after as might be practicable. Neces-",
+     "score": 0.998
+    },
+    {
+     "box": [
+      970,
+      2074,
+      997,
+      2086
+     ],
+     "text": "sary",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1010,
+      2072,
+      1078,
+      2088
+     ],
+     "text": "preparatory",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1078,
+      2074,
+      1194,
+      2089
+     ],
+     "text": "work including the",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      968,
+      2084,
+      1169,
+      2100
+     ],
+     "text": "choice of a suitable site in London",
+     "score": 0.9892
+    },
+    {
+     "box": [
+      1180,
+      2089,
+      1193,
+      2098
+     ],
+     "text": "1s",
+     "score": 0.8543
+    },
+    {
+     "box": [
+      969,
+      2095,
+      1194,
+      2112
+     ],
+     "text": "being put in hand. Hyde Park will not",
+     "score": 0.9971
+    },
+    {
+     "box": [
+      969,
+      2104,
+      1038,
+      2120
+     ],
+     "text": "be used for",
+     "score": 0.999
+    },
+    {
+     "box": [
+      1048,
+      2106,
+      1193,
+      2122
+     ],
+     "text": "this purpose as has been",
+     "score": 0.968
+    },
+    {
+     "box": [
+      968,
+      2117,
+      1088,
+      2132
+     ],
+     "text": "suggested.-(Reuter).",
+     "score": 0.9826
+    }
+   ],
+   "text": "London: Internatilonal Trade Exhibition: It was announced that an International Trade Exhibition would be held in London in 1951 or as soon thereafter as might be practicable. Necessary preparatory work including the choice of a suitable site in London 1s being put in hand. Hyde Park will not be used for this purpose as has been suggested.-(Reuter).",
+   "ocr_score": 0.9826,
+   "slices": 1
+  },
+  {
+   "box": [
+    741.9,
+    2041.2,
+    966.6,
+    2256.5
+   ],
+   "conf": 0.9621,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r047",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      753,
+      2041,
+      964,
+      2054
+     ],
+     "text": "The impression of many of my coun-",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      742,
+      2052,
+      965,
+      2065
+     ],
+     "text": "trymen in India concerning the Indfan",
+     "score": 0.9859
+    },
+    {
+     "box": [
+      742,
+      2063,
+      965,
+      2077
+     ],
+     "text": "Independence movement seems to be",
+     "score": 0.974
+    },
+    {
+     "box": [
+      742,
+      2075,
+      965,
+      2088
+     ],
+     "text": "that it is a purely selfish agitation for",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      742,
+      2086,
+      966,
+      2099
+     ],
+     "text": "political control as such. They have",
+     "score": 0.9907
+    },
+    {
+     "box": [
+      741,
+      2095,
+      966,
+      2110
+     ],
+     "text": "had, for the most part, little or no",
+     "score": 0.9781
+    },
+    {
+     "box": [
+      743,
+      2107,
+      815,
+      2118
+     ],
+     "text": "opportunity",
+     "score": 0.9923
+    },
+    {
+     "box": [
+      811,
+      2107,
+      966,
+      2120
+     ],
+     "text": "to see socialy conscious",
+     "score": 0.9793
+    },
+    {
+     "box": [
+      741,
+      2118,
+      965,
+      2131
+     ],
+     "text": "groups of Indian people at work. If",
+     "score": 0.9928
+    },
+    {
+     "box": [
+      741,
+      2129,
+      965,
+      2142
+     ],
+     "text": "you have a chance, you can see organi-",
+     "score": 0.9779
+    },
+    {
+     "box": [
+      740,
+      2139,
+      965,
+      2155
+     ],
+     "text": "zations all around you preparing for",
+     "score": 0.9905
+    },
+    {
+     "box": [
+      740,
+      2151,
+      966,
+      2166
+     ],
+     "text": "the day when attempts to better the",
+     "score": 0.9834
+    },
+    {
+     "box": [
+      741,
+      2163,
+      965,
+      2176
+     ],
+     "text": "lot of their people will not be met with",
+     "score": 0.9848
+    },
+    {
+     "box": [
+      742,
+      2175,
+      804,
+      2186
+     ],
+     "text": "frustrating",
+     "score": 1.0
+    },
+    {
+     "box": [
+      804,
+      2173,
+      874,
+      2189
+     ],
+     "text": "red tape",
+     "score": 0.9934
+    },
+    {
+     "box": [
+      868,
+      2174,
+      966,
+      2188
+     ],
+     "text": "and official in-",
+     "score": 0.9839
+    },
+    {
+     "box": [
+      743,
+      2186,
+      798,
+      2197
+     ],
+     "text": "difference",
+     "score": 1.0
+    },
+    {
+     "box": [
+      803,
+      2184,
+      903,
+      2199
+     ],
+     "text": "and obstruction",
+     "score": 0.974
+    },
+    {
+     "box": [
+      905,
+      2188,
+      919,
+      2195
+     ],
+     "text": "",
+     "score": 0.0
+    },
+    {
+     "box": [
+      919,
+      2187,
+      964,
+      2197
+     ],
+     "text": "Corner-",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      741,
+      2196,
+      965,
+      2209
+     ],
+     "text": "stones of rehabilitation are being laid",
+     "score": 0.9766
+    },
+    {
+     "box": [
+      742,
+      2207,
+      966,
+      2220
+     ],
+     "text": "in readiness for this day. This is what",
+     "score": 0.9977
+    },
+    {
+     "box": [
+      741,
+      2217,
+      965,
+      2233
+     ],
+     "text": "\"Jai Hind\" means to a lot of people",
+     "score": 0.9948
+    },
+    {
+     "box": [
+      741,
+      2229,
+      965,
+      2244
+     ],
+     "text": "with whem it has been my privilege to",
+     "score": 0.9979
+    },
+    {
+     "box": [
+      741,
+      2241,
+      795,
+      2255
+     ],
+     "text": "associate.",
+     "score": 0.9987
+    }
+   ],
+   "text": "The impression of many of my countrymen in India concerning the Indfan Independence movement seems to be that it is a purely selfish agitation for political control as such. They have had, for the most part, little or no opportunity to see socialy conscious groups of Indian people at work. If you have a chance, you can see organizations all around you preparing for the day when attempts to better the lot of their people will not be met with frustrating red tape and official indifference and obstruction Cornerstones of rehabilitation are being laid in readiness for this day. This is what \"Jai Hind\" means to a lot of people with whem it has been my privilege to associate.",
+   "ocr_score": 0.9498,
+   "slices": 1
+  },
+  {
+   "box": [
+    553.5,
+    2136.3,
+    699.4,
+    2151.3
+   ],
+   "conf": 0.3591,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r048",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      556,
+      2138,
+      696,
+      2149
+     ],
+     "text": "FEUDALISMNOT DEAD",
+     "score": 0.9869
+    },
+    {
+     "box": [
+      547,
+      2152,
+      698,
+      2157
+     ],
+     "text": "nnentls itnever occurs ta",
+     "score": 0.6428
+    }
+   ],
+   "text": "FEUDALISMNOT DEAD nnentls itnever occurs ta",
+   "ocr_score": 0.8149,
+   "slices": 1
+  },
+  {
+   "box": [
+    513.3,
+    2149.0,
+    739.4,
+    2256.9
+   ],
+   "conf": 0.9488,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r049",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      525,
+      2148,
+      738,
+      2163
+     ],
+     "text": "Apparently it never occurs to these",
+     "score": 0.9902
+    },
+    {
+     "box": [
+      514,
+      2160,
+      737,
+      2174
+     ],
+     "text": "Zemindars that their extra-ordinary",
+     "score": 0.997
+    },
+    {
+     "box": [
+      513,
+      2171,
+      737,
+      2186
+     ],
+     "text": "power and privilege will ever be threaten-",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      513,
+      2182,
+      738,
+      2197
+     ],
+     "text": "ed. Things have been going on like",
+     "score": 0.9971
+    },
+    {
+     "box": [
+      513,
+      2194,
+      738,
+      2208
+     ],
+     "text": "this since the Permanent Settlement of",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      515,
+      2207,
+      737,
+      2219
+     ],
+     "text": "1795, No provincial legislation can un-",
+     "score": 0.9945
+    },
+    {
+     "box": [
+      515,
+      2218,
+      738,
+      2230
+     ],
+     "text": "do that secred treaty. Sub-divisional",
+     "score": 0.9694
+    },
+    {
+     "box": [
+      515,
+      2230,
+      737,
+      2242
+     ],
+     "text": "Officers, District Magistrates, Governors,",
+     "score": 0.9848
+    },
+    {
+     "box": [
+      514,
+      2242,
+      738,
+      2255
+     ],
+     "text": "however socially minded some of them",
+     "score": 0.999
+    }
+   ],
+   "text": "Apparently it never occurs to these Zemindars that their extra-ordinary power and privilege will ever be threatened. Things have been going on like this since the Permanent Settlement of 1795, No provincial legislation can undo that secred treaty. Sub-divisional Officers, District Magistrates, Governors, however socially minded some of them",
+   "ocr_score": 0.9923,
+   "slices": 1
+  },
+  {
+   "box": [
+    969.3,
+    2171.5,
+    1195.7,
+    2214.6
+   ],
+   "conf": 0.8716,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r050",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1085,
+      2165,
+      1177,
+      2175
+     ],
+     "text": "PATNA.April 5.",
+     "score": 0.9283
+    },
+    {
+     "box": [
+      982,
+      2172,
+      1193,
+      2185
+     ],
+     "text": "A meeting of the Bihar IN.A. Aid",
+     "score": 0.9618
+    },
+    {
+     "box": [
+      971,
+      2182,
+      1191,
+      2195
+     ],
+     "text": "Committee'will be held on Sunday, the",
+     "score": 0.9896
+    },
+    {
+     "box": [
+      971,
+      2192,
+      1190,
+      2205
+     ],
+     "text": "14th April at 7 P.M. at the National Hall.",
+     "score": 0.9825
+    },
+    {
+     "box": [
+      971,
+      2203,
+      1076,
+      2214
+     ],
+     "text": "Kadamkuan, Petna.",
+     "score": 0.942
+    }
+   ],
+   "text": "PATNA.April 5. A meeting of the Bihar IN.A. Aid Committee'will be held on Sunday, the 14th April at 7 P.M. at the National Hall. Kadamkuan, Petna.",
+   "ocr_score": 0.9608,
+   "slices": 1
+  },
+  {
+   "box": [
+    984.1,
+    2142.2,
+    1178.2,
+    2174.6
+   ],
+   "conf": 0.2639,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r051",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1009,
+      2141,
+      1153,
+      2155
+     ],
+     "text": "I. N. A. AID COMMITTEE",
+     "score": 0.879
+    },
+    {
+     "box": [
+      989,
+      2153,
+      1174,
+      2164
+     ],
+     "text": "(From Our Special Correspondent.)",
+     "score": 0.9654
+    },
+    {
+     "box": [
+      1085,
+      2164,
+      1173,
+      2173
+     ],
+     "text": "PATNA.APr1l 5",
+     "score": 0.8364
+    },
+    {
+     "box": [
+      984,
+      2174,
+      1065,
+      2179
+     ],
+     "text": "Ameetingof",
+     "score": 0.7223
+    }
+   ],
+   "text": "I. N. A. AID COMMITTEE (From Our Special Correspondent.) PATNA.APr1l 5 Ameetingof",
+   "ocr_score": 0.8508,
+   "slices": 1
+  },
+  {
+   "box": [
+    969.4,
+    2213.0,
+    1195.6,
+    2256.8
+   ],
+   "conf": 0.8821,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r052",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      981,
+      2211,
+      1192,
+      2225
+     ],
+     "text": "Prior to this at 6 P.M. a mesting of",
+     "score": 0.987
+    },
+    {
+     "box": [
+      971,
+      2222,
+      1192,
+      2235
+     ],
+     "text": "the Executive Committee of the said Ald",
+     "score": 0.9837
+    },
+    {
+     "box": [
+      971,
+      2232,
+      1192,
+      2246
+     ],
+     "text": "Comittee will be held at the same place",
+     "score": 0.9911
+    },
+    {
+     "box": [
+      970,
+      2243,
+      1072,
+      2254
+     ],
+     "text": "on the same date.",
+     "score": 0.9961
+    }
+   ],
+   "text": "Prior to this at 6 P.M. a mesting of the Executive Committee of the said Ald Comittee will be held at the same place on the same date.",
+   "ocr_score": 0.9895,
+   "slices": 1
+  }
+ ]
+}

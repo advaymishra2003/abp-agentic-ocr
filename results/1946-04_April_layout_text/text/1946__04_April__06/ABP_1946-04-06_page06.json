@@ -1,0 +1,11003 @@
+{
+ "issue": "1946__04_April__06",
+ "file": "ABP_1946-04-06_page06.jpg",
+ "image": "data/raw/1946/04_April/06/ABP_1946-04-06_page06.jpg",
+ "mode": "region",
+ "metadata": {
+  "date": "1946-04-06",
+  "day": "Saturday",
+  "page": 6,
+  "issue_no": 95,
+  "volume": "LXXVIII",
+  "edition": "TOWN EDITION",
+  "bengali_date": "CHAITRA 23, 1352 B.S.",
+  "is_sunday_edition": false
+ },
+ "seconds": 621.4,
+ "regions": [
+  {
+   "box": [
+    651.6,
+    59.1,
+    1015.9,
+    88.3
+   ],
+   "conf": 0.4117,
+   "source_label": "folio",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r001",
+   "ocr": false
+  },
+  {
+   "box": [
+    1441.7,
+    52.4,
+    1636.6,
+    78.2
+   ],
+   "conf": 0.5116,
+   "source_label": "dateline",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r002",
+   "ocr": false
+  },
+  {
+   "box": [
+    70.2,
+    67.8,
+    141.8,
+    90.7
+   ],
+   "conf": 0.6631,
+   "source_label": "page-number",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r003",
+   "ocr": false
+  },
+  {
+   "box": [
+    510.3,
+    98.9,
+    614.7,
+    123.4
+   ],
+   "conf": 0.3655,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r004",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      511,
+      98,
+      612,
+      121
+     ],
+     "text": "TOLLY RACES",
+     "score": 1.0
+    }
+   ],
+   "text": "TOLLY RACES",
+   "ocr_score": 1.0,
+   "slices": 1
+  },
+  {
+   "box": [
+    655.4,
+    61.5,
+    846.8,
+    86.9
+   ],
+   "conf": 0.3724,
+   "source_label": "dateline",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r005",
+   "ocr": false
+  },
+  {
+   "box": [
+    751.6,
+    95.3,
+    1181.2,
+    167.4
+   ],
+   "conf": 0.6296,
+   "source_label": "headline",
+   "group": "headline",
+   "alt_labels": [
+    "section-title:0.39"
+   ],
+   "id": "r006",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      757,
+      96,
+      1173,
+      129
+     ],
+     "text": "\u201cLOVELY COTTAGE\u201d WINS",
+     "score": 0.9693
+    },
+    {
+     "box": [
+      826,
+      130,
+      1109,
+      163
+     ],
+     "text": "GRAND NATIONAL",
+     "score": 0.9983
+    }
+   ],
+   "text": "\u201cLOVELY COTTAGE\u201d WINS GRAND NATIONAL",
+   "ocr_score": 0.9838,
+   "slices": 1
+  },
+  {
+   "box": [
+    1196.6,
+    95.0,
+    1427.3,
+    308.9
+   ],
+   "conf": 0.8982,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r007",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1221,
+      110,
+      1360,
+      143
+     ],
+     "text": "SENC",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      1334,
+      168,
+      1411,
+      186
+     ],
+     "text": "BATTERIES",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1216,
+      192,
+      1263,
+      221
+     ],
+     "text": "SENCO",
+     "score": 0.945
+    },
+    {
+     "box": [
+      1346,
+      209,
+      1399,
+      226
+     ],
+     "text": "for your",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      1225,
+      251,
+      1398,
+      278
+     ],
+     "text": "CAR & RADIO",
+     "score": 0.9701
+    },
+    {
+     "box": [
+      1219,
+      279,
+      1405,
+      296
+     ],
+     "text": "Post Box No, 684, CALCUTTA.",
+     "score": 0.9862
+    }
+   ],
+   "text": "SENC BATTERIES SENCO for your CAR & RADIO Post Box No, 684, CALCUTTA.",
+   "ocr_score": 0.9831,
+   "slices": 1
+  },
+  {
+   "box": [
+    1427.6,
+    97.2,
+    1658.5,
+    403.3
+   ],
+   "conf": 0.8916,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r008",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1516,
+      109,
+      1653,
+      128
+     ],
+     "text": "Dr. P. Mozoomdar's",
+     "score": 0.9974
+    },
+    {
+     "box": [
+      1532,
+      127,
+      1638,
+      147
+     ],
+     "text": "ANTIBACTRIN",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1521,
+      145,
+      1652,
+      165
+     ],
+     "text": "Carbuncle Cure or",
+     "score": 0.9983
+    },
+    {
+     "box": [
+      1520,
+      164,
+      1647,
+      188
+     ],
+     "text": "The Liquid Knife",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      1610,
+      182,
+      1653,
+      196
+     ],
+     "text": "(Regd.)",
+     "score": 0.9569
+    },
+    {
+     "box": [
+      1518,
+      198,
+      1649,
+      214
+     ],
+     "text": "An Idew, soothing non",
+     "score": 0.7117
+    },
+    {
+     "box": [
+      1517,
+      207,
+      1652,
+      224
+     ],
+     "text": "sticky medieine for all",
+     "score": 0.7071
+    },
+    {
+     "box": [
+      1516,
+      217,
+      1653,
+      232
+     ],
+     "text": "sores and \u00fclcers with pus",
+     "score": 0.8451
+    },
+    {
+     "box": [
+      1515,
+      228,
+      1653,
+      243
+     ],
+     "text": "as alao for Burma and",
+     "score": 0.8626
+    },
+    {
+     "box": [
+      1432,
+      240,
+      1559,
+      253
+     ],
+     "text": "clean Cuts and Bruises.",
+     "score": 0.9684
+    },
+    {
+     "box": [
+      1441,
+      250,
+      1654,
+      267
+     ],
+     "text": "Used in Hospitals and the pubite for",
+     "score": 0.9447
+    },
+    {
+     "box": [
+      1430,
+      260,
+      1655,
+      277
+     ],
+     "text": "over twenty years and estolled by the",
+     "score": 0.8917
+    },
+    {
+     "box": [
+      1432,
+      269,
+      1653,
+      285
+     ],
+     "text": "medicas world and peraons of highest",
+     "score": 0.8313
+    },
+    {
+     "box": [
+      1432,
+      282,
+      1470,
+      293
+     ],
+     "text": "repute.",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      1441,
+      293,
+      1652,
+      310
+     ],
+     "text": "Hon'ble Justice . C. Mallick, M.A,",
+     "score": 0.8714
+    },
+    {
+     "box": [
+      1432,
+      311,
+      1652,
+      327
+     ],
+     "text": "Jee (Distriet J\u00fcdge). N. N. Sen. Contral-",
+     "score": 0.7813
+    },
+    {
+     "box": [
+      1434,
+      302,
+      1652,
+      319
+     ],
+     "text": "C.S High Court, Cal Tarapada Chatter-",
+     "score": 0.9469
+    },
+    {
+     "box": [
+      1430,
+      328,
+      1654,
+      344
+     ],
+     "text": "Charan Sankhaya-Vedantasirtha J. N. Sen",
+     "score": 0.802
+    },
+    {
+     "box": [
+      1432,
+      319,
+      1655,
+      337
+     ],
+     "text": "ler of Examination C.U. M. M. Pt. Durga",
+     "score": 0.8905
+    },
+    {
+     "box": [
+      1433,
+      350,
+      1506,
+      360
+     ],
+     "text": "P.R.S.D.I.C.",
+     "score": 0.8682
+    },
+    {
+     "box": [
+      1507,
+      349,
+      1552,
+      359
+     ],
+     "text": "D.8c..",
+     "score": 0.8072
+    },
+    {
+     "box": [
+      1555,
+      346,
+      1653,
+      359
+     ],
+     "text": "(London),Suni",
+     "score": 0.8874
+    },
+    {
+     "box": [
+      1431,
+      354,
+      1655,
+      370
+     ],
+     "text": "Kumar Chattopadhaya. M.A. D.Litt. C.U..",
+     "score": 0.8295
+    },
+    {
+     "box": [
+      1431,
+      363,
+      1611,
+      379
+     ],
+     "text": "Ral Bahadur P. N. Ghosh B.C.S",
+     "score": 0.9432
+    },
+    {
+     "box": [
+      1433,
+      374,
+      1653,
+      390
+     ],
+     "text": "LYrroN s2. Dharamtolla St, Calcutta.",
+     "score": 0.8029
+    }
+   ],
+   "text": "Dr. P. Mozoomdar's ANTIBACTRIN Carbuncle Cure or The Liquid Knife (Regd.) An Idew, soothing non sticky medieine for all sores and \u00fclcers with pus as alao for Burma and clean Cuts and Bruises. Used in Hospitals and the pubite for over twenty years and estolled by the medicas world and peraons of highest repute. Hon'ble Justice . C. Mallick, M.A, Jee (Distriet J\u00fcdge). N. N. Sen. Contral- C.S High Court, Cal Tarapada Chatter- Charan Sankhaya-Vedantasirtha J. N. Sen ler of Examination C.U. M. M. Pt. Durga P.R.S.D.I.C. D.8c.. (London),Suni Kumar Chattopadhaya. M.A. D.Litt. C.U.. Ral Bahadur P. N. Ghosh B.C.S LYrroN s2. Dharamtolla St, Calcutta.",
+   "ocr_score": 0.8857,
+   "slices": 1
+  },
+  {
+   "box": [
+    55.4,
+    108.0,
+    495.8,
+    462.3
+   ],
+   "conf": 0.9287,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r009",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      79,
+      123,
+      196,
+      136
+     ],
+     "text": "Phone: CAL. 3228.",
+     "score": 0.963
+    },
+    {
+     "box": [
+      271,
+      123,
+      469,
+      136
+     ],
+     "text": "Grams: ARMOURERS Calcutta.",
+     "score": 0.975
+    },
+    {
+     "box": [
+      111,
+      137,
+      437,
+      169
+     ],
+     "text": "D. N. BISWAS & CO.",
+     "score": 0.9733
+    },
+    {
+     "box": [
+      113,
+      170,
+      436,
+      185
+     ],
+     "text": "10, DALHOUSIE SQCARE, EAST, :: CALCUTTA.",
+     "score": 0.9615
+    },
+    {
+     "box": [
+      91,
+      346,
+      149,
+      358
+     ],
+     "text": "S.B.B.L.",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      158,
+      346,
+      364,
+      360
+     ],
+     "text": "Rifie 30/30 Bore Rs 100- to 250-.",
+     "score": 0.9582
+    },
+    {
+     "box": [
+      90,
+      356,
+      151,
+      370
+     ],
+     "text": "S.B.B.L.",
+     "score": 0.9716
+    },
+    {
+     "box": [
+      157,
+      356,
+      367,
+      372
+     ],
+     "text": "Rifle 32/40 Bore Rs 100|- to 250|-",
+     "score": 0.946
+    },
+    {
+     "box": [
+      89,
+      365,
+      150,
+      383
+     ],
+     "text": "S.B.B.L.",
+     "score": 0.9909
+    },
+    {
+     "box": [
+      159,
+      369,
+      229,
+      381
+     ],
+     "text": "Rifle 310",
+     "score": 0.9205
+    },
+    {
+     "box": [
+      225,
+      369,
+      432,
+      383
+     ],
+     "text": "Bore-by W. W. Greener, Rs 125-.",
+     "score": 0.9431
+    },
+    {
+     "box": [
+      91,
+      380,
+      147,
+      391
+     ],
+     "text": "S.B.B.L.",
+     "score": 0.996
+    },
+    {
+     "box": [
+      158,
+      377,
+      216,
+      394
+     ],
+     "text": "Rifle 404",
+     "score": 0.9907
+    },
+    {
+     "box": [
+      227,
+      381,
+      386,
+      394
+     ],
+     "text": "Bore by Midland, Rs 350-.",
+     "score": 0.9726
+    },
+    {
+     "box": [
+      90,
+      390,
+      149,
+      405
+     ],
+     "text": "S.B.B.L.",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      159,
+      388,
+      215,
+      405
+     ],
+     "text": "Tife 410",
+     "score": 0.8844
+    },
+    {
+     "box": [
+      228,
+      392,
+      454,
+      406
+     ],
+     "text": "Bore by Winchester. Rs 125- to 200-",
+     "score": 0.991
+    },
+    {
+     "box": [
+      89,
+      398,
+      149,
+      415
+     ],
+     "text": "D.B.B.L.",
+     "score": 0.9895
+    },
+    {
+     "box": [
+      161,
+      402,
+      214,
+      414
+     ],
+     "text": "Ri\u00f1e 360",
+     "score": 0.901
+    },
+    {
+     "box": [
+      227,
+      401,
+      388,
+      417
+     ],
+     "text": "Bore by Holland, Rs 545-.",
+     "score": 0.9653
+    },
+    {
+     "box": [
+      92,
+      413,
+      150,
+      424
+     ],
+     "text": "D.B.B.L.",
+     "score": 0.9955
+    },
+    {
+     "box": [
+      161,
+      414,
+      214,
+      425
+     ],
+     "text": "Rifle 500",
+     "score": 0.9858
+    },
+    {
+     "box": [
+      229,
+      413,
+      387,
+      429
+     ],
+     "text": "Bore by Holland, Rs 545-.",
+     "score": 0.9527
+    },
+    {
+     "box": [
+      90,
+      422,
+      149,
+      439
+     ],
+     "text": "S.B.B.L.",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      176,
+      424,
+      460,
+      441
+     ],
+     "text": "Short Gun by Brandon Rs 3\u00e30-and upwards only",
+     "score": 0.9838
+    },
+    {
+     "box": [
+      91,
+      437,
+      150,
+      448
+     ],
+     "text": "D.B.B.L.",
+     "score": 0.9977
+    },
+    {
+     "box": [
+      177,
+      434,
+      228,
+      452
+     ],
+     "text": "12 Bore",
+     "score": 0.9994
+    }
+   ],
+   "text": "Phone: CAL. 3228. Grams: ARMOURERS Calcutta. D. N. BISWAS & CO. 10, DALHOUSIE SQCARE, EAST, :: CALCUTTA. S.B.B.L. Rifie 30/30 Bore Rs 100- to 250-. S.B.B.L. Rifle 32/40 Bore Rs 100|- to 250|- S.B.B.L. Rifle 310 Bore-by W. W. Greener, Rs 125-. S.B.B.L. Rifle 404 Bore by Midland, Rs 350-. S.B.B.L. Tife 410 Bore by Winchester. Rs 125- to 200- D.B.B.L. Ri\u00f1e 360 Bore by Holland, Rs 545-. D.B.B.L. Rifle 500 Bore by Holland, Rs 545-. S.B.B.L. Short Gun by Brandon Rs 3\u00e30-and upwards only D.B.B.L. 12 Bore",
+   "ocr_score": 0.9706,
+   "slices": 1
+  },
+  {
+   "box": [
+    520.7,
+    125.6,
+    722.9,
+    181.4
+   ],
+   "conf": 0.3599,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "headline:0.26"
+   ],
+   "id": "r010",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      527,
+      124,
+      622,
+      154
+     ],
+     "text": "OPENING",
+     "score": 1.0
+    },
+    {
+     "box": [
+      629,
+      125,
+      681,
+      152
+     ],
+     "text": "DAY",
+     "score": 1.0
+    },
+    {
+     "box": [
+      686,
+      125,
+      718,
+      151
+     ],
+     "text": "OF",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      532,
+      151,
+      613,
+      181
+     ],
+     "text": "SPRING",
+     "score": 1.0
+    },
+    {
+     "box": [
+      617,
+      149,
+      713,
+      181
+     ],
+     "text": "MEETING",
+     "score": 1.0
+    }
+   ],
+   "text": "OPENING DAY OF SPRING MEETING",
+   "ocr_score": 1.0,
+   "slices": 1
+  },
+  {
+   "box": [
+    527.7,
+    217.7,
+    725.1,
+    256.3
+   ],
+   "conf": 0.339,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r011",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      530,
+      216,
+      719,
+      238
+     ],
+     "text": "\"Snifter\" Fancied In The",
+     "score": 0.9846
+    },
+    {
+     "box": [
+      576,
+      237,
+      666,
+      254
+     ],
+     "text": "Chief Event",
+     "score": 0.9976
+    }
+   ],
+   "text": "\"Snifter\" Fancied In The Chief Event",
+   "ocr_score": 0.9911,
+   "slices": 1
+  },
+  {
+   "box": [
+    748.1,
+    180.7,
+    1189.6,
+    218.4
+   ],
+   "conf": 0.5713,
+   "source_label": "sub-headline",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-section-title:0.43"
+   ],
+   "id": "r012",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      751,
+      180,
+      1192,
+      217
+     ],
+     "text": "Wonderful Riding By Capt. Petre",
+     "score": 0.9999
+    }
+   ],
+   "text": "Wonderful Riding By Capt. Petre",
+   "ocr_score": 0.9999,
+   "slices": 1
+  },
+  {
+   "box": [
+    753.5,
+    236.5,
+    1185.2,
+    340.9
+   ],
+   "conf": 0.8848,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r013",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      775,
+      234,
+      1177,
+      255
+     ],
+     "text": "Capt, Jack Morant's nine-year-old bay gelding by Cottage'",
+     "score": 0.9822
+    },
+    {
+     "box": [
+      760,
+      247,
+      1177,
+      269
+     ],
+     "text": "out of the 'Nin'. 'Lovely Cottage won the first post-war Grand",
+     "score": 0.9803
+    },
+    {
+     "box": [
+      759,
+      261,
+      1179,
+      284
+     ],
+     "text": "National to-day by four lengths from Mr. Leonard Elwell's",
+     "score": 0.9868
+    },
+    {
+     "box": [
+      760,
+      276,
+      1178,
+      296
+     ],
+     "text": "seven-year-old Chestnut gelding by 'Knight of the Garter' out of",
+     "score": 0.9874
+    },
+    {
+     "box": [
+      761,
+      291,
+      1176,
+      310
+     ],
+     "text": "Misa Finlay' 'Jack Finlay' who was three lengths ahead of Mr.",
+     "score": 0.9801
+    },
+    {
+     "box": [
+      761,
+      303,
+      1177,
+      325
+     ],
+     "text": "James Rank's 31 favourite and eleven-year-old bay gelding by",
+     "score": 0.9938
+    },
+    {
+     "box": [
+      762,
+      321,
+      1046,
+      338
+     ],
+     "text": "My Prince' out of 'Nemea' 'Prince Regent'.",
+     "score": 0.9424
+    }
+   ],
+   "text": "Capt, Jack Morant's nine-year-old bay gelding by Cottage' out of the 'Nin'. 'Lovely Cottage won the first post-war Grand National to-day by four lengths from Mr. Leonard Elwell's seven-year-old Chestnut gelding by 'Knight of the Garter' out of Misa Finlay' 'Jack Finlay' who was three lengths ahead of Mr. James Rank's 31 favourite and eleven-year-old bay gelding by My Prince' out of 'Nemea' 'Prince Regent'.",
+   "ocr_score": 0.979,
+   "slices": 1
+  },
+  {
+   "box": [
+    1011.3,
+    221.1,
+    1167.5,
+    238.4
+   ],
+   "conf": 0.4564,
+   "source_label": "dateline",
+   "group": "furniture",
+   "alt_labels": [],
+   "id": "r014",
+   "ocr": false
+  },
+  {
+   "box": [
+    511.6,
+    260.7,
+    737.3,
+    398.9
+   ],
+   "conf": 0.9361,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r015",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      523,
+      258,
+      736,
+      276
+     ],
+     "text": "We migrate a little southward and",
+     "score": 0.997
+    },
+    {
+     "box": [
+      510,
+      268,
+      735,
+      288
+     ],
+     "text": "reach Tollygunge where the Spring",
+     "score": 0.971
+    },
+    {
+     "box": [
+      511,
+      280,
+      735,
+      298
+     ],
+     "text": "Meeting begins to-day with a card of",
+     "score": 0.9961
+    },
+    {
+     "box": [
+      510,
+      290,
+      737,
+      311
+     ],
+     "text": "eight events. What a liberal use of",
+     "score": 0.9762
+    },
+    {
+     "box": [
+      510,
+      302,
+      737,
+      323
+     ],
+     "text": "pencil. In the Stewards' Plate, Divi-",
+     "score": 0.958
+    },
+    {
+     "box": [
+      511,
+      314,
+      736,
+      334
+     ],
+     "text": "sion I, the chief event of the day n",
+     "score": 0.9779
+    },
+    {
+     "box": [
+      511,
+      326,
+      736,
+      344
+     ],
+     "text": "the handicsps there were as many as",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      511,
+      337,
+      736,
+      355
+     ],
+     "text": "twenty animals but of these only four",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      512,
+      349,
+      736,
+      367
+     ],
+     "text": "will race or to be more precise are",
+     "score": 0.9904
+    },
+    {
+     "box": [
+      512,
+      360,
+      736,
+      378
+     ],
+     "text": "likely to race. In the Division II of the",
+     "score": 0.9892
+    },
+    {
+     "box": [
+      511,
+      371,
+      736,
+      389
+     ],
+     "text": "same event fifteen animalls have been",
+     "score": 0.989
+    },
+    {
+     "box": [
+      511,
+      385,
+      576,
+      401
+     ],
+     "text": "struck out.",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      604,
+      394,
+      735,
+      403
+     ],
+     "text": "bis etll he on the third",
+     "score": 0.8237
+    }
+   ],
+   "text": "We migrate a little southward and reach Tollygunge where the Spring Meeting begins to-day with a card of eight events. What a liberal use of pencil. In the Stewards' Plate, Division I, the chief event of the day n the handicsps there were as many as twenty animals but of these only four will race or to be more precise are likely to race. In the Division II of the same event fifteen animalls have been struck out. bis etll he on the third",
+   "ocr_score": 0.9743,
+   "slices": 1
+  },
+  {
+   "box": [
+    1203.2,
+    311.6,
+    1425.8,
+    422.1
+   ],
+   "conf": 0.8947,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r016",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1352,
+      319,
+      1415,
+      336
+     ],
+     "text": "TELE!-",
+     "score": 0.8932
+    },
+    {
+     "box": [
+      1208,
+      321,
+      1346,
+      354
+     ],
+     "text": "CARD-BOARD",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1343,
+      330,
+      1415,
+      348
+     ],
+     "text": "\"CARTOON\"",
+     "score": 0.9752
+    },
+    {
+     "box": [
+      1313,
+      357,
+      1323,
+      365
+     ],
+     "text": "B",
+     "score": 0.9702
+    },
+    {
+     "box": [
+      1338,
+      352,
+      1405,
+      366
+     ],
+     "text": "CONTR:TOTHE",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      1300,
+      364,
+      1331,
+      378
+     ],
+     "text": "1685",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      1328,
+      363,
+      1412,
+      378
+     ],
+     "text": "GOVT,OF INDIA",
+     "score": 0.9558
+    },
+    {
+     "box": [
+      1211,
+      374,
+      1315,
+      393
+     ],
+     "text": "S.ANTOOL&CO.LTP",
+     "score": 0.9151
+    },
+    {
+     "box": [
+      1211,
+      390,
+      1313,
+      405
+     ],
+     "text": "97, UPPER CIR,ROAD",
+     "score": 0.9011
+    },
+    {
+     "box": [
+      1323,
+      381,
+      1408,
+      412
+     ],
+     "text": "BOX",
+     "score": 0.9953
+    },
+    {
+     "box": [
+      1233,
+      404,
+      1292,
+      414
+     ],
+     "text": "CALCUTTA",
+     "score": 0.9991
+    }
+   ],
+   "text": "TELE!- CARD-BOARD \"CARTOON\" B CONTR:TOTHE 1685 GOVT,OF INDIA S.ANTOOL&CO.LTP 97, UPPER CIR,ROAD BOX CALCUTTA",
+   "ocr_score": 0.9638,
+   "slices": 1
+  },
+  {
+   "box": [
+    742.6,
+    353.2,
+    804.3,
+    374.5
+   ],
+   "conf": 0.3155,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r017",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      742,
+      352,
+      804,
+      372
+     ],
+     "text": "HOCKEY",
+     "score": 1.0
+    }
+   ],
+   "text": "HOCKEY",
+   "ocr_score": 1.0,
+   "slices": 1
+  },
+  {
+   "box": [
+    758.0,
+    376.5,
+    946.9,
+    433.1
+   ],
+   "conf": 0.2704,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r018",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      767,
+      373,
+      941,
+      406
+     ],
+     "text": "RANGERS EARN",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      787,
+      401,
+      921,
+      431
+     ],
+     "text": "FULL POINTS",
+     "score": 0.9907
+    }
+   ],
+   "text": "RANGERS EARN FULL POINTS",
+   "ocr_score": 0.9953,
+   "slices": 1
+  },
+  {
+   "box": [
+    972.4,
+    341.2,
+    1178.7,
+    370.6
+   ],
+   "conf": 0.652,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r019",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      984,
+      339,
+      1161,
+      355
+     ],
+     "text": "The following are the results:",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      972,
+      351,
+      1175,
+      366
+     ],
+     "text": "LOVELY COTTAGE (Capt. Bobby",
+     "score": 0.9939
+    },
+    {
+     "box": [
+      997,
+      366,
+      1035,
+      375
+     ],
+     "text": "Petre)",
+     "score": 0.9993
+    }
+   ],
+   "text": "The following are the results: LOVELY COTTAGE (Capt. Bobby Petre)",
+   "ocr_score": 0.9976,
+   "slices": 1
+  },
+  {
+   "box": [
+    972.5,
+    371.0,
+    1183.2,
+    410.4
+   ],
+   "conf": 0.709,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r020",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      996,
+      365,
+      1033,
+      377
+     ],
+     "text": "Petre)",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      973,
+      374,
+      1068,
+      390
+     ],
+     "text": "JACK FINLAY",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1064,
+      375,
+      1090,
+      387
+     ],
+     "text": "(W",
+     "score": 0.9732
+    },
+    {
+     "box": [
+      1097,
+      374,
+      1144,
+      387
+     ],
+     "text": "Kidney)",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      975,
+      388,
+      1024,
+      399
+     ],
+     "text": "PRINCE",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1029,
+      387,
+      1087,
+      398
+     ],
+     "text": "REGENT",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1109,
+      387,
+      1146,
+      398
+     ],
+     "text": "Hyde)",
+     "score": 0.998
+    },
+    {
+     "box": [
+      975,
+      399,
+      1020,
+      410
+     ],
+     "text": "HOUSE",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1030,
+      398,
+      1093,
+      411
+     ],
+     "text": "WARMER",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1105,
+      399,
+      1124,
+      409
+     ],
+     "text": "(A.",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      1136,
+      398,
+      1174,
+      409
+     ],
+     "text": "Braba-",
+     "score": 0.9837
+    }
+   ],
+   "text": "Petre) JACK FINLAY (W Kidney) PRINCE REGENT Hyde) HOUSE WARMER (A. Braba-",
+   "ocr_score": 0.9958,
+   "slices": 1
+  },
+  {
+   "box": [
+    512.0,
+    397.1,
+    737.2,
+    439.2
+   ],
+   "conf": 0.8948,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r021",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      513,
+      391,
+      577,
+      399
+     ],
+     "text": "struckout.",
+     "score": 0.998
+    },
+    {
+     "box": [
+      514,
+      404,
+      735,
+      421
+     ],
+     "text": "and the fifth races and the Daily Treble",
+     "score": 0.953
+    },
+    {
+     "box": [
+      513,
+      415,
+      734,
+      431
+     ],
+     "text": "on the second, the fourth and the se-",
+     "score": 0.9788
+    },
+    {
+     "box": [
+      512,
+      427,
+      580,
+      440
+     ],
+     "text": "venth races.",
+     "score": 0.9718
+    },
+    {
+     "box": [
+      570,
+      434,
+      734,
+      445
+     ],
+     "text": "u go to Tolly, you should fol",
+     "score": 0.9137
+    }
+   ],
+   "text": "struckout. and the fifth races and the Daily Treble on the second, the fourth and the seventh races. u go to Tolly, you should fol",
+   "ocr_score": 0.9631,
+   "slices": 1
+  },
+  {
+   "box": [
+    972.7,
+    397.9,
+    1194.0,
+    431.6
+   ],
+   "conf": 0.2931,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r022",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      973,
+      391,
+      1150,
+      400
+     ],
+     "text": "PRINCE REGENT (T. Hy6e)",
+     "score": 0.8916
+    },
+    {
+     "box": [
+      973,
+      399,
+      1022,
+      411
+     ],
+     "text": "HOUSE",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1030,
+      397,
+      1175,
+      411
+     ],
+     "text": "WARMER(A. Braba",
+     "score": 0.9751
+    },
+    {
+     "box": [
+      996,
+      410,
+      1024,
+      423
+     ],
+     "text": "zon)",
+     "score": 0.9906
+    },
+    {
+     "box": [
+      984,
+      422,
+      1027,
+      434
+     ],
+     "text": "34 ran.",
+     "score": 0.9382
+    }
+   ],
+   "text": "PRINCE REGENT (T. Hy6e) HOUSE WARMER(A. Braba zon) 34 ran.",
+   "ocr_score": 0.9591,
+   "slices": 1
+  },
+  {
+   "box": [
+    512.8,
+    437.4,
+    737.4,
+    499.3
+   ],
+   "conf": 0.9061,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r023",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      522,
+      433,
+      734,
+      450
+     ],
+     "text": "When you go to Tolly, you should foi-",
+     "score": 0.9859
+    },
+    {
+     "box": [
+      513,
+      444,
+      735,
+      460
+     ],
+     "text": "low the books. It pays to do so. A very",
+     "score": 0.9919
+    },
+    {
+     "box": [
+      512,
+      453,
+      735,
+      470
+     ],
+     "text": "well-backed animal is very likely to ob-",
+     "score": 0.9733
+    },
+    {
+     "box": [
+      512,
+      463,
+      736,
+      481
+     ],
+     "text": "lige. Watch the \"big guna\" and do gs",
+     "score": 0.9614
+    },
+    {
+     "box": [
+      511,
+      473,
+      736,
+      490
+     ],
+     "text": "they do. You may \u00cend calculation a bit",
+     "score": 0.956
+    },
+    {
+     "box": [
+      511,
+      485,
+      615,
+      500
+     ],
+     "text": "annoying at times.",
+     "score": 0.9624
+    }
+   ],
+   "text": "When you go to Tolly, you should foilow the books. It pays to do so. A very well-backed animal is very likely to oblige. Watch the \"big guna\" and do gs they do. You may \u00cend calculation a bit annoying at times.",
+   "ocr_score": 0.9718,
+   "slices": 1
+  },
+  {
+   "box": [
+    972.3,
+    454.9,
+    1197.5,
+    480.1
+   ],
+   "conf": 0.7065,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r024",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      974,
+      448,
+      1143,
+      456
+     ],
+     "text": "Home Lover and Troy Mint.",
+     "score": 0.9573
+    },
+    {
+     "box": [
+      985,
+      453,
+      1195,
+      468
+     ],
+     "text": "The time for the 4 mile 856 yard",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      973,
+      465,
+      1190,
+      479
+     ],
+     "text": "course was 9 minutes, 38-1|5 seconds.",
+     "score": 0.9948
+    },
+    {
+     "box": [
+      985,
+      477,
+      1196,
+      486
+     ],
+     "text": "Lovely Cottage won hy 4 lengths",
+     "score": 0.9342
+    }
+   ],
+   "text": "Home Lover and Troy Mint. The time for the 4 mile 856 yard course was 9 minutes, 38-1|5 seconds. Lovely Cottage won hy 4 lengths",
+   "ocr_score": 0.9714,
+   "slices": 1
+  },
+  {
+   "box": [
+    972.9,
+    430.6,
+    1196.7,
+    456.6
+   ],
+   "conf": 0.6992,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r025",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      985,
+      424,
+      1027,
+      434
+     ],
+     "text": "34ran.",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      984,
+      430,
+      1193,
+      445
+     ],
+     "text": "Not run: Roman Hackle, Keep Falth",
+     "score": 0.9734
+    },
+    {
+     "box": [
+      972,
+      442,
+      1143,
+      457
+     ],
+     "text": "Home Lover and Troy Mint.",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      1013,
+      453,
+      1197,
+      462
+     ],
+     "text": "time for the 4 mile 85e vard",
+     "score": 0.7597
+    }
+   ],
+   "text": "34ran. Not run: Roman Hackle, Keep Falth Home Lover and Troy Mint. time for the 4 mile 85e vard",
+   "ocr_score": 0.9329,
+   "slices": 1
+  },
+  {
+   "box": [
+    1213.4,
+    441.8,
+    1649.8,
+    663.7
+   ],
+   "conf": 0.8928,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r026",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1281,
+      532,
+      1331,
+      559
+     ],
+     "text": "5xensr",
+     "score": 0.4007
+    },
+    {
+     "box": [
+      1336,
+      469,
+      1605,
+      569
+     ],
+     "text": "DULAL'S",
+     "score": 0.9906
+    },
+    {
+     "box": [
+      1375,
+      547,
+      1586,
+      599
+     ],
+     "text": "PALM SUGAR CANDY",
+     "score": 0.9955
+    },
+    {
+     "box": [
+      1239,
+      629,
+      1266,
+      640
+     ],
+     "text": "RNON",
+     "score": 0.8236
+    },
+    {
+     "box": [
+      1332,
+      618,
+      1631,
+      651
+     ],
+     "text": "HEADOFFICE-3.BARANASI GHOSH ST.CALCUTTA",
+     "score": 0.9321
+    },
+    {
+     "box": [
+      1237,
+      641,
+      1283,
+      652
+     ],
+     "text": "8.8.5896",
+     "score": 0.9638
+    }
+   ],
+   "text": "5xensr DULAL'S PALM SUGAR CANDY RNON HEADOFFICE-3.BARANASI GHOSH ST.CALCUTTA 8.8.5896",
+   "ocr_score": 0.851,
+   "slices": 1
+  },
+  {
+   "box": [
+    58.7,
+    476.5,
+    284.3,
+    892.5
+   ],
+   "conf": 0.8691,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r027",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      84,
+      506,
+      245,
+      523
+     ],
+     "text": "FABRICATED STEELWORK",
+     "score": 1.0
+    },
+    {
+     "box": [
+      99,
+      555,
+      241,
+      575
+     ],
+     "text": "MECHANICAL PLANT",
+     "score": 1.0
+    },
+    {
+     "box": [
+      119,
+      606,
+      219,
+      627
+     ],
+     "text": "ROPEWAYS",
+     "score": 1.0
+    },
+    {
+     "box": [
+      103,
+      657,
+      226,
+      677
+     ],
+     "text": "STEEL CASTINGS",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      108,
+      723,
+      235,
+      743
+     ],
+     "text": "Surplus capacity now",
+     "score": 0.9962
+    },
+    {
+     "box": [
+      93,
+      744,
+      252,
+      764
+     ],
+     "text": "evailablefor civilian orders",
+     "score": 0.9553
+    },
+    {
+     "box": [
+      85,
+      767,
+      252,
+      793
+     ],
+     "text": "KUMARDHUBI",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      71,
+      789,
+      264,
+      817
+     ],
+     "text": "Engineering Works Lid.",
+     "score": 0.9837
+    },
+    {
+     "box": [
+      78,
+      816,
+      255,
+      835
+     ],
+     "text": "KUMARDHUBI Dist. MANBHUM",
+     "score": 0.9478
+    },
+    {
+     "box": [
+      68,
+      852,
+      270,
+      869
+     ],
+     "text": "MANAGING AGENTS BIRD & COCALCUTTA",
+     "score": 0.9428
+    },
+    {
+     "box": [
+      226,
+      874,
+      262,
+      886
+     ],
+     "text": "808K12",
+     "score": 0.7525
+    }
+   ],
+   "text": "FABRICATED STEELWORK MECHANICAL PLANT ROPEWAYS STEEL CASTINGS Surplus capacity now evailablefor civilian orders KUMARDHUBI Engineering Works Lid. KUMARDHUBI Dist. MANBHUM MANAGING AGENTS BIRD & COCALCUTTA 808K12",
+   "ocr_score": 0.9616,
+   "slices": 1
+  },
+  {
+   "box": [
+    289.4,
+    498.3,
+    507.1,
+    880.2
+   ],
+   "conf": 0.9207,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r028",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      333,
+      544,
+      468,
+      587
+     ],
+     "text": "New",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      360,
+      579,
+      470,
+      616
+     ],
+     "text": "Radios,",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      331,
+      608,
+      473,
+      651
+     ],
+     "text": "Amplifiers,",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      359,
+      646,
+      466,
+      682
+     ],
+     "text": "spare",
+     "score": 0.9885
+    },
+    {
+     "box": [
+      360,
+      677,
+      468,
+      713
+     ],
+     "text": "partss",
+     "score": 0.988
+    },
+    {
+     "box": [
+      332,
+      703,
+      467,
+      748
+     ],
+     "text": "Repairing",
+     "score": 0.9673
+    },
+    {
+     "box": [
+      316,
+      780,
+      483,
+      835
+     ],
+     "text": "NAN&CO.LTD.",
+     "score": 0.9686
+    },
+    {
+     "box": [
+      336,
+      830,
+      460,
+      852
+     ],
+     "text": "9A. DALHOUSIE SQ., EAST.",
+     "score": 0.8598
+    }
+   ],
+   "text": "New Radios, Amplifiers, spare partss Repairing NAN&CO.LTD. 9A. DALHOUSIE SQ., EAST.",
+   "ocr_score": 0.9713,
+   "slices": 1
+  },
+  {
+   "box": [
+    513.0,
+    497.6,
+    737.8,
+    549.3
+   ],
+   "conf": 0.8977,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r029",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      523,
+      493,
+      736,
+      511
+     ],
+     "text": "In the opening race there appear to be",
+     "score": 0.9958
+    },
+    {
+     "box": [
+      513,
+      503,
+      736,
+      521
+     ],
+     "text": "three live animals: Dual Wave, Seaspray",
+     "score": 0.9583
+    },
+    {
+     "box": [
+      512,
+      513,
+      737,
+      531
+     ],
+     "text": "and Adolph. The frst-named animal is",
+     "score": 0.9816
+    },
+    {
+     "box": [
+      513,
+      523,
+      737,
+      541
+     ],
+     "text": "in nice condition and should take a lot",
+     "score": 0.9865
+    },
+    {
+     "box": [
+      514,
+      539,
+      571,
+      549
+     ],
+     "text": "of beating",
+     "score": 0.9748
+    },
+    {
+     "box": [
+      626,
+      543,
+      738,
+      555
+     ],
+     "text": "Plate. Diy. I. the",
+     "score": 0.9426
+    }
+   ],
+   "text": "In the opening race there appear to be three live animals: Dual Wave, Seaspray and Adolph. The frst-named animal is in nice condition and should take a lot of beating Plate. Diy. I. the",
+   "ocr_score": 0.9733,
+   "slices": 1
+  },
+  {
+   "box": [
+    973.0,
+    478.2,
+    1198.0,
+    535.6
+   ],
+   "conf": 0.8451,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r030",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      985,
+      475,
+      1198,
+      490
+     ],
+     "text": "Lovely Cottage won by 4 lengths",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      974,
+      486,
+      1197,
+      502
+     ],
+     "text": "with 3 legths between the second and",
+     "score": 0.9893
+    },
+    {
+     "box": [
+      973,
+      498,
+      1195,
+      514
+     ],
+     "text": "the third. Only 6 of 34 unners finish-",
+     "score": 0.9936
+    },
+    {
+     "box": [
+      972,
+      509,
+      1197,
+      526
+     ],
+     "text": "ed. Schubert was Afth and Limestone",
+     "score": 0.9914
+    },
+    {
+     "box": [
+      974,
+      524,
+      1054,
+      536
+     ],
+     "text": "Edward sixth.",
+     "score": 0.9737
+    }
+   ],
+   "text": "Lovely Cottage won by 4 lengths with 3 legths between the second and the third. Only 6 of 34 unners finished. Schubert was Afth and Limestone Edward sixth.",
+   "ocr_score": 0.9895,
+   "slices": 1
+  },
+  {
+   "box": [
+    743.1,
+    512.6,
+    968.3,
+    555.3
+   ],
+   "conf": 0.7571,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r031",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      754,
+      506,
+      806,
+      515
+     ],
+     "text": "PARSEES",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      753,
+      510,
+      965,
+      526
+     ],
+     "text": "The Rangers on their own ground on",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      745,
+      521,
+      967,
+      536
+     ],
+     "text": "Priday had to struggle hard to defeat",
+     "score": 0.9894
+    },
+    {
+     "box": [
+      745,
+      531,
+      966,
+      546
+     ],
+     "text": "the Parsees by two gonls to nil in the",
+     "score": 0.9816
+    },
+    {
+     "box": [
+      745,
+      542,
+      863,
+      556
+     ],
+     "text": "senior hockey league.",
+     "score": 0.9957
+    }
+   ],
+   "text": "PARSEES The Rangers on their own ground on Priday had to struggle hard to defeat the Parsees by two gonls to nil in the senior hockey league.",
+   "ocr_score": 0.9931,
+   "slices": 1
+  },
+  {
+   "box": [
+    980.9,
+    534.4,
+    1198.3,
+    570.1
+   ],
+   "conf": 0.8491,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r032",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      998,
+      531,
+      1195,
+      548
+     ],
+     "text": "Lovely Cottage started 251, Jack",
+     "score": 0.9929
+    },
+    {
+     "box": [
+      986,
+      544,
+      1195,
+      559
+     ],
+     "text": "Finlay 100 1 and Prince Regent 3|1",
+     "score": 0.9608
+    },
+    {
+     "box": [
+      987,
+      559,
+      1041,
+      569
+     ],
+     "text": "favourlte.",
+     "score": 0.9683
+    },
+    {
+     "box": [
+      1048,
+      568,
+      1194,
+      575
+     ],
+     "text": "ago was ridden hy an ama-",
+     "score": 0.7423
+    }
+   ],
+   "text": "Lovely Cottage started 251, Jack Finlay 100 1 and Prince Regent 3|1 favourlte. ago was ridden hy an ama-",
+   "ocr_score": 0.9161,
+   "slices": 1
+  },
+  {
+   "box": [
+    513.5,
+    547.0,
+    739.0,
+    630.3
+   ],
+   "conf": 0.9012,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r033",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      513,
+      541,
+      571,
+      550
+     ],
+     "text": "of beating",
+     "score": 0.9907
+    },
+    {
+     "box": [
+      523,
+      546,
+      624,
+      561
+     ],
+     "text": "In the St d's",
+     "score": 0.8896
+    },
+    {
+     "box": [
+      630,
+      547,
+      661,
+      557
+     ],
+     "text": "Plate",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      666,
+      546,
+      689,
+      557
+     ],
+     "text": "Div",
+     "score": 0.993
+    },
+    {
+     "box": [
+      715,
+      545,
+      737,
+      556
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      512,
+      555,
+      638,
+      572
+     ],
+     "text": "anomal ruktng with",
+     "score": 0.8888
+    },
+    {
+     "box": [
+      636,
+      557,
+      658,
+      568
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      657,
+      557,
+      695,
+      567
+     ],
+     "text": "rosiest",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      697,
+      556,
+      737,
+      567
+     ],
+     "text": "chance",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      513,
+      564,
+      576,
+      582
+     ],
+     "text": "is Snifter.",
+     "score": 0.8019
+    },
+    {
+     "box": [
+      569,
+      564,
+      696,
+      580
+     ],
+     "text": "Starbine-Why has he",
+     "score": 0.9944
+    },
+    {
+     "box": [
+      696,
+      566,
+      734,
+      577
+     ],
+     "text": "accept-",
+     "score": 0.9807
+    },
+    {
+     "box": [
+      514,
+      577,
+      564,
+      591
+     ],
+     "text": "ed with",
+     "score": 0.9278
+    },
+    {
+     "box": [
+      563,
+      578,
+      620,
+      588
+     ],
+     "text": "13.7? Old",
+     "score": 0.9966
+    },
+    {
+     "box": [
+      621,
+      573,
+      693,
+      590
+     ],
+     "text": "punters will",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      694,
+      576,
+      734,
+      587
+     ],
+     "text": "remem-",
+     "score": 0.9694
+    },
+    {
+     "box": [
+      513,
+      586,
+      564,
+      603
+     ],
+     "text": "ber how",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      564,
+      584,
+      619,
+      601
+     ],
+     "text": "Guiburn",
+     "score": 0.9676
+    },
+    {
+     "box": [
+      627,
+      587,
+      657,
+      599
+     ],
+     "text": "once",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      657,
+      587,
+      682,
+      597
+     ],
+     "text": "won",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      692,
+      586,
+      717,
+      596
+     ],
+     "text": "with",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      515,
+      599,
+      563,
+      610
+     ],
+     "text": "crushing",
+     "score": 0.9923
+    },
+    {
+     "box": [
+      562,
+      594,
+      631,
+      610
+     ],
+     "text": "weight like",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      635,
+      596,
+      662,
+      608
+     ],
+     "text": "that.",
+     "score": 0.9685
+    },
+    {
+     "box": [
+      672,
+      594,
+      708,
+      608
+     ],
+     "text": "There",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      707,
+      595,
+      737,
+      606
+     ],
+     "text": "has",
+     "score": 0.9975
+    },
+    {
+     "box": [
+      513,
+      605,
+      630,
+      622
+     ],
+     "text": "been whispers about",
+     "score": 0.9742
+    },
+    {
+     "box": [
+      632,
+      606,
+      654,
+      617
+     ],
+     "text": "the",
+     "score": 1.0
+    },
+    {
+     "box": [
+      662,
+      606,
+      691,
+      617
+     ],
+     "text": "Grey",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      698,
+      606,
+      735,
+      617
+     ],
+     "text": "Indian",
+     "score": 0.9453
+    },
+    {
+     "box": [
+      513,
+      615,
+      616,
+      631
+     ],
+     "text": "mare Lucky Jewel.",
+     "score": 0.9471
+    }
+   ],
+   "text": "of beating In the St d's Plate Div the anomal ruktng with the rosiest chance is Snifter. Starbine-Why has he accepted with 13.7? Old punters will remember how Guiburn once won with crushing weight like that. There has been whispers about the Grey Indian mare Lucky Jewel.",
+   "ocr_score": 0.9748,
+   "slices": 1
+  },
+  {
+   "box": [
+    742.5,
+    572.0,
+    969.1,
+    615.0
+   ],
+   "conf": 0.7291,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r034",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      746,
+      566,
+      784,
+      575
+     ],
+     "text": "Teams:",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      745,
+      580,
+      965,
+      596
+     ],
+     "text": "Bridge: M. Gallibardy, Turnbull and R. A.",
+     "score": 0.9651
+    },
+    {
+     "box": [
+      745,
+      590,
+      965,
+      606
+     ],
+     "text": "Oreene: Hogermeer, Rozarto, Grieve, Os-",
+     "score": 0.9428
+    },
+    {
+     "box": [
+      744,
+      602,
+      847,
+      616
+     ],
+     "text": "bourne and Symes.",
+     "score": 0.9897
+    },
+    {
+     "box": [
+      787,
+      611,
+      966,
+      621
+     ],
+     "text": "s: Tialta: Parakh and Blimorla:",
+     "score": 0.7603
+    }
+   ],
+   "text": "Teams: Bridge: M. Gallibardy, Turnbull and R. A. Oreene: Hogermeer, Rozarto, Grieve, Osbourne and Symes. s: Tialta: Parakh and Blimorla:",
+   "ocr_score": 0.9315,
+   "slices": 1
+  },
+  {
+   "box": [
+    743.4,
+    552.9,
+    968.1,
+    573.4
+   ],
+   "conf": 0.613,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r035",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      746,
+      546,
+      860,
+      555
+     ],
+     "text": "senior hockey league",
+     "score": 0.9707
+    },
+    {
+     "box": [
+      755,
+      551,
+      963,
+      566
+     ],
+     "text": "Symes netted a goal in each half (2-0)",
+     "score": 0.9621
+    },
+    {
+     "box": [
+      745,
+      565,
+      780,
+      576
+     ],
+     "text": "Teams",
+     "score": 1.0
+    }
+   ],
+   "text": "senior hockey league Symes netted a goal in each half (2-0) Teams",
+   "ocr_score": 0.9776,
+   "slices": 1
+  },
+  {
+   "box": [
+    974.1,
+    568.6,
+    1198.5,
+    650.9
+   ],
+   "conf": 0.9194,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r036",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      986,
+      562,
+      1041,
+      569
+     ],
+     "text": "favourite.",
+     "score": 0.9911
+    },
+    {
+     "box": [
+      983,
+      566,
+      1196,
+      582
+     ],
+     "text": "Lovely Cottage was ridden by an ama-",
+     "score": 0.9947
+    },
+    {
+     "box": [
+      973,
+      577,
+      1195,
+      591
+     ],
+     "text": "teur rider who has had a wonderful re-",
+     "score": 0.9909
+    },
+    {
+     "box": [
+      974,
+      586,
+      1196,
+      601
+     ],
+     "text": "cord in this race. Captain Bobby Petre.",
+     "score": 0.9864
+    },
+    {
+     "box": [
+      973,
+      595,
+      1197,
+      612
+     ],
+     "text": "The winner was trained in Ireland until",
+     "score": 0.9636
+    },
+    {
+     "box": [
+      973,
+      606,
+      1198,
+      622
+     ],
+     "text": "recently, when he went into Rayson's",
+     "score": 0.992
+    },
+    {
+     "box": [
+      972,
+      616,
+      1198,
+      632
+     ],
+     "text": "stable. Jack Finiay Is trained by Leonard",
+     "score": 0.9724
+    },
+    {
+     "box": [
+      974,
+      630,
+      1010,
+      640
+     ],
+     "text": "Eiwel",
+     "score": 0.8747
+    },
+    {
+     "box": [
+      1015,
+      628,
+      1196,
+      639
+     ],
+     "text": "Prince Regent is trained by Tom",
+     "score": 0.9982
+    },
+    {
+     "box": [
+      975,
+      640,
+      1004,
+      650
+     ],
+     "text": "Drea",
+     "score": 0.9986
+    },
+    {
+     "box": [
+      1006,
+      639,
+      1078,
+      649
+     ],
+     "text": "r in Ireland.",
+     "score": 0.9465
+    }
+   ],
+   "text": "favourite. Lovely Cottage was ridden by an amateur rider who has had a wonderful record in this race. Captain Bobby Petre. The winner was trained in Ireland until recently, when he went into Rayson's stable. Jack Finiay Is trained by Leonard Eiwel Prince Regent is trained by Tom Drea r in Ireland.",
+   "ocr_score": 0.9736,
+   "slices": 1
+  },
+  {
+   "box": [
+    743.1,
+    613.0,
+    969.8,
+    653.9
+   ],
+   "conf": 0.8439,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r037",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      755,
+      610,
+      964,
+      626
+     ],
+     "text": "Parsees: Italia: Parakh and Bilimoria;",
+     "score": 0.9661
+    },
+    {
+     "box": [
+      744,
+      619,
+      965,
+      637
+     ],
+     "text": "Golwalla, S. K. Karai and Dustoor: J",
+     "score": 0.9717
+    },
+    {
+     "box": [
+      744,
+      629,
+      965,
+      648
+     ],
+     "text": "Madan, R. Nazir,M. Colah, Bhupu and J",
+     "score": 0.9677
+    },
+    {
+     "box": [
+      746,
+      644,
+      773,
+      656
+     ],
+     "text": "Modi",
+     "score": 0.9995
+    }
+   ],
+   "text": "Parsees: Italia: Parakh and Bilimoria; Golwalla, S. K. Karai and Dustoor: J Madan, R. Nazir,M. Colah, Bhupu and J Modi",
+   "ocr_score": 0.9763,
+   "slices": 1
+  },
+  {
+   "box": [
+    520.6,
+    627.5,
+    701.1,
+    642.5
+   ],
+   "conf": 0.4449,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r038",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      515,
+      621,
+      616,
+      629
+     ],
+     "text": "mare Lucky Jewel.",
+     "score": 0.9749
+    },
+    {
+     "box": [
+      526,
+      626,
+      698,
+      640
+     ],
+     "text": "Given below are the selectlons:",
+     "score": 0.9872
+    }
+   ],
+   "text": "mare Lucky Jewel. Given below are the selectlons:",
+   "ocr_score": 0.981,
+   "slices": 1
+  },
+  {
+   "box": [
+    569.7,
+    643.3,
+    685.1,
+    666.2
+   ],
+   "conf": 0.4018,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r039",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      571,
+      641,
+      682,
+      664
+     ],
+     "text": "SELECTIONS",
+     "score": 1.0
+    }
+   ],
+   "text": "SELECTIONS",
+   "ocr_score": 1.0,
+   "slices": 1
+  },
+  {
+   "box": [
+    744.7,
+    651.8,
+    969.5,
+    678.3
+   ],
+   "conf": 0.6941,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r040",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      745,
+      645,
+      774,
+      656
+     ],
+     "text": "Modi",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      755,
+      654,
+      805,
+      665
+     ],
+     "text": "Umpires:",
+     "score": 0.9979
+    },
+    {
+     "box": [
+      813,
+      649,
+      966,
+      665
+     ],
+     "text": "Lt. Jagannath and Santosh",
+     "score": 0.9936
+    },
+    {
+     "box": [
+      745,
+      663,
+      790,
+      677
+     ],
+     "text": "Gangull.",
+     "score": 0.9243
+    }
+   ],
+   "text": "Modi Umpires: Lt. Jagannath and Santosh Gangull.",
+   "ocr_score": 0.9787,
+   "slices": 1
+  },
+  {
+   "box": [
+    974.6,
+    652.2,
+    1200.4,
+    809.7
+   ],
+   "conf": 0.9339,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r041",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1003,
+      648,
+      1065,
+      661
+     ],
+     "text": "tain Petre",
+     "score": 0.9896
+    },
+    {
+     "box": [
+      1062,
+      647,
+      1127,
+      660
+     ],
+     "text": "on Lovely",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      1123,
+      648,
+      1169,
+      659
+     ],
+     "text": "Cottage",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      1170,
+      647,
+      1196,
+      659
+     ],
+     "text": "said,",
+     "score": 0.9889
+    },
+    {
+     "box": [
+      1001,
+      657,
+      1198,
+      670
+     ],
+     "text": "mount was always going well, but",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      989,
+      667,
+      1196,
+      680
+     ],
+     "text": "Aust confess I did not think I had any",
+     "score": 0.9624
+    },
+    {
+     "box": [
+      983,
+      677,
+      1198,
+      690
+     ],
+     "text": "ance once Prince Regent took the long",
+     "score": 0.999
+    },
+    {
+     "box": [
+      974,
+      685,
+      1199,
+      702
+     ],
+     "text": "lead. I knew I would probably finish",
+     "score": 0.9562
+    },
+    {
+     "box": [
+      974,
+      696,
+      1200,
+      712
+     ],
+     "text": "second as Prince Regent was 20 lengihs",
+     "score": 0.9731
+    },
+    {
+     "box": [
+      975,
+      707,
+      1056,
+      721
+     ],
+     "text": "ahead of me.",
+     "score": 0.9838
+    },
+    {
+     "box": [
+      1053,
+      708,
+      1199,
+      719
+     ],
+     "text": "Suddenly between the last",
+     "score": 0.9903
+    },
+    {
+     "box": [
+      975,
+      717,
+      1199,
+      731
+     ],
+     "text": "two fences I realised Prince Regent was",
+     "score": 0.9813
+    },
+    {
+     "box": [
+      975,
+      727,
+      1199,
+      740
+     ],
+     "text": "tiring. I gave my mount a tap with the",
+     "score": 0.9812
+    },
+    {
+     "box": [
+      974,
+      736,
+      1130,
+      752
+     ],
+     "text": "whip to light him up and",
+     "score": 0.9959
+    },
+    {
+     "box": [
+      1124,
+      738,
+      1178,
+      748
+     ],
+     "text": "suddenly",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      1180,
+      739,
+      1199,
+      746
+     ],
+     "text": "we",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      974,
+      747,
+      1108,
+      760
+     ],
+     "text": "reduced the margin to",
+     "score": 0.9977
+    },
+    {
+     "box": [
+      1109,
+      746,
+      1178,
+      759
+     ],
+     "text": "ten lengths.",
+     "score": 0.985
+    },
+    {
+     "box": [
+      975,
+      758,
+      1110,
+      771
+     ],
+     "text": "came over the last fence",
+     "score": 0.9849
+    },
+    {
+     "box": [
+      1110,
+      758,
+      1199,
+      769
+     ],
+     "text": "not so far away",
+     "score": 0.9929
+    },
+    {
+     "box": [
+      976,
+      770,
+      1037,
+      780
+     ],
+     "text": "and Lovely",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1036,
+      769,
+      1111,
+      779
+     ],
+     "text": "Coltage went",
+     "score": 0.9665
+    },
+    {
+     "box": [
+      1112,
+      767,
+      1199,
+      778
+     ],
+     "text": "sailing past the",
+     "score": 0.9539
+    },
+    {
+     "box": [
+      976,
+      780,
+      1025,
+      791
+     ],
+     "text": "favourite",
+     "score": 0.999
+    },
+    {
+     "box": [
+      1030,
+      779,
+      1071,
+      790
+     ],
+     "text": "to win",
+     "score": 0.9944
+    },
+    {
+     "box": [
+      1073,
+      777,
+      1110,
+      791
+     ],
+     "text": "easily.",
+     "score": 0.8937
+    },
+    {
+     "box": [
+      1120,
+      778,
+      1200,
+      789
+     ],
+     "text": "He was going",
+     "score": 0.9728
+    },
+    {
+     "box": [
+      975,
+      790,
+      1008,
+      801
+     ],
+     "text": "twice",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      1010,
+      791,
+      1024,
+      799
+     ],
+     "text": "as",
+     "score": 0.9625
+    },
+    {
+     "box": [
+      1031,
+      790,
+      1054,
+      798
+     ],
+     "text": "fast",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1055,
+      790,
+      1071,
+      798
+     ],
+     "text": "as",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      1075,
+      789,
+      1111,
+      799
+     ],
+     "text": "Prince",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1116,
+      789,
+      1199,
+      799
+     ],
+     "text": "Regent at the",
+     "score": 0.9714
+    },
+    {
+     "box": [
+      975,
+      799,
+      1008,
+      811
+     ],
+     "text": "finish",
+     "score": 0.9953
+    }
+   ],
+   "text": "tain Petre on Lovely Cottage said, mount was always going well, but Aust confess I did not think I had any ance once Prince Regent took the long lead. I knew I would probably finish second as Prince Regent was 20 lengihs ahead of me. Suddenly between the last two fences I realised Prince Regent was tiring. I gave my mount a tap with the whip to light him up and suddenly we reduced the margin to ten lengths. came over the last fence not so far away and Lovely Coltage went sailing past the favourite to win easily. He was going twice as fast as Prince Regent at the finish",
+   "ocr_score": 0.9842,
+   "slices": 1
+  },
+  {
+   "box": [
+    523.7,
+    671.3,
+    732.5,
+    710.0
+   ],
+   "conf": 0.5629,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r042",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      525,
+      670,
+      726,
+      687
+     ],
+     "text": "CLUB PLATE: Ist Race At 2-30 P.M.",
+     "score": 0.9857
+    },
+    {
+     "box": [
+      526,
+      684,
+      598,
+      696
+     ],
+     "text": "DUAL WAVE",
+     "score": 0.9733
+    },
+    {
+     "box": [
+      526,
+      694,
+      585,
+      706
+     ],
+     "text": "SEASPRAY",
+     "score": 0.9963
+    },
+    {
+     "box": [
+      717,
+      691,
+      726,
+      703
+     ],
+     "text": "2",
+     "score": 0.8935
+    },
+    {
+     "box": [
+      526,
+      703,
+      587,
+      716
+     ],
+     "text": "ADOLPH",
+     "score": 0.9932
+    }
+   ],
+   "text": "CLUB PLATE: Ist Race At 2-30 P.M. DUAL WAVE SEASPRAY 2 ADOLPH",
+   "ocr_score": 0.9684,
+   "slices": 1
+  },
+  {
+   "box": [
+    756.8,
+    678.8,
+    959.4,
+    711.0
+   ],
+   "conf": 0.4454,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r043",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      762,
+      678,
+      951,
+      696
+     ],
+     "text": "CUSTOMS & MEASURERS",
+     "score": 0.9865
+    },
+    {
+     "box": [
+      799,
+      694,
+      912,
+      709
+     ],
+     "text": "SHARE POINTS",
+     "score": 0.9962
+    }
+   ],
+   "text": "CUSTOMS & MEASURERS SHARE POINTS",
+   "ocr_score": 0.9913,
+   "slices": 1
+  },
+  {
+   "box": [
+    1206.6,
+    669.2,
+    1697.6,
+    1754.4
+   ],
+   "conf": 0.8974,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r044",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1265,
+      686,
+      1607,
+      741
+     ],
+     "text": "The Pleasant Way",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1506,
+      735,
+      1546,
+      753
+     ],
+     "text": "ULL",
+     "score": 0.7881
+    },
+    {
+     "box": [
+      1268,
+      928,
+      1611,
+      957
+     ],
+     "text": "to wake up in the morning",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1278,
+      961,
+      1424,
+      981
+     ],
+     "text": "O YOU WAKE UP easily",
+     "score": 0.962
+    },
+    {
+     "box": [
+      1447,
+      958,
+      1616,
+      980
+     ],
+     "text": "acts as a gentle laxative and",
+     "score": 0.9853
+    },
+    {
+     "box": [
+      1258,
+      967,
+      1284,
+      995
+     ],
+     "text": "D",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1280,
+      979,
+      1425,
+      999
+     ],
+     "text": "or do you feel dozey and",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1448,
+      976,
+      1616,
+      997
+     ],
+     "text": "helps your body to feel as",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      1257,
+      996,
+      1425,
+      1016
+     ],
+     "text": "dull for the first hour of the",
+     "score": 0.9949
+    },
+    {
+     "box": [
+      1449,
+      994,
+      1616,
+      1014
+     ],
+     "text": "vigorous and alert as your",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1258,
+      1014,
+      1426,
+      1035
+     ],
+     "text": "day? The pleasant way to",
+     "score": 0.9887
+    },
+    {
+     "box": [
+      1451,
+      1015,
+      1487,
+      1030
+     ],
+     "text": "mind.",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1257,
+      1033,
+      1427,
+      1052
+     ],
+     "text": "wake up is with a nice cup of",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1454,
+      1030,
+      1614,
+      1047
+     ],
+     "text": "Millions of people through-",
+     "score": 0.994
+    },
+    {
+     "box": [
+      1258,
+      1052,
+      1426,
+      1069
+     ],
+     "text": "tea. It shakes you gently on",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      1449,
+      1047,
+      1616,
+      1066
+     ],
+     "text": "out the world have cultiva-",
+     "score": 0.9972
+    },
+    {
+     "box": [
+      1258,
+      1068,
+      1426,
+      1087
+     ],
+     "text": "the shoulder, chases away",
+     "score": 0.9813
+    },
+    {
+     "box": [
+      1449,
+      1065,
+      1616,
+      1084
+     ],
+     "text": "ted this excellent morning",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1258,
+      1085,
+      1426,
+      1104
+     ],
+     "text": "the cobwebs of the night",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      1449,
+      1083,
+      1618,
+      1101
+     ],
+     "text": "tea habit ; yet many fail to",
+     "score": 0.9957
+    },
+    {
+     "box": [
+      1259,
+      1104,
+      1426,
+      1121
+     ],
+     "text": "and makes you feel bright",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      1449,
+      1100,
+      1618,
+      1119
+     ],
+     "text": "get the full benefit from tea",
+     "score": 0.993
+    },
+    {
+     "box": [
+      1259,
+      1121,
+      1426,
+      1138
+     ],
+     "text": "and clear-headed-equal to",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      1450,
+      1118,
+      1618,
+      1137
+     ],
+     "text": "by failing to observe the",
+     "score": 0.9852
+    },
+    {
+     "box": [
+      1259,
+      1137,
+      1425,
+      1156
+     ],
+     "text": "the tasks of the day ahead.",
+     "score": 0.9939
+    },
+    {
+     "box": [
+      1452,
+      1137,
+      1618,
+      1154
+     ],
+     "text": "simple rules of good tea",
+     "score": 0.9829
+    },
+    {
+     "box": [
+      1259,
+      1155,
+      1414,
+      1174
+     ],
+     "text": "This is a feeling everyone",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      1462,
+      1153,
+      1618,
+      1172
+     ],
+     "text": "making: Get the best from",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      1258,
+      1171,
+      1401,
+      1191
+     ],
+     "text": "can have. Hot tea also",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1473,
+      1170,
+      1616,
+      1189
+     ],
+     "text": "tea by making it well.",
+     "score": 0.9819
+    },
+    {
+     "box": [
+      1301,
+      1261,
+      1575,
+      1284
+     ],
+     "text": "HOW TO MAKE GOOD TEA",
+     "score": 0.9317
+    },
+    {
+     "box": [
+      1311,
+      1292,
+      1575,
+      1310
+     ],
+     "text": " Don't brew your tes in the kettle. Use e teapos",
+     "score": 0.9448
+    },
+    {
+     "box": [
+      1306,
+      1310,
+      1370,
+      1324
+     ],
+     "text": "for brewing.",
+     "score": 0.9683
+    },
+    {
+     "box": [
+      1308,
+      1323,
+      1575,
+      1341
+     ],
+     "text": " The teapot should be warm and dry when you put",
+     "score": 0.9894
+    },
+    {
+     "box": [
+      1306,
+      1341,
+      1574,
+      1355
+     ],
+     "text": "in the dry tes. This assures correct infuslon end flavour.",
+     "score": 0.9666
+    },
+    {
+     "box": [
+      1311,
+      1356,
+      1574,
+      1370
+     ],
+     "text": " Put one teaspoonful of Fresh dry tea leaves For",
+     "score": 0.9523
+    },
+    {
+     "box": [
+      1305,
+      1369,
+      1481,
+      1387
+     ],
+     "text": "each cup and one extra for the pot.",
+     "score": 0.9456
+    },
+    {
+     "box": [
+      1310,
+      1384,
+      1575,
+      1402
+     ],
+     "text": " Use only Freshly boiled water-never water that",
+     "score": 0.9635
+    },
+    {
+     "box": [
+      1306,
+      1400,
+      1573,
+      1416
+     ],
+     "text": "hasbeenpreviouslyboiled,under-boiledorover-boiled.",
+     "score": 0.972
+    },
+    {
+     "box": [
+      1305,
+      1414,
+      1562,
+      1432
+     ],
+     "text": "Water is boiling when it is bubbling and nat before,",
+     "score": 0.9776
+    },
+    {
+     "box": [
+      1310,
+      1432,
+      1573,
+      1446
+     ],
+     "text": "The time for infusion is not less than five minutes.",
+     "score": 0.9686
+    },
+    {
+     "box": [
+      1310,
+      1448,
+      1574,
+      1463
+     ],
+     "text": " Don't add sugar and milk while the tea is still in",
+     "score": 0.9824
+    },
+    {
+     "box": [
+      1307,
+      1464,
+      1538,
+      1478
+     ],
+     "text": "the pot, but only ofter it is poured out in cups,",
+     "score": 0.9875
+    },
+    {
+     "box": [
+      1305,
+      1505,
+      1564,
+      1626
+     ],
+     "text": "tea",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1297,
+      1648,
+      1585,
+      1665
+     ],
+     "text": "INSERTED BY THE INDIAN TEA MARKET EXPANSION BOARD",
+     "score": 0.9443
+    },
+    {
+     "box": [
+      1601,
+      1668,
+      1645,
+      1683
+     ],
+     "text": "IK246",
+     "score": 0.9195
+    },
+    {
+     "box": [
+      1373,
+      1736,
+      1658,
+      1759
+     ],
+     "text": "FINEST AMONG INDIAN TEAS",
+     "score": 0.9997
+    }
+   ],
+   "text": "The Pleasant Way ULL to wake up in the morning O YOU WAKE UP easily acts as a gentle laxative and D or do you feel dozey and helps your body to feel as dull for the first hour of the vigorous and alert as your day? The pleasant way to mind. wake up is with a nice cup of Millions of people throughtea. It shakes you gently on out the world have cultivathe shoulder, chases away ted this excellent morning the cobwebs of the night tea habit ; yet many fail to and makes you feel bright get the full benefit from tea and clear-headed-equal to by failing to observe the the tasks of the day ahead. simple rules of good tea This is a feeling everyone making: Get the best from can have. Hot tea also tea by making it well. HOW TO MAKE GOOD TEA Don't brew your tes in the kettle. Use e teapos for brewing. The teapot should be warm and dry when you put in the dry tes. This assures correct infuslon end flavour. Put one teaspoonful of Fresh dry tea leaves For each cup and one extra for the pot. Use only Freshly boiled water-never water that hasbeenpreviouslyboiled,under-boiledorover-boiled. Water is boiling when it is bubbling and nat before, The time for infusion is not less than five minutes. Don't add sugar and milk while the tea is still in the pot, but only ofter it is poured out in cups, tea INSERTED BY THE INDIAN TEA MARKET EXPANSION BOARD IK246 FINEST AMONG INDIAN TEAS",
+   "ocr_score": 0.9794,
+   "slices": 2
+  },
+  {
+   "box": [
+    524.0,
+    710.2,
+    733.1,
+    737.0
+   ],
+   "conf": 0.4274,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r045",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      532,
+      704,
+      585,
+      716
+     ],
+     "text": "ADOLPH",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      527,
+      711,
+      727,
+      727
+     ],
+     "text": "AMATEUR PLATE: Div. III: 1st Leg",
+     "score": 0.9722
+    },
+    {
+     "box": [
+      600,
+      724,
+      654,
+      734
+     ],
+     "text": "Of Treble",
+     "score": 0.9272
+    },
+    {
+     "box": [
+      527,
+      734,
+      573,
+      743
+     ],
+     "text": "SHAMIN",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      718,
+      733,
+      726,
+      742
+     ],
+     "text": "1",
+     "score": 0.9965
+    }
+   ],
+   "text": "ADOLPH AMATEUR PLATE: Div. III: 1st Leg Of Treble SHAMIN 1",
+   "ocr_score": 0.979,
+   "slices": 1
+  },
+  {
+   "box": [
+    524.7,
+    732.9,
+    734.4,
+    774.5
+   ],
+   "conf": 0.2545,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r046",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      600,
+      726,
+      653,
+      734
+     ],
+     "text": "Of Treble",
+     "score": 0.9957
+    },
+    {
+     "box": [
+      527,
+      734,
+      573,
+      746
+     ],
+     "text": "SHAMIN",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      528,
+      745,
+      595,
+      756
+     ],
+     "text": "AUTHORITY",
+     "score": 1.0
+    },
+    {
+     "box": [
+      528,
+      755,
+      584,
+      766
+     ],
+     "text": "GILLIGAN",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      532,
+      763,
+      588,
+      777
+     ],
+     "text": "(GAMBLE)",
+     "score": 0.9214
+    }
+   ],
+   "text": "Of Treble SHAMIN AUTHORITY GILLIGAN (GAMBLE)",
+   "ocr_score": 0.9834,
+   "slices": 1
+  },
+  {
+   "box": [
+    743.6,
+    727.6,
+    970.4,
+    770.7
+   ],
+   "conf": 0.8192,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r047",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      755,
+      721,
+      826,
+      731
+     ],
+     "text": "MEASURERS",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      756,
+      725,
+      966,
+      742
+     ],
+     "text": "The Customs and the Measurers played",
+     "score": 0.9953
+    },
+    {
+     "box": [
+      745,
+      736,
+      966,
+      752
+     ],
+     "text": "a draw of a goal each in the senior hoe-",
+     "score": 0.9651
+    },
+    {
+     "box": [
+      745,
+      746,
+      967,
+      762
+     ],
+     "text": "key league on the Calcutta F. C. ground",
+     "score": 0.9922
+    },
+    {
+     "box": [
+      745,
+      759,
+      803,
+      773
+     ],
+     "text": "on Friday.",
+     "score": 0.9636
+    },
+    {
+     "box": [
+      833,
+      768,
+      964,
+      774
+     ],
+     "text": "tmnte the atoarurers took",
+     "score": 0.5835
+    }
+   ],
+   "text": "MEASURERS The Customs and the Measurers played a draw of a goal each in the senior hoekey league on the Calcutta F. C. ground on Friday. tmnte the atoarurers took",
+   "ocr_score": 0.9165,
+   "slices": 1
+  },
+  {
+   "box": [
+    752.3,
+    712.4,
+    826.8,
+    731.2
+   ],
+   "conf": 0.2812,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r048",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      757,
+      709,
+      811,
+      721
+     ],
+     "text": "CUSTOMS",
+     "score": 0.9968
+    },
+    {
+     "box": [
+      756,
+      719,
+      824,
+      731
+     ],
+     "text": "MEASURERS",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      757,
+      732,
+      824,
+      737
+     ],
+     "text": "ThaCisioms",
+     "score": 0.7905
+    }
+   ],
+   "text": "CUSTOMS MEASURERS ThaCisioms",
+   "ocr_score": 0.9288,
+   "slices": 1
+  },
+  {
+   "box": [
+    744.3,
+    768.3,
+    970.4,
+    794.6
+   ],
+   "conf": 0.6939,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r049",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      755,
+      765,
+      967,
+      782
+     ],
+     "text": "In the 1lth minule the Measurers took",
+     "score": 0.9628
+    },
+    {
+     "box": [
+      747,
+      776,
+      969,
+      792
+     ],
+     "text": "the lead through Ward (1-0). After the",
+     "score": 0.9889
+    }
+   ],
+   "text": "In the 1lth minule the Measurers took the lead through Ward (1-0). After the",
+   "ocr_score": 0.9758,
+   "slices": 1
+  },
+  {
+   "box": [
+    744.0,
+    798.9,
+    971.1,
+    881.6
+   ],
+   "conf": 0.7027,
+   "source_label": "table",
+   "group": "table",
+   "alt_labels": [],
+   "id": "r050",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      800,
+      800,
+      852,
+      814
+     ],
+     "text": "TEAMS",
+     "score": 1.0
+    },
+    {
+     "box": [
+      856,
+      801,
+      878,
+      813
+     ],
+     "text": "ON",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      881,
+      799,
+      915,
+      813
+     ],
+     "text": "TOP",
+     "score": 1.0
+    },
+    {
+     "box": [
+      946,
+      812,
+      966,
+      825
+     ],
+     "text": "Pts.",
+     "score": 0.8703
+    },
+    {
+     "box": [
+      745,
+      826,
+      786,
+      836
+     ],
+     "text": "Mohun",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      787,
+      825,
+      821,
+      836
+     ],
+     "text": "Bagan",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      747,
+      836,
+      789,
+      846
+     ],
+     "text": "Rangers",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      747,
+      846,
+      798,
+      856
+     ],
+     "text": "Dalhousie",
+     "score": 0.9803
+    },
+    {
+     "box": [
+      747,
+      856,
+      800,
+      866
+     ],
+     "text": "Measurers",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      748,
+      866,
+      779,
+      877
+     ],
+     "text": "Greer",
+     "score": 0.9664
+    },
+    {
+     "box": [
+      845,
+      811,
+      864,
+      877
+     ],
+     "text": "P 14 1816 410",
+     "score": 0.8636
+    },
+    {
+     "box": [
+      862,
+      810,
+      881,
+      875
+     ],
+     "text": "108768",
+     "score": 0.7282
+    },
+    {
+     "box": [
+      880,
+      810,
+      898,
+      874
+     ],
+     "text": "D44450",
+     "score": 0.9283
+    },
+    {
+     "box": [
+      895,
+      810,
+      913,
+      874
+     ],
+     "text": "L01532",
+     "score": 0.9433
+    },
+    {
+     "box": [
+      909,
+      809,
+      929,
+      875
+     ],
+     "text": "R19 16 2 16 12",
+     "score": 0.77
+    },
+    {
+     "box": [
+      926,
+      810,
+      946,
+      875
+     ],
+     "text": "A140105",
+     "score": 0.8067
+    }
+   ],
+   "text": "TEAMS ON TOP Pts. Mohun Bagan Rangers Dalhousie Measurers Greer P 14 1816 410 108768 D44450 L01532 R19 16 2 16 12 A140105",
+   "ocr_score": 0.9285,
+   "slices": 1
+  },
+  {
+   "box": [
+    975.1,
+    807.7,
+    1201.1,
+    854.1
+   ],
+   "conf": 0.8695,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r051",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      976,
+      802,
+      1015,
+      808
+     ],
+     "text": "imish.",
+     "score": 0.4616
+    },
+    {
+     "box": [
+      986,
+      805,
+      1200,
+      820
+     ],
+     "text": "The owner of Lovely Cottage. Jack",
+     "score": 0.9804
+    },
+    {
+     "box": [
+      975,
+      816,
+      1198,
+      831
+     ],
+     "text": "Morant, served as a captain in the seventh",
+     "score": 0.9885
+    },
+    {
+     "box": [
+      975,
+      826,
+      1198,
+      841
+     ],
+     "text": "Indian Division during the war.-(Reu-",
+     "score": 0.9626
+    },
+    {
+     "box": [
+      976,
+      840,
+      1000,
+      851
+     ],
+     "text": "erl.",
+     "score": 0.8691
+    }
+   ],
+   "text": "imish. The owner of Lovely Cottage. Jack Morant, served as a captain in the seventh Indian Division during the war.-(Reuerl.",
+   "ocr_score": 0.8524,
+   "slices": 1
+  },
+  {
+   "box": [
+    59.3,
+    895.8,
+    501.0,
+    1096.3
+   ],
+   "conf": 0.9277,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r052",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      128,
+      914,
+      429,
+      963
+     ],
+     "text": "STAMMERIN",
+     "score": 1.0
+    },
+    {
+     "box": [
+      151,
+      967,
+      410,
+      986
+     ],
+     "text": "An Infallible Remedy For Stammering",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      148,
+      986,
+      409,
+      1007
+     ],
+     "text": "& All Sorts of Defective Speeches.",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      155,
+      1014,
+      270,
+      1030
+     ],
+     "text": "Trial Size Rs 2|4|-",
+     "score": 0.919
+    },
+    {
+     "box": [
+      280,
+      1013,
+      399,
+      1029
+     ],
+     "text": "Full Course Rs 12-",
+     "score": 0.9928
+    },
+    {
+     "box": [
+      87,
+      1034,
+      276,
+      1060
+     ],
+     "text": "STOCKIST:-RIMER",
+     "score": 0.9476
+    },
+    {
+     "box": [
+      327,
+      1034,
+      391,
+      1058
+     ],
+     "text": "CO",
+     "score": 0.9624
+    },
+    {
+     "box": [
+      131,
+      1062,
+      318,
+      1079
+     ],
+     "text": "114, Ashutosh Mukherjee Road,",
+     "score": 0.9662
+    },
+    {
+     "box": [
+      335,
+      1067,
+      350,
+      1074
+     ],
+     "text": "4",
+     "score": 0.2615
+    },
+    {
+     "box": [
+      369,
+      1062,
+      422,
+      1075
+     ],
+     "text": "Calcutta.",
+     "score": 0.9187
+    }
+   ],
+   "text": "STAMMERIN An Infallible Remedy For Stammering & All Sorts of Defective Speeches. Trial Size Rs 2|4|- Full Course Rs 12- STOCKIST:-RIMER CO 114, Ashutosh Mukherjee Road, 4 Calcutta.",
+   "ocr_score": 0.8968,
+   "slices": 1
+  },
+  {
+   "box": [
+    745.0,
+    884.1,
+    970.8,
+    918.5
+   ],
+   "conf": 0.8095,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r053",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      747,
+      884,
+      969,
+      899
+     ],
+     "text": "change of ends the Customs obtained the",
+     "score": 0.9973
+    },
+    {
+     "box": [
+      746,
+      893,
+      968,
+      910
+     ],
+     "text": "equalizer in the 15th minute C. Deefholts",
+     "score": 0.9917
+    },
+    {
+     "box": [
+      746,
+      906,
+      870,
+      919
+     ],
+     "text": "scoring (1-1). Teams:-",
+     "score": 0.9424
+    },
+    {
+     "box": [
+      826,
+      918,
+      849,
+      923
+     ],
+     "text": "0",
+     "score": 0.3521
+    },
+    {
+     "box": [
+      851,
+      915,
+      970,
+      924
+     ],
+     "text": "Shiliong: F. Furkado",
+     "score": 0.9287
+    }
+   ],
+   "text": "change of ends the Customs obtained the equalizer in the 15th minute C. Deefholts scoring (1-1). Teams:- 0 Shiliong: F. Furkado",
+   "ocr_score": 0.8424,
+   "slices": 1
+  },
+  {
+   "box": [
+    973.8,
+    874.6,
+    1206.5,
+    1185.8
+   ],
+   "conf": 0.9291,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r054",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      985,
+      900,
+      1194,
+      935
+     ],
+     "text": "Announcement",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1039,
+      937,
+      1140,
+      951
+     ],
+     "text": "Ring up B.B. 4140.",
+     "score": 0.9671
+    },
+    {
+     "box": [
+      1008,
+      968,
+      1138,
+      986
+     ],
+     "text": "For Purity & Honesty.",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      1011,
+      990,
+      1165,
+      1004
+     ],
+     "text": "For Variety & Deliciousness",
+     "score": 0.9804
+    },
+    {
+     "box": [
+      1011,
+      1009,
+      1134,
+      1023
+     ],
+     "text": "For Prompt & Ready.",
+     "score": 0.9956
+    },
+    {
+     "box": [
+      993,
+      1065,
+      1187,
+      1089
+     ],
+     "text": "BHUPATI CHARAN ROY",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      984,
+      1095,
+      1195,
+      1110
+     ],
+     "text": "The Popular Confectioners of Calcutta,",
+     "score": 0.9831
+    },
+    {
+     "box": [
+      1019,
+      1113,
+      1161,
+      1129
+     ],
+     "text": "4. WELLINGTON STREET.",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      1022,
+      1131,
+      1191,
+      1148
+     ],
+     "text": "Prop. BIMAL KRISHNA ROY.",
+     "score": 0.9796
+    },
+    {
+     "box": [
+      1157,
+      1156,
+      1192,
+      1174
+     ],
+     "text": "4329K",
+     "score": 0.9985
+    }
+   ],
+   "text": "Announcement Ring up B.B. 4140. For Purity & Honesty. For Variety & Deliciousness For Prompt & Ready. BHUPATI CHARAN ROY The Popular Confectioners of Calcutta, 4. WELLINGTON STREET. Prop. BIMAL KRISHNA ROY. 4329K",
+   "ocr_score": 0.9901,
+   "slices": 1
+  },
+  {
+   "box": [
+    744.8,
+    916.3,
+    970.9,
+    958.1
+   ],
+   "conf": 0.8439,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r055",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      746,
+      910,
+      817,
+      920
+     ],
+     "text": "scoring (1-1).",
+     "score": 0.9222
+    },
+    {
+     "box": [
+      829,
+      911,
+      867,
+      917
+     ],
+     "text": "Teams.",
+     "score": 0.9148
+    },
+    {
+     "box": [
+      757,
+      916,
+      843,
+      929
+     ],
+     "text": "Customs A. C.:",
+     "score": 0.9763
+    },
+    {
+     "box": [
+      852,
+      913,
+      969,
+      928
+     ],
+     "text": "Shillong: F. Furkado",
+     "score": 0.9665
+    },
+    {
+     "box": [
+      746,
+      923,
+      969,
+      940
+     ],
+     "text": "and Galiestine; Jemmitt. E Henderson",
+     "score": 0.9268
+    },
+    {
+     "box": [
+      745,
+      932,
+      969,
+      951
+     ],
+     "text": "and Weish: N. St. Romaine, C. Renton,",
+     "score": 0.9784
+    },
+    {
+     "box": [
+      746,
+      944,
+      933,
+      959
+     ],
+     "text": "H. Welsh, C. Deefholts and Davis.",
+     "score": 0.9654
+    },
+    {
+     "box": [
+      820,
+      955,
+      967,
+      963
+     ],
+     "text": "Jewell: King and Hardinge:",
+     "score": 0.9116
+    }
+   ],
+   "text": "scoring (1-1). Teams. Customs A. C.: Shillong: F. Furkado and Galiestine; Jemmitt. E Henderson and Weish: N. St. Romaine, C. Renton, H. Welsh, C. Deefholts and Davis. Jewell: King and Hardinge:",
+   "ocr_score": 0.9452,
+   "slices": 1
+  },
+  {
+   "box": [
+    744.9,
+    955.7,
+    970.8,
+    999.5
+   ],
+   "conf": 0.7423,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r056",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      756,
+      952,
+      968,
+      969
+     ],
+     "text": "Measurers: Jewell: King and Hardinge;",
+     "score": 0.9807
+    },
+    {
+     "box": [
+      746,
+      962,
+      968,
+      980
+     ],
+     "text": "Godfrey, Withers and Marshail: D. E",
+     "score": 0.9505
+    },
+    {
+     "box": [
+      747,
+      973,
+      967,
+      989
+     ],
+     "text": "Ferron, Franklin, Ward. Morris and Long",
+     "score": 0.9677
+    },
+    {
+     "box": [
+      756,
+      983,
+      968,
+      1000
+     ],
+     "text": "Umpires: A. Shirazee and Moni Mooker-",
+     "score": 0.9655
+    }
+   ],
+   "text": "Measurers: Jewell: King and Hardinge; Godfrey, Withers and Marshail: D. E Ferron, Franklin, Ward. Morris and Long Umpires: A. Shirazee and Moni Mooker-",
+   "ocr_score": 0.9661,
+   "slices": 1
+  },
+  {
+   "box": [
+    782.3,
+    1011.8,
+    932.7,
+    1029.8
+   ],
+   "conf": 0.4075,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r057",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      785,
+      1013,
+      930,
+      1028
+     ],
+     "text": "SIX GOALS SHARED",
+     "score": 0.9997
+    },
+    {
+     "box": [
+      881,
+      1028,
+      937,
+      1035
+     ],
+     "text": "Armenians",
+     "score": 0.9907
+    }
+   ],
+   "text": "SIX GOALS SHARED Armenians",
+   "ocr_score": 0.9952,
+   "slices": 1
+  },
+  {
+   "box": [
+    747.3,
+    1031.0,
+    972.5,
+    1140.6
+   ],
+   "conf": 0.9106,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r058",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      757,
+      1029,
+      838,
+      1040
+     ],
+     "text": "Collegians (3):",
+     "score": 0.9378
+    },
+    {
+     "box": [
+      880,
+      1028,
+      937,
+      1038
+     ],
+     "text": "Armenians",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      941,
+      1026,
+      958,
+      1037
+     ],
+     "text": "(3)",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      756,
+      1034,
+      971,
+      1052
+     ],
+     "text": "The Collegians with. three goals down.",
+     "score": 0.9582
+    },
+    {
+     "box": [
+      747,
+      1044,
+      970,
+      1063
+     ],
+     "text": "made up the delicit against the Arment-",
+     "score": 0.9724
+    },
+    {
+     "box": [
+      746,
+      1055,
+      971,
+      1072
+     ],
+     "text": "ans on the East Bengal ground. Within",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      746,
+      1066,
+      925,
+      1082
+     ],
+     "text": "14 minules of the nrst half the",
+     "score": 0.9456
+    },
+    {
+     "box": [
+      926,
+      1067,
+      968,
+      1077
+     ],
+     "text": "Arment-",
+     "score": 0.9764
+    },
+    {
+     "box": [
+      746,
+      1076,
+      922,
+      1093
+     ],
+     "text": "ans scored all the three goals",
+     "score": 0.9978
+    },
+    {
+     "box": [
+      926,
+      1077,
+      970,
+      1087
+     ],
+     "text": "through",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      746,
+      1085,
+      927,
+      1102
+     ],
+     "text": "Martirose, Arakiel and Johannes.",
+     "score": 0.9583
+    },
+    {
+     "box": [
+      928,
+      1086,
+      970,
+      1097
+     ],
+     "text": "Late in",
+     "score": 0.9941
+    },
+    {
+     "box": [
+      747,
+      1096,
+      928,
+      1112
+     ],
+     "text": "this period Clarke reduced the",
+     "score": 0.9907
+    },
+    {
+     "box": [
+      930,
+      1097,
+      971,
+      1107
+     ],
+     "text": "margin",
+     "score": 0.9987
+    },
+    {
+     "box": [
+      747,
+      1104,
+      972,
+      1122
+     ],
+     "text": "(3-1). Early in the second haif B. Gomes",
+     "score": 0.9842
+    },
+    {
+     "box": [
+      747,
+      1116,
+      923,
+      1133
+     ],
+     "text": "and G. Browne scored a goal",
+     "score": 0.9767
+    },
+    {
+     "box": [
+      924,
+      1118,
+      971,
+      1127
+     ],
+     "text": "each to",
+     "score": 0.9296
+    },
+    {
+     "box": [
+      748,
+      1131,
+      794,
+      1141
+     ],
+     "text": "equalise",
+     "score": 0.9956
+    },
+    {
+     "box": [
+      798,
+      1130,
+      829,
+      1139
+     ],
+     "text": "(3-3).",
+     "score": 0.9163
+    },
+    {
+     "box": [
+      837,
+      1129,
+      875,
+      1138
+     ],
+     "text": "Teams",
+     "score": 0.9992
+    },
+    {
+     "box": [
+      882,
+      1137,
+      967,
+      1146
+     ],
+     "text": "Jenolan and 8",
+     "score": 0.9391
+    }
+   ],
+   "text": "Collegians (3): Armenians (3) The Collegians with. three goals down. made up the delicit against the Armentans on the East Bengal ground. Within 14 minules of the nrst half the Armentans scored all the three goals through Martirose, Arakiel and Johannes. Late in this period Clarke reduced the margin (3-1). Early in the second haif B. Gomes and G. Browne scored a goal each to equalise (3-3). Teams Jenolan and 8",
+   "ocr_score": 0.9747,
+   "slices": 1
+  },
+  {
+   "box": [
+    518.3,
+    1094.6,
+    742.9,
+    1148.4
+   ],
+   "conf": 0.8407,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r059",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      576,
+      1088,
+      678,
+      1095
+     ],
+     "text": "ACCEPTANCES",
+     "score": 0.8891
+    },
+    {
+     "box": [
+      528,
+      1093,
+      741,
+      1109
+     ],
+     "text": "THE CLUB PLATE (AboHt) 1-1/4 MHes:",
+     "score": 0.9468
+    },
+    {
+     "box": [
+      519,
+      1104,
+      740,
+      1117
+     ],
+     "text": "-2-30 P.M.\u2014Dual Wave plus 70. Leander",
+     "score": 0.9513
+    },
+    {
+     "box": [
+      518,
+      1114,
+      740,
+      1128
+     ],
+     "text": "plus 100, Ebenezer plus 150, Seaspray plus",
+     "score": 0.9696
+    },
+    {
+     "box": [
+      518,
+      1123,
+      739,
+      1139
+     ],
+     "text": "160.- Adolph plus 175. Happy Go Lucky",
+     "score": 0.9551
+    },
+    {
+     "box": [
+      521,
+      1134,
+      729,
+      1148
+     ],
+     "text": "(11.7) plus 190, Phoenix Park plus 200.",
+     "score": 0.9819
+    }
+   ],
+   "text": "ACCEPTANCES THE CLUB PLATE (AboHt) 1-1/4 MHes: -2-30 P.M.\u2014Dual Wave plus 70. Leander plus 100, Ebenezer plus 150, Seaspray plus 160.- Adolph plus 175. Happy Go Lucky (11.7) plus 190, Phoenix Park plus 200.",
+   "ocr_score": 0.949,
+   "slices": 1
+  },
+  {
+   "box": [
+    573.8,
+    1079.4,
+    682.0,
+    1097.3
+   ],
+   "conf": 0.2693,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-section-title:0.26"
+   ],
+   "id": "r060",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      577,
+      1081,
+      682,
+      1096
+     ],
+     "text": "ACCEPTANCES",
+     "score": 1.0
+    }
+   ],
+   "text": "ACCEPTANCES",
+   "ocr_score": 1.0,
+   "slices": 1
+  },
+  {
+   "box": [
+    55.3,
+    1108.8,
+    515.0,
+    1443.0
+   ],
+   "conf": 0.9171,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r061",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      80,
+      1124,
+      454,
+      1163
+     ],
+     "text": "DIGESTIVE DISORDERS",
+     "score": 0.9957
+    },
+    {
+     "box": [
+      75,
+      1163,
+      373,
+      1197
+     ],
+     "text": "`SET RIGHT WITH THE",
+     "score": 0.9238
+    },
+    {
+     "box": [
+      119,
+      1195,
+      367,
+      1243
+     ],
+     "text": "Triple Action;",
+     "score": 0.9801
+    },
+    {
+     "box": [
+      84,
+      1238,
+      366,
+      1290
+     ],
+     "text": "PHILLIPS'",
+     "score": 0.9911
+    },
+    {
+     "box": [
+      93,
+      1288,
+      352,
+      1312
+     ],
+     "text": "MILKOFMAGNESIA",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      91,
+      1315,
+      233,
+      1334
+     ],
+     "text": "1 NEUTRALIZES",
+     "score": 0.9966
+    },
+    {
+     "box": [
+      228,
+      1318,
+      309,
+      1331
+     ],
+     "text": "excessive",
+     "score": 0.9931
+    },
+    {
+     "box": [
+      113,
+      1329,
+      248,
+      1347
+     ],
+     "text": "acidity of the stomach.",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      91,
+      1344,
+      311,
+      1363
+     ],
+     "text": "2 LOOSENS mildiy the delicate",
+     "score": 0.9723
+    },
+    {
+     "box": [
+      117,
+      1358,
+      200,
+      1372
+     ],
+     "text": "Intestinal tube.",
+     "score": 0.9897
+    },
+    {
+     "box": [
+      94,
+      1371,
+      309,
+      1388
+     ],
+     "text": ". TONES UP the digestive organs.",
+     "score": 0.9812
+    },
+    {
+     "box": [
+      78,
+      1391,
+      490,
+      1424
+     ],
+     "text": "GOOD FOR THE ENTIRE FAMILY",
+     "score": 0.9999
+    }
+   ],
+   "text": "DIGESTIVE DISORDERS `SET RIGHT WITH THE Triple Action; PHILLIPS' MILKOFMAGNESIA 1 NEUTRALIZES excessive acidity of the stomach. 2 LOOSENS mildiy the delicate Intestinal tube. . TONES UP the digestive organs. GOOD FOR THE ENTIRE FAMILY",
+   "ocr_score": 0.9853,
+   "slices": 1
+  },
+  {
+   "box": [
+    518.0,
+    1137.8,
+    743.1,
+    1217.8
+   ],
+   "conf": 0.9021,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r062",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      520,
+      1134,
+      728,
+      1148
+     ],
+     "text": "(11.7) plus 190, Phoenlx Park plus 200.",
+     "score": 0.981
+    },
+    {
+     "box": [
+      527,
+      1142,
+      742,
+      1159
+     ],
+     "text": "THE AMATEUR PLATE: DIV. IHI About",
+     "score": 0.9357
+    },
+    {
+     "box": [
+      516,
+      1153,
+      741,
+      1169
+     ],
+     "text": "6 Furlongs\u20143-00 P.M.\u2014Sister Allan 11.7.",
+     "score": 0.9556
+    },
+    {
+     "box": [
+      517,
+      1164,
+      740,
+      1179
+     ],
+     "text": "Outlaw 11.5, Authority 11.3. Glligan 11.1.",
+     "score": 0.9735
+    },
+    {
+     "box": [
+      517,
+      1173,
+      742,
+      1189
+     ],
+     "text": "Deer 11.0. Black Veivet II 11.0. Might",
+     "score": 0.9578
+    },
+    {
+     "box": [
+      518,
+      1183,
+      740,
+      1199
+     ],
+     "text": "Have Been 10.12, Shamin 10.12. Mr. Pick-",
+     "score": 0.9676
+    },
+    {
+     "box": [
+      517,
+      1193,
+      740,
+      1209
+     ],
+     "text": "wick 10.9. Gamble 10.8. Cutlass 9.13. Eme-",
+     "score": 0.9622
+    },
+    {
+     "box": [
+      517,
+      1204,
+      653,
+      1219
+     ],
+     "text": "raid Green 9.7, Salim 9.7.",
+     "score": 0.963
+    }
+   ],
+   "text": "(11.7) plus 190, Phoenlx Park plus 200. THE AMATEUR PLATE: DIV. IHI About 6 Furlongs\u20143-00 P.M.\u2014Sister Allan 11.7. Outlaw 11.5, Authority 11.3. Glligan 11.1. Deer 11.0. Black Veivet II 11.0. Might Have Been 10.12, Shamin 10.12. Mr. Pickwick 10.9. Gamble 10.8. Cutlass 9.13. Emeraid Green 9.7, Salim 9.7.",
+   "ocr_score": 0.9621,
+   "slices": 1
+  },
+  {
+   "box": [
+    747.8,
+    1138.5,
+    973.1,
+    1180.8
+   ],
+   "conf": 0.8833,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r063",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      759,
+      1135,
+      969,
+      1151
+     ],
+     "text": "Armenlans: Catchick: Jenolan and 8.",
+     "score": 0.9455
+    },
+    {
+     "box": [
+      748,
+      1145,
+      969,
+      1162
+     ],
+     "text": "Peters; Alexander. A. Johannes and Arra-",
+     "score": 0.9862
+    },
+    {
+     "box": [
+      748,
+      1156,
+      969,
+      1172
+     ],
+     "text": "toon; G. Caraplet, Johannes, A. Carapiet,",
+     "score": 0.9438
+    },
+    {
+     "box": [
+      748,
+      1167,
+      868,
+      1182
+     ],
+     "text": "Martirose and Arakiel.",
+     "score": 0.9751
+    }
+   ],
+   "text": "Armenlans: Catchick: Jenolan and 8. Peters; Alexander. A. Johannes and Arratoon; G. Caraplet, Johannes, A. Carapiet, Martirose and Arakiel.",
+   "ocr_score": 0.9626,
+   "slices": 1
+  },
+  {
+   "box": [
+    748.1,
+    1178.5,
+    973.3,
+    1220.0
+   ],
+   "conf": 0.8481,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r064",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      749,
+      1172,
+      867,
+      1180
+     ],
+     "text": "Martirose and Arakiel.",
+     "score": 0.9561
+    },
+    {
+     "box": [
+      759,
+      1176,
+      969,
+      1191
+     ],
+     "text": "Collegians: Leicester: Freese and -Con-",
+     "score": 0.9455
+    },
+    {
+     "box": [
+      748,
+      1185,
+      970,
+      1202
+     ],
+     "text": "nolly: G. Browne, Aiford and B. Browne;",
+     "score": 0.9798
+    },
+    {
+     "box": [
+      749,
+      1196,
+      970,
+      1212
+     ],
+     "text": "Foster. Tweedle, Cooksey, B. Gomes and",
+     "score": 0.9665
+    },
+    {
+     "box": [
+      749,
+      1210,
+      786,
+      1222
+     ],
+     "text": "Clarke.",
+     "score": 0.9961
+    },
+    {
+     "box": [
+      814,
+      1217,
+      961,
+      1225
+     ],
+     "text": "Dr s Durt and P C Dutt.",
+     "score": 0.7938
+    }
+   ],
+   "text": "Martirose and Arakiel. Collegians: Leicester: Freese and -Connolly: G. Browne, Aiford and B. Browne; Foster. Tweedle, Cooksey, B. Gomes and Clarke. Dr s Durt and P C Dutt.",
+   "ocr_score": 0.9396,
+   "slices": 1
+  },
+  {
+   "box": [
+    518.5,
+    1215.6,
+    743.6,
+    1288.4
+   ],
+   "conf": 0.9012,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r065",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      519,
+      1209,
+      654,
+      1217
+     ],
+     "text": "rald Green 9.7, Salim 9.7.",
+     "score": 0.9661
+    },
+    {
+     "box": [
+      529,
+      1213,
+      741,
+      1229
+     ],
+     "text": "THE AMATEUR PLATE: DIV. I (About)",
+     "score": 0.9314
+    },
+    {
+     "box": [
+      517,
+      1223,
+      742,
+      1239
+     ],
+     "text": "6 Furiongs:-3-30 P.M.-Captaln Gold 11.7",
+     "score": 0.9263
+    },
+    {
+     "box": [
+      517,
+      1234,
+      742,
+      1249
+     ],
+     "text": "Pink Champagne 11.6, Tally Ho 11.2,",
+     "score": 0.9864
+    },
+    {
+     "box": [
+      517,
+      1243,
+      742,
+      1259
+     ],
+     "text": "Langford 11.0. Radheshyam 10.12, Nylon",
+     "score": 0.9733
+    },
+    {
+     "box": [
+      518,
+      1253,
+      742,
+      1268
+     ],
+     "text": "10.12. Miss Fortune 10.11, Green Park",
+     "score": 0.9806
+    },
+    {
+     "box": [
+      518,
+      1264,
+      741,
+      1279
+     ],
+     "text": "10.8. Pestival 10.6, Great Chance 10.1.",
+     "score": 0.943
+    },
+    {
+     "box": [
+      517,
+      1274,
+      721,
+      1289
+     ],
+     "text": "Second Love 10.1. Sweet Legacy 10.0.",
+     "score": 0.9949
+    }
+   ],
+   "text": "rald Green 9.7, Salim 9.7. THE AMATEUR PLATE: DIV. I (About) 6 Furiongs:-3-30 P.M.-Captaln Gold 11.7 Pink Champagne 11.6, Tally Ho 11.2, Langford 11.0. Radheshyam 10.12, Nylon 10.12. Miss Fortune 10.11, Green Park 10.8. Pestival 10.6, Great Chance 10.1. Second Love 10.1. Sweet Legacy 10.0.",
+   "ocr_score": 0.9627,
+   "slices": 1
+  },
+  {
+   "box": [
+    976.9,
+    1199.8,
+    1209.1,
+    1617.5
+   ],
+   "conf": 0.9226,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r066",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1063,
+      1265,
+      1185,
+      1298
+     ],
+     "text": "COCKTAIL",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1016,
+      1424,
+      1042,
+      1451
+     ],
+     "text": "0",
+     "score": 0.4838
+    },
+    {
+     "box": [
+      1041,
+      1426,
+      1173,
+      1446
+     ],
+     "text": "Shaw's DRY GIN",
+     "score": 0.9829
+    },
+    {
+     "box": [
+      1020,
+      1442,
+      1040,
+      1469
+     ],
+     "text": "e",
+     "score": 0.8219
+    },
+    {
+     "box": [
+      1042,
+      1448,
+      1104,
+      1467
+     ],
+     "text": "Dignity",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1105,
+      1445,
+      1173,
+      1465
+     ],
+     "text": "WHISKY",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1020,
+      1462,
+      1038,
+      1483
+     ],
+     "text": "3",
+     "score": 0.9704
+    },
+    {
+     "box": [
+      1042,
+      1466,
+      1101,
+      1480
+     ],
+     "text": "CLOCKTOWER",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      1053,
+      1475,
+      1088,
+      1487
+     ],
+     "text": "BRAND",
+     "score": 0.9613
+    },
+    {
+     "box": [
+      1105,
+      1465,
+      1170,
+      1483
+     ],
+     "text": "BRANDY",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1020,
+      1531,
+      1167,
+      1553
+     ],
+     "text": "R.G.SHAW",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      1022,
+      1554,
+      1169,
+      1571
+     ],
+     "text": "&SONSLTD",
+     "score": 0.94
+    },
+    {
+     "box": [
+      996,
+      1592,
+      1192,
+      1606
+     ],
+     "text": "59. DHARAMTALA ST., CALCUTTA",
+     "score": 0.9677
+    }
+   ],
+   "text": "COCKTAIL 0 Shaw's DRY GIN e Dignity WHISKY 3 CLOCKTOWER BRAND BRANDY R.G.SHAW &SONSLTD 59. DHARAMTALA ST., CALCUTTA",
+   "ocr_score": 0.9328,
+   "slices": 1
+  },
+  {
+   "box": [
+    748.7,
+    1247.4,
+    974.4,
+    1311.8
+   ],
+   "conf": 0.8171,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r067",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      759,
+      1244,
+      973,
+      1261
+     ],
+     "text": "The Military Medicais having failed to",
+     "score": 0.9026
+    },
+    {
+     "box": [
+      749,
+      1255,
+      972,
+      1272
+     ],
+     "text": "put in an appearance in their senior hoe-",
+     "score": 0.9828
+    },
+    {
+     "box": [
+      749,
+      1267,
+      871,
+      1281
+     ],
+     "text": "key league encounter",
+     "score": 0.9961
+    },
+    {
+     "box": [
+      878,
+      1265,
+      972,
+      1279
+     ],
+     "text": "against the Port",
+     "score": 0.9684
+    },
+    {
+     "box": [
+      748,
+      1274,
+      969,
+      1292
+     ],
+     "text": "Commissioners on the Mohamedan Sport",
+     "score": 0.9985
+    },
+    {
+     "box": [
+      749,
+      1285,
+      973,
+      1302
+     ],
+     "text": "ing ground on Friday, the latter got the",
+     "score": 0.9865
+    },
+    {
+     "box": [
+      749,
+      1299,
+      787,
+      1312
+     ],
+     "text": "points.",
+     "score": 0.967
+    }
+   ],
+   "text": "The Military Medicais having failed to put in an appearance in their senior hoekey league encounter against the Port Commissioners on the Mohamedan Sport ing ground on Friday, the latter got the points.",
+   "ocr_score": 0.9717,
+   "slices": 1
+  },
+  {
+   "box": [
+    775.1,
+    1234.5,
+    941.8,
+    1250.0
+   ],
+   "conf": 0.2901,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "section-title:0.26"
+   ],
+   "id": "r068",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      780,
+      1235,
+      941,
+      1249
+     ],
+     "text": "POINTS FOR PORT TEAM",
+     "score": 0.9944
+    },
+    {
+     "box": [
+      769,
+      1248,
+      947,
+      1256
+     ],
+     "text": "ne rusrary Medicals having talle",
+     "score": 0.6402
+    }
+   ],
+   "text": "POINTS FOR PORT TEAM ne rusrary Medicals having talle",
+   "ocr_score": 0.8173,
+   "slices": 1
+  },
+  {
+   "box": [
+    519.7,
+    1285.9,
+    744.8,
+    1377.1
+   ],
+   "conf": 0.9028,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r069",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      519,
+      1279,
+      560,
+      1289
+     ],
+     "text": "Second",
+     "score": 0.9981
+    },
+    {
+     "box": [
+      557,
+      1279,
+      645,
+      1287
+     ],
+     "text": "Love 10.1. Swer",
+     "score": 0.9214
+    },
+    {
+     "box": [
+      530,
+      1284,
+      645,
+      1297
+     ],
+     "text": "THE DELHI PLATE",
+     "score": 0.9745
+    },
+    {
+     "box": [
+      654,
+      1283,
+      742,
+      1296
+     ],
+     "text": "(About) 6 Fur-",
+     "score": 0.942
+    },
+    {
+     "box": [
+      519,
+      1294,
+      656,
+      1308
+     ],
+     "text": "longs:-4-00 P.M.\u2014Roma",
+     "score": 0.9171
+    },
+    {
+     "box": [
+      669,
+      1295,
+      706,
+      1306
+     ],
+     "text": "(ser.).",
+     "score": 0.9326
+    },
+    {
+     "box": [
+      710,
+      1294,
+      743,
+      1305
+     ],
+     "text": "Silver",
+     "score": 0.996
+    },
+    {
+     "box": [
+      518,
+      1302,
+      744,
+      1319
+     ],
+     "text": "Tonte plus 5, Bolo plus 10, Shrimati plus",
+     "score": 0.9597
+    },
+    {
+     "box": [
+      520,
+      1314,
+      743,
+      1329
+     ],
+     "text": "10, Count Maker plus 10, My Choice plus",
+     "score": 0.9777
+    },
+    {
+     "box": [
+      520,
+      1323,
+      743,
+      1339
+     ],
+     "text": "10. Dusky Lad pius 10, Little King pius",
+     "score": 0.9319
+    },
+    {
+     "box": [
+      523,
+      1340,
+      538,
+      1347
+     ],
+     "text": "15.",
+     "score": 0.8756
+    },
+    {
+     "box": [
+      539,
+      1334,
+      717,
+      1348
+     ],
+     "text": "Ahinsa plus 25, Seventh Heaven",
+     "score": 0.9666
+    },
+    {
+     "box": [
+      713,
+      1334,
+      744,
+      1346
+     ],
+     "text": "plus",
+     "score": 0.9958
+    },
+    {
+     "box": [
+      523,
+      1348,
+      539,
+      1357
+     ],
+     "text": "40.",
+     "score": 0.9755
+    },
+    {
+     "box": [
+      541,
+      1346,
+      676,
+      1357
+     ],
+     "text": "Punjab Beauty plus 55,",
+     "score": 0.9939
+    },
+    {
+     "box": [
+      676,
+      1345,
+      718,
+      1356
+     ],
+     "text": "Merry",
+     "score": 0.9928
+    },
+    {
+     "box": [
+      714,
+      1344,
+      743,
+      1356
+     ],
+     "text": "Harl",
+     "score": 0.8997
+    },
+    {
+     "box": [
+      518,
+      1353,
+      744,
+      1370
+     ],
+     "text": "plus 60, Mekha plus 65, Mr. Singer plus",
+     "score": 0.9606
+    },
+    {
+     "box": [
+      520,
+      1367,
+      542,
+      1380
+     ],
+     "text": "110.",
+     "score": 0.9914
+    }
+   ],
+   "text": "Second Love 10.1. Swer THE DELHI PLATE (About) 6 Furlongs:-4-00 P.M.\u2014Roma (ser.). Silver Tonte plus 5, Bolo plus 10, Shrimati plus 10, Count Maker plus 10, My Choice plus 10. Dusky Lad pius 10, Little King pius 15. Ahinsa plus 25, Seventh Heaven plus 40. Punjab Beauty plus 55, Merry Harl plus 60, Mekha plus 65, Mr. Singer plus 110.",
+   "ocr_score": 0.958,
+   "slices": 1
+  },
+  {
+   "box": [
+    751.4,
+    1322.1,
+    974.6,
+    1345.7
+   ],
+   "conf": 0.4497,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r070",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      761,
+      1322,
+      972,
+      1336
+     ],
+     "text": "IH-B DIVISION: Police (2): East Bengal",
+     "score": 0.9388
+    },
+    {
+     "box": [
+      752,
+      1333,
+      922,
+      1346
+     ],
+     "text": "(2), B. G. Press (1): Greer (1).",
+     "score": 0.9551
+    },
+    {
+     "box": [
+      775,
+      1343,
+      972,
+      1351
+     ],
+     "text": "COND DIVISION: Graf) Cluh (\u0101):",
+     "score": 0.7885
+    }
+   ],
+   "text": "IH-B DIVISION: Police (2): East Bengal (2), B. G. Press (1): Greer (1). COND DIVISION: Graf) Cluh (\u0101):",
+   "ocr_score": 0.8941,
+   "slices": 1
+  },
+  {
+   "box": [
+    773.4,
+    1309.9,
+    948.3,
+    1325.6
+   ],
+   "conf": 0.333,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-section-title:0.27"
+   ],
+   "id": "r071",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      767,
+      1303,
+      786,
+      1311
+     ],
+     "text": "ns.",
+     "score": 0.8392
+    },
+    {
+     "box": [
+      780,
+      1311,
+      954,
+      1324
+     ],
+     "text": "OTHER HOCKEY RESULTS",
+     "score": 0.9631
+    },
+    {
+     "box": [
+      767,
+      1323,
+      954,
+      1331
+     ],
+     "text": "Le DusoN: Poiea 2 Fast Ber",
+     "score": 0.5257
+    }
+   ],
+   "text": "ns. OTHER HOCKEY RESULTS Le DusoN: Poiea 2 Fast Ber",
+   "ocr_score": 0.776,
+   "slices": 1
+  },
+  {
+   "box": [
+    520.7,
+    1375.4,
+    745.2,
+    1437.2
+   ],
+   "conf": 0.8938,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r072",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      521,
+      1369,
+      543,
+      1377
+     ],
+     "text": "110.",
+     "score": 0.9988
+    },
+    {
+     "box": [
+      531,
+      1374,
+      742,
+      1388
+     ],
+     "text": "THE AMATEUR PLATE: DIV. II (About)",
+     "score": 0.9137
+    },
+    {
+     "box": [
+      520,
+      1383,
+      743,
+      1398
+     ],
+     "text": "8 Furlongs: 4-30 P.ML.\u2014Talbree 11.7, Grock",
+     "score": 0.9131
+    },
+    {
+     "box": [
+      520,
+      1393,
+      743,
+      1407
+     ],
+     "text": "11.6. Bengal Command 11.5. Shree Ganga",
+     "score": 0.9772
+    },
+    {
+     "box": [
+      519,
+      1401,
+      744,
+      1420
+     ],
+     "text": "11.2, Chasm Manzoor 11.2, Gold Ralder",
+     "score": 0.9749
+    },
+    {
+     "box": [
+      521,
+      1413,
+      743,
+      1428
+     ],
+     "text": "10.12. Lacam 10.9. Free Gift 10.9. John",
+     "score": 0.9888
+    },
+    {
+     "box": [
+      521,
+      1426,
+      572,
+      1437
+     ],
+     "text": "Peel 10.6.",
+     "score": 0.9531
+    }
+   ],
+   "text": "110. THE AMATEUR PLATE: DIV. II (About) 8 Furlongs: 4-30 P.ML.\u2014Talbree 11.7, Grock 11.6. Bengal Command 11.5. Shree Ganga 11.2, Chasm Manzoor 11.2, Gold Ralder 10.12. Lacam 10.9. Free Gift 10.9. John Peel 10.6.",
+   "ocr_score": 0.9599,
+   "slices": 1
+  },
+  {
+   "box": [
+    750.0,
+    1373.2,
+    975.1,
+    1405.3
+   ],
+   "conf": 0.76,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r073",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      753,
+      1368,
+      794,
+      1375
+     ],
+     "text": "[ng10).",
+     "score": 0.777
+    },
+    {
+     "box": [
+      761,
+      1372,
+      970,
+      1386
+     ],
+     "text": "THIRD DIVISION: Ballygunge Inst. (2)",
+     "score": 0.8867
+    },
+    {
+     "box": [
+      751,
+      1382,
+      972,
+      1396
+     ],
+     "text": "C. and P. Battalion (1), Victory Club (1):",
+     "score": 0.9842
+    },
+    {
+     "box": [
+      752,
+      1394,
+      862,
+      1405
+     ],
+     "text": "Indo-Portuguese (1).",
+     "score": 0.9828
+    },
+    {
+     "box": [
+      764,
+      1403,
+      867,
+      1410
+     ],
+     "text": "FALVANSHIED:",
+     "score": 0.792
+    },
+    {
+     "box": [
+      875,
+      1402,
+      972,
+      1411
+     ],
+     "text": "Kanchrapara (2):",
+     "score": 0.9287
+    }
+   ],
+   "text": "[ng10). THIRD DIVISION: Ballygunge Inst. (2) C. and P. Battalion (1), Victory Club (1): Indo-Portuguese (1). FALVANSHIED: Kanchrapara (2):",
+   "ocr_score": 0.8919,
+   "slices": 1
+  },
+  {
+   "box": [
+    750.1,
+    1342.8,
+    974.7,
+    1375.6
+   ],
+   "conf": 0.652,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r074",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      751,
+      1336,
+      922,
+      1346
+     ],
+     "text": "(2), B. G. Press (1): Greer (1).",
+     "score": 0.9818
+    },
+    {
+     "box": [
+      761,
+      1343,
+      884,
+      1356
+     ],
+     "text": "SECOND DIVISION:",
+     "score": 0.9927
+    },
+    {
+     "box": [
+      883,
+      1342,
+      968,
+      1354
+     ],
+     "text": "Grail Club (5)",
+     "score": 0.8542
+    },
+    {
+     "box": [
+      751,
+      1352,
+      971,
+      1366
+     ],
+     "text": "Lillooah (1), Kalighat (1): Union Sport-",
+     "score": 0.9516
+    },
+    {
+     "box": [
+      753,
+      1367,
+      790,
+      1375
+     ],
+     "text": "(ng(0)",
+     "score": 0.8934
+    },
+    {
+     "box": [
+      835,
+      1373,
+      968,
+      1380
+     ],
+     "text": "LoN: Ralivmnge Inst (2)",
+     "score": 0.773
+    }
+   ],
+   "text": "(2), B. G. Press (1): Greer (1). SECOND DIVISION: Grail Club (5) Lillooah (1), Kalighat (1): Union Sport- (ng(0) LoN: Ralivmnge Inst (2)",
+   "ocr_score": 0.9078,
+   "slices": 1
+  },
+  {
+   "box": [
+    750.0,
+    1402.8,
+    974.9,
+    1425.2
+   ],
+   "conf": 0.6772,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r075",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      751,
+      1396,
+      862,
+      1405
+     ],
+     "text": "Indo-Portuguese (1).",
+     "score": 0.9521
+    },
+    {
+     "box": [
+      762,
+      1403,
+      863,
+      1415
+     ],
+     "text": "KALYANSHIELD:",
+     "score": 0.9984
+    },
+    {
+     "box": [
+      876,
+      1400,
+      973,
+      1415
+     ],
+     "text": "Kanchrapara (2):",
+     "score": 0.9791
+    },
+    {
+     "box": [
+      752,
+      1413,
+      859,
+      1425
+     ],
+     "text": "Mohd. Sporting (1).",
+     "score": 0.9299
+    },
+    {
+     "box": [
+      762,
+      1421,
+      972,
+      1431
+     ],
+     "text": "KAIVAN CUP: Marwart (0): St Mtch:",
+     "score": 0.7649
+    }
+   ],
+   "text": "Indo-Portuguese (1). KALYANSHIELD: Kanchrapara (2): Mohd. Sporting (1). KAIVAN CUP: Marwart (0): St Mtch:",
+   "ocr_score": 0.9249,
+   "slices": 1
+  },
+  {
+   "box": [
+    61.6,
+    1446.0,
+    518.9,
+    1834.4
+   ],
+   "conf": 0.9274,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r076",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      129,
+      1466,
+      381,
+      1487
+     ],
+     "text": "*\u201cCOW GIRL\" CONDENSED MILK;",
+     "score": 0.9576
+    },
+    {
+     "box": [
+      128,
+      1490,
+      357,
+      1513
+     ],
+     "text": "* \"MIDLAND\" TABLE BUTTER;",
+     "score": 0.9452
+    },
+    {
+     "box": [
+      128,
+      1516,
+      358,
+      1538
+     ],
+     "text": "*\"PALKUN\" CONFECTIONERY;",
+     "score": 0.962
+    },
+    {
+     "box": [
+      129,
+      1541,
+      345,
+      1563
+     ],
+     "text": "*\u201cHINDUSTHAN\" BISCUITS;",
+     "score": 0.9513
+    },
+    {
+     "box": [
+      130,
+      1567,
+      412,
+      1587
+     ],
+     "text": "*\"ELEPHANT HEAD\" DISINFECTANTS;",
+     "score": 0.9768
+    },
+    {
+     "box": [
+      83,
+      1593,
+      190,
+      1614
+     ],
+     "text": "* TARPAULINE",
+     "score": 0.961
+    },
+    {
+     "box": [
+      216,
+      1596,
+      233,
+      1608
+     ],
+     "text": "*",
+     "score": 0.9547
+    },
+    {
+     "box": [
+      228,
+      1593,
+      288,
+      1612
+     ],
+     "text": "CANVAS",
+     "score": 1.0
+    },
+    {
+     "box": [
+      319,
+      1591,
+      491,
+      1612
+     ],
+     "text": "* WATERPROOF COATS",
+     "score": 0.9873
+    },
+    {
+     "box": [
+      253,
+      1612,
+      316,
+      1630
+     ],
+     "text": "ETC. ETC.",
+     "score": 0.9927
+    },
+    {
+     "box": [
+      155,
+      1640,
+      401,
+      1659
+     ],
+     "text": "QUALITY AND RATES COMPETITIVE",
+     "score": 0.9913
+    },
+    {
+     "box": [
+      121,
+      1659,
+      453,
+      1679
+     ],
+     "text": "All mofussil orders are carefully and promptly executed.",
+     "score": 0.9972
+    },
+    {
+     "box": [
+      278,
+      1690,
+      296,
+      1728
+     ],
+     "text": "III",
+     "score": 0.6538
+    },
+    {
+     "box": [
+      193,
+      1738,
+      387,
+      1763
+     ],
+     "text": "K.C. DEY. & SONS.",
+     "score": 0.9456
+    },
+    {
+     "box": [
+      150,
+      1769,
+      415,
+      1789
+     ],
+     "text": "161/1, HARRISON ROAD, CALCUTTA",
+     "score": 0.9762
+    },
+    {
+     "box": [
+      85,
+      1791,
+      187,
+      1811
+     ],
+     "text": "Post Box :\u20146799.",
+     "score": 0.939
+    },
+    {
+     "box": [
+      234,
+      1790,
+      341,
+      1807
+     ],
+     "text": "Phone :\u2014B. B. 502.",
+     "score": 0.8973
+    },
+    {
+     "box": [
+      378,
+      1790,
+      489,
+      1805
+     ],
+     "text": "Gram:-KECIDEY.",
+     "score": 0.9548
+    }
+   ],
+   "text": "*\u201cCOW GIRL\" CONDENSED MILK; * \"MIDLAND\" TABLE BUTTER; *\"PALKUN\" CONFECTIONERY; *\u201cHINDUSTHAN\" BISCUITS; *\"ELEPHANT HEAD\" DISINFECTANTS; * TARPAULINE * CANVAS * WATERPROOF COATS ETC. ETC. QUALITY AND RATES COMPETITIVE All mofussil orders are carefully and promptly executed. III K.C. DEY. & SONS. 161/1, HARRISON ROAD, CALCUTTA Post Box :\u20146799. Phone :\u2014B. B. 502. Gram:-KECIDEY.",
+   "ocr_score": 0.9469,
+   "slices": 1
+  },
+  {
+   "box": [
+    520.6,
+    1434.8,
+    746.1,
+    1467.6
+   ],
+   "conf": 0.817,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r077",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      522,
+      1429,
+      573,
+      1436
+     ],
+     "text": "Peel10.6.",
+     "score": 0.9506
+    },
+    {
+     "box": [
+      534,
+      1433,
+      742,
+      1448
+     ],
+     "text": "THE STEWARDS' PLATE: DiV. I: About",
+     "score": 0.9308
+    },
+    {
+     "box": [
+      522,
+      1443,
+      742,
+      1457
+     ],
+     "text": "5 Furiongs: 5-00 P.M.-Starbine 13.7. Sntf-",
+     "score": 0.8665
+    },
+    {
+     "box": [
+      522,
+      1453,
+      732,
+      1468
+     ],
+     "text": "ter 12.1. Stagfern 11.6, Lucky Jewel 9.5.",
+     "score": 0.9777
+    },
+    {
+     "box": [
+      532,
+      1464,
+      744,
+      1473
+     ],
+     "text": "THE ANATEUR PLATE: DIV. IV: ADOUt",
+     "score": 0.8562
+    }
+   ],
+   "text": "Peel10.6. THE STEWARDS' PLATE: DiV. I: About 5 Furiongs: 5-00 P.M.-Starbine 13.7. Sntfter 12.1. Stagfern 11.6, Lucky Jewel 9.5. THE ANATEUR PLATE: DIV. IV: ADOUt",
+   "ocr_score": 0.9164,
+   "slices": 1
+  },
+  {
+   "box": [
+    749.8,
+    1422.5,
+    976.2,
+    1455.9
+   ],
+   "conf": 0.7161,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r078",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      753,
+      1417,
+      835,
+      1424
+     ],
+     "text": "Mohd. Sporting",
+     "score": 0.9164
+    },
+    {
+     "box": [
+      761,
+      1420,
+      971,
+      1436
+     ],
+     "text": "KAIVAN CUP: MarwarI (0): St. Mich",
+     "score": 0.9745
+    },
+    {
+     "box": [
+      752,
+      1431,
+      973,
+      1445
+     ],
+     "text": "aels Hosiel )0). C.E.S. (3): Ballygunge",
+     "score": 0.9288
+    },
+    {
+     "box": [
+      754,
+      1445,
+      810,
+      1454
+     ],
+     "text": "A. C.(0).",
+     "score": 0.9125
+    }
+   ],
+   "text": "Mohd. Sporting KAIVAN CUP: MarwarI (0): St. Mich aels Hosiel )0). C.E.S. (3): Ballygunge A. C.(0).",
+   "ocr_score": 0.9331,
+   "slices": 1
+  },
+  {
+   "box": [
+    789.9,
+    1455.0,
+    934.6,
+    1469.3
+   ],
+   "conf": 0.3745,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "section-title:0.31"
+   ],
+   "id": "r079",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      790,
+      1449,
+      809,
+      1454
+     ],
+     "text": "22",
+     "score": 0.6255
+    },
+    {
+     "box": [
+      794,
+      1456,
+      931,
+      1468
+     ],
+     "text": "SATURDAY'S HOCKEY",
+     "score": 0.975
+    },
+    {
+     "box": [
+      783,
+      1469,
+      935,
+      1475
+     ],
+     "text": "ST DIVISION: MeRrerS VS",
+     "score": 0.6171
+    }
+   ],
+   "text": "22 SATURDAY'S HOCKEY ST DIVISION: MeRrerS VS",
+   "ocr_score": 0.7392,
+   "slices": 1
+  },
+  {
+   "box": [
+    521.2,
+    1465.4,
+    746.6,
+    1535.7
+   ],
+   "conf": 0.9074,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r080",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      531,
+      1462,
+      745,
+      1478
+     ],
+     "text": "THE AMATEUR PLATE: DIV. IV: AbOut",
+     "score": 0.9366
+    },
+    {
+     "box": [
+      520,
+      1473,
+      744,
+      1487
+     ],
+     "text": "6 Furiongs: S-30 P.M--Virgin Queen 11.7.",
+     "score": 0.9102
+    },
+    {
+     "box": [
+      520,
+      1483,
+      744,
+      1497
+     ],
+     "text": "Panda 11.7. Rajmata 11.7, Flying Rabbit",
+     "score": 0.9309
+    },
+    {
+     "box": [
+      521,
+      1495,
+      553,
+      1507
+     ],
+     "text": "11.2.",
+     "score": 0.9265
+    },
+    {
+     "box": [
+      555,
+      1492,
+      744,
+      1507
+     ],
+     "text": "Burgundy 11,1, Glengarry 11.0,",
+     "score": 0.9376
+    },
+    {
+     "box": [
+      521,
+      1502,
+      744,
+      1519
+     ],
+     "text": "Safety Pirst 10.11, Gay Paree 10.10. Prin-",
+     "score": 0.9735
+    },
+    {
+     "box": [
+      521,
+      1513,
+      744,
+      1527
+     ],
+     "text": "cess Pearl 10.9. Straven Lass 10.6, Pre-",
+     "score": 0.9749
+    },
+    {
+     "box": [
+      521,
+      1523,
+      616,
+      1538
+     ],
+     "text": "cious Little 9.13.",
+     "score": 0.9609
+    },
+    {
+     "box": [
+      626,
+      1532,
+      745,
+      1541
+     ],
+     "text": "PL ATE: Diy JL About",
+     "score": 0.8219
+    }
+   ],
+   "text": "THE AMATEUR PLATE: DIV. IV: AbOut 6 Furiongs: S-30 P.M--Virgin Queen 11.7. Panda 11.7. Rajmata 11.7, Flying Rabbit 11.2. Burgundy 11,1, Glengarry 11.0, Safety Pirst 10.11, Gay Paree 10.10. Princess Pearl 10.9. Straven Lass 10.6, Precious Little 9.13. PL ATE: Diy JL About",
+   "ocr_score": 0.9303,
+   "slices": 1
+  },
+  {
+   "box": [
+    752.2,
+    1466.6,
+    976.2,
+    1509.3
+   ],
+   "conf": 0.7623,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r081",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      792,
+      1461,
+      930,
+      1467
+     ],
+     "text": "SATURDAYS HOUKEY",
+     "score": 0.9635
+    },
+    {
+     "box": [
+      762,
+      1466,
+      974,
+      1479
+     ],
+     "text": "FIRST DIVISION: Measurers VS. Police",
+     "score": 0.9679
+    },
+    {
+     "box": [
+      756,
+      1476,
+      971,
+      1490
+     ],
+     "text": "(Md. Sptg.), Port Commrs. Va. B. A. Rly",
+     "score": 0.976
+    },
+    {
+     "box": [
+      754,
+      1487,
+      972,
+      1500
+     ],
+     "text": "(Dalhousie), B. G. Press vs. East Benga)",
+     "score": 0.9815
+    },
+    {
+     "box": [
+      753,
+      1499,
+      840,
+      1510
+     ],
+     "text": "(Mohun Bagan)",
+     "score": 0.9565
+    }
+   ],
+   "text": "SATURDAYS HOUKEY FIRST DIVISION: Measurers VS. Police (Md. Sptg.), Port Commrs. Va. B. A. Rly (Dalhousie), B. G. Press vs. East Benga) (Mohun Bagan)",
+   "ocr_score": 0.9691,
+   "slices": 1
+  },
+  {
+   "box": [
+    522.1,
+    1533.7,
+    746.7,
+    1578.4
+   ],
+   "conf": 0.8744,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r082",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      524,
+      1527,
+      616,
+      1536
+     ],
+     "text": "cious Little 9.13.",
+     "score": 0.9654
+    },
+    {
+     "box": [
+      533,
+      1531,
+      745,
+      1547
+     ],
+     "text": "THE STEWARDS' PLATE: DIV. II Ahout",
+     "score": 0.9165
+    },
+    {
+     "box": [
+      522,
+      1541,
+      744,
+      1556
+     ],
+     "text": "5 Furlongs: 6-00 P.M.-Bu\u00dftar Ball 11.7.",
+     "score": 0.9292
+    },
+    {
+     "box": [
+      523,
+      1551,
+      743,
+      1567
+     ],
+     "text": "Good Thing 10.6, Bold Venture 10.3. Por-",
+     "score": 0.9821
+    },
+    {
+     "box": [
+      523,
+      1563,
+      644,
+      1577
+     ],
+     "text": "thos 10.1, Sublaw 10.1.",
+     "score": 0.9724
+    }
+   ],
+   "text": "cious Little 9.13. THE STEWARDS' PLATE: DIV. II Ahout 5 Furlongs: 6-00 P.M.-Bu\u00dftar Ball 11.7. Good Thing 10.6, Bold Venture 10.3. Porthos 10.1, Sublaw 10.1.",
+   "ocr_score": 0.9531,
+   "slices": 1
+  },
+  {
+   "box": [
+    750.9,
+    1526.4,
+    977.3,
+    1568.7
+   ],
+   "conf": 0.7828,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r083",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      756,
+      1520,
+      797,
+      1528
+     ],
+     "text": "(Greer).",
+     "score": 0.975
+    },
+    {
+     "box": [
+      762,
+      1526,
+      975,
+      1539
+     ],
+     "text": "SECOND DIVISION: Shambazar U. Vs.",
+     "score": 0.9579
+    },
+    {
+     "box": [
+      753,
+      1538,
+      866,
+      1549
+     ],
+     "text": "Union (Union Sp.1,",
+     "score": 0.9794
+    },
+    {
+     "box": [
+      871,
+      1535,
+      975,
+      1548
+     ],
+     "text": "B. N. Rallway vs.",
+     "score": 0.9599
+    },
+    {
+     "box": [
+      754,
+      1548,
+      794,
+      1557
+     ],
+     "text": "Taltoila",
+     "score": 0.9615
+    },
+    {
+     "box": [
+      804,
+      1549,
+      849,
+      1557
+     ],
+     "text": "(Police)",
+     "score": 0.9961
+    },
+    {
+     "box": [
+      864,
+      1547,
+      956,
+      1558
+     ],
+     "text": "Xaveriansvs.",
+     "score": 0.9546
+    },
+    {
+     "box": [
+      957,
+      1547,
+      973,
+      1556
+     ],
+     "text": "St.",
+     "score": 0.9778
+    },
+    {
+     "box": [
+      751,
+      1556,
+      854,
+      1569
+     ],
+     "text": "Josephs (Customs)",
+     "score": 0.9947
+    }
+   ],
+   "text": "(Greer). SECOND DIVISION: Shambazar U. Vs. Union (Union Sp.1, B. N. Rallway vs. Taltoila (Police) Xaveriansvs. St. Josephs (Customs)",
+   "ocr_score": 0.973,
+   "slices": 1
+  },
+  {
+   "box": [
+    752.5,
+    1506.7,
+    976.8,
+    1529.1
+   ],
+   "conf": 0.7321,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r084",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      753,
+      1500,
+      837,
+      1509
+     ],
+     "text": "(MohunBagan)",
+     "score": 0.995
+    },
+    {
+     "box": [
+      764,
+      1510,
+      788,
+      1518
+     ],
+     "text": "H-B",
+     "score": 0.7716
+    },
+    {
+     "box": [
+      796,
+      1509,
+      854,
+      1518
+     ],
+     "text": "DIVISION:",
+     "score": 0.9505
+    },
+    {
+     "box": [
+      865,
+      1508,
+      908,
+      1518
+     ],
+     "text": "Rangers",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      917,
+      1508,
+      934,
+      1517
+     ],
+     "text": "vs.",
+     "score": 0.687
+    },
+    {
+     "box": [
+      942,
+      1507,
+      974,
+      1518
+     ],
+     "text": "Greer",
+     "score": 0.9683
+    },
+    {
+     "box": [
+      753,
+      1518,
+      793,
+      1530
+     ],
+     "text": "(Greer)",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      764,
+      1527,
+      973,
+      1535
+     ],
+     "text": "SECONn DIVISION: Shamhazar U. Vs.",
+     "score": 0.8834
+    }
+   ],
+   "text": "(MohunBagan) H-B DIVISION: Rangers vs. Greer (Greer) SECONn DIVISION: Shamhazar U. Vs.",
+   "ocr_score": 0.9069,
+   "slices": 1
+  },
+  {
+   "box": [
+    751.6,
+    1566.6,
+    977.3,
+    1598.8
+   ],
+   "conf": 0.7682,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r085",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      752,
+      1560,
+      857,
+      1568
+     ],
+     "text": "Josephs(Customs).",
+     "score": 0.9855
+    },
+    {
+     "box": [
+      763,
+      1565,
+      974,
+      1579
+     ],
+     "text": "THIRD DINISION (Group A')Alipore",
+     "score": 0.9161
+    },
+    {
+     "box": [
+      752,
+      1576,
+      974,
+      1589
+     ],
+     "text": "Sp. vs. Dilkusha (Armenlans), Cal. Gym-",
+     "score": 0.9231
+    },
+    {
+     "box": [
+      752,
+      1585,
+      896,
+      1599
+     ],
+     "text": "khana ys. I.B.A.C. (Town)",
+     "score": 0.9479
+    },
+    {
+     "box": [
+      763,
+      1595,
+      973,
+      1604
+     ],
+     "text": "BENGAL CHALLENGE SHIELD: G F. C",
+     "score": 0.9139
+    }
+   ],
+   "text": "Josephs(Customs). THIRD DINISION (Group A')Alipore Sp. vs. Dilkusha (Armenlans), Cal. Gymkhana ys. I.B.A.C. (Town) BENGAL CHALLENGE SHIELD: G F. C",
+   "ocr_score": 0.9373,
+   "slices": 1
+  },
+  {
+   "box": [
+    536.9,
+    1610.2,
+    733.7,
+    1640.4
+   ],
+   "conf": 0.4012,
+   "source_label": "sub-section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r086",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      540,
+      1609,
+      729,
+      1627
+     ],
+     "text": "Acceptances & Selections For",
+     "score": 0.996
+    },
+    {
+     "box": [
+      587,
+      1626,
+      685,
+      1639
+     ],
+     "text": "To-day's Races",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      634,
+      1636,
+      738,
+      1646
+     ],
+     "text": "MADRAS AnrIL 4",
+     "score": 0.8968
+    }
+   ],
+   "text": "Acceptances & Selections For To-day's Races MADRAS AnrIL 4",
+   "ocr_score": 0.9642,
+   "slices": 1
+  },
+  {
+   "box": [
+    572.8,
+    1582.9,
+    694.8,
+    1603.1
+   ],
+   "conf": 0.3814,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r087",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      576,
+      1584,
+      692,
+      1600
+     ],
+     "text": "MADRAS RACES",
+     "score": 0.9999
+    }
+   ],
+   "text": "MADRAS RACES",
+   "ocr_score": 0.9999,
+   "slices": 1
+  },
+  {
+   "box": [
+    752.4,
+    1596.0,
+    977.6,
+    1622.1
+   ],
+   "conf": 0.6249,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r088",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      754,
+      1591,
+      898,
+      1597
+     ],
+     "text": "Khana Vs.1.B.A.U(Town).",
+     "score": 0.7046
+    },
+    {
+     "box": [
+      764,
+      1595,
+      973,
+      1607
+     ],
+     "text": "BENGAL CHALLENGE SHIELD: C F. C",
+     "score": 0.9647
+    },
+    {
+     "box": [
+      753,
+      1607,
+      871,
+      1617
+     ],
+     "text": "vs. Collegians (C.F.C.)",
+     "score": 0.9646
+    },
+    {
+     "box": [
+      764,
+      1616,
+      973,
+      1627
+     ],
+     "text": "KALYAN SHIELD: C. & P. Batt. Vs.",
+     "score": 0.9119
+    }
+   ],
+   "text": "Khana Vs.1.B.A.U(Town). BENGAL CHALLENGE SHIELD: C F. C vs. Collegians (C.F.C.) KALYAN SHIELD: C. & P. Batt. Vs.",
+   "ocr_score": 0.8865,
+   "slices": 1
+  },
+  {
+   "box": [
+    752.6,
+    1614.9,
+    978.1,
+    1638.0
+   ],
+   "conf": 0.49,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r089",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      754,
+      1608,
+      868,
+      1617
+     ],
+     "text": "vs. Collegians (C.F.C.",
+     "score": 0.9845
+    },
+    {
+     "box": [
+      764,
+      1616,
+      861,
+      1627
+     ],
+     "text": "KALYAN SHIELD",
+     "score": 0.9836
+    },
+    {
+     "box": [
+      876,
+      1616,
+      921,
+      1626
+     ],
+     "text": "C. & P.",
+     "score": 0.8827
+    },
+    {
+     "box": [
+      926,
+      1616,
+      974,
+      1626
+     ],
+     "text": "Batt. vs.",
+     "score": 0.9617
+    },
+    {
+     "box": [
+      754,
+      1626,
+      857,
+      1638
+     ],
+     "text": "Punjab Sports (B.",
+     "score": 0.9973
+    },
+    {
+     "box": [
+      858,
+      1628,
+      870,
+      1635
+     ],
+     "text": "G",
+     "score": 0.9948
+    },
+    {
+     "box": [
+      875,
+      1627,
+      907,
+      1637
+     ],
+     "text": "Press",
+     "score": 0.9995
+    },
+    {
+     "box": [
+      764,
+      1637,
+      855,
+      1644
+     ],
+     "text": "KAIVAN CUP R",
+     "score": 0.9207
+    },
+    {
+     "box": [
+      859,
+      1637,
+      870,
+      1643
+     ],
+     "text": "T",
+     "score": 0.3889
+    },
+    {
+     "box": [
+      870,
+      1637,
+      918,
+      1644
+     ],
+     "text": "Col vs",
+     "score": 0.819
+    },
+    {
+     "box": [
+      916,
+      1637,
+      974,
+      1644
+     ],
+     "text": "Ballygunge",
+     "score": 0.9525
+    }
+   ],
+   "text": "vs. Collegians (C.F.C. KALYAN SHIELD C. & P. Batt. vs. Punjab Sports (B. G Press KAIVAN CUP R T Col vs Ballygunge",
+   "ocr_score": 0.8987,
+   "slices": 1
+  },
+  {
+   "box": [
+    522.8,
+    1645.8,
+    748.0,
+    1690.2
+   ],
+   "conf": 0.8423,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r090",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      633,
+      1639,
+      736,
+      1650
+     ],
+     "text": "MADRAS. April 4.",
+     "score": 0.9047
+    },
+    {
+     "box": [
+      535,
+      1646,
+      746,
+      1661
+     ],
+     "text": "The following are the acceptances for",
+     "score": 0.9991
+    },
+    {
+     "box": [
+      524,
+      1656,
+      745,
+      1672
+     ],
+     "text": "the second day of the Madrss April Meet-",
+     "score": 0.9765
+    },
+    {
+     "box": [
+      524,
+      1666,
+      744,
+      1682
+     ],
+     "text": "Ing o be held on Saturday. the 6th April.",
+     "score": 0.9227
+    },
+    {
+     "box": [
+      524,
+      1676,
+      695,
+      1691
+     ],
+     "text": "1946, commencing at 2-15 p.m.:",
+     "score": 0.9594
+    }
+   ],
+   "text": "MADRAS. April 4. The following are the acceptances for the second day of the Madrss April Meet- Ing o be held on Saturday. the 6th April. 1946, commencing at 2-15 p.m.:",
+   "ocr_score": 0.9525,
+   "slices": 1
+  },
+  {
+   "box": [
+    751.3,
+    1654.4,
+    977.2,
+    1681.8
+   ],
+   "conf": 0.5431,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r091",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      755,
+      1648,
+      824,
+      1657
+     ],
+     "text": "Inst.(Bhow.)",
+     "score": 0.9717
+    },
+    {
+     "box": [
+      764,
+      1655,
+      900,
+      1667
+     ],
+     "text": "S. R. DAS GUPTA CUP:",
+     "score": 0.9872
+    },
+    {
+     "box": [
+      915,
+      1657,
+      973,
+      1665
+     ],
+     "text": "Medicla vs.",
+     "score": 0.9826
+    },
+    {
+     "box": [
+      756,
+      1667,
+      879,
+      1677
+     ],
+     "text": "Vidyasagar (Univeraity)",
+     "score": 0.9822
+    }
+   ],
+   "text": "Inst.(Bhow.) S. R. DAS GUPTA CUP: Medicla vs. Vidyasagar (Univeraity)",
+   "ocr_score": 0.9809,
+   "slices": 1
+  },
+  {
+   "box": [
+    752.2,
+    1636.0,
+    977.2,
+    1657.1
+   ],
+   "conf": 0.4205,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r092",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      754,
+      1630,
+      912,
+      1637
+     ],
+     "text": "Punjab Sports(B.G.Press).",
+     "score": 0.9293
+    },
+    {
+     "box": [
+      764,
+      1637,
+      973,
+      1647
+     ],
+     "text": "KAIVAN CUP: B. E. Col. vs. Ballygunge",
+     "score": 0.9475
+    },
+    {
+     "box": [
+      755,
+      1648,
+      825,
+      1657
+     ],
+     "text": "Inst.(Bhow.)",
+     "score": 0.9486
+    },
+    {
+     "box": [
+      781,
+      1656,
+      973,
+      1663
+     ],
+     "text": "R DAS GUPTA CUP:Medlcla Vs",
+     "score": 0.8402
+    }
+   ],
+   "text": "Punjab Sports(B.G.Press). KAIVAN CUP: B. E. Col. vs. Ballygunge Inst.(Bhow.) R DAS GUPTA CUP:Medlcla Vs",
+   "ocr_score": 0.9164,
+   "slices": 1
+  },
+  {
+   "box": [
+    980.2,
+    1625.9,
+    1207.3,
+    1836.6
+   ],
+   "conf": 0.9089,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r093",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      992,
+      1633,
+      1191,
+      1660
+     ],
+     "text": "\"AMCO\"Table Set",
+     "score": 0.9917
+    },
+    {
+     "box": [
+      1062,
+      1676,
+      1088,
+      1694
+     ],
+     "text": "11946",
+     "score": 0.8918
+    },
+    {
+     "box": [
+      1100,
+      1750,
+      1191,
+      1763
+     ],
+     "text": "CHROMIUM PLATED",
+     "score": 0.9994
+    },
+    {
+     "box": [
+      1118,
+      1761,
+      1180,
+      1772
+     ],
+     "text": "PRICERa.18A",
+     "score": 0.9042
+    },
+    {
+     "box": [
+      1106,
+      1771,
+      1182,
+      1782
+     ],
+     "text": "POSTAGE EXTRA",
+     "score": 0.9719
+    },
+    {
+     "box": [
+      1004,
+      1788,
+      1187,
+      1802
+     ],
+     "text": "AMERICAN HAROWARE CORPORATION",
+     "score": 0.9714
+    },
+    {
+     "box": [
+      1013,
+      1800,
+      1176,
+      1813
+     ],
+     "text": "P.O.B.Na. G70L.KHAR. B0MBAY 21",
+     "score": 0.8685
+    },
+    {
+     "box": [
+      1015,
+      1814,
+      1175,
+      1824
+     ],
+     "text": "WANTED AGENTS IN EACH CITY",
+     "score": 0.9912
+    }
+   ],
+   "text": "\"AMCO\"Table Set 11946 CHROMIUM PLATED PRICERa.18A POSTAGE EXTRA AMERICAN HAROWARE CORPORATION P.O.B.Na. G70L.KHAR. B0MBAY 21 WANTED AGENTS IN EACH CITY",
+   "ocr_score": 0.9488,
+   "slices": 1
+  },
+  {
+   "box": [
+    523.4,
+    1687.9,
+    748.0,
+    1750.1
+   ],
+   "conf": 0.8259,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r094",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      534,
+      1684,
+      745,
+      1701
+     ],
+     "text": "KANDAHAR PLATE: DIVI. II (7 furs.)",
+     "score": 0.9292
+    },
+    {
+     "box": [
+      532,
+      1693,
+      746,
+      1713
+     ],
+     "text": "School Boy 9.4. Nabhan Satd 8.10. Ver-",
+     "score": 0.9642
+    },
+    {
+     "box": [
+      524,
+      1706,
+      745,
+      1721
+     ],
+     "text": "non 8.10, Nawadir 8.9. Yanoos 8.8, Bash-",
+     "score": 0.9763
+    },
+    {
+     "box": [
+      524,
+      1715,
+      746,
+      1730
+     ],
+     "text": "bush Plower 8.0. Maori 7.12. Barq Al Mu-",
+     "score": 0.9632
+    },
+    {
+     "box": [
+      523,
+      1724,
+      746,
+      1741
+     ],
+     "text": "\u00fck 7.11. Flying Fox 7.9. Zain Al Purat",
+     "score": 0.9153
+    },
+    {
+     "box": [
+      525,
+      1738,
+      620,
+      1750
+     ],
+     "text": "7.4. Laurence 7.4.",
+     "score": 0.9678
+    },
+    {
+     "box": [
+      680,
+      1747,
+      728,
+      1755
+     ],
+     "text": "YANOOS",
+     "score": 0.9983
+    }
+   ],
+   "text": "KANDAHAR PLATE: DIVI. II (7 furs.) School Boy 9.4. Nabhan Satd 8.10. Vernon 8.10, Nawadir 8.9. Yanoos 8.8, Bashbush Plower 8.0. Maori 7.12. Barq Al Mu\u00fck 7.11. Flying Fox 7.9. Zain Al Purat 7.4. Laurence 7.4. YANOOS",
+   "ocr_score": 0.9592,
+   "slices": 1
+  },
+  {
+   "box": [
+    750.8,
+    1684.3,
+    978.7,
+    1711.6
+   ],
+   "conf": 0.315,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [
+    "sub-section-title:0.29"
+   ],
+   "id": "r095",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      755,
+      1687,
+      974,
+      1699
+     ],
+     "text": "B. H. U. A. COUNCIL TO ENTERTAIN",
+     "score": 0.9411
+    },
+    {
+     "box": [
+      822,
+      1701,
+      908,
+      1709
+     ],
+     "text": "MR.P.GUPTA",
+     "score": 0.9891
+    },
+    {
+     "box": [
+      926,
+      1710,
+      974,
+      1716
+     ],
+     "text": "anttbate",
+     "score": 0.5555
+    }
+   ],
+   "text": "B. H. U. A. COUNCIL TO ENTERTAIN MR.P.GUPTA anttbate",
+   "ocr_score": 0.8286,
+   "slices": 1
+  },
+  {
+   "box": [
+    751.8,
+    1709.4,
+    978.2,
+    1766.0
+   ],
+   "conf": 0.8114,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r096",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      820,
+      1703,
+      909,
+      1711
+     ],
+     "text": "MR.P.GUPTA",
+     "score": 0.9971
+    },
+    {
+     "box": [
+      764,
+      1708,
+      977,
+      1722
+     ],
+     "text": "The B.H.U.A. Council will meet their",
+     "score": 0.9635
+    },
+    {
+     "box": [
+      754,
+      1719,
+      975,
+      1732
+     ],
+     "text": "Prestdent Mr. P. Gupta. M.B.E., at a tea",
+     "score": 0.9645
+    },
+    {
+     "box": [
+      752,
+      1728,
+      975,
+      1743
+     ],
+     "text": "party to-day (Saturday) on the Moha-",
+     "score": 0.9794
+    },
+    {
+     "box": [
+      753,
+      1739,
+      976,
+      1753
+     ],
+     "text": "medan Sporting Club tennis laws at 4-30",
+     "score": 0.9834
+    },
+    {
+     "box": [
+      754,
+      1750,
+      778,
+      1763
+     ],
+     "text": "p.m.",
+     "score": 0.9974
+    }
+   ],
+   "text": "MR.P.GUPTA The B.H.U.A. Council will meet their Prestdent Mr. P. Gupta. M.B.E., at a tea party to-day (Saturday) on the Mohamedan Sporting Club tennis laws at 4-30 p.m.",
+   "ocr_score": 0.9809,
+   "slices": 1
+  },
+  {
+   "box": [
+    1215.7,
+    1705.1,
+    1677.2,
+    2011.8
+   ],
+   "conf": 0.8868,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r097",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1373,
+      1736,
+      1658,
+      1760
+     ],
+     "text": "FINEST AMONG INDIAN TEAS",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1388,
+      1794,
+      1663,
+      1868
+     ],
+     "text": "LIPTON'S",
+     "score": 0.9878
+    },
+    {
+     "box": [
+      1271,
+      1876,
+      1331,
+      1898
+     ],
+     "text": "LIPTON'S",
+     "score": 0.9879
+    },
+    {
+     "box": [
+      1276,
+      1894,
+      1342,
+      1920
+     ],
+     "text": "TEAGIRL",
+     "score": 0.9942
+    },
+    {
+     "box": [
+      1427,
+      1918,
+      1644,
+      1973
+     ],
+     "text": "TEA GIRL",
+     "score": 0.9883
+    },
+    {
+     "box": [
+      1610,
+      1987,
+      1658,
+      2002
+     ],
+     "text": "LTK81G",
+     "score": 0.9519
+    }
+   ],
+   "text": "FINEST AMONG INDIAN TEAS LIPTON'S LIPTON'S TEAGIRL TEA GIRL LTK81G",
+   "ocr_score": 0.985,
+   "slices": 1
+  },
+  {
+   "box": [
+    524.2,
+    1764.4,
+    749.1,
+    1808.2
+   ],
+   "conf": 0.761,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r098",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      546,
+      1758,
+      640,
+      1768
+     ],
+     "text": "FLYINGFOX-.",
+     "score": 0.9479
+    },
+    {
+     "box": [
+      536,
+      1764,
+      744,
+      1779
+     ],
+     "text": "ALENANDIRA PLATE: (1-1/4 mIIes)\u2014",
+     "score": 0.9435
+    },
+    {
+     "box": [
+      526,
+      1775,
+      746,
+      1789
+     ],
+     "text": "Abjar Saud 9.4, Usang 8.0. Akhu Amin",
+     "score": 0.9635
+    },
+    {
+     "box": [
+      524,
+      1785,
+      658,
+      1799
+     ],
+     "text": "7.9. Dahman Yunus 7.6.",
+     "score": 0.9761
+    },
+    {
+     "box": [
+      523,
+      1794,
+      746,
+      1810
+     ],
+     "text": "Selections: DAHMAN YUNUS-1, AKHU",
+     "score": 0.9597
+    }
+   ],
+   "text": "FLYINGFOX-. ALENANDIRA PLATE: (1-1/4 mIIes)\u2014 Abjar Saud 9.4, Usang 8.0. Akhu Amin 7.9. Dahman Yunus 7.6. Selections: DAHMAN YUNUS-1, AKHU",
+   "ocr_score": 0.9581,
+   "slices": 1
+  },
+  {
+   "box": [
+    525.8,
+    1746.4,
+    748.2,
+    1767.5
+   ],
+   "conf": 0.6295,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r099",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      527,
+      1741,
+      619,
+      1748
+     ],
+     "text": "7.4. Laurence. 7.4.",
+     "score": 0.9028
+    },
+    {
+     "box": [
+      526,
+      1749,
+      597,
+      1759
+     ],
+     "text": "Selections:",
+     "score": 0.9993
+    },
+    {
+     "box": [
+      593,
+      1748,
+      672,
+      1758
+     ],
+     "text": "NAWADIR-1.",
+     "score": 0.9571
+    },
+    {
+     "box": [
+      678,
+      1746,
+      745,
+      1756
+     ],
+     "text": "YANOOS-2",
+     "score": 0.9836
+    },
+    {
+     "box": [
+      547,
+      1759,
+      639,
+      1767
+     ],
+     "text": "FLYING FOX-3.",
+     "score": 0.922
+    }
+   ],
+   "text": "7.4. Laurence. 7.4. Selections: NAWADIR-1. YANOOS-2 FLYING FOX-3.",
+   "ocr_score": 0.953,
+   "slices": 1
+  },
+  {
+   "box": [
+    755.6,
+    1768.5,
+    968.9,
+    1800.2
+   ],
+   "conf": 0.3238,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r100",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      777,
+      1770,
+      951,
+      1785
+     ],
+     "text": "EXHIBITION FOOTBALL",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      757,
+      1785,
+      973,
+      1800
+     ],
+     "text": "Mohun Bagan Win At Habigunj",
+     "score": 0.9996
+    }
+   ],
+   "text": "EXHIBITION FOOTBALL Mohun Bagan Win At Habigunj",
+   "ocr_score": 0.9998,
+   "slices": 1
+  },
+  {
+   "box": [
+    525.2,
+    1814.7,
+    749.1,
+    1854.5
+   ],
+   "conf": 0.7382,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r101",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      549,
+      1809,
+      595,
+      1818
+     ],
+     "text": "AMIN-2",
+     "score": 0.9138
+    },
+    {
+     "box": [
+      536,
+      1814,
+      745,
+      1828
+     ],
+     "text": "MAMRALAM PLATE: (1 mile)-Rose of",
+     "score": 0.9491
+    },
+    {
+     "box": [
+      525,
+      1824,
+      744,
+      1839
+     ],
+     "text": "Baroda 9.4, Laxmmidhar 8.10, Gay Wren 8.9",
+     "score": 0.9591
+    },
+    {
+     "box": [
+      526,
+      1836,
+      666,
+      1849
+     ],
+     "text": "Baltol 8.0, Steslaway 7.12.",
+     "score": 0.9735
+    },
+    {
+     "box": [
+      526,
+      1845,
+      670,
+      1858
+     ],
+     "text": "Selections: GAY WREN-1",
+     "score": 0.9681
+    },
+    {
+     "box": [
+      675,
+      1844,
+      738,
+      1856
+     ],
+     "text": "BALTOI-2.",
+     "score": 0.9958
+    }
+   ],
+   "text": "AMIN-2 MAMRALAM PLATE: (1 mile)-Rose of Baroda 9.4, Laxmmidhar 8.10, Gay Wren 8.9 Baltol 8.0, Steslaway 7.12. Selections: GAY WREN-1 BALTOI-2.",
+   "ocr_score": 0.9599,
+   "slices": 1
+  },
+  {
+   "box": [
+    526.1,
+    1795.2,
+    749.0,
+    1816.3
+   ],
+   "conf": 0.5175,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r102",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      525,
+      1789,
+      657,
+      1798
+     ],
+     "text": "7.9, Dahman Yunus 7.6",
+     "score": 0.9795
+    },
+    {
+     "box": [
+      526,
+      1799,
+      598,
+      1808
+     ],
+     "text": "Seleetions:",
+     "score": 0.9457
+    },
+    {
+     "box": [
+      592,
+      1795,
+      745,
+      1808
+     ],
+     "text": "DAHMAN YUNUS-1, AKHU",
+     "score": 0.9556
+    },
+    {
+     "box": [
+      548,
+      1809,
+      596,
+      1817
+     ],
+     "text": "AMIN2",
+     "score": 0.9958
+    },
+    {
+     "box": [
+      608,
+      1815,
+      746,
+      1822
+     ],
+     "text": "PL ATE: (t=mile)-Rose of",
+     "score": 0.6027
+    }
+   ],
+   "text": "7.9, Dahman Yunus 7.6 Seleetions: DAHMAN YUNUS-1, AKHU AMIN2 PL ATE: (t=mile)-Rose of",
+   "ocr_score": 0.8959,
+   "slices": 1
+  },
+  {
+   "box": [
+    752.9,
+    1798.3,
+    978.6,
+    1853.4
+   ],
+   "conf": 0.827,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r103",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      764,
+      1797,
+      977,
+      1810
+     ],
+     "text": "Mohun Bagan football team. which",
+     "score": 0.9757
+    },
+    {
+     "box": [
+      754,
+      1808,
+      977,
+      1820
+     ],
+     "text": "toured Assam played a game at Habiganj",
+     "score": 0.9938
+    },
+    {
+     "box": [
+      753,
+      1815,
+      977,
+      1832
+     ],
+     "text": "against Habigan) Xi on Thursday and",
+     "score": 0.9432
+    },
+    {
+     "box": [
+      753,
+      1825,
+      978,
+      1841
+     ],
+     "text": "won by 2 goals to one. R. Dey and Anil",
+     "score": 0.9812
+    },
+    {
+     "box": [
+      753,
+      1837,
+      942,
+      1851
+     ],
+     "text": "Dey scored for the Caleutta team.",
+     "score": 0.9737
+    }
+   ],
+   "text": "Mohun Bagan football team. which toured Assam played a game at Habiganj against Habigan) Xi on Thursday and won by 2 goals to one. R. Dey and Anil Dey scored for the Caleutta team.",
+   "ocr_score": 0.9735,
+   "slices": 1
+  },
+  {
+   "box": [
+    61.4,
+    1855.6,
+    525.0,
+    2248.8
+   ],
+   "conf": 0.945,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r104",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      111,
+      1886,
+      473,
+      1921
+     ],
+     "text": "CHILDREN'SHOME",
+     "score": 1.0
+    },
+    {
+     "box": [
+      278,
+      1930,
+      294,
+      1949
+     ],
+     "text": "&",
+     "score": 0.9733
+    },
+    {
+     "box": [
+      206,
+      1957,
+      374,
+      1983
+     ],
+     "text": "HOSPITAL.",
+     "score": 0.9996
+    },
+    {
+     "box": [
+      260,
+      1997,
+      313,
+      2018
+     ],
+     "text": "NEEDS",
+     "score": 1.0
+    },
+    {
+     "box": [
+      114,
+      2026,
+      466,
+      2055
+     ],
+     "text": "YOURHELP & CO-OPERATION.",
+     "score": 0.9735
+    },
+    {
+     "box": [
+      112,
+      2072,
+      471,
+      2095
+     ],
+     "text": "SAVE THE CHILDREN. SEND YOUR MITE TO-DAY.",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      213,
+      2097,
+      361,
+      2119
+     ],
+     "text": "TO THE TREASURER",
+     "score": 0.9886
+    },
+    {
+     "box": [
+      91,
+      2144,
+      495,
+      2181
+     ],
+     "text": "CHILDREN'S HOME & HOSPITAL",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      128,
+      2181,
+      459,
+      2200
+     ],
+     "text": "S52, BARBACKPORE TRUNK RD., COSSIPORE, CAL.",
+     "score": 0.9579
+    },
+    {
+     "box": [
+      233,
+      2203,
+      346,
+      2217
+     ],
+     "text": "PHONE-B.B. 896.",
+     "score": 0.9626
+    },
+    {
+     "box": [
+      467,
+      2212,
+      501,
+      2226
+     ],
+     "text": "3833K",
+     "score": 0.9917
+    }
+   ],
+   "text": "CHILDREN'SHOME & HOSPITAL. NEEDS YOURHELP & CO-OPERATION. SAVE THE CHILDREN. SEND YOUR MITE TO-DAY. TO THE TREASURER CHILDREN'S HOME & HOSPITAL S52, BARBACKPORE TRUNK RD., COSSIPORE, CAL. PHONE-B.B. 896. 3833K",
+   "ocr_score": 0.9858,
+   "slices": 1
+  },
+  {
+   "box": [
+    524.9,
+    1854.1,
+    749.2,
+    1908.7
+   ],
+   "conf": 0.7731,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r105",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      525,
+      1848,
+      585,
+      1858
+     ],
+     "text": "Selections:",
+     "score": 0.9602
+    },
+    {
+     "box": [
+      587,
+      1848,
+      660,
+      1857
+     ],
+     "text": "GAYWREN-",
+     "score": 0.9941
+    },
+    {
+     "box": [
+      674,
+      1848,
+      738,
+      1855
+     ],
+     "text": "BALTOI-2.",
+     "score": 0.9761
+    },
+    {
+     "box": [
+      534,
+      1853,
+      748,
+      1870
+     ],
+     "text": "SYDNEY PLATE: (6 fuRS.)\u2014Mahara)",
+     "score": 0.9092
+    },
+    {
+     "box": [
+      524,
+      1862,
+      748,
+      1879
+     ],
+     "text": "9.5. The Chief 8.9. Star Ruby 8.7. Wiliam",
+     "score": 0.9808
+    },
+    {
+     "box": [
+      525,
+      1873,
+      748,
+      1889
+     ],
+     "text": "Bell 8.0. Magnetle 8.0. Kunigal 7.9. Broad-",
+     "score": 0.9404
+    },
+    {
+     "box": [
+      524,
+      1883,
+      748,
+      1899
+     ],
+     "text": "cast 7.7. Over Yonder 7.4. Plageolet 7.4.",
+     "score": 0.9728
+    },
+    {
+     "box": [
+      525,
+      1895,
+      630,
+      1908
+     ],
+     "text": "So That's That 7.4.",
+     "score": 0.9827
+    },
+    {
+     "box": [
+      587,
+      1904,
+      747,
+      1914
+     ],
+     "text": "STAR BUBY-L. BROADCAST",
+     "score": 0.9347
+    }
+   ],
+   "text": "Selections: GAYWREN- BALTOI-2. SYDNEY PLATE: (6 fuRS.)\u2014Mahara) 9.5. The Chief 8.9. Star Ruby 8.7. Wiliam Bell 8.0. Magnetle 8.0. Kunigal 7.9. Broadcast 7.7. Over Yonder 7.4. Plageolet 7.4. So That's That 7.4. STAR BUBY-L. BROADCAST",
+   "ocr_score": 0.9612,
+   "slices": 1
+  },
+  {
+   "box": [
+    753.7,
+    1857.0,
+    978.9,
+    1952.7
+   ],
+   "conf": 0.9156,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r106",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      765,
+      1859,
+      893,
+      1870
+     ],
+     "text": "Bhal Boan Cluh Sports",
+     "score": 0.983
+    },
+    {
+     "box": [
+      914,
+      1859,
+      977,
+      1870
+     ],
+     "text": "The second",
+     "score": 0.9908
+    },
+    {
+     "box": [
+      754,
+      1867,
+      977,
+      1882
+     ],
+     "text": "annual athletic sports of the Bhat Boan",
+     "score": 0.9913
+    },
+    {
+     "box": [
+      753,
+      1875,
+      978,
+      1892
+     ],
+     "text": "club (open to girls only) will be held on",
+     "score": 0.9053
+    },
+    {
+     "box": [
+      753,
+      1886,
+      977,
+      1901
+     ],
+     "text": "Sunday. the 7th April. 1946 at Desh-",
+     "score": 0.9684
+    },
+    {
+     "box": [
+      754,
+      1897,
+      977,
+      1910
+     ],
+     "text": "bandhu Park, Ladies ground at 6-30 A.M.",
+     "score": 0.982
+    },
+    {
+     "box": [
+      754,
+      1907,
+      977,
+      1920
+     ],
+     "text": "sharp. Miss Bina Dass M.L.A. will pre-",
+     "score": 0.9857
+    },
+    {
+     "box": [
+      754,
+      1917,
+      910,
+      1930
+     ],
+     "text": "stde over the function.",
+     "score": 0.9374
+    },
+    {
+     "box": [
+      906,
+      1918,
+      977,
+      1929
+     ],
+     "text": "Participating",
+     "score": 0.9979
+    },
+    {
+     "box": [
+      755,
+      1928,
+      977,
+      1939
+     ],
+     "text": "competitors are requested to turn up in",
+     "score": 0.9948
+    },
+    {
+     "box": [
+      755,
+      1938,
+      927,
+      1949
+     ],
+     "text": "the ground half an hour earlter.",
+     "score": 0.9886
+    }
+   ],
+   "text": "Bhal Boan Cluh Sports The second annual athletic sports of the Bhat Boan club (open to girls only) will be held on Sunday. the 7th April. 1946 at Deshbandhu Park, Ladies ground at 6-30 A.M. sharp. Miss Bina Dass M.L.A. will prestde over the function. Participating competitors are requested to turn up in the ground half an hour earlter.",
+   "ocr_score": 0.975,
+   "slices": 1
+  },
+  {
+   "box": [
+    983.3,
+    1854.3,
+    1204.4,
+    2251.1
+   ],
+   "conf": 0.9273,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r107",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1009,
+      1918,
+      1181,
+      2003
+     ],
+     "text": "POWER",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1021,
+      2035,
+      1072,
+      2050
+     ],
+     "text": "CARS",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1021,
+      2050,
+      1086,
+      2066
+     ],
+     "text": "RADIOS",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1023,
+      2066,
+      1107,
+      2080
+     ],
+     "text": "TRUCKSetc",
+     "score": 0.9526
+    },
+    {
+     "box": [
+      1000,
+      2090,
+      1138,
+      2135
+     ],
+     "text": "UOLTA",
+     "score": 0.9912
+    },
+    {
+     "box": [
+      1002,
+      2133,
+      1135,
+      2160
+     ],
+     "text": "BATTERIES",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1004,
+      2172,
+      1094,
+      2187
+     ],
+     "text": "MANUFACTURERS",
+     "score": 0.9999
+    },
+    {
+     "box": [
+      1002,
+      2182,
+      1194,
+      2209
+     ],
+     "text": "EASTERN ACCUMULATOR C",
+     "score": 0.9644
+    },
+    {
+     "box": [
+      1012,
+      2205,
+      1183,
+      2224
+     ],
+     "text": "3. ISMAIL STREET, CALCUTTA",
+     "score": 0.9593
+    },
+    {
+     "box": [
+      1004,
+      2219,
+      1190,
+      2238
+     ],
+     "text": "Phone\u00b7Cal.5994 \u2022 \"Gram:'ACUMULATOR\"",
+     "score": 0.9032
+    }
+   ],
+   "text": "POWER CARS RADIOS TRUCKSetc UOLTA BATTERIES MANUFACTURERS EASTERN ACCUMULATOR C 3. ISMAIL STREET, CALCUTTA Phone\u00b7Cal.5994 \u2022 \"Gram:'ACUMULATOR\"",
+   "ocr_score": 0.977,
+   "slices": 1
+  },
+  {
+   "box": [
+    525.3,
+    1924.5,
+    750.5,
+    1970.4
+   ],
+   "conf": 0.7913,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r108",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      551,
+      1918,
+      654,
+      1927
+     ],
+     "text": "-2,MAGNETTE-3",
+     "score": 0.9328
+    },
+    {
+     "box": [
+      537,
+      1923,
+      748,
+      1938
+     ],
+     "text": "PUNJAB PLATE: (6 furs.)-Lion Tamer",
+     "score": 0.9532
+    },
+    {
+     "box": [
+      526,
+      1933,
+      748,
+      1948
+     ],
+     "text": "9.4, Doodal Dandy 9.4. Double Oak 8.10.",
+     "score": 0.984
+    },
+    {
+     "box": [
+      526,
+      1943,
+      748,
+      1958
+     ],
+     "text": "Easter Monday 8.5, Willow Herb 7.12.",
+     "score": 0.9538
+    },
+    {
+     "box": [
+      527,
+      1956,
+      619,
+      1968
+     ],
+     "text": "Night Frolie 7.B.",
+     "score": 0.9564
+    },
+    {
+     "box": [
+      524,
+      1962,
+      749,
+      1976
+     ],
+     "text": "Selections: DOUBLE OAK-I, WILLOW",
+     "score": 0.9519
+    }
+   ],
+   "text": "-2,MAGNETTE-3 PUNJAB PLATE: (6 furs.)-Lion Tamer 9.4, Doodal Dandy 9.4. Double Oak 8.10. Easter Monday 8.5, Willow Herb 7.12. Night Frolie 7.B. Selections: DOUBLE OAK-I, WILLOW",
+   "ocr_score": 0.9554,
+   "slices": 1
+  },
+  {
+   "box": [
+    526.3,
+    1904.5,
+    749.8,
+    1926.7
+   ],
+   "conf": 0.7038,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r109",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      528,
+      1898,
+      631,
+      1907
+     ],
+     "text": "So That's That 7.4.",
+     "score": 0.9569
+    },
+    {
+     "box": [
+      528,
+      1904,
+      747,
+      1918
+     ],
+     "text": "Selections: STAR RUBY-1. BROADCAST",
+     "score": 0.9312
+    },
+    {
+     "box": [
+      559,
+      1917,
+      654,
+      1926
+     ],
+     "text": "2.MAGNETTE-3",
+     "score": 0.9424
+    },
+    {
+     "box": [
+      539,
+      1925,
+      747,
+      1932
+     ],
+     "text": "pNH n AE: (e CursLon Tamer",
+     "score": 0.5634
+    }
+   ],
+   "text": "So That's That 7.4. Selections: STAR RUBY-1. BROADCAST 2.MAGNETTE-3 pNH n AE: (e CursLon Tamer",
+   "ocr_score": 0.8485,
+   "slices": 1
+  },
+  {
+   "box": [
+    526.2,
+    1963.9,
+    750.2,
+    1987.8
+   ],
+   "conf": 0.7213,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r110",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      528,
+      1957,
+      616,
+      1967
+     ],
+     "text": "Night Frolie 7.B.",
+     "score": 0.9113
+    },
+    {
+     "box": [
+      528,
+      1967,
+      588,
+      1977
+     ],
+     "text": "Selections:",
+     "score": 0.977
+    },
+    {
+     "box": [
+      597,
+      1963,
+      747,
+      1977
+     ],
+     "text": "DOUBLE OAK-I, WILLOW",
+     "score": 0.9387
+    },
+    {
+     "box": [
+      529,
+      1977,
+      579,
+      1987
+     ],
+     "text": "HERB-2.",
+     "score": 0.9872
+    },
+    {
+     "box": [
+      614,
+      1988,
+      745,
+      1992
+     ],
+     "text": "",
+     "score": 0.0
+    }
+   ],
+   "text": "Night Frolie 7.B. Selections: DOUBLE OAK-I, WILLOW HERB-2.",
+   "ocr_score": 0.7628,
+   "slices": 1
+  },
+  {
+   "box": [
+    790.5,
+    1958.3,
+    941.7,
+    1988.6
+   ],
+   "conf": 0.3179,
+   "source_label": "section-title",
+   "group": "subtitle",
+   "alt_labels": [],
+   "id": "r111",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      794,
+      1960,
+      937,
+      1974
+     ],
+     "text": "TO-DAY'S BOMBAY",
+     "score": 0.9989
+    },
+    {
+     "box": [
+      821,
+      1975,
+      911,
+      1988
+     ],
+     "text": "SELECTIONS",
+     "score": 1.0
+    }
+   ],
+   "text": "TO-DAY'S BOMBAY SELECTIONS",
+   "ocr_score": 0.9994,
+   "slices": 1
+  },
+  {
+   "box": [
+    526.1,
+    1986.3,
+    750.8,
+    2070.3
+   ],
+   "conf": 0.8566,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r112",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      537,
+      1985,
+      746,
+      2000
+     ],
+     "text": "MANDAHAR PLATE: DIVI. I (7 fuPS.)\u2014",
+     "score": 0.9439
+    },
+    {
+     "box": [
+      526,
+      1994,
+      748,
+      2011
+     ],
+     "text": "Sahab Al Purat 9.4. Saad Rahman 9.2.",
+     "score": 0.9808
+    },
+    {
+     "box": [
+      525,
+      2004,
+      749,
+      2021
+     ],
+     "text": "Shree Ranjit 9.0. Con\u00fcdence 9.0. Offcer",
+     "score": 0.8968
+    },
+    {
+     "box": [
+      525,
+      2014,
+      749,
+      2031
+     ],
+     "text": "8.13. Nawab 8:11, Tharwath Naqid 8.11.",
+     "score": 0.9657
+    },
+    {
+     "box": [
+      526,
+      2024,
+      749,
+      2040
+     ],
+     "text": "Young Krush 8.9, Tigris 8.8. Saad Wasmi",
+     "score": 0.9545
+    },
+    {
+     "box": [
+      526,
+      2034,
+      748,
+      2051
+     ],
+     "text": "8.6. Maadi Karh 8.6, Hilal Salam 8.6.",
+     "score": 0.9433
+    },
+    {
+     "box": [
+      526,
+      2044,
+      747,
+      2060
+     ],
+     "text": "Shariyar 8.1, Marzuq A1 Muluk 7.13, For-",
+     "score": 0.9421
+    },
+    {
+     "box": [
+      526,
+      2057,
+      589,
+      2069
+     ],
+     "text": "saken 7.13.",
+     "score": 0.9725
+    },
+    {
+     "box": [
+      594,
+      2065,
+      748,
+      2075
+     ],
+     "text": "THARWATH NAQID-1. NA-",
+     "score": 0.9252
+    }
+   ],
+   "text": "MANDAHAR PLATE: DIVI. I (7 fuPS.)\u2014 Sahab Al Purat 9.4. Saad Rahman 9.2. Shree Ranjit 9.0. Con\u00fcdence 9.0. Offcer 8.13. Nawab 8:11, Tharwath Naqid 8.11. Young Krush 8.9, Tigris 8.8. Saad Wasmi 8.6. Maadi Karh 8.6, Hilal Salam 8.6. Shariyar 8.1, Marzuq A1 Muluk 7.13, Forsaken 7.13. THARWATH NAQID-1. NA-",
+   "ocr_score": 0.9472,
+   "slices": 1
+  },
+  {
+   "box": [
+    754.0,
+    2016.5,
+    979.7,
+    2048.0
+   ],
+   "conf": 0.7522,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r113",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      756,
+      2010,
+      815,
+      2019
+     ],
+     "text": "AND B.-3.",
+     "score": 0.9419
+    },
+    {
+     "box": [
+      768,
+      2018,
+      815,
+      2028
+     ],
+     "text": "POLAND",
+     "score": 1.0
+    },
+    {
+     "box": [
+      821,
+      2017,
+      864,
+      2029
+     ],
+     "text": "PLATE:",
+     "score": 0.9969
+    },
+    {
+     "box": [
+      870,
+      2016,
+      976,
+      2029
+     ],
+     "text": "Divn. I (5 furs.)-",
+     "score": 0.9354
+    },
+    {
+     "box": [
+      756,
+      2027,
+      865,
+      2039
+     ],
+     "text": "D. DAY-1. DUKE",
+     "score": 0.9276
+    },
+    {
+     "box": [
+      872,
+      2029,
+      976,
+      2038
+     ],
+     "text": "OFRAMGARH-2,",
+     "score": 0.9128
+    },
+    {
+     "box": [
+      757,
+      2038,
+      834,
+      2048
+     ],
+     "text": "GLEAMING-3",
+     "score": 0.9965
+    },
+    {
+     "box": [
+      808,
+      2048,
+      867,
+      2053
+     ],
+     "text": "FREYCH",
+     "score": 0.7607
+    },
+    {
+     "box": [
+      865,
+      2046,
+      976,
+      2053
+     ],
+     "text": "PLATE:DirnH(e",
+     "score": 0.4451
+    }
+   ],
+   "text": "AND B.-3. POLAND PLATE: Divn. I (5 furs.)- D. DAY-1. DUKE OFRAMGARH-2, GLEAMING-3 FREYCH PLATE:DirnH(e",
+   "ocr_score": 0.8797,
+   "slices": 1
+  },
+  {
+   "box": [
+    754.9,
+    1987.5,
+    979.5,
+    2018.8
+   ],
+   "conf": 0.6868,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r114",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      817,
+      1981,
+      912,
+      1988
+     ],
+     "text": "SELECIIONS",
+     "score": 0.9436
+    },
+    {
+     "box": [
+      768,
+      1989,
+      974,
+      1998
+     ],
+     "text": "PALAND PLATE: DIVn. 1H (5 furS.)-",
+     "score": 0.8859
+    },
+    {
+     "box": [
+      757,
+      1999,
+      974,
+      2008
+     ],
+     "text": "ONCE AGAIN-1,ROBIN ADAIR-2, M",
+     "score": 0.9279
+    },
+    {
+     "box": [
+      758,
+      2009,
+      815,
+      2018
+     ],
+     "text": "ANDB.-3.",
+     "score": 0.9492
+    }
+   ],
+   "text": "SELECIIONS PALAND PLATE: DIVn. 1H (5 furS.)- ONCE AGAIN-1,ROBIN ADAIR-2, M ANDB.-3.",
+   "ocr_score": 0.9266,
+   "slices": 1
+  },
+  {
+   "box": [
+    1219.0,
+    2014.0,
+    1682.3,
+    2246.9
+   ],
+   "conf": 0.8788,
+   "source_label": "advertisement",
+   "group": "advertisement",
+   "alt_labels": [],
+   "id": "r115",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      1426,
+      2093,
+      1546,
+      2174
+     ],
+     "text": "TEA",
+     "score": 1.0
+    },
+    {
+     "box": [
+      1386,
+      2199,
+      1643,
+      2226
+     ],
+     "text": "A.TOSH & SONS \u2022 CALCUTTA",
+     "score": 0.9696
+    }
+   ],
+   "text": "TEA A.TOSH & SONS \u2022 CALCUTTA",
+   "ocr_score": 0.9848,
+   "slices": 1
+  },
+  {
+   "box": [
+    754.1,
+    2046.1,
+    980.0,
+    2078.4
+   ],
+   "conf": 0.7718,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r116",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      757,
+      2041,
+      835,
+      2048
+     ],
+     "text": "GLEAMING-3",
+     "score": 0.9736
+    },
+    {
+     "box": [
+      768,
+      2048,
+      976,
+      2057
+     ],
+     "text": "FREE FRENCH PLATE:DIVn. II (6",
+     "score": 0.8527
+    },
+    {
+     "box": [
+      757,
+      2058,
+      975,
+      2067
+     ],
+     "text": "(nrS.)-FULL HOUSE-1. JUBILATION-",
+     "score": 0.9239
+    },
+    {
+     "box": [
+      757,
+      2068,
+      841,
+      2077
+     ],
+     "text": "2.PAY OUT-3",
+     "score": 0.946
+    },
+    {
+     "box": [
+      768,
+      2076,
+      974,
+      2083
+     ],
+     "text": "CREECE STAKES:DIVnL( H)",
+     "score": 0.5854
+    }
+   ],
+   "text": "GLEAMING-3 FREE FRENCH PLATE:DIVn. II (6 (nrS.)-FULL HOUSE-1. JUBILATION- 2.PAY OUT-3 CREECE STAKES:DIVnL( H)",
+   "ocr_score": 0.8563,
+   "slices": 1
+  },
+  {
+   "box": [
+    527.2,
+    2087.4,
+    751.4,
+    2132.4
+   ],
+   "conf": 0.8027,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r117",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      551,
+      2081,
+      705,
+      2090
+     ],
+     "text": "WAB-2.SHREE RANJIT-3.",
+     "score": 0.952
+    },
+    {
+     "box": [
+      538,
+      2087,
+      750,
+      2101
+     ],
+     "text": "DERBY PLATE: (1-1/4 mlHes)-ZingarI",
+     "score": 0.9275
+    },
+    {
+     "box": [
+      526,
+      2097,
+      749,
+      2111
+     ],
+     "text": "9.4. Scotch Mist 9.0. Master McKinley 9.0.",
+     "score": 0.9679
+    },
+    {
+     "box": [
+      527,
+      2107,
+      748,
+      2121
+     ],
+     "text": "Miss Tantrum 8.2. Highland Reel 7.11,",
+     "score": 0.9666
+    },
+    {
+     "box": [
+      527,
+      2119,
+      614,
+      2130
+     ],
+     "text": "Shahenshah 7.4.",
+     "score": 0.993
+    },
+    {
+     "box": [
+      526,
+      2125,
+      751,
+      2138
+     ],
+     "text": "Seleclons: HIHLAND REL-. SOTCH",
+     "score": 0.4381
+    }
+   ],
+   "text": "WAB-2.SHREE RANJIT-3. DERBY PLATE: (1-1/4 mlHes)-ZingarI 9.4. Scotch Mist 9.0. Master McKinley 9.0. Miss Tantrum 8.2. Highland Reel 7.11, Shahenshah 7.4. Seleclons: HIHLAND REL-. SOTCH",
+   "ocr_score": 0.8742,
+   "slices": 1
+  },
+  {
+   "box": [
+    529.5,
+    2065.3,
+    751.8,
+    2089.6
+   ],
+   "conf": 0.6982,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r118",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      529,
+      2059,
+      587,
+      2069
+     ],
+     "text": "saken7.13.",
+     "score": 0.9606
+    },
+    {
+     "box": [
+      529,
+      2068,
+      583,
+      2078
+     ],
+     "text": "Selections",
+     "score": 0.9505
+    },
+    {
+     "box": [
+      597,
+      2065,
+      748,
+      2078
+     ],
+     "text": "THARWATH NAQID-1.NA-",
+     "score": 0.9738
+    },
+    {
+     "box": [
+      551,
+      2080,
+      595,
+      2090
+     ],
+     "text": "WAB-2",
+     "score": 0.9893
+    },
+    {
+     "box": [
+      600,
+      2078,
+      705,
+      2089
+     ],
+     "text": "SHREE RANJIT-3.",
+     "score": 0.9385
+    },
+    {
+     "box": [
+      643,
+      2089,
+      748,
+      2094
+     ],
+     "text": "1(4ec)2ne)",
+     "score": 0.5049
+    }
+   ],
+   "text": "saken7.13. Selections THARWATH NAQID-1.NA- WAB-2 SHREE RANJIT-3. 1(4ec)2ne)",
+   "ocr_score": 0.8863,
+   "slices": 1
+  },
+  {
+   "box": [
+    754.6,
+    2076.3,
+    979.3,
+    2107.6
+   ],
+   "conf": 0.7961,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r119",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      759,
+      2070,
+      841,
+      2076
+     ],
+     "text": "2.00113",
+     "score": 0.7026
+    },
+    {
+     "box": [
+      768,
+      2078,
+      975,
+      2087
+     ],
+     "text": "GREECE STAKES: DIyn. H (7 furs.)-",
+     "score": 0.8941
+    },
+    {
+     "box": [
+      758,
+      2088,
+      976,
+      2097
+     ],
+     "text": "SULAF HASSUN-1. KANZ SHAMMAR--",
+     "score": 0.9518
+    },
+    {
+     "box": [
+      757,
+      2098,
+      825,
+      2107
+     ],
+     "text": "2.JANAB-3",
+     "score": 0.9735
+    }
+   ],
+   "text": "2.00113 GREECE STAKES: DIyn. H (7 furs.)- SULAF HASSUN-1. KANZ SHAMMAR-- 2.JANAB-3",
+   "ocr_score": 0.8805,
+   "slices": 1
+  },
+  {
+   "box": [
+    530.0,
+    2128.8,
+    751.1,
+    2147.2
+   ],
+   "conf": 0.6413,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r120",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      530,
+      2122,
+      613,
+      2129
+     ],
+     "text": "Shahenshah7.4.",
+     "score": 0.9078
+    },
+    {
+     "box": [
+      529,
+      2127,
+      748,
+      2140
+     ],
+     "text": "Selections: HIGHLAND REEL-1. SCOTCH",
+     "score": 0.9164
+    },
+    {
+     "box": [
+      551,
+      2140,
+      597,
+      2149
+     ],
+     "text": "MIST-2",
+     "score": 0.9983
+    }
+   ],
+   "text": "Shahenshah7.4. Selections: HIGHLAND REEL-1. SCOTCH MIST-2",
+   "ocr_score": 0.9408,
+   "slices": 1
+  },
+  {
+   "box": [
+    754.7,
+    2105.8,
+    980.2,
+    2136.5
+   ],
+   "conf": 0.7936,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r121",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      759,
+      2100,
+      826,
+      2106
+     ],
+     "text": "2.JANAB-3",
+     "score": 0.8429
+    },
+    {
+     "box": [
+      768,
+      2107,
+      975,
+      2116
+     ],
+     "text": "RUSSIAN ARMY CUP: (1-1/2 mHeS)-",
+     "score": 0.9324
+    },
+    {
+     "box": [
+      757,
+      2118,
+      975,
+      2127
+     ],
+     "text": "THE JUDGE-1.FIROUZE-2.PATHAN-",
+     "score": 0.9707
+    },
+    {
+     "box": [
+      758,
+      2129,
+      765,
+      2136
+     ],
+     "text": "8",
+     "score": 0.1197
+    }
+   ],
+   "text": "2.JANAB-3 RUSSIAN ARMY CUP: (1-1/2 mHeS)- THE JUDGE-1.FIROUZE-2.PATHAN- 8",
+   "ocr_score": 0.7164,
+   "slices": 1
+  },
+  {
+   "box": [
+    755.1,
+    2135.0,
+    980.4,
+    2168.1
+   ],
+   "conf": 0.7704,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r122",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      758,
+      2130,
+      766,
+      2136
+     ],
+     "text": "\u5668",
+     "score": 0.5636
+    },
+    {
+     "box": [
+      769,
+      2137,
+      977,
+      2147
+     ],
+     "text": "FREE FRENCH PLATE:DIVn IH (8",
+     "score": 0.8289
+    },
+    {
+     "box": [
+      757,
+      2147,
+      976,
+      2157
+     ],
+     "text": "[UrS.)-CARROTS-1.CARLITA-2.PEARL",
+     "score": 0.9281
+    },
+    {
+     "box": [
+      758,
+      2157,
+      816,
+      2166
+     ],
+     "text": "MAHAL3",
+     "score": 0.9854
+    },
+    {
+     "box": [
+      769,
+      2168,
+      975,
+      2173
+     ],
+     "text": "VETORVTANESCUINCEENDOUD",
+     "score": 0.6499
+    }
+   ],
+   "text": "\u5668 FREE FRENCH PLATE:DIVn IH (8 [UrS.)-CARROTS-1.CARLITA-2.PEARL MAHAL3 VETORVTANESCUINCEENDOUD",
+   "ocr_score": 0.7912,
+   "slices": 1
+  },
+  {
+   "box": [
+    528.2,
+    2145.4,
+    752.0,
+    2236.8
+   ],
+   "conf": 0.8552,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r123",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      549,
+      2139,
+      598,
+      2151
+     ],
+     "text": "MIST-2",
+     "score": 0.9978
+    },
+    {
+     "box": [
+      528,
+      2148,
+      598,
+      2161
+     ],
+     "text": "KANDAHAR",
+     "score": 0.9998
+    },
+    {
+     "box": [
+      595,
+      2149,
+      673,
+      2159
+     ],
+     "text": "PLATE: Divn.",
+     "score": 0.9251
+    },
+    {
+     "box": [
+      673,
+      2147,
+      742,
+      2157
+     ],
+     "text": "1H (7.[urs.)-",
+     "score": 0.7375
+    },
+    {
+     "box": [
+      528,
+      2155,
+      750,
+      2172
+     ],
+     "text": "Wiliam 9.4. Maithem 9.0, Take It Easy",
+     "score": 0.9304
+    },
+    {
+     "box": [
+      527,
+      2165,
+      751,
+      2182
+     ],
+     "text": "9.0. Ubayan Hadi 8.13, Saheer Al Gharb",
+     "score": 0.9539
+    },
+    {
+     "box": [
+      528,
+      2175,
+      750,
+      2192
+     ],
+     "text": "8.12. Fatthrul 8.11, Tarzan 8.6. Eden 8.5.",
+     "score": 0.9243
+    },
+    {
+     "box": [
+      529,
+      2186,
+      750,
+      2200
+     ],
+     "text": "Malsara 8.5. Happy Days 8.4. Sikandar 8.3.",
+     "score": 0.8736
+    },
+    {
+     "box": [
+      528,
+      2196,
+      750,
+      2211
+     ],
+     "text": "Mansur A1 Arab 8.3. Al Nadir 7.13, Ashrin",
+     "score": 0.955
+    },
+    {
+     "box": [
+      528,
+      2205,
+      724,
+      2222
+     ],
+     "text": "Al Khair 7.12. Edward 7.12. Murtah",
+     "score": 0.9673
+    },
+    {
+     "box": [
+      719,
+      2208,
+      749,
+      2218
+     ],
+     "text": "7.10.",
+     "score": 0.8287
+    },
+    {
+     "box": [
+      527,
+      2215,
+      721,
+      2231
+     ],
+     "text": "Saglawt Faleh 7.9. Fahad Pasha 7.8.",
+     "score": 0.9258
+    },
+    {
+     "box": [
+      527,
+      2226,
+      717,
+      2241
+     ],
+     "text": "Selections: EDEN-1. MAISARA-2,",
+     "score": 0.9661
+    },
+    {
+     "box": [
+      718,
+      2225,
+      751,
+      2240
+     ],
+     "text": "MAN-",
+     "score": 0.9942
+    }
+   ],
+   "text": "MIST-2 KANDAHAR PLATE: Divn. 1H (7.[urs.)- Wiliam 9.4. Maithem 9.0, Take It Easy 9.0. Ubayan Hadi 8.13, Saheer Al Gharb 8.12. Fatthrul 8.11, Tarzan 8.6. Eden 8.5. Malsara 8.5. Happy Days 8.4. Sikandar 8.3. Mansur A1 Arab 8.3. Al Nadir 7.13, Ashrin Al Khair 7.12. Edward 7.12. Murtah 7.10. Saglawt Faleh 7.9. Fahad Pasha 7.8. Selections: EDEN-1. MAISARA-2, MAN-",
+   "ocr_score": 0.9271,
+   "slices": 1
+  },
+  {
+   "box": [
+    755.6,
+    2166.0,
+    980.2,
+    2198.3
+   ],
+   "conf": 0.7744,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r124",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      758,
+      2160,
+      818,
+      2167
+     ],
+     "text": "MAHAL-3.",
+     "score": 0.9185
+    },
+    {
+     "box": [
+      769,
+      2168,
+      976,
+      2177
+     ],
+     "text": "VICTORY THANKSGINING FUND CUP:",
+     "score": 0.9855
+    },
+    {
+     "box": [
+      758,
+      2176,
+      977,
+      2188
+     ],
+     "text": "(1-1/4 mIleS)-LITTLE CAESAR-1. FIL",
+     "score": 0.8936
+    },
+    {
+     "box": [
+      759,
+      2187,
+      944,
+      2196
+     ],
+     "text": "MINDIA-2. STAR OF SIROHI-3.",
+     "score": 0.9698
+    },
+    {
+     "box": [
+      769,
+      2196,
+      978,
+      2203
+     ],
+     "text": "EREEVRENCH PLATEC DIERL /E",
+     "score": 0.6283
+    }
+   ],
+   "text": "MAHAL-3. VICTORY THANKSGINING FUND CUP: (1-1/4 mIleS)-LITTLE CAESAR-1. FIL MINDIA-2. STAR OF SIROHI-3. EREEVRENCH PLATEC DIERL /E",
+   "ocr_score": 0.8791,
+   "slices": 1
+  },
+  {
+   "box": [
+    755.2,
+    2196.1,
+    980.9,
+    2228.0
+   ],
+   "conf": 0.7554,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r125",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      758,
+      2190,
+      951,
+      2198
+     ],
+     "text": "MINDIA-2.STAR OFSIROHI-3.",
+     "score": 0.9392
+    },
+    {
+     "box": [
+      768,
+      2197,
+      979,
+      2209
+     ],
+     "text": "FREE FRENCH PLATE: DIVn. 1 (6",
+     "score": 0.9089
+    },
+    {
+     "box": [
+      757,
+      2206,
+      977,
+      2218
+     ],
+     "text": "(urS.)-JUST SO-1. BELLE STARR-2.",
+     "score": 0.9346
+    },
+    {
+     "box": [
+      758,
+      2218,
+      835,
+      2226
+     ],
+     "text": "SITAMGAR-3",
+     "score": 0.9391
+    },
+    {
+     "box": [
+      767,
+      2226,
+      978,
+      2233
+     ],
+     "text": "GREECESTAEES DIEnL/2 fHT",
+     "score": 0.6034
+    }
+   ],
+   "text": "MINDIA-2.STAR OFSIROHI-3. FREE FRENCH PLATE: DIVn. 1 (6 (urS.)-JUST SO-1. BELLE STARR-2. SITAMGAR-3 GREECESTAEES DIEnL/2 fHT",
+   "ocr_score": 0.865,
+   "slices": 1
+  },
+  {
+   "box": [
+    543.8,
+    2230.2,
+    751.2,
+    2251.0
+   ],
+   "conf": 0.6594,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r126",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      537,
+      2227,
+      749,
+      2240
+     ],
+     "text": "elections: EDEN-1. MAISARA-2, MAN-",
+     "score": 0.9423
+    },
+    {
+     "box": [
+      552,
+      2239,
+      645,
+      2249
+     ],
+     "text": "BUR-AL-ARAB-3.",
+     "score": 0.9434
+    }
+   ],
+   "text": "elections: EDEN-1. MAISARA-2, MAN- BUR-AL-ARAB-3.",
+   "ocr_score": 0.9428,
+   "slices": 1
+  },
+  {
+   "box": [
+    755.3,
+    2225.7,
+    981.1,
+    2251.0
+   ],
+   "conf": 0.684,
+   "source_label": "paragraph",
+   "group": "paragraph",
+   "alt_labels": [],
+   "id": "r127",
+   "ocr": true,
+   "lines": [
+    {
+     "box": [
+      759,
+      2220,
+      835,
+      2226
+     ],
+     "text": "ST1AMGAR-3",
+     "score": 0.8689
+    },
+    {
+     "box": [
+      769,
+      2227,
+      978,
+      2237
+     ],
+     "text": "GREECE STAKES: Din. I (7 fura.)=",
+     "score": 0.8343
+    },
+    {
+     "box": [
+      759,
+      2237,
+      972,
+      2247
+     ],
+     "text": "NIBRAS-1 MARS-2,INDIAN MNEY-3.",
+     "score": 0.9575
+    }
+   ],
+   "text": "ST1AMGAR-3 GREECE STAKES: Din. I (7 fura.)= NIBRAS-1 MARS-2,INDIAN MNEY-3.",
+   "ocr_score": 0.8869,
+   "slices": 1
+  }
+ ]
+}

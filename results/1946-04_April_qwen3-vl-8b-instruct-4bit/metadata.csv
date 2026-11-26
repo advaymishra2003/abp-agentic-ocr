@@ -1,0 +1,901 @@
+issue,file,position,role,date,day,page,is_front_page,is_back_page,is_sunday_edition,volume,issue_no,edition,bengali_date,date_raw,day_raw,page_raw,weekday_ok,flags,label_date,label_page,date_match,page_match,seconds,raw
+1946__04_April__01,ABP_1946-04-01_page01.jpg,1,front,1946-04-01,Monday,1,True,False,False,LXXVIII,90,TOWN EDITION,"CHAITRA 18, 1352 B.S.",1946-04-01,Monday,,True,,1946-04-01,1,True,True,76.6,"{
+  ""date"": ""1946-04-01"",
+  ""day"": ""MONDAY"",
+  ""page"": null,
+  ""volume"": ""LXXVIII"",
+  ""issue_no"": 90,
+  ""edition"": ""TOWN EDITION"",
+  ""bengali_date"": ""CHAITRA 18, 1352 B.S.""
+}"
+1946__04_April__01,ABP_1946-04-01_page02.jpg,2,inside,1946-04-01,Monday,2,False,False,False,LXXVIII,90,TOWN EDITION,"CHAITRA 18, 1352 B.S.",1946-04-01,Monday,2,True,,1946-04-01,2,True,True,39.4,"{
+  ""date"": ""1946-04-01"",
+  ""day"": ""Monday"",
+  ""page"": 2,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__01,ABP_1946-04-01_page03.jpg,3,inside,1946-04-01,Monday,3,False,False,False,LXXVIII,90,TOWN EDITION,"CHAITRA 18, 1352 B.S.",1946-04-01,Monday,3,True,,1946-04-01,3,True,True,40.9,"{
+  ""date"": ""1946-04-01"",
+  ""day"": ""Monday"",
+  ""page"": 3,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__01,ABP_1946-04-01_page04.jpg,4,inside,1946-04-01,Monday,4,False,False,False,LXXVIII,90,TOWN EDITION,"CHAITRA 18, 1352 B.S.",1946-04-01,Monday,4,True,,1946-04-01,4,True,True,43.1,"{
+  ""date"": ""1946-04-01"",
+  ""day"": ""Monday"",
+  ""page"": 4,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__01,ABP_1946-04-01_page05.jpg,5,inside,1946-04-01,Monday,5,False,False,False,LXXVIII,90,TOWN EDITION,"CHAITRA 18, 1352 B.S.",1946-04-01,Monday,5,True,,1946-04-01,5,True,True,36.4,"{
+  ""date"": ""1946-04-01"",
+  ""day"": ""Monday"",
+  ""page"": 5,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__01,ABP_1946-04-01_page06.jpg,6,inside,1946-04-01,Monday,6,False,False,False,LXXVIII,90,TOWN EDITION,"CHAITRA 18, 1352 B.S.",1946-04-01,Monday,6,True,,1946-04-01,6,True,True,37.0,"{
+  ""date"": ""1946-04-01"",
+  ""day"": ""Monday"",
+  ""page"": 6,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__01,ABP_1946-04-01_page07.jpg,7,inside,1946-04-01,Monday,7,False,False,False,LXXVIII,90,TOWN EDITION,"CHAITRA 18, 1352 B.S.",1946-04-01,Monday,7,True,,1946-04-01,7,True,True,37.5,"{
+  ""date"": ""1946-04-01"",
+  ""day"": ""Monday"",
+  ""page"": 7,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__01,ABP_1946-04-01_page08.jpg,8,back,1946-04-01,Monday,8,False,True,False,LXXVIII,90,TOWN EDITION,"CHAITRA 18, 1352 B.S.",1946-04-01,Monday,,True,page_filled_from_order,1946-04-01,8,True,True,50.1,"{
+  ""date"": ""1946-04-01"",
+  ""day"": ""MONDAY"",
+  ""page"": null,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__02,ABP_1946-04-02_page01.jpg,1,front,1946-04-02,Tuesday,1,True,False,False,LXXVIII,91,TOWN EDITION,"CHAITRA 19, 1352 B.S.",1946-04-02,Tuesday,,True,,1946-04-02,1,True,True,64.5,"{
+  ""date"": ""1946-04-02"",
+  ""day"": ""TUESDAY"",
+  ""page"": null,
+  ""volume"": ""LXXVIII"",
+  ""issue_no"": 91,
+  ""edition"": ""TOWN EDITION"",
+  ""bengali_date"": ""CHAITRA 19, 1352 B.S.""
+}"
+1946__04_April__02,ABP_1946-04-02_page02.jpg,2,inside,1946-04-02,Tuesday,2,False,False,False,LXXVIII,91,TOWN EDITION,"CHAITRA 19, 1352 B.S.",1946-04-02,Tuesday,2,True,,1946-04-02,2,True,True,38.4,"{
+  ""date"": ""1946-04-02"",
+  ""day"": ""Tuesday"",
+  ""page"": 2,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__02,ABP_1946-04-02_page03.jpg,3,inside,1946-04-02,Tuesday,3,False,False,False,LXXVIII,91,TOWN EDITION,"CHAITRA 19, 1352 B.S.",1946-04-02,Tuesday,3,True,,1946-04-02,3,True,True,38.0,"{
+  ""date"": ""1946-04-02"",
+  ""day"": ""Tuesday"",
+  ""page"": 3,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__02,ABP_1946-04-02_page04.jpg,4,inside,1946-04-02,Tuesday,4,False,False,False,LXXVIII,91,TOWN EDITION,"CHAITRA 19, 1352 B.S.",1946-04-02,Tuesday,4,True,,1946-04-02,4,True,True,37.2,"{
+  ""date"": ""1946-04-02"",
+  ""day"": ""Tuesday"",
+  ""page"": 4,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__02,ABP_1946-04-02_page05.jpg,5,inside,1946-04-02,Tuesday,5,False,False,False,LXXVIII,91,TOWN EDITION,"CHAITRA 19, 1352 B.S.",1946-04-02,Tuesday,5,True,,1946-04-02,5,True,True,36.8,"{
+  ""date"": ""1946-04-02"",
+  ""day"": ""Tuesday"",
+  ""page"": 5,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__02,ABP_1946-04-02_page06.jpg,6,inside,1946-04-02,Tuesday,6,False,False,False,LXXVIII,91,TOWN EDITION,"CHAITRA 19, 1352 B.S.",1946-04-02,Tuesday,6,True,,1946-04-02,6,True,True,37.1,"{
+  ""date"": ""1946-04-02"",
+  ""day"": ""Tuesday"",
+  ""page"": 6,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__02,ABP_1946-04-02_page07.jpg,7,inside,1946-04-02,Tuesday,7,False,False,False,LXXVIII,91,TOWN EDITION,"CHAITRA 19, 1352 B.S.",1946-04-02,Tuesday,7,True,,1946-04-02,7,True,True,36.9,"{
+  ""date"": ""1946-04-02"",
+  ""day"": ""Tuesday"",
+  ""page"": 7,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__02,ABP_1946-04-02_page08.jpg,8,back,1946-04-02,Tuesday,8,False,True,False,LXXVIII,91,TOWN EDITION,"CHAITRA 19, 1352 B.S.",1946-04-02,Tuesday,,True,page_filled_from_order,1946-04-02,8,True,True,50.2,"{
+  ""date"": ""1946-04-02"",
+  ""day"": ""TUESDAY"",
+  ""page"": null,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__03,ABP_1946-04-03_page01.jpg,1,front,1946-04-03,Wednesday,1,True,False,False,LXXVIII,92,TOWN EDITION,"CHAITRA 20, 1352 B.S.",1946-04-03,Wednesday,,True,,1946-04-03,1,True,True,64.1,"{
+  ""date"": ""1946-04-03"",
+  ""day"": ""WEDNESDAY"",
+  ""page"": null,
+  ""volume"": ""LXXVIII"",
+  ""issue_no"": 92,
+  ""edition"": ""TOWN EDITION"",
+  ""bengali_date"": ""CHAITRA 20, 1352 B.S.""
+}"
+1946__04_April__03,ABP_1946-04-03_page02.jpg,2,inside,1946-04-03,Wednesday,2,False,False,False,LXXVIII,92,TOWN EDITION,"CHAITRA 20, 1352 B.S.",1946-04-03,Wednesday,2,True,,1946-04-03,2,True,True,53.4,"{
+  ""date"": ""1946-04-03"",
+  ""day"": ""Wednesday"",
+  ""page"": 2,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__03,ABP_1946-04-03_page03.jpg,3,inside,1946-04-03,Wednesday,3,False,False,False,LXXVIII,92,TOWN EDITION,"CHAITRA 20, 1352 B.S.",1946-04-03,Wednesday,3,True,,1946-04-03,3,True,True,63.0,"{
+  ""date"": ""1946-04-03"",
+  ""day"": ""Wednesday"",
+  ""page"": 3,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__03,ABP_1946-04-03_page04.jpg,4,inside,1946-04-03,Wednesday,4,False,False,False,LXXVIII,92,TOWN EDITION,"CHAITRA 20, 1352 B.S.",1946-04-03,Wednesday,4,True,,1946-04-03,4,True,True,62.7,"{
+  ""date"": ""1946-04-03"",
+  ""day"": ""Wednesday"",
+  ""page"": 4,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__03,ABP_1946-04-03_page05.jpg,5,inside,1946-04-03,Wednesday,5,False,False,False,LXXVIII,92,TOWN EDITION,"CHAITRA 20, 1352 B.S.",1946-04-03,Wednesday,5,True,,1946-04-03,5,True,True,63.0,"{
+  ""date"": ""1946-04-03"",
+  ""day"": ""Wednesday"",
+  ""page"": 5,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__03,ABP_1946-04-03_page06.jpg,6,inside,1946-04-03,Wednesday,6,False,False,False,LXXVIII,92,TOWN EDITION,"CHAITRA 20, 1352 B.S.",1946-04-03,Wednesday,6,True,,1946-04-03,6,True,True,62.9,"{
+  ""date"": ""1946-04-03"",
+  ""day"": ""Wednesday"",
+  ""page"": 6,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__03,ABP_1946-04-03_page07.jpg,7,inside,1946-04-03,Wednesday,7,False,False,False,LXXVIII,92,TOWN EDITION,"CHAITRA 20, 1352 B.S.",1946-04-03,Wednesday,7,True,,1946-04-03,7,True,True,52.2,"{
+  ""date"": ""1946-04-03"",
+  ""day"": ""Wednesday"",
+  ""page"": 7,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__03,ABP_1946-04-03_page08.jpg,8,back,1946-04-03,Wednesday,8,False,True,False,LXXVIII,92,TOWN EDITION,"CHAITRA 20, 1352 B.S.",1946-04-03,Wednesday,,True,page_filled_from_order,1946-04-03,8,True,True,57.3,"{
+  ""date"": ""1946-04-03"",
+  ""day"": ""WEDNESDAY"",
+  ""page"": null,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__04,ABP_1946-04-04_page01.jpg,1,front,1946-04-04,Thursday,1,True,False,False,LXXVIII,93,TOWN EDITION,"CHAITRA 21, 1352 B.S.",1946-04-04,Thursday,,True,,1946-04-04,1,True,True,84.4,"{
+  ""date"": ""1946-04-04"",
+  ""day"": ""THURSDAY"",
+  ""page"": null,
+  ""volume"": ""LXXVIII"",
+  ""issue_no"": 93,
+  ""edition"": ""TOWN EDITION"",
+  ""bengali_date"": ""CHAITRA 21, 1352 B.S.""
+}"
+1946__04_April__04,ABP_1946-04-04_page02.jpg,2,inside,1946-04-04,Thursday,2,False,False,False,LXXVIII,93,TOWN EDITION,"CHAITRA 21, 1352 B.S.",1946-04-04,Thursday,2,True,,1946-04-04,2,True,True,62.3,"{
+  ""date"": ""1946-04-04"",
+  ""day"": ""Thursday"",
+  ""page"": 2,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__04,ABP_1946-04-04_page03.jpg,3,inside,1946-04-04,Thursday,3,False,False,False,LXXVIII,93,TOWN EDITION,"CHAITRA 21, 1352 B.S.",1946-04-04,Thursday,3,True,,1946-04-04,3,True,True,62.9,"{
+  ""date"": ""1946-04-04"",
+  ""day"": ""Thursday"",
+  ""page"": 3,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__04,ABP_1946-04-04_page04.jpg,4,inside,1946-04-04,Thursday,4,False,False,False,LXXVIII,93,TOWN EDITION,"CHAITRA 21, 1352 B.S.",1946-04-04,Thursday,4,True,,1946-04-04,4,True,True,62.4,"{
+  ""date"": ""1946-04-04"",
+  ""day"": ""Thursday"",
+  ""page"": 4,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__04,ABP_1946-04-04_page05.jpg,5,inside,1946-04-04,Thursday,5,False,False,False,LXXVIII,93,TOWN EDITION,"CHAITRA 21, 1352 B.S.",1946-04-04,Thursday,5,True,,1946-04-04,5,True,True,62.3,"{
+  ""date"": ""1946-04-04"",
+  ""day"": ""Thursday"",
+  ""page"": 5,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__04,ABP_1946-04-04_page06.jpg,6,inside,1946-04-04,Thursday,6,False,False,False,LXXVIII,93,TOWN EDITION,"CHAITRA 21, 1352 B.S.",1946-04-04,Thursday,6,True,,1946-04-04,6,True,True,62.7,"{
+  ""date"": ""1946-04-04"",
+  ""day"": ""Thursday"",
+  ""page"": 6,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__04,ABP_1946-04-04_page07.jpg,7,inside,1946-04-04,Thursday,7,False,False,False,LXXVIII,93,TOWN EDITION,"CHAITRA 21, 1352 B.S.",1946-04-04,Thursday,7,True,,1946-04-04,7,True,True,63.0,"{
+  ""date"": ""1946-04-04"",
+  ""day"": ""Thursday"",
+  ""page"": 7,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__04,ABP_1946-04-04_page08.jpg,8,back,1946-04-04,Thursday,8,False,True,False,LXXVIII,93,TOWN EDITION,"CHAITRA 21, 1352 B.S.",1946-04-04,Thursday,,True,page_filled_from_order,1946-04-04,8,True,True,64.4,"{
+  ""date"": ""1946-04-04"",
+  ""day"": ""THURSDAY"",
+  ""page"": null,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__05,ABP_1946-04-05_page01.jpg,1,front,1946-04-05,Friday,1,True,False,False,LXXVIII,94,TOWN EDITION,"CHAITRA 22, 1352 B.S.",1946-04-05,Friday,,True,,1946-04-05,1,True,True,71.1,"{
+  ""date"": ""1946-04-05"",
+  ""day"": ""FRIDAY"",
+  ""page"": null,
+  ""volume"": ""LXXVIII"",
+  ""issue_no"": 94,
+  ""edition"": ""TOWN EDITION"",
+  ""bengali_date"": ""CHAITRA 22, 1352 B.S.""
+}"
+1946__04_April__05,ABP_1946-04-05_page02.jpg,2,inside,1946-04-05,Friday,2,False,False,False,LXXVIII,94,TOWN EDITION,"CHAITRA 22, 1352 B.S.",1946-04-05,Friday,2,True,,1946-04-05,2,True,True,59.7,"{
+  ""date"": ""1946-04-05"",
+  ""day"": ""Friday"",
+  ""page"": 2,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__05,ABP_1946-04-05_page03.jpg,3,inside,1946-04-05,Friday,3,False,False,False,LXXVIII,94,TOWN EDITION,"CHAITRA 22, 1352 B.S.",1946-04-05,Friday,3,True,,1946-04-05,3,True,True,62.6,"{
+  ""date"": ""1946-04-05"",
+  ""day"": ""Friday"",
+  ""page"": 3,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__05,ABP_1946-04-05_page04.jpg,4,inside,1946-04-05,Friday,4,False,False,False,LXXVIII,94,TOWN EDITION,"CHAITRA 22, 1352 B.S.",1946-04-03,Friday,4,False,date_corrected_from_issue;weekday_mismatch,1946-04-05,4,True,True,62.9,"{
+  ""date"": ""1946-04-03"",
+  ""day"": ""Friday"",
+  ""page"": 4,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__05,ABP_1946-04-05_page05.jpg,5,inside,1946-04-05,Friday,5,False,False,False,LXXVIII,94,TOWN EDITION,"CHAITRA 22, 1352 B.S.",1946-04-05,Friday,5,True,,1946-04-05,5,True,True,63.6,"{
+  ""date"": ""1946-04-05"",
+  ""day"": ""Friday"",
+  ""page"": 5,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__05,ABP_1946-04-05_page06.jpg,6,inside,1946-04-05,Friday,6,False,False,False,LXXVIII,94,TOWN EDITION,"CHAITRA 22, 1352 B.S.",1946-04-05,Friday,6,True,,1946-04-05,6,True,True,63.6,"{
+  ""date"": ""1946-04-05"",
+  ""day"": ""Friday"",
+  ""page"": 6,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__05,ABP_1946-04-05_page07.jpg,7,inside,1946-04-05,Friday,7,False,False,False,LXXVIII,94,TOWN EDITION,"CHAITRA 22, 1352 B.S.",1946-04-05,Friday,7,True,,1946-04-05,7,True,True,61.8,"{
+  ""date"": ""1946-04-05"",
+  ""day"": ""Friday"",
+  ""page"": 7,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__05,ABP_1946-04-05_page08.jpg,8,back,1946-04-05,Friday,8,False,True,False,LXXVIII,94,TOWN EDITION,"CHAITRA 22, 1352 B.S.",1946-04-05,Friday,,True,page_filled_from_order,1946-04-05,8,True,True,84.3,"{
+  ""date"": ""1946-04-05"",
+  ""day"": ""Friday"",
+  ""page"": null,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__06,ABP_1946-04-06_page01.jpg,1,front,1946-04-06,Saturday,1,True,False,False,LXXVIII,95,TOWN EDITION,"CHAITRA 23, 1352 B.S.",1946-04-06,Saturday,,True,,1946-04-06,1,True,True,106.5,"{
+  ""date"": ""1946-04-06"",
+  ""day"": ""SATURDAY"",
+  ""page"": null,
+  ""volume"": ""LXXVIII"",
+  ""issue_no"": 95,
+  ""edition"": ""TOWN EDITION"",
+  ""bengali_date"": ""CHAITRA 23, 1352 B.S.""
+}"
+1946__04_April__06,ABP_1946-04-06_page02.jpg,2,inside,1946-04-06,Saturday,2,False,False,False,LXXVIII,95,TOWN EDITION,"CHAITRA 23, 1352 B.S.",1946-04-06,Saturday,2,True,,1946-04-06,2,True,True,63.7,"{
+  ""date"": ""1946-04-06"",
+  ""day"": ""Saturday"",
+  ""page"": 2,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__06,ABP_1946-04-06_page03.jpg,3,inside,1946-04-06,Saturday,3,False,False,False,LXXVIII,95,TOWN EDITION,"CHAITRA 23, 1352 B.S.",1946-04-06,Saturday,3,True,,1946-04-06,3,True,True,64.6,"{
+  ""date"": ""1946-04-06"",
+  ""day"": ""Saturday"",
+  ""page"": 3,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__06,ABP_1946-04-06_page04.jpg,4,inside,1946-04-06,Saturday,4,False,False,False,LXXVIII,95,TOWN EDITION,"CHAITRA 23, 1352 B.S.",1946-04-06,Saturday,4,True,,1946-04-06,4,True,True,63.8,"{
+  ""date"": ""1946-04-06"",
+  ""day"": ""Saturday"",
+  ""page"": 4,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__06,ABP_1946-04-06_page05.jpg,5,inside,1946-04-06,Saturday,5,False,False,False,LXXVIII,95,TOWN EDITION,"CHAITRA 23, 1352 B.S.",1946-04-06,Saturday,5,True,,1946-04-06,5,True,True,62.7,"{
+  ""date"": ""1946-04-06"",
+  ""day"": ""Saturday"",
+  ""page"": 5,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__06,ABP_1946-04-06_page06.jpg,6,inside,1946-04-06,Saturday,6,False,False,False,LXXVIII,95,TOWN EDITION,"CHAITRA 23, 1352 B.S.",1946-04-06,Saturday,6,True,,1946-04-06,6,True,True,63.2,"{
+  ""date"": ""1946-04-06"",
+  ""day"": ""Saturday"",
+  ""page"": 6,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__06,ABP_1946-04-06_page07.jpg,7,inside,1946-04-06,Saturday,7,False,False,False,LXXVIII,95,TOWN EDITION,"CHAITRA 23, 1352 B.S.",1946-04-06,Saturday,7,True,,1946-04-06,7,True,True,63.1,"{
+  ""date"": ""1946-04-06"",
+  ""day"": ""Saturday"",
+  ""page"": 7,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__06,ABP_1946-04-06_page08.jpg,8,back,1946-04-06,Saturday,8,False,True,False,LXXVIII,95,TOWN EDITION,"CHAITRA 23, 1352 B.S.",1946-04-06,Saturday,,True,page_filled_from_order,1946-04-06,8,True,True,59.7,"{
+  ""date"": ""1946-04-06"",
+  ""day"": ""SATURDAY"",
+  ""page"": null,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__07,ABP_1946-04-07_page01.jpg,1,front,1946-04-07,Sunday,1,True,False,True,LXXVIII,96,TOWN EDITION,"CHAITRA 24, 1352 B.S.",1946-04-07,Sunday,,True,,1946-04-07,1,True,True,68.6,"{
+  ""date"": ""1946-04-07"",
+  ""day"": ""SUNDAY"",
+  ""page"": null,
+  ""volume"": ""LXXVIII"",
+  ""issue_no"": 96,
+  ""edition"": ""TOWN EDITION"",
+  ""bengali_date"": ""CHAITRA 24, 1352 B.S.""
+}"
+1946__04_April__07,ABP_1946-04-07_page02.jpg,2,inside,1946-04-07,Sunday,2,False,False,True,LXXVIII,96,TOWN EDITION,"CHAITRA 24, 1352 B.S.",1946-04-07,,2,,,1946-04-07,2,True,True,61.9,"{
+  ""date"": ""1946-04-07"",
+  ""day"": null,
+  ""page"": 2,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__07,ABP_1946-04-07_page03.jpg,3,inside,1946-04-07,Sunday,3,False,False,True,LXXVIII,96,TOWN EDITION,"CHAITRA 24, 1352 B.S.",1946-04-07,,3,,,1946-04-07,3,True,True,61.9,"{
+  ""date"": ""1946-04-07"",
+  ""day"": null,
+  ""page"": 3,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__07,ABP_1946-04-07_page04.jpg,4,inside,1946-04-07,Sunday,4,False,False,True,LXXVIII,96,TOWN EDITION,"CHAITRA 24, 1352 B.S.",1946-04-07,,4,,,1946-04-07,4,True,True,62.3,"{
+  ""date"": ""1946-04-07"",
+  ""day"": null,
+  ""page"": 4,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__07,ABP_1946-04-07_page05.jpg,5,inside,1946-04-07,Sunday,5,False,False,True,LXXVIII,96,TOWN EDITION,"CHAITRA 24, 1352 B.S.",1946-04-07,,5,,,1946-04-07,5,True,True,62.2,"{
+  ""date"": ""1946-04-07"",
+  ""day"": null,
+  ""page"": 5,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__07,ABP_1946-04-07_page06.jpg,6,inside,1946-04-07,Sunday,6,False,False,True,LXXVIII,96,TOWN EDITION,"CHAITRA 24, 1352 B.S.",1946-04-07,,6,,,1946-04-07,6,True,True,62.2,"{
+  ""date"": ""1946-04-07"",
+  ""day"": ""April 7"",
+  ""page"": 6,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__07,ABP_1946-04-07_page07.jpg,7,inside,1946-04-07,Sunday,7,False,False,True,LXXVIII,96,TOWN EDITION,"CHAITRA 24, 1352 B.S.",1946-04-07,,7,,,1946-04-07,7,True,True,59.3,"{
+  ""date"": ""1946-04-07"",
+  ""day"": null,
+  ""page"": 7,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__07,ABP_1946-04-07_page08.jpg,8,inside,1946-04-07,Sunday,8,False,False,True,LXXVIII,96,TOWN EDITION,"CHAITRA 24, 1352 B.S.",1946-04-07,,8,,,1946-04-07,8,True,True,43.5,"{
+  ""date"": ""1946-04-07"",
+  ""day"": null,
+  ""page"": 8,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__07,ABP_1946-04-07_page09.jpg,9,inside,1946-04-07,Sunday,9,False,False,True,LXXVIII,96,TOWN EDITION,"CHAITRA 24, 1352 B.S.",,,,,date_filled_from_issue;page_filled_from_order,1946-04-07,9,True,True,39.0,"{
+  ""date"": null,
+  ""day"": null,
+  ""page"": null,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__07,ABP_1946-04-07_page10.jpg,10,inside,1946-04-07,Sunday,10,False,False,True,LXXVIII,96,TOWN EDITION,"CHAITRA 24, 1352 B.S.",1946-04-07,,10,,,1946-04-07,10,True,True,45.8,"{
+  ""date"": ""1946-04-07"",
+  ""day"": null,
+  ""page"": 10,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__07,ABP_1946-04-07_page11.jpg,11,inside,1946-04-07,Sunday,11,False,False,True,LXXVIII,96,TOWN EDITION,"CHAITRA 24, 1352 B.S.",1946-04-07,,11,,,1946-04-07,11,True,True,62.5,"{
+  ""date"": ""1946-04-07"",
+  ""day"": null,
+  ""page"": 11,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__07,ABP_1946-04-07_page12.jpg,12,back,1946-04-07,Sunday,12,False,True,True,LXXVIII,96,TOWN EDITION,"CHAITRA 24, 1352 B.S.",1946-04-07,Sunday,,True,page_filled_from_order,1946-04-07,12,True,True,83.8,"{
+  ""date"": ""1946-04-07"",
+  ""day"": ""SUNDAY"",
+  ""page"": null,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__08,ABP_1946-04-08_page01.jpg,1,front,1946-04-08,Monday,1,True,False,False,LXXVIII,97,TOWN EDITION,"CHAitra 25, 1352 B.S.",1946-04-08,Monday,,True,,1946-04-08,1,True,True,104.6,"{
+  ""date"": ""1946-04-08"",
+  ""day"": ""MONDAY"",
+  ""page"": null,
+  ""volume"": ""LXXVIII"",
+  ""issue_no"": 97,
+  ""edition"": ""TOWN EDITION"",
+  ""bengali_date"": ""CHAitra 25, 1352 B.S.""
+}"
+1946__04_April__08,ABP_1946-04-08_page02.jpg,2,inside,1946-04-08,Monday,2,False,False,False,LXXVIII,97,TOWN EDITION,"CHAitra 25, 1352 B.S.",1946-04-03,Monday,2,False,date_corrected_from_issue;weekday_mismatch,1946-04-08,2,True,True,62.6,"{
+  ""date"": ""1946-04-03"",
+  ""day"": ""Monday"",
+  ""page"": 2,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__08,ABP_1946-04-08_page03.jpg,3,inside,1946-04-08,Monday,3,False,False,False,LXXVIII,97,TOWN EDITION,"CHAitra 25, 1352 B.S.",1946-04-08,Monday,3,True,,1946-04-08,3,True,True,48.3,"{
+  ""date"": ""1946-04-08"",
+  ""day"": ""Monday"",
+  ""page"": 3,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__08,ABP_1946-04-08_page04.jpg,4,inside,1946-04-08,Monday,4,False,False,False,LXXVIII,97,TOWN EDITION,"CHAitra 25, 1352 B.S.",1946-04-08,Monday,4,True,,1946-04-08,4,True,True,42.6,"{
+  ""date"": ""1946-04-08"",
+  ""day"": ""Monday"",
+  ""page"": 4,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__08,ABP_1946-04-08_page05.jpg,5,inside,1946-04-08,Monday,5,False,False,False,LXXVIII,97,TOWN EDITION,"CHAitra 25, 1352 B.S.",1946-04-08,Monday,5,True,,1946-04-08,5,True,True,45.8,"{
+  ""date"": ""1946-04-08"",
+  ""day"": ""Monday"",
+  ""page"": 5,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__08,ABP_1946-04-08_page06.jpg,6,inside,1946-04-08,Monday,6,False,False,False,LXXVIII,97,TOWN EDITION,"CHAitra 25, 1352 B.S.",1946-04-08,Monday,6,True,,1946-04-08,6,True,True,62.2,"{
+  ""date"": ""1946-04-08"",
+  ""day"": ""Monday"",
+  ""page"": 6,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__08,ABP_1946-04-08_page07.jpg,7,inside,1946-04-08,Monday,7,False,False,False,LXXVIII,97,TOWN EDITION,"CHAitra 25, 1352 B.S.",1946-04-08,Monday,7,True,,1946-04-08,7,True,True,62.1,"{
+  ""date"": ""1946-04-08"",
+  ""day"": ""Monday"",
+  ""page"": 7,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__08,ABP_1946-04-08_page08.jpg,8,back,1946-04-08,Monday,8,False,True,False,LXXVIII,97,TOWN EDITION,"CHAitra 25, 1352 B.S.",1946-04-08,Monday,,True,page_filled_from_order,1946-04-08,8,True,True,83.1,"{
+  ""date"": ""1946-04-08"",
+  ""day"": ""MONDAY"",
+  ""page"": null,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__09,ABP_1946-04-09_page01.jpg,1,front,1946-04-09,Tuesday,1,True,False,False,LXXVIII,98,TOWN EDITION,"CHAITRA 26, 1352 B.S.",1946-04-09,Tuesday,,True,issue_no_corrected_from_sequence(95->98),1946-04-09,1,True,True,106.6,"{
+  ""date"": ""1946-04-09"",
+  ""day"": ""TUESDAY"",
+  ""page"": null,
+  ""volume"": ""LXXVIII"",
+  ""issue_no"": 95,
+  ""edition"": ""TOWN EDITION"",
+  ""bengali_date"": ""CHAITRA 26, 1352 B.S.""
+}"
+1946__04_April__09,ABP_1946-04-09_page02.jpg,2,inside,1946-04-09,Tuesday,2,False,False,False,LXXVIII,98,TOWN EDITION,"CHAITRA 26, 1352 B.S.",1946-04-09,Tuesday,2,True,issue_no_corrected_from_sequence(95->98),1946-04-09,2,True,True,63.1,"{
+  ""date"": ""1946-04-09"",
+  ""day"": ""Tuesday"",
+  ""page"": 2,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__09,ABP_1946-04-09_page03.jpg,3,inside,1946-04-09,Tuesday,3,False,False,False,LXXVIII,98,TOWN EDITION,"CHAITRA 26, 1352 B.S.",1946-04-09,Tuesday,3,True,issue_no_corrected_from_sequence(95->98),1946-04-09,3,True,True,62.6,"{
+  ""date"": ""1946-04-09"",
+  ""day"": ""Tuesday"",
+  ""page"": 3,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__09,ABP_1946-04-09_page04.jpg,4,inside,1946-04-09,Tuesday,4,False,False,False,LXXVIII,98,TOWN EDITION,"CHAITRA 26, 1352 B.S.",1946-04-09,Tuesday,4,True,issue_no_corrected_from_sequence(95->98),1946-04-09,4,True,True,63.1,"{
+  ""date"": ""1946-04-09"",
+  ""day"": ""Tuesday"",
+  ""page"": 4,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__09,ABP_1946-04-09_page05.jpg,5,inside,1946-04-09,Tuesday,5,False,False,False,LXXVIII,98,TOWN EDITION,"CHAITRA 26, 1352 B.S.",1946-04-09,Tuesday,5,True,issue_no_corrected_from_sequence(95->98),1946-04-09,5,True,True,62.6,"{
+  ""date"": ""1946-04-09"",
+  ""day"": ""Tuesday"",
+  ""page"": 5,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__09,ABP_1946-04-09_page06.jpg,6,inside,1946-04-09,Tuesday,6,False,False,False,LXXVIII,98,TOWN EDITION,"CHAITRA 26, 1352 B.S.",1946-04-09,Tuesday,6,True,issue_no_corrected_from_sequence(95->98),1946-04-09,6,True,True,59.7,"{
+  ""date"": ""1946-04-09"",
+  ""day"": ""Tuesday"",
+  ""page"": 6,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__09,ABP_1946-04-09_page07.jpg,7,inside,1946-04-09,Tuesday,7,False,False,False,LXXVIII,98,TOWN EDITION,"CHAITRA 26, 1352 B.S.",1946-04-09,Tuesday,7,True,issue_no_corrected_from_sequence(95->98),1946-04-09,7,True,True,54.1,"{
+  ""date"": ""1946-04-09"",
+  ""day"": ""Tuesday"",
+  ""page"": 7,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__09,ABP_1946-04-09_page08.jpg,8,back,1946-04-09,Tuesday,8,False,True,False,LXXVIII,98,TOWN EDITION,"CHAITRA 26, 1352 B.S.",1946-04-09,Tuesday,,True,page_filled_from_order;issue_no_corrected_from_sequence(95->98),1946-04-09,8,True,True,63.9,"{
+  ""date"": ""1946-04-09"",
+  ""day"": ""TUESDAY"",
+  ""page"": null,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__10,ABP_1946-04-10_page01.jpg,1,front,1946-04-10,Wednesday,1,True,False,False,LXXVIII,99,TOWN EDITION,"CHAITRA 27, 1352 B.S.",1946-04-10,Wednesday,,True,,1946-04-10,1,True,True,69.8,"{
+  ""date"": ""1946-04-10"",
+  ""day"": ""WEDNESDAY"",
+  ""page"": null,
+  ""volume"": ""LXXVIII"",
+  ""issue_no"": 99,
+  ""edition"": ""TOWN EDITION"",
+  ""bengali_date"": ""CHAITRA 27, 1352 B.S.""
+}"
+1946__04_April__10,ABP_1946-04-10_page02.jpg,2,inside,1946-04-10,Wednesday,2,False,False,False,LXXVIII,99,TOWN EDITION,"CHAITRA 27, 1352 B.S.",1946-04-10,Wednesday,2,True,,1946-04-10,2,True,True,42.6,"{
+  ""date"": ""1946-04-10"",
+  ""day"": ""Wednesday"",
+  ""page"": 2,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__10,ABP_1946-04-10_page03.jpg,3,inside,1946-04-10,Wednesday,3,False,False,False,LXXVIII,99,TOWN EDITION,"CHAITRA 27, 1352 B.S.",1946-04-10,Wednesday,3,True,,1946-04-10,3,True,True,40.2,"{
+  ""date"": ""1946-04-10"",
+  ""day"": ""Wednesday"",
+  ""page"": 3,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__10,ABP_1946-04-10_page04.jpg,4,inside,1946-04-10,Wednesday,4,False,False,False,LXXVIII,99,TOWN EDITION,"CHAITRA 27, 1352 B.S.",1946-04-10,Wednesday,4,True,,1946-04-10,4,True,True,36.9,"{
+  ""date"": ""1946-04-10"",
+  ""day"": ""Wednesday"",
+  ""page"": 4,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__10,ABP_1946-04-10_page05.jpg,5,inside,1946-04-10,Wednesday,5,False,False,False,LXXVIII,99,TOWN EDITION,"CHAITRA 27, 1352 B.S.",1946-04-10,Wednesday,5,True,,1946-04-10,5,True,True,52.2,"{
+  ""date"": ""1946-04-10"",
+  ""day"": ""Wednesday"",
+  ""page"": 5,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__10,ABP_1946-04-10_page06.jpg,6,inside,1946-04-10,Wednesday,6,False,False,False,LXXVIII,99,TOWN EDITION,"CHAITRA 27, 1352 B.S.",1946-04-10,Wednesday,,True,page_filled_from_order,1946-04-10,6,True,True,62.2,"{
+  ""date"": ""1946-04-10"",
+  ""day"": ""Wednesday"",
+  ""page"": null,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__10,ABP_1946-04-10_page07.jpg,7,inside,1946-04-10,Wednesday,7,False,False,False,LXXVIII,99,TOWN EDITION,"CHAITRA 27, 1352 B.S.",1946-04-10,Wednesday,7,True,,1946-04-10,7,True,True,54.4,"{
+  ""date"": ""1946-04-10"",
+  ""day"": ""Wednesday"",
+  ""page"": 7,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__10,ABP_1946-04-10_page08.jpg,8,back,1946-04-10,Wednesday,8,False,True,False,LXXVIII,99,TOWN EDITION,"CHAITRA 27, 1352 B.S.",1946-04-10,Wednesday,,True,page_filled_from_order,1946-04-10,8,True,True,57.3,"{
+  ""date"": ""1946-04-10"",
+  ""day"": ""WEDNESDAY"",
+  ""page"": null,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__11,ABP_1946-04-11_page01.jpg,1,front,1946-04-11,Thursday,1,True,False,False,LXXVIII,100,TOWN EDITION,"CHAITRA 28, 1352 B.S.",1946-04-11,Thursday,,True,,1946-04-11,1,True,True,85.5,"{
+  ""date"": ""1946-04-11"",
+  ""day"": ""THURSDAY"",
+  ""page"": null,
+  ""volume"": ""LXXVIII"",
+  ""issue_no"": 100,
+  ""edition"": ""TOWN EDITION"",
+  ""bengali_date"": ""CHAITRA 28, 1352 B.S.""
+}"
+1946__04_April__11,ABP_1946-04-11_page02.jpg,2,inside,1946-04-11,Thursday,2,False,False,False,LXXVIII,100,TOWN EDITION,"CHAITRA 28, 1352 B.S.",1946-04-11,Thursday,2,True,,1946-04-11,2,True,True,62.2,"{
+  ""date"": ""1946-04-11"",
+  ""day"": ""Thursday"",
+  ""page"": 2,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__11,ABP_1946-04-11_page03.jpg,3,inside,1946-04-11,Thursday,3,False,False,False,LXXVIII,100,TOWN EDITION,"CHAITRA 28, 1352 B.S.",1946-04-11,Thursday,3,True,,1946-04-11,3,True,True,62.7,"{
+  ""date"": ""1946-04-11"",
+  ""day"": ""Thursday"",
+  ""page"": 3,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__11,ABP_1946-04-11_page04.jpg,4,inside,1946-04-11,Thursday,4,False,False,False,LXXVIII,100,TOWN EDITION,"CHAITRA 28, 1352 B.S.",1946-04-11,Thursday,4,True,,1946-04-11,4,True,True,62.8,"{
+  ""date"": ""1946-04-11"",
+  ""day"": ""Thursday"",
+  ""page"": 4,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__11,ABP_1946-04-11_page05.jpg,5,inside,1946-04-11,Thursday,5,False,False,False,LXXVIII,100,TOWN EDITION,"CHAITRA 28, 1352 B.S.",1946-04-11,Thursday,5,True,,1946-04-11,5,True,True,42.1,"{
+  ""date"": ""1946-04-11"",
+  ""day"": ""Thursday"",
+  ""page"": 5,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__11,ABP_1946-04-11_page06.jpg,6,inside,1946-04-11,Thursday,6,False,False,False,LXXVIII,100,TOWN EDITION,"CHAITRA 28, 1352 B.S.",1946-04-11,Thursday,6,True,,1946-04-11,6,True,True,37.8,"{
+  ""date"": ""1946-04-11"",
+  ""day"": ""Thursday"",
+  ""page"": 6,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__11,ABP_1946-04-11_page07.jpg,7,inside,1946-04-11,Thursday,7,False,False,False,LXXVIII,100,TOWN EDITION,"CHAITRA 28, 1352 B.S.",1946-04-11,Thursday,7,True,,1946-04-11,7,True,True,37.1,"{
+  ""date"": ""1946-04-11"",
+  ""day"": ""Thursday"",
+  ""page"": 7,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__11,ABP_1946-04-11_page08.jpg,8,back,1946-04-11,Thursday,8,False,True,False,LXXVIII,100,TOWN EDITION,"CHAITRA 28, 1352 B.S.",1946-04-11,Thursday,,True,page_filled_from_order,1946-04-11,8,True,True,49.9,"{
+  ""date"": ""1946-04-11"",
+  ""day"": ""THURSDAY"",
+  ""page"": null,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__12,ABP_1946-04-12_page01.jpg,1,front,1946-04-12,Friday,1,True,False,False,LXXVIII,101,TOWN EDITION,"CHAITRA 29, 1352 B.S.",1946-04-12,Friday,,True,,1946-04-12,1,True,True,64.1,"{
+  ""date"": ""1946-04-12"",
+  ""day"": ""FRIDAY"",
+  ""page"": null,
+  ""volume"": ""LXXVIII"",
+  ""issue_no"": 101,
+  ""edition"": ""TOWN EDITION"",
+  ""bengali_date"": ""CHAITRA 29, 1352 B.S.""
+}"
+1946__04_April__12,ABP_1946-04-12_page02.jpg,2,inside,1946-04-12,Friday,2,False,False,False,LXXVIII,101,TOWN EDITION,"CHAITRA 29, 1352 B.S.",1946-04-12,Friday,2,True,,1946-04-12,2,True,True,37.7,"{
+  ""date"": ""1946-04-12"",
+  ""day"": ""Friday"",
+  ""page"": 2,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__12,ABP_1946-04-12_page03.jpg,3,inside,1946-04-12,Friday,3,False,False,False,LXXVIII,101,TOWN EDITION,"CHAITRA 29, 1352 B.S.",1946-04-12,Friday,3,True,,1946-04-12,3,True,True,37.2,"{
+  ""date"": ""1946-04-12"",
+  ""day"": ""Friday"",
+  ""page"": 3,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__12,ABP_1946-04-12_page04.jpg,4,inside,1946-04-12,Friday,4,False,False,False,LXXVIII,101,TOWN EDITION,"CHAITRA 29, 1352 B.S.",1946-04-12,Friday,4,True,,1946-04-12,4,True,True,38.9,"{
+  ""date"": ""1946-04-12"",
+  ""day"": ""Friday"",
+  ""page"": 4,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__12,ABP_1946-04-12_page05.jpg,5,inside,1946-04-12,Friday,5,False,False,False,LXXVIII,101,TOWN EDITION,"CHAITRA 29, 1352 B.S.",1946-04-12,Friday,5,True,,1946-04-12,5,True,True,47.9,"{
+  ""date"": ""1946-04-12"",
+  ""day"": ""Friday"",
+  ""page"": 5,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__12,ABP_1946-04-12_page06.jpg,6,inside,1946-04-12,Friday,6,False,False,False,LXXVIII,101,TOWN EDITION,"CHAITRA 29, 1352 B.S.",1946-04-12,Friday,6,True,,1946-04-12,6,True,True,43.6,"{
+  ""date"": ""1946-04-12"",
+  ""day"": ""Friday"",
+  ""page"": 6,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__12,ABP_1946-04-12_page07.jpg,7,inside,1946-04-12,Friday,7,False,False,False,LXXVIII,101,TOWN EDITION,"CHAITRA 29, 1352 B.S.",1946-04-12,Friday,7,True,,1946-04-12,7,True,True,41.3,"{
+  ""date"": ""1946-04-12"",
+  ""day"": ""Friday"",
+  ""page"": 7,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"
+1946__04_April__12,ABP_1946-04-12_page08.jpg,8,back,1946-04-12,Friday,8,False,True,False,LXXVIII,101,TOWN EDITION,"CHAITRA 29, 1352 B.S.",1946-04-12,Friday,,True,page_filled_from_order,1946-04-12,8,True,True,62.7,"{
+  ""date"": ""1946-04-12"",
+  ""day"": ""FRIDAY"",
+  ""page"": null,
+  ""volume"": null,
+  ""issue_no"": null,
+  ""edition"": null,
+  ""bengali_date"": null
+}"

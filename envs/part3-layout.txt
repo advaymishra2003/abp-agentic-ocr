@@ -1,0 +1,7 @@
+# Part 3, step 1 (layout) -- conda env `abp-layout`, Python 3.11
+#   conda create -n abp-layout python=3.11 -y && conda activate abp-layout
+#   pip install torch torchvision
+#   pip install -r external/IndicDLP-Live-Layout-Studio/requirements.txt
+# The teammate's requirements file covers everything extract_layout.py needs:
+#   ultralytics, doclayout-yolo, ensemble-boxes, numpy, pillow
+# Tested with ultralytics 8.4.218, doclayout-yolo 0.0.4, ensemble-boxes 1.0.11 (macOS, M1).
