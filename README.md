@@ -132,8 +132,6 @@ Example record:
   OCR uses PaddleOCR 3.7 (PP-OCRv6 medium) per region, with tall regions read in overlapping slices. Lines are ordered and
   hyphenated words rejoined, then multi-column ads are re-read column by column.
 
-Full write-ups: the Part 2 and Part 3 reports (shared separately).
-
 ## Credits
 
 - Layout models and fusion: IndicDLP ([Zenodo 15881917](https://zenodo.org/records/15881917)) via
