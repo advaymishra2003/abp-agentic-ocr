@@ -23,6 +23,7 @@ pipeline/
 envs/                     what to install for each conda environment
 results/                  outputs of the April 1946 runs (see "Outputs")
 experiments/              earlier work: SAM3 header test, first hand-cropped tests, 10-page March run
+jugantar_scraper/         Part 1: scraper for the Bengali daily Jugantar on NDLI, 1937-1980 (see its README)
 data/                     NOT in the repo: scans go here (see "Data")
 external/                 NOT in the repo: IndicDLP Live Layout Studio + weights (see setup)
 ```
