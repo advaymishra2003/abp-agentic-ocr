@@ -333,4 +333,4 @@ Each script's docstring lists every option.
 - Layout models: IndicDLP ([Zenodo 15881917](https://zenodo.org/records/15881917)), run in the multi-scale fusion setup of the
   [IndicDLP Live Layout Studio](https://github.com/Matrix4576/IndicDLP-Live-Layout-Studio).
 - OCR: [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR). Header reading: Qwen3-VL via [mlx-vlm](https://github.com/Blaizzy/mlx-vlm).
-- Amrita Bazar Patrika April 1946 scans collected from the National Digital Library of India by Gaurav Vyas.
+- Amrita Bazar Patrika April 1946 scans collected from the National Digital Library of India by Gaurav Vyas (https://drive.google.com/drive/folders/1ZGsZ6q43gG9DgHyAxHSi8deW60N01IoV).
